@@ -5,9 +5,9 @@
 <!-- BEGIN:lang -->
 <!-- END:lang -->
 
-A curated collection of free learning materials published by AI trainers and creators in Taiwan, arranged as a ten-stage route that follows the order in which people actually learn AI. Whether you are an office worker, teacher, student, creator or business owner, start from where you are stuck and find, stage by stage, **what to read, what to use, and what to watch out for**.
+A curated collection of free learning resources published by AI trainers and creators in Taiwan, arranged as a ten-stage route that follows the order in which people actually learn AI. Whether you are an office worker, teacher, student, creator or business owner, start from where you are stuck and find, stage by stage, **what to read, what to use, and what to watch out for**.
 
-Every resource credits its source. AI trainers with free public materials are welcome to [join](JOIN.md).
+Every resource credits its source. AI trainers with free public learning resources are welcome to [join](JOIN.md).
 
 > **About this English edition**: the map is written for Taiwanese readers, and almost every resource it lists is in Traditional Chinese. Titles and descriptions are translated here so you can decide what to open; browser translation works well on most of the linked pages.
 

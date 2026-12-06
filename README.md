@@ -81,7 +81,9 @@
 - **Vista Cheng（鄭緯筌）**：作家、講師，本地圖維護者。教職場工作者、創作者、老闆與研究者把 AI 接進自己的工作，從提問、內容創作、Vibe Coding 到 AI Agent。
 <!-- END:creators -->
 
-想推薦資源，或你自己是有公開免費資源的 AI 講師，想被收錄：請看 [CONTRIBUTING.md](CONTRIBUTING.md)。
+**你也是 AI 講師或老師？** 只要有 5 項以上公開的免費 AI 教學資源，就可以申請加入，不需要會寫程式。收錄標準與報名方式見 [JOIN.md](JOIN.md)。
+
+想推薦資源或回報問題，請看 [CONTRIBUTING.md](CONTRIBUTING.md)。
 
 ## 相關地圖
 

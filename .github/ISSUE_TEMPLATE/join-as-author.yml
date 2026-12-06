@@ -1,0 +1,74 @@
+name: 申請成為收錄作者（Apply to be a listed author）
+description: AI 講師、老師或創作者，想把自己的免費 AI 學習資源收進地圖
+title: "[作者申請] "
+labels: ["author-application"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        謝謝你願意加入！送出前請先看過[加入說明](https://github.com/iamvista/awesome-ai-learning-tw/blob/main/JOIN.md)。
+        資料送出後會公開在這個 issue 裡，請只填你願意公開的內容，不要填電話、住址等個人資料。
+        不方便用 GitHub 的話，也可以把同樣的資料寄到 https://www.vista.tw/contact 。
+  - type: input
+    id: name
+    attributes:
+      label: 顯示名稱
+      description: 地圖上要顯示的名字，例如「小明老師（王小明）」
+    validations:
+      required: true
+  - type: input
+    id: brand
+    attributes:
+      label: 品牌或社群名稱（選填）
+      description: 例如課程品牌、社群名稱，請寫官方寫法
+  - type: textarea
+    id: intro
+    attributes:
+      label: 一段自我介紹（80 字內）
+      description: 你教什麼、教誰。請避免「最強」「保證」這類用語
+    validations:
+      required: true
+  - type: checkboxes
+    id: audience
+    attributes:
+      label: 主要受眾
+      options:
+        - label: 職場工作者
+        - label: 教師與講師
+        - label: 內容創作者
+        - label: 老闆與創業者
+        - label: 學生與研究者
+  - type: textarea
+    id: channels
+    attributes:
+      label: 網站與頻道
+      description: 官網、YouTube、電子報、粉專、方格子等，一行一個完整網址
+    validations:
+      required: true
+  - type: textarea
+    id: resources
+    attributes:
+      label: 免費資源（至少 5 項）
+      description: |
+        一行一項：標題｜完整網址｜一句話說明它解決什麼問題。
+        必須是不用付費就看得到實質內容的 AI 教學資源（文章、影片、免費課、模板或工具）。
+      placeholder: |
+        用 AI 整理會議紀錄的三個步驟｜https://...｜從錄音到待辦清單的流程示範
+    validations:
+      required: true
+  - type: textarea
+    id: paid
+    attributes:
+      label: 付費課程或書（選填）
+      description: 一行一項：名稱｜完整網址。會列在付費延伸頁，所有作者規則相同
+  - type: checkboxes
+    id: consent
+    attributes:
+      label: 確認事項
+      options:
+        - label: 我是作者本人，或經作者授權代為申請
+          required: true
+        - label: 我同意以上資料以 CC BY 4.0 公開在這份地圖中，日後可隨時要求修改或撤下
+          required: true
+        - label: 列出的資源近一年內仍有更新
+          required: true

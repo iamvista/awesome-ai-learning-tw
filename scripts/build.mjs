@@ -45,7 +45,7 @@ const UI = {
     resIntro: (n) => `共 ${n} 項，依類型排列。⭐ 是各類型裡建議先看的項目。付費課程與手冊另列在 [PRODUCTS.md](PRODUCTS.md)。`,
     resCols: "| 資源 | 說明 | 站別 |",
     crTitle: "收錄作者",
-    crIntro: "這份地圖以資源為主，作者是資源的出處。每位作者的資料由作者本人確認，收錄標準見 [CONTRIBUTING.md](CONTRIBUTING.md)。",
+    crIntro: "這份地圖以資源為主，作者是資源的出處。每位作者的資料由作者本人確認，想加入請看 [JOIN.md](JOIN.md)。",
     crFit: "**適合**：",
     crCount: (f, p) => `**收錄**：${f} 項免費資源、${p} 項付費延伸`,
     crSites: "網站",
@@ -79,7 +79,7 @@ const UI = {
     resIntro: (n) => `${n} resources, grouped by type. ⭐ marks where to start in each group. Paid courses and handbooks are listed in [PRODUCTS.md](PRODUCTS.md).`,
     resCols: "| Resource | Description | Stage |",
     crTitle: "Authors",
-    crIntro: "This map is organized around resources; authors are their sources. Each author's profile is confirmed by the author, and the inclusion criteria are in [CONTRIBUTING.md](CONTRIBUTING.md).",
+    crIntro: "This map is organized around resources; authors are their sources. Each author's profile is confirmed by the author, and anyone who meets the criteria can apply: see [JOIN.md](JOIN.md).",
     crFit: "**For**: ",
     crCount: (f, p) => `**Listed**: ${f} free resources, ${p} paid extras`,
     crSites: "Websites",
@@ -113,7 +113,7 @@ const UI = {
     resIntro: (n) => `全 ${n} 件を種類別に並べています。⭐ は各種類でまず見てほしいものです。有料の講座とハンドブックは [PRODUCTS.md](PRODUCTS.md) にあります。`,
     resCols: "| リソース | 説明 | ステージ |",
     crTitle: "掲載作者",
-    crIntro: "このマップの主役はリソースで、作者はその出典です。作者情報は作者本人が確認しています。掲載基準は [CONTRIBUTING.md](CONTRIBUTING.md) をご覧ください。",
+    crIntro: "このマップの主役はリソースで、作者はその出典です。作者情報は作者本人が確認しています。掲載を希望する方は [JOIN.md](JOIN.md) をご覧ください。",
     crFit: "**対象**：",
     crCount: (f, p) => `**掲載数**：無料リソース ${f} 件、有料の発展教材 ${p} 件`,
     crSites: "サイト",
@@ -337,7 +337,7 @@ const all = new Map();
 const zh = render("zh");
 for (const [p, b] of zh) all.set(p, b);
 for (const [p, b] of zh) all.set(`zh-CN/${p}`, convertCN(b, p));
-all.set("zh-CN/CONTRIBUTING.md", convertCN(readFileSync(new URL("CONTRIBUTING.md", root), "utf8"), "CONTRIBUTING.md"));
+for (const f of ["CONTRIBUTING.md", "JOIN.md"]) all.set(`zh-CN/${f}`, convertCN(readFileSync(new URL(f, root), "utf8"), f));
 for (const lang of ["en", "ja"]) for (const [p, b] of render(lang)) all.set(`${lang}/${p}`, b);
 bail();
 
@@ -352,7 +352,7 @@ for (const base of ["", "zh-CN/", "en/", "ja/"]) {
     }
   }
 }
-for (const lang of ["en", "ja"]) if (!existsSync(new URL(`${lang}/CONTRIBUTING.md`, root))) errors.push(`${lang}/CONTRIBUTING.md：期望有人工譯文，實際不存在`);
+for (const lang of ["en", "ja"]) for (const f of ["CONTRIBUTING.md", "JOIN.md"]) if (!existsSync(new URL(`${lang}/${f}`, root))) errors.push(`${lang}/${f}：期望有人工譯文，實際不存在`);
 
 let diff = 0;
 for (const [p, body] of all) {

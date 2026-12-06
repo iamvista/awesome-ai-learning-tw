@@ -4,7 +4,7 @@
 
 [Back to overview](README.md)
 
-This map is organized around resources; authors are their sources. Each author's profile is confirmed by the author, and the inclusion criteria are in [CONTRIBUTING.md](CONTRIBUTING.md).
+This map is organized around resources; authors are their sources. Each author's profile is confirmed by the author, and anyone who meets the criteria can apply: see [JOIN.md](JOIN.md).
 
 ## Vista Cheng (鄭緯筌)
 

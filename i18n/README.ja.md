@@ -52,7 +52,9 @@
 <!-- BEGIN:creators -->
 <!-- END:creators -->
 
-リソースを推薦したい方、無料の公開リソースを持つ AI 講師で掲載を希望する方は [CONTRIBUTING.md](CONTRIBUTING.md) をご覧ください。
+**AI 講師・教師の方へ**：無料の公開 AI 学習リソースが 5 件以上あれば、掲載を申し込めます。プログラミングの知識は不要です。掲載基準と応募方法は [JOIN.md](JOIN.md) をご覧ください。
+
+リソースの推薦や問題の報告は [CONTRIBUTING.md](CONTRIBUTING.md) をご覧ください。
 
 ## 関連マップ
 

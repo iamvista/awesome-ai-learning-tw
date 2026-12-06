@@ -1,0 +1,22 @@
+name: 推薦資源（Recommend a resource）
+description: 推薦一項免費的 AI 學習資源
+title: "[推薦] "
+labels: ["resource"]
+body:
+  - type: input
+    id: url
+    attributes:
+      label: 資源網址
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: 它解決哪一站的什麼問題、適合誰
+    validations:
+      required: true
+  - type: input
+    id: relation
+    attributes:
+      label: 你與這項資源的關係（選填）
+      description: 若是你自己或任職公司的作品，請註明

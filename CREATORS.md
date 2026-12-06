@@ -4,7 +4,7 @@
 
 [回到總覽](README.md)
 
-這份地圖以資源為主，作者是資源的出處。每位作者的資料由作者本人確認，收錄標準見 [CONTRIBUTING.md](CONTRIBUTING.md)。
+這份地圖以資源為主，作者是資源的出處。每位作者的資料由作者本人確認，想加入請看 [JOIN.md](JOIN.md)。
 
 ## Vista Cheng（鄭緯筌）
 

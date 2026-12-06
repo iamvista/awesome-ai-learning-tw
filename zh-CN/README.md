@@ -80,7 +80,9 @@
 - **Vista Cheng（郑纬筌）**：作家、讲师，本地图维护者。教职场工作者、创作者、老板与研究者把 AI 接进自己的工作，从提问、内容创作、Vibe Coding 到 AI Agent。
 <!-- END:creators -->
 
-想推荐资源，或你自己是有公开免费资源的 AI 讲师，想被收录：请看 [CONTRIBUTING.md](CONTRIBUTING.md)。
+**你也是 AI 讲师或老师？** 只要有 5 项以上公开的免费 AI 教学资源，就可以申请加入，不需要会写程序。收录标准与报名方式见 [JOIN.md](JOIN.md)。
+
+想推荐资源或回报问题，请看 [CONTRIBUTING.md](CONTRIBUTING.md)。
 
 ## 相关地图
 

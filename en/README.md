@@ -82,7 +82,9 @@ An open-source AI learning map for office workers, teachers, creators and busine
 - **Vista Cheng (鄭緯筌)**: Author and trainer, and maintainer of this map. Teaches office workers, creators, business owners and researchers to bring AI into their own work, from prompting and content creation to vibe coding and AI agents.
 <!-- END:creators -->
 
-To recommend a resource, or if you are an AI trainer with public free resources and would like to be included, see [CONTRIBUTING.md](CONTRIBUTING.md).
+**Are you an AI trainer or teacher?** If you have at least 5 public, free AI learning resources, you can apply to join, no coding required. See [JOIN.md](JOIN.md) for the criteria and how to apply.
+
+To recommend a resource or report a problem, see [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Related map
 

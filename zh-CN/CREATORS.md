@@ -4,7 +4,7 @@
 
 [回到总览](README.md)
 
-这份地图以资源为主，作者是资源的出处。每位作者的数据由作者本人确认，收录标准见 [CONTRIBUTING.md](CONTRIBUTING.md)。
+这份地图以资源为主，作者是资源的出处。每位作者的数据由作者本人确认，想加入请看 [JOIN.md](JOIN.md)。
 
 ## Vista Cheng（郑纬筌）
 

@@ -415,7 +415,7 @@ const all = new Map();
 const zh = render("zh");
 for (const [p, b] of zh) all.set(p, b);
 for (const [p, b] of zh) all.set(`zh-CN/${p}`, convertCN(b, p));
-for (const f of ["CONTRIBUTING.md", "JOIN.md"]) all.set(`zh-CN/${f}`, convertCN(readFileSync(new URL(f, root), "utf8"), f));
+for (const f of ["CONTRIBUTING.md", "JOIN.md", "MAINTAINER.md"]) all.set(`zh-CN/${f}`, convertCN(readFileSync(new URL(f, root), "utf8"), f));
 for (const lang of ["en", "ja"]) for (const [p, b] of render(lang)) all.set(`${lang}/${p}`, b);
 bail();
 
@@ -430,7 +430,7 @@ for (const base of ["", "zh-CN/", "en/", "ja/"]) {
     }
   }
 }
-for (const lang of ["en", "ja"]) for (const f of ["CONTRIBUTING.md", "JOIN.md"]) if (!existsSync(new URL(`${lang}/${f}`, root))) errors.push(`${lang}/${f}：期望有人工譯文，實際不存在`);
+for (const lang of ["en", "ja"]) for (const f of ["CONTRIBUTING.md", "JOIN.md", "MAINTAINER.md"]) if (!existsSync(new URL(`${lang}/${f}`, root))) errors.push(`${lang}/${f}：期望有人工譯文，實際不存在`);
 
 let diff = 0;
 for (const [p, body] of all) {

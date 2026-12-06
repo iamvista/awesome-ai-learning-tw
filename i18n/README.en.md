@@ -63,6 +63,10 @@ To recommend a resource or report a problem, see [CONTRIBUTING.md](CONTRIBUTING.
 
 Text is released under [CC BY 4.0](../LICENSE); code in `scripts/` is under MIT. Each resource remains the copyright of its author.
 
+## Maintainer
+
+This map is maintained by Vista Cheng (鄭緯筌). To suggest content, invite a talk or discuss collaboration, see the [maintainer page](MAINTAINER.md).
+
 ## Sister Maps
 
 Two more open-source maps from the same maintainer:

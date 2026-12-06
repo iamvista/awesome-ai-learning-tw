@@ -93,10 +93,14 @@ Every resource credits its source. AI trainers with free public learning resourc
 
 To recommend a resource or report a problem, see [CONTRIBUTING.md](CONTRIBUTING.md).
 
-## Related map
-
-- [AI for Academic Research and Writing: A Resource Map for Graduate Students and Researchers](https://github.com/iamvista/awesome-ai-academic-research-zh): for research and thesis writing.
 
 ## License
 
 Text is released under [CC BY 4.0](../LICENSE); code in `scripts/` is under MIT. Each resource remains the copyright of its author.
+
+## Sister Maps
+
+Two more open-source maps from the same maintainer:
+
+- [AI for Academic Research and Writing: A Resource Map for Graduate Students and Researchers](https://github.com/iamvista/awesome-ai-academic-research-zh): a ten-stage research route for graduate students, postdocs and faculty, from framing a question and finding literature to writing, submission and AI disclosure.
+- [Taiwan Reading Map](https://github.com/iamvista/awesome-reading-map-tw): book reviews and forewords arranged on ten topic shelves, so you can find your next book by the problem you are facing.

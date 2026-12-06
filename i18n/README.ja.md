@@ -58,10 +58,14 @@
 
 リソースの推薦や問題の報告は [CONTRIBUTING.md](CONTRIBUTING.md) をご覧ください。
 
-## 関連マップ
-
-- [AI で拓く学術研究と論文執筆：大学院生と研究者のためのリソースマップ](https://github.com/iamvista/awesome-ai-academic-research-zh)：研究と論文執筆はこちら。
 
 ## ライセンス
 
 文章は [CC BY 4.0](../LICENSE)、`scripts/` のコードは MIT で公開しています。各リソースの著作権はそれぞれの作者に帰属します。
+
+## 姉妹マップ
+
+同じ管理者がまとめた、ほかの二つのオープンソースマップです。
+
+- [AI で拓く学術研究と論文執筆：大学院生と研究者のためのリソースマップ](https://github.com/iamvista/awesome-ai-academic-research-zh)：大学院生、ポスドク、大学教員向けの十ステージの研究ルート。問いの設定、文献探し、執筆から投稿と AI 利用の開示まで。
+- [台湾良書リーディングマップ](https://github.com/iamvista/awesome-reading-map-tw)：読書感想と推薦文を十のテーマ別本棚に整理。いま困っていることから、次に読む一冊を見つけられます。

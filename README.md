@@ -92,10 +92,14 @@
 
 想推薦資源或回報問題，請看 [CONTRIBUTING.md](CONTRIBUTING.md)。
 
-## 相關地圖
-
-- [AI 賦能學術研究與寫作：研究生與研究者的資源地圖](https://github.com/iamvista/awesome-ai-academic-research-zh)：做研究、寫論文的人看這一份。
 
 ## 授權
 
 文字內容以 [CC BY 4.0](LICENSE) 釋出，`scripts/` 程式碼以 MIT 釋出。各資源的著作權屬於原作者。
+
+## 姊妹地圖
+
+同一位維護者整理的另外兩張開源地圖：
+
+- [AI 賦能學術研究與寫作：研究生與研究者的資源地圖](https://github.com/iamvista/awesome-ai-academic-research-zh)：給研究生、博士後與大學教師的十站研究流程路線，從定題、找文獻、寫作到投稿與 AI 使用揭露。
+- [臺灣好書閱讀地圖](https://github.com/iamvista/awesome-reading-map-tw)：讀書心得與推薦序依十座主題書架整理，照你現在卡住的事，找到下一本該讀的書。

@@ -11,9 +11,9 @@ This map is organized around resources; authors are their sources. Each author's
 | Author | Brands and communities | For | Free resources | Paid extras | Status |
 |---|---|---|---|---|---|
 | [Vista Cheng (鄭緯筌)](creators/vista.md) | AI好好用、Vibe Coding 實戰社群 | Office workers, content creators, business owners and founders, teachers, graduate students and researchers | 193 | 11 | Confirmed |
-| [Chung Ting (鍾婷)](creators/anngus.md) | 鍾婷的AI元宇宙、AILeader Hub | Independent media creators, content creators, business owners and brand teams | 4 | 1 | Preview draft |
-| [Mr. Corn (黃昱銘)](creators/mr-corn.md) | AI好好玩、AI咒術師 | Small and medium businesses, university and community college learners, video creators | 1 | 0 | Preview draft |
-| [Teacher Piaopiao (蔡雅琦)](creators/piaopiao.md) | － | Students and followers learning creative design and AI applications | 2 | 0 | Preview draft |
+| [Chung Ting (鍾婷)](creators/anngus.md) | 鍾婷的AI元宇宙、AILeader Hub | Independent media creators, content creators, business owners and brand teams | 4 | 1 | Confirmed |
+| [Mr. Corn (黃昱銘)](creators/mr-corn.md) | AI好好玩、AI咒術師 | Small and medium businesses, university and community college learners, video creators | 1 | 0 | Confirmed |
+| [Teacher Piaopiao (蔡雅琦)](creators/piaopiao.md) | － | Students and followers learning creative design and AI applications | 2 | 0 | Confirmed |
 
 ## About the authors
 
@@ -28,8 +28,6 @@ Author and trainer, and maintainer of this map. Teaches office workers, creators
 
 ### Chung Ting (鍾婷)
 
-> **Preview draft**: compiled by the maintainer from public pages and awaiting the author's confirmation. Authors who want changes or removal: see JOIN.md.
-
 Media professional, marketer, author and trainer-consultant with nearly 20 years in retail marketing, and president of the 中華自媒體暨部落客協會 (a self-media and blogger association). As an AI empowerment strategy consultant, she writes about AI and human–machine collaboration, self-media and digital transformation.
 
 - **Brands and communities**: 鍾婷的AI元宇宙、AILeader Hub
@@ -39,8 +37,6 @@ Media professional, marketer, author and trainer-consultant with nearly 20 years
 
 ### Mr. Corn (黃昱銘)
 
-> **Preview draft**: compiled by the maintainer from public pages and awaiting the author's confirmation. Authors who want changes or removal: see JOIN.md.
-
 Trainer and cross-disciplinary consultant who helps small businesses and universities solve problems, combining cross-industry experience, a director’s eye and a consultant’s thinking into AI solutions. Founder of the YouTube channel AI is Fun!
 
 - **Brands and communities**: AI好好玩、AI咒術師
@@ -49,8 +45,6 @@ Trainer and cross-disciplinary consultant who helps small businesses and univers
 - [Full page](creators/mr-corn.md)
 
 ### Teacher Piaopiao (蔡雅琦)
-
-> **Preview draft**: compiled by the maintainer from public pages and awaiting the author's confirmation. Authors who want changes or removal: see JOIN.md.
 
 The first teacher of creative LINE sticker design and a bestselling author, dedicated to showing the world the best of Taiwan and enriching lives through design and imagination. Lately she shares how she uses AI for education, creativity and everyday life.
 

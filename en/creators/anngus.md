@@ -4,8 +4,6 @@
 
 [Back to authors](../CREATORS.md) | [Back to overview](../README.md)
 
-> **Preview draft**: compiled by the maintainer from public pages and awaiting the author's confirmation. Authors who want changes or removal: see JOIN.md.
-
 Media professional, marketer, author and trainer-consultant with nearly 20 years in retail marketing, and president of the 中華自媒體暨部落客協會 (a self-media and blogger association). As an AI empowerment strategy consultant, she writes about AI and human–machine collaboration, self-media and digital transformation.
 
 - **Brands and communities**: 鍾婷的AI元宇宙、AILeader Hub

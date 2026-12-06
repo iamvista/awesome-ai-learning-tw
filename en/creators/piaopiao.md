@@ -4,8 +4,6 @@
 
 [Back to authors](../CREATORS.md) | [Back to overview](../README.md)
 
-> **Preview draft**: compiled by the maintainer from public pages and awaiting the author's confirmation. Authors who want changes or removal: see JOIN.md.
-
 The first teacher of creative LINE sticker design and a bestselling author, dedicated to showing the world the best of Taiwan and enriching lives through design and imagination. Lately she shares how she uses AI for education, creativity and everyday life.
 
 - **For**: Students and followers learning creative design and AI applications

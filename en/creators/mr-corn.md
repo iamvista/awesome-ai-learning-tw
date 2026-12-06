@@ -4,8 +4,6 @@
 
 [Back to authors](../CREATORS.md) | [Back to overview](../README.md)
 
-> **Preview draft**: compiled by the maintainer from public pages and awaiting the author's confirmation. Authors who want changes or removal: see JOIN.md.
-
 Trainer and cross-disciplinary consultant who helps small businesses and universities solve problems, combining cross-industry experience, a director’s eye and a consultant’s thinking into AI solutions. Founder of the YouTube channel AI is Fun!
 
 - **Brands and communities**: AI好好玩、AI咒術師

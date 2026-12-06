@@ -1,0 +1,28 @@
+[
+  {
+    "slug": "vista",
+    "name": "Vista Cheng（鄭緯筌）",
+    "brand": "",
+    "intro": "作家、講師，本地圖維護者。教職場工作者、創作者、老闆與研究者把 AI 接進自己的工作，從提問、內容創作、Vibe Coding 到 AI Agent。",
+    "audience": "職場工作者、內容創作者、老闆與創業者、教師、研究生與研究者",
+    "sites": [
+      { "name": "vista.tw", "url": "https://www.vista.tw/", "desc": "個人網站，AI 實戰文章、免費資源庫與手冊", "audience": "所有人" },
+      { "name": "lab.vista.tw", "url": "https://lab.vista.tw/", "desc": "免費瀏覽器小工具，從提示詞、委派到內容創作", "audience": "職場工作者、創作者" },
+      { "name": "builder.tw", "url": "https://builder.tw/", "desc": "給非工程師的 AI Builder 學院，用 AI 把東西做出來", "audience": "職場工作者、創作者、老闆" },
+      { "name": "writers.tw", "url": "https://writers.tw/", "desc": "AI 時代的中文寫作，用 AI 提速但保留自己的語氣", "audience": "寫作者、創作者" },
+      { "name": "inno.tw", "url": "https://inno.tw/", "desc": "拆解企業與個人如何用 AI 重新設計商業模式與工作方式", "audience": "老闆、職場工作者" },
+      { "name": "researcher.tw", "url": "https://researcher.tw/", "desc": "研究者基地，學術研究與寫作的 AI 資源", "audience": "研究生、研究者、大學教師" },
+      { "name": "slides.vista.tw", "url": "https://slides.vista.tw/", "desc": "公開閱讀的 AI 主題簡報", "audience": "職場工作者、教師、講師" },
+      { "name": "deck.researcher.tw", "url": "https://deck.researcher.tw/", "desc": "研究者基地教學簡報庫", "audience": "研究生、大學教師" },
+      { "name": "empower.tw", "url": "https://empower.tw/", "desc": "攻頂會，AI 能力地圖與學習路徑", "audience": "職場工作者、專業工作者" },
+      { "name": "content.tw", "url": "https://content.tw/", "desc": "企業與團隊的 AI 內容作業系統", "audience": "企業、團隊" },
+      { "name": "founders.tw", "url": "https://founders.tw/", "desc": "《創辦人》會員制線上沙龍", "audience": "想把專業變成事業的人" },
+      { "name": "learn.vista.tw", "url": "https://learn.vista.tw/", "desc": "Vista 學院，課程報名與學員專區", "audience": "想上課的學員" }
+    ],
+    "channels": [
+      { "label": "YouTube：Vista Cheng", "url": "https://www.youtube.com/@vistacheng" },
+      { "label": "電子報（Substack）", "url": "https://iamvista.substack.com/" },
+      { "label": "GitHub：iamvista", "url": "https://github.com/iamvista" }
+    ]
+  }
+]

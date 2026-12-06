@@ -1,0 +1,44 @@
+<!-- 本檔由 scripts/build.mjs 自動產生，請改 data/ 後重跑，不要手改 -->
+
+# 第 00 站｜先修：AI 的界線、隱私與查證
+
+[回到總覽](../README.md)｜[第 01 站｜起步：選工具、開始跟 AI 對話](../stations/01-getting-started.md) →
+
+**這一站解決什麼**：開始用 AI 之前，先知道哪些資料不能貼、哪些答案一定要查證、哪些事還是要自己做。
+
+**走完這一站**：說得出三件事：什麼資料不貼進 AI、AI 的回答怎麼查證、成果掛誰的名就由誰負責。
+
+> AI 會講得很肯定，但不保證正確。數字、引用、法規與人名，一律回到原始來源核對。
+
+## 免費工具
+
+- [轉傳消息查證器](https://lab.vista.tw/factcheck/)：照 SIFT 查證法追查轉傳消息的來源　⭐
+- [AI 協作界線卡](https://researcher.tw/tools/ai-boundary/)：盤點八個研究環節，標出 AI 協作的界線　⭐
+- [報導發布前風險自檢](https://lab.vista.tw/prepublish/)：勾選報導內容，檢查發布前的法律與倫理風險
+- [寫作 AI 界線卡：八個階段，你交出去多少給 AI](https://writers.tw/tools/writing-boundary/)：標出寫作八階段交給 AI 的程度並產出畫像
+- [AI 使用揭露＋倫理自檢](https://researcher.tw/tools/ai-disclosure/)：勾選 AI 使用情境，產出中英文揭露聲明草稿
+
+## 免費課程
+
+- [免費課〈分得清〉](https://share.minicoursegenerator.com/ai-38378725)：副駕駛與代寫的分界、三條紅線與揭露寫法
+- [免費課〈做得動〉](https://share.minicoursegenerator.com/-30393949)：AI 結果不對時的診斷紀律與四階段驗證
+- [博士的 P 不是 prompt（互動學習單元）](https://researcher.tw/learn/phd-not-prompt/)：八站互動旅程，談研究生為何不宜外包思考
+
+## 簡報
+
+- [為什麼通用型 AI 做不了學術研究](https://deck.researcher.tw/decks/ai-academic-pitfalls/)：拆解聊天機器人用於學術研究的結構性風險
+- [博士的 P 不是 prompt：研究生的判斷力保衛戰](https://deck.researcher.tw/decks/phd-not-prompt/)：談思考外包的風險與三個外包判準的百頁簡報
+- [讓 AI Agent 當你的研究副駕駛](https://deck.researcher.tw/decks/research-copilot/)：聊天工具與 Agent 的差別、副駕駛與代寫的界線
+
+## 文章
+
+- [真正的 AI 轉型不是買工具，是改寫誰做決策](https://inno.tw/teardowns/ai-transformation-rewrite-decision-rights/)：從三個案例談導入 AI 時決策權的換手
+- [AI 給的參考文獻，你點開過幾篇？](https://www.vista.tw/blog/ai-fake-references-check/)：檢查 AI 給的參考文獻是否真實存在
+- [證照貶值、判斷升值：AI 時代四份關鍵報告，給靠專業吃飯的你](https://founders.tw/articles/ai-labor-divide-2026/)：整理四份 2026 年報告，談 AI 對專業工作者的影響
+- [Klarna 沒有為了 AI 裁掉 700 人：一個被講錯的故事，與它真正的教訓](https://inno.tw/teardowns/klarna-ai-boomerang/)：查證 Klarna 案例，給評估 AI 導入的企業參考
+- [AI 不會讓你變笨，但也不會把你變強：談護腦的 AI 學習法](https://www.vista.tw/blog/ai-learning-not-making-you-dumb/)：避免認知卸載的護腦 AI 學習法
+- [與AI協作寫一篇充滿乾貨的精彩文章吧！](https://www.vista.tw/blog/collaborate-with-ai-to-write-an/)：與 AI 協作寫文章並避開幻覺
+
+---
+
+[回到總覽](../README.md)｜[第 01 站｜起步：選工具、開始跟 AI 對話](../stations/01-getting-started.md) →

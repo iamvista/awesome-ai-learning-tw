@@ -1,0 +1,3433 @@
+[
+  {
+    "id": "post-brief-ai-agent-before-it-acts",
+    "title": "讓 AI 動手之前，先寫好交辦單",
+    "url": "https://www.vista.tw/blog/brief-ai-agent-before-it-acts/",
+    "type": "article",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "08"
+    ],
+    "roles": [
+      "workplace",
+      "student"
+    ],
+    "desc": "交辦 AI Agent 前，先寫目標、材料、格式的做法",
+    "date": "2026-12-03",
+    "featured": true
+  },
+  {
+    "id": "post-turn-repeated-work-into-tools",
+    "title": "同一件事做到第五次，就該把它變成工具",
+    "url": "https://www.vista.tw/blog/turn-repeated-work-into-tools/",
+    "type": "article",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "08",
+      "06"
+    ],
+    "roles": [
+      "workplace",
+      "creator"
+    ],
+    "desc": "第五次重複做的事，改成 Claude Code skill",
+    "date": "2026-11-16"
+  },
+  {
+    "id": "post-ai-unmanned-company",
+    "title": "一人公司的下一步：沒有員工，也能運作得像一個團隊的 AI 無人公司",
+    "url": "https://www.vista.tw/blog/ai-unmanned-company/",
+    "type": "article",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "08",
+      "06"
+    ],
+    "roles": [
+      "owner"
+    ],
+    "desc": "以晨報管家為例，說明無人公司怎麼運作",
+    "date": "2026-11-12"
+  },
+  {
+    "id": "post-vibe-coding-ten-months-52-projects",
+    "title": "自學 Vibe Coding 十個月，我做了 52 個專案",
+    "url": "https://www.vista.tw/blog/vibe-coding-ten-months-52-projects/",
+    "type": "article",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "07"
+    ],
+    "roles": [
+      "creator",
+      "owner"
+    ],
+    "desc": "十個月自學 Vibe Coding 的專案與時間軸覆盤",
+    "date": "2026-11-03"
+  },
+  {
+    "id": "post-vibe-coding-knowledge-islands",
+    "title": "我把 800 多份資源，蓋成一座可以逛的島嶼",
+    "url": "https://www.vista.tw/blog/vibe-coding-knowledge-islands/",
+    "type": "article",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "07"
+    ],
+    "roles": [
+      "creator"
+    ],
+    "desc": "用 Vibe Coding 把八百份資源做成 3D 群島",
+    "date": "2026-10-27"
+  },
+  {
+    "id": "post-ai-fake-references-check",
+    "title": "AI 給的參考文獻，你點開過幾篇？",
+    "url": "https://www.vista.tw/blog/ai-fake-references-check/",
+    "type": "article",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "00"
+    ],
+    "roles": [
+      "student",
+      "workplace"
+    ],
+    "desc": "檢查 AI 給的參考文獻是否真實存在",
+    "date": "2026-10-17"
+  },
+  {
+    "id": "post-ai-content-five-layer-system",
+    "title": "別再把 AI 當問答機：一個人經營多平臺，靠內容產製五層系統撐住產能",
+    "url": "https://www.vista.tw/blog/ai-content-five-layer-system/",
+    "type": "article",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "04",
+      "06"
+    ],
+    "roles": [
+      "creator",
+      "owner"
+    ],
+    "desc": "把內容產製拆成五層架構，一人撐多平臺",
+    "date": "2026-10-14"
+  },
+  {
+    "id": "post-ai-tool-requirements-five-part-spec",
+    "title": "AI 做不出你要的東西，多半是需求沒講清楚",
+    "url": "https://www.vista.tw/blog/ai-tool-requirements-five-part-spec/",
+    "type": "article",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "02",
+      "07"
+    ],
+    "roles": [
+      "workplace",
+      "creator"
+    ],
+    "desc": "請 AI 做小工具前，寫出五段式需求",
+    "date": "2026-10-14"
+  },
+  {
+    "id": "post-seo-geo-trends-2026",
+    "title": "2027 年 SEO、AEO、GEO 攻略：趁年底前做好七件事，讓 Google 和 ChatGPT 都找得到你的網站",
+    "url": "https://www.vista.tw/blog/seo-geo-trends-2026/",
+    "type": "article",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "04"
+    ],
+    "roles": [
+      "creator",
+      "owner"
+    ],
+    "desc": "年底前做好七件事，讓搜尋與 AI 都找得到網站",
+    "date": "2026-10-03"
+  },
+  {
+    "id": "post-course-recording-system-two-hotkeys",
+    "title": "我替自己做了一套錄課系統，最後只留下兩個按鍵",
+    "url": "https://www.vista.tw/blog/course-recording-system-two-hotkeys/",
+    "type": "article",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "07",
+      "09"
+    ],
+    "roles": [
+      "teacher"
+    ],
+    "desc": "做一套只用兩個按鍵的錄課系統",
+    "date": "2026-10-01"
+  },
+  {
+    "id": "post-ai-adoption-start-from-pain-points",
+    "title": "導入 AI，從工作痛點下手：中小企業別再坐等奇蹟發生",
+    "url": "https://www.vista.tw/blog/ai-adoption-start-from-pain-points/",
+    "type": "article",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "09"
+    ],
+    "roles": [
+      "owner"
+    ],
+    "desc": "中小企業導入 AI，從工作痛點下手",
+    "date": "2026-09-21"
+  },
+  {
+    "id": "post-ai-product-development-clarity-over-code",
+    "title": "AI 產品開發最大的門檻不是技術，是把話講清楚",
+    "url": "https://www.vista.tw/blog/ai-product-development-clarity-over-code/",
+    "type": "article",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "02",
+      "07"
+    ],
+    "roles": [
+      "workplace",
+      "creator"
+    ],
+    "desc": "AI 產品開發的門檻是把需求講清楚",
+    "date": "2026-09-03"
+  },
+  {
+    "id": "post-ai-copywriting-four-elements",
+    "title": "AI 寫的文案為什麼總像小編？補上角色、任務、脈絡、格式這四項就不一樣",
+    "url": "https://www.vista.tw/blog/ai-copywriting-four-elements/",
+    "type": "article",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "02",
+      "04"
+    ],
+    "roles": [
+      "creator",
+      "workplace"
+    ],
+    "desc": "補上角色、任務、脈絡、格式，讓 AI 文案更到位",
+    "date": "2026-08-11"
+  },
+  {
+    "id": "post-six-platforms-content-production-line",
+    "title": "如何兼顧六個平臺？你需要的不是文筆，而是一條有效率的生產線",
+    "url": "https://www.vista.tw/blog/six-platforms-content-production-line/",
+    "type": "article",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "04",
+      "06"
+    ],
+    "roles": [
+      "creator"
+    ],
+    "desc": "用生產線思維，一份內容發六個平臺",
+    "date": "2026-08-06"
+  },
+  {
+    "id": "post-ai-video-marketing-fast-cheap",
+    "title": "AI 助攻，影音行銷快狠省：中小企業把剪輯從五小時壓到三十分鐘的三階段路徑",
+    "url": "https://www.vista.tw/blog/ai-video-marketing-fast-cheap/",
+    "type": "article",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "04"
+    ],
+    "roles": [
+      "owner",
+      "creator"
+    ],
+    "desc": "中小企業用 AI 剪輯的三階段路徑",
+    "date": "2026-08-03"
+  },
+  {
+    "id": "post-ai-for-export-teams",
+    "title": "外銷團隊怎麼用 AI？把工作量減半的 5 個情境",
+    "url": "https://www.vista.tw/blog/ai-for-export-teams/",
+    "type": "article",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "03",
+      "09"
+    ],
+    "roles": [
+      "owner",
+      "workplace"
+    ],
+    "desc": "外銷團隊用 AI 減半工作量的五個情境",
+    "date": "2026-07-29"
+  },
+  {
+    "id": "post-aeo-for-content-creators",
+    "title": "寫給創作者的 AEO 入門指南",
+    "url": "https://www.vista.tw/blog/aeo-for-content-creators/",
+    "type": "article",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "04"
+    ],
+    "roles": [
+      "creator"
+    ],
+    "desc": "讓內容被 AI 搜尋引用的 AEO 入門",
+    "date": "2026-07-28"
+  },
+  {
+    "id": "post-de-ai-writing-checklist",
+    "title": "當讀者說你的文章看起來像 AI 寫的：給中文寫作者的去 AI 味檢查表",
+    "url": "https://www.vista.tw/blog/de-ai-writing-checklist/",
+    "type": "article",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "04"
+    ],
+    "roles": [
+      "creator"
+    ],
+    "desc": "中文寫作者的去 AI 味檢查表",
+    "date": "2026-07-27"
+  },
+  {
+    "id": "post-vibe-coding-idea-sources",
+    "title": "我的 Vibe Coding 點子都是這樣長出來的：40 個 AI 工具背後的四個來源",
+    "url": "https://www.vista.tw/blog/vibe-coding-idea-sources/",
+    "type": "article",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "07"
+    ],
+    "roles": [
+      "creator"
+    ],
+    "desc": "整理 Vibe Coding 點子的四個來源",
+    "date": "2026-07-26"
+  },
+  {
+    "id": "post-ai-army-delegation-pipeline",
+    "title": "別再什麼都自己扛：把工作交給 AI 軍團的六步工作流",
+    "url": "https://www.vista.tw/blog/ai-army-delegation-pipeline/",
+    "type": "article",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "06",
+      "08"
+    ],
+    "roles": [
+      "owner",
+      "workplace"
+    ],
+    "desc": "把工作交給 AI 軍團的六步工作流",
+    "date": "2026-07-20"
+  },
+  {
+    "id": "post-ai-video-editing-workflow",
+    "title": "我讓 AI 接手剪片：半天長出一套「素材進、成片出」的剪輯工作流",
+    "url": "https://www.vista.tw/blog/ai-video-editing-workflow/",
+    "type": "article",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "04",
+      "06"
+    ],
+    "roles": [
+      "creator"
+    ],
+    "desc": "讓 AI 接手剪片的素材進成片出工作流",
+    "date": "2026-07-18"
+  },
+  {
+    "id": "post-vibe-coding-quotes-wall",
+    "title": "我把兩千多篇文章，煉成一面金句牆：不會寫程式，也能用 Vibe Coding 打造產品",
+    "url": "https://www.vista.tw/blog/vibe-coding-quotes-wall/",
+    "type": "article",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "07"
+    ],
+    "roles": [
+      "creator"
+    ],
+    "desc": "用 Vibe Coding 把兩千篇文章做成金句牆",
+    "date": "2026-07-15"
+  },
+  {
+    "id": "post-knowledge-worker-digital-assets",
+    "title": "知識工作者的數位資產：我用 AI 蓋了一座簡報庫與一間工具實驗室",
+    "url": "https://www.vista.tw/blog/knowledge-worker-digital-assets/",
+    "type": "article",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "07",
+      "05"
+    ],
+    "roles": [
+      "creator",
+      "teacher"
+    ],
+    "desc": "用 AI 把簡報與工具累積成長期數位資產",
+    "date": "2026-07-14"
+  },
+  {
+    "id": "post-claude-code-army-three-months",
+    "title": "三個月，一個人，一支名為 Claude Code 的軍隊：我怎麼用 AI 蓋出一整季的事業地基",
+    "url": "https://www.vista.tw/blog/claude-code-army-three-months/",
+    "type": "article",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "08"
+    ],
+    "roles": [
+      "owner",
+      "creator"
+    ],
+    "desc": "一個人用 Claude Code 三個月建事業地基",
+    "date": "2026-07-12"
+  },
+  {
+    "id": "post-daily-review-pulse-dashboard",
+    "title": "每日覆盤如何長成一座會回頭提醒我的儀表板：我一行程式都沒寫的無人公司實錄",
+    "url": "https://www.vista.tw/blog/daily-review-pulse-dashboard/",
+    "type": "article",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "06",
+      "08"
+    ],
+    "roles": [
+      "owner",
+      "workplace"
+    ],
+    "desc": "語音覆盤如何接成會提醒人的儀表板",
+    "date": "2026-07-07"
+  },
+  {
+    "id": "post-geo-check-tutorial",
+    "title": "GEO 體檢器使用教學：測測你的名字，會不會出現在 AI 的答案裡",
+    "url": "https://www.vista.tw/blog/geo-check-tutorial/",
+    "type": "article",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "04"
+    ],
+    "roles": [
+      "creator",
+      "owner"
+    ],
+    "desc": "GEO 體檢器使用教學，檢查名字是否出現在 AI 答案",
+    "date": "2026-07-07"
+  },
+  {
+    "id": "post-claude-code-first-facebook-ad",
+    "title": "我用 Claude Code 投出人生第一支 Facebook 廣告：新手踩過的五個雷，與最後找到的那條活路",
+    "url": "https://www.vista.tw/blog/claude-code-first-facebook-ad/",
+    "type": "article",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "08",
+      "04"
+    ],
+    "roles": [
+      "owner",
+      "creator"
+    ],
+    "desc": "Claude Code 投 Facebook 廣告的五個坑",
+    "date": "2026-07-05"
+  },
+  {
+    "id": "post-houlong-vibe-coding",
+    "title": "四個小時，後龍的鄉親親手做出了自己的官網",
+    "url": "https://www.vista.tw/blog/houlong-vibe-coding/",
+    "type": "article",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "07",
+      "09"
+    ],
+    "roles": [
+      "teacher",
+      "workplace"
+    ],
+    "desc": "零基礎學員四小時做出自己官網的課堂紀錄",
+    "date": "2026-07-02"
+  },
+  {
+    "id": "post-ai-marketing-workflow",
+    "title": "職場自救指南：AI 不會取代你，但擁有 AI 工作流的人會",
+    "url": "https://www.vista.tw/blog/ai-marketing-workflow/",
+    "type": "article",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "06",
+      "03"
+    ],
+    "roles": [
+      "workplace"
+    ],
+    "desc": "建立 AI 行銷工作流的職場實戰指南",
+    "date": "2026-06-29"
+  },
+  {
+    "id": "post-vibe-coding-lawyer-website",
+    "title": "一位律師的 2.5 小時：從「寫程式跟我無關」到親手讓網站正式上線",
+    "url": "https://www.vista.tw/blog/vibe-coding-lawyer-website/",
+    "type": "article",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "07"
+    ],
+    "roles": [
+      "workplace",
+      "owner"
+    ],
+    "desc": "非工程師用 2.5 小時讓網站上線的過程",
+    "date": "2026-06-28"
+  },
+  {
+    "id": "post-codex-skill-commercial-visuals",
+    "title": "如何把一次 AI 產圖經驗，做成可重複使用的 Codex Skill",
+    "url": "https://www.vista.tw/blog/codex-skill-commercial-visuals/",
+    "type": "article",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "04",
+      "08"
+    ],
+    "roles": [
+      "creator"
+    ],
+    "desc": "把 AI 產圖流程做成可重複使用的 Codex skill",
+    "date": "2026-06-24"
+  },
+  {
+    "id": "post-sme-ai-agent-efficiency",
+    "title": "不要再跟 AI 聊天了：中小企業如何用 AI Agent 提升營運效率",
+    "url": "https://www.vista.tw/blog/sme-ai-agent-efficiency/",
+    "type": "article",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "08",
+      "09"
+    ],
+    "roles": [
+      "owner"
+    ],
+    "desc": "中小企業把任務交辦給 AI Agent 的做法",
+    "date": "2026-06-24"
+  },
+  {
+    "id": "post-clean-youtube-transcript-tool",
+    "title": "YouTube 逐字稿總是又髒又重複？我用一個早上做了一個乾淨的開源小工具 video-notes",
+    "url": "https://www.vista.tw/blog/clean-youtube-transcript-tool/",
+    "type": "article",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "07",
+      "05"
+    ],
+    "roles": [
+      "creator",
+      "student"
+    ],
+    "desc": "Vibe Coding 做乾淨的 YouTube 逐字稿工具",
+    "date": "2026-06-19"
+  },
+  {
+    "id": "post-ai-content-flywheel",
+    "title": "靈感不枯竭，發布不費力：用免費 AI 工具打造你的內容飛輪",
+    "url": "https://www.vista.tw/blog/ai-content-flywheel/",
+    "type": "article",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "04",
+      "06"
+    ],
+    "roles": [
+      "creator"
+    ],
+    "desc": "用免費 AI 工具串起九環節內容生產線",
+    "date": "2026-06-18"
+  },
+  {
+    "id": "post-turn-your-skill-into-a-recipe-card",
+    "title": "你會、但每次都得重講的那件事，值得寫成一張卡：把拿手絕活變成 AI 的說明書",
+    "url": "https://www.vista.tw/blog/turn-your-skill-into-a-recipe-card/",
+    "type": "article",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "02",
+      "08"
+    ],
+    "roles": [
+      "workplace",
+      "creator"
+    ],
+    "desc": "把拿手絕活寫成給 AI 的說明書",
+    "date": "2026-06-18"
+  },
+  {
+    "id": "post-turn-your-workflow-into-a-skill",
+    "title": "我把一條內容生產線，寫成了一個 skill：給 AI 一張食譜卡，從此不必每次重打提示",
+    "url": "https://www.vista.tw/blog/turn-your-workflow-into-a-skill/",
+    "type": "article",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "08",
+      "06"
+    ],
+    "roles": [
+      "creator"
+    ],
+    "desc": "把內容生產線封裝成可一鍵呼叫的 skill",
+    "date": "2026-06-18"
+  },
+  {
+    "id": "post-marketer-vibe-coding",
+    "title": "行銷人的腦袋，終於追得上你的手：用 Vibe Coding 把點子當天變成上線作品",
+    "url": "https://www.vista.tw/blog/marketer-vibe-coding/",
+    "type": "article",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "07"
+    ],
+    "roles": [
+      "workplace",
+      "creator"
+    ],
+    "desc": "行銷人用 Vibe Coding 把點子當天上線",
+    "date": "2026-06-17"
+  },
+  {
+    "id": "post-where-smes-start-ai-transformation",
+    "title": "中小企業數位轉型從哪開始？老闆先用 AI 的五個高頻場景",
+    "url": "https://www.vista.tw/blog/where-smes-start-ai-transformation/",
+    "type": "article",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "09",
+      "03"
+    ],
+    "roles": [
+      "owner"
+    ],
+    "desc": "中小企業老闆先用 AI 的五個高頻場景",
+    "date": "2026-06-08"
+  },
+  {
+    "id": "post-claude-anytype-notes-that-talk-back",
+    "title": "當筆記開始回話：9 個 Claude × Anytype 妙用，把第二大腦變成會思考的工作夥伴",
+    "url": "https://www.vista.tw/blog/claude-anytype-notes-that-talk-back/",
+    "type": "article",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "05",
+      "08"
+    ],
+    "roles": [
+      "workplace"
+    ],
+    "desc": "Claude 串接 Anytype 的九個職場用法",
+    "date": "2026-06-06"
+  },
+  {
+    "id": "post-claude-read-your-notes-anytype-mcp-guide",
+    "title": "讓 Claude 讀懂你的筆記：寫給上班族的 Anytype × MCP 第二大腦入門指南",
+    "url": "https://www.vista.tw/blog/claude-read-your-notes-anytype-mcp-guide/",
+    "type": "article",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "05",
+      "08"
+    ],
+    "roles": [
+      "workplace"
+    ],
+    "desc": "新手把 Claude 串上 Anytype 的入門步驟",
+    "date": "2026-06-05"
+  },
+  {
+    "id": "post-ai-persona-generator-guide",
+    "title": "一個人，活成一支團隊：我做了一個「AI 人格產生器」，10 分鐘幫你設定好多重 AI 分身",
+    "url": "https://www.vista.tw/blog/ai-persona-generator-guide/",
+    "type": "article",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "02",
+      "01"
+    ],
+    "roles": [
+      "workplace",
+      "creator"
+    ],
+    "desc": "用工具設定多重 AI 分身人格",
+    "date": "2026-05-30"
+  },
+  {
+    "id": "post-ai-agent-era-decompose-your-workflow",
+    "title": "活用 AI 的起點不是挑工具，而是拆解工作流程：寫給 AI agent 與 vibe coding 元年的你",
+    "url": "https://www.vista.tw/blog/ai-agent-era-decompose-your-workflow/",
+    "type": "article",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "06"
+    ],
+    "roles": [
+      "workplace",
+      "owner"
+    ],
+    "desc": "用 AI 前先拆解自己的工作流程",
+    "date": "2026-05-22"
+  },
+  {
+    "id": "post-voicenotes-mcp-content-production-pipeline",
+    "title": "靈感不會等你：用 MCP 串接 Voicenotes 與內容產製 Skills，把語音變成文章的完整方法",
+    "url": "https://www.vista.tw/blog/voicenotes-mcp-content-production-pipeline/",
+    "type": "article",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "06",
+      "04"
+    ],
+    "roles": [
+      "creator"
+    ],
+    "desc": "用 MCP 把語音筆記變成文章的流程",
+    "date": "2026-05-22"
+  },
+  {
+    "id": "post-mcp-second-brain-obsidian-anytype",
+    "title": "第二大腦的下一步：替 Obsidian 與 Anytype 裝上 MCP",
+    "url": "https://www.vista.tw/blog/mcp-second-brain-obsidian-anytype/",
+    "type": "article",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "05",
+      "08"
+    ],
+    "roles": [
+      "workplace",
+      "student"
+    ],
+    "desc": "替 Obsidian 與 Anytype 裝上 MCP",
+    "date": "2026-05-09"
+  },
+  {
+    "id": "post-vibe-coding-personal-site",
+    "title": "從零開始用 Vibe Coding 打造個人網站：寫作者也能在週末上線自己的數位門面",
+    "url": "https://www.vista.tw/blog/vibe-coding-personal-site/",
+    "type": "article",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "07"
+    ],
+    "roles": [
+      "creator"
+    ],
+    "desc": "寫作者用 Vibe Coding 週末上線個人網站",
+    "date": "2026-05-01"
+  },
+  {
+    "id": "post-stop-collecting-design-ai-workflow",
+    "title": "別再只收藏 AI 工具：四步驟設計工作流，搭上第二波 AI 紅利",
+    "url": "https://www.vista.tw/blog/stop-collecting-design-ai-workflow/",
+    "type": "article",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "06",
+      "01"
+    ],
+    "roles": [
+      "workplace"
+    ],
+    "desc": "四步驟設計自己的 AI 工作流",
+    "date": "2026-04-26"
+  },
+  {
+    "id": "post-ai-copywriting-method",
+    "title": "AI 文案寫作的四步驟方法論：從寫得正確但沒溫度，到讓人想多看兩眼",
+    "url": "https://www.vista.tw/blog/ai-copywriting-method/",
+    "type": "article",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "04",
+      "02"
+    ],
+    "roles": [
+      "creator",
+      "workplace"
+    ],
+    "desc": "AI 文案寫作的四步驟方法",
+    "date": "2026-04-23"
+  },
+  {
+    "id": "post-knowledge-coach-system",
+    "title": "我把 160 篇文章匯入 Claude Code，多了一個私人實踐教練",
+    "url": "https://www.vista.tw/blog/knowledge-coach-system/",
+    "type": "article",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "05",
+      "08"
+    ],
+    "roles": [
+      "creator"
+    ],
+    "desc": "把文章匯入 Claude Code，做成私人實踐教練",
+    "date": "2026-04-07"
+  },
+  {
+    "id": "post-ai-secretary-team",
+    "title": "我用 Claude Code 幫自己組了一個 8 人秘書團隊",
+    "url": "https://www.vista.tw/blog/ai-secretary-team/",
+    "type": "article",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "08"
+    ],
+    "roles": [
+      "owner",
+      "workplace"
+    ],
+    "desc": "用 Claude Code 組八人虛擬秘書團隊",
+    "date": "2026-04-05"
+  },
+  {
+    "id": "post-why-now-best-time-learn-claude-code",
+    "title": "為什麼現在是學習 Claude Code 的最佳時機？",
+    "url": "https://www.vista.tw/blog/why-now-best-time-learn-claude-code/",
+    "type": "article",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "08",
+      "01"
+    ],
+    "roles": [
+      "workplace",
+      "creator"
+    ],
+    "desc": "說明為何現在適合開始學 Claude Code",
+    "date": "2026-03-21"
+  },
+  {
+    "id": "post-claude-code-liberal-arts-guide",
+    "title": "用 Claude Code 寫程式：文組人零基礎完全自學指南（方案、安裝、路線圖）",
+    "url": "https://www.vista.tw/blog/claude-code-liberal-arts-guide/",
+    "type": "article",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "08",
+      "01"
+    ],
+    "roles": [
+      "workplace",
+      "student"
+    ],
+    "desc": "文組零基礎自學 Claude Code 的方案與路線圖",
+    "date": "2026-03-20"
+  },
+  {
+    "id": "post-how-i-designed-ai-publish-pipeline",
+    "title": "我如何設計一套 AI 發布流水線：6 個階段，讓寫文章從 4 小時縮短到 40 分鐘",
+    "url": "https://www.vista.tw/blog/how-i-designed-ai-publish-pipeline/",
+    "type": "article",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "06",
+      "04"
+    ],
+    "roles": [
+      "creator"
+    ],
+    "desc": "AI 發布流水線六階段的設計思路",
+    "date": "2026-03-15"
+  },
+  {
+    "id": "post-how-professionals-leverage-ai-agents",
+    "title": "職場人士如何善用 AI Agent？從問 AI 到讓 AI 幫你做的關鍵轉變",
+    "url": "https://www.vista.tw/blog/how-professionals-leverage-ai-agents/",
+    "type": "article",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "08",
+      "01"
+    ],
+    "roles": [
+      "workplace"
+    ],
+    "desc": "AI Agent 與聊天機器人的差異與三個導入場景",
+    "date": "2026-03-15"
+  },
+  {
+    "id": "post-vibe-coding-build-event-registration",
+    "title": "用 Vibe Coding 打造活動報名系統：一個非工程師的真實開發覆盤",
+    "url": "https://www.vista.tw/blog/vibe-coding-build-event-registration/",
+    "type": "article",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "07"
+    ],
+    "roles": [
+      "workplace",
+      "owner"
+    ],
+    "desc": "非工程師用 Vibe Coding 做活動報名系統",
+    "date": "2026-03-06"
+  },
+  {
+    "id": "post-vibe-coding-natural-language-creation",
+    "title": "Vibe Coding：不會寫程式也沒關係，用自然語言打造你的數位作品",
+    "url": "https://www.vista.tw/blog/vibe-coding-natural-language-creation/",
+    "type": "article",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "07"
+    ],
+    "roles": [
+      "creator",
+      "workplace"
+    ],
+    "desc": "不寫程式，用自然語言做出數位作品",
+    "date": "2026-03-03"
+  },
+  {
+    "id": "post-ai-content-factory-system",
+    "title": "我用 AI 搭建一整條內容生產線：讓一篇文章自動變成六種產出",
+    "url": "https://www.vista.tw/blog/ai-content-factory-system/",
+    "type": "article",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "04",
+      "06"
+    ],
+    "roles": [
+      "creator"
+    ],
+    "desc": "一篇文章自動變成六種產出的內容系統",
+    "date": "2026-02-15"
+  },
+  {
+    "id": "post-claude-code-content-creation-workflow",
+    "title": "當 AI 不只幫你寫，還幫你研究、排版和發布：我用 Claude Code 打造的內容生產線",
+    "url": "https://www.vista.tw/blog/claude-code-content-creation-workflow/",
+    "type": "article",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "08",
+      "04"
+    ],
+    "roles": [
+      "creator"
+    ],
+    "desc": "用 Claude Code 串起研究到發布的內容線",
+    "date": "2026-02-15"
+  },
+  {
+    "id": "post-claude-code-for-knowledge-workers",
+    "title": "Claude Code 不只是工程師的工具：五個讓知識工作者驚豔的實戰用法",
+    "url": "https://www.vista.tw/blog/claude-code-for-knowledge-workers/",
+    "type": "article",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "08"
+    ],
+    "roles": [
+      "workplace"
+    ],
+    "desc": "知識工作者用 Claude Code 的五個實戰用法",
+    "date": "2026-02-15"
+  },
+  {
+    "id": "post-sme-ai-adoption-key-points",
+    "title": "中小企業導入 AI 的五點關鍵：別為了 AI 而 AI，務實應用才是王道",
+    "url": "https://www.vista.tw/blog/sme-ai-adoption-key-points/",
+    "type": "article",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "09"
+    ],
+    "roles": [
+      "owner"
+    ],
+    "desc": "中小企業導入 AI 的五點務實建議",
+    "date": "2026-02-10"
+  },
+  {
+    "id": "post-ai-voice-diary-database",
+    "title": "我不再「寫」日記了：AI 讓我改用「說」的，把人生存成資料庫",
+    "url": "https://www.vista.tw/blog/ai-voice-diary-database/",
+    "type": "article",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "05",
+      "06"
+    ],
+    "roles": [
+      "workplace"
+    ],
+    "desc": "用語音與 AI 整理日記，建立可查詢資料庫",
+    "date": "2026-02-09"
+  },
+  {
+    "id": "post-ai-learning-not-making-you-dumb",
+    "title": "AI 不會讓你變笨，但也不會把你變強：談護腦的 AI 學習法",
+    "url": "https://www.vista.tw/blog/ai-learning-not-making-you-dumb/",
+    "type": "article",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "05",
+      "00"
+    ],
+    "roles": [
+      "student",
+      "teacher"
+    ],
+    "desc": "避免認知卸載的護腦 AI 學習法",
+    "date": "2026-02-06"
+  },
+  {
+    "id": "post-ulysses-claude-mcp-writing-workflow",
+    "title": "Ulysses + Claude + MCP：打造 AI 驅動的智慧寫作系統，讓產出效率翻倍",
+    "url": "https://www.vista.tw/blog/ulysses-claude-mcp-writing-workflow/",
+    "type": "article",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "04",
+      "08"
+    ],
+    "roles": [
+      "creator"
+    ],
+    "desc": "Ulysses 搭配 Claude 與 MCP 的寫作系統",
+    "date": "2026-01-21"
+  },
+  {
+    "id": "post-ai-board-meeting-method",
+    "title": "AI 董事會法：一套讓你的思考愈辯愈明的對話方法",
+    "url": "https://www.vista.tw/blog/ai-board-meeting-method/",
+    "type": "article",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "02",
+      "03"
+    ],
+    "roles": [
+      "workplace",
+      "owner"
+    ],
+    "desc": "讓 AI 扮演三種角色辯論，想清楚點子",
+    "date": "2026-01-21"
+  },
+  {
+    "id": "post-anytype-claude-second-brain",
+    "title": "Anytype 使用心得：搭配 Claude 打造 AI 驅動的第二大腦，讓筆記活起來",
+    "url": "https://www.vista.tw/blog/anytype-claude-second-brain/",
+    "type": "article",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "05"
+    ],
+    "roles": [
+      "workplace"
+    ],
+    "desc": "Anytype 搭配 Claude 打造第二大腦",
+    "date": "2026-01-20"
+  },
+  {
+    "id": "post-turn-teaching-into-long-term-assets-with-ai",
+    "title": "講師的數位資產管理術：用 AI 把授課經驗變成可複利的系統",
+    "url": "https://www.vista.tw/blog/turn-teaching-into-long-term-assets-with-ai/",
+    "type": "article",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "09",
+      "05"
+    ],
+    "roles": [
+      "teacher"
+    ],
+    "desc": "講師用 AI 整理授課經驗成長期資產",
+    "date": "2026-01-20"
+  },
+  {
+    "id": "post-chatgpt-writing-coach",
+    "title": "讓 ChatGPT 當你的寫作教練！五步驟啟動創作靈感",
+    "url": "https://www.vista.tw/blog/chatgpt-writing-coach/",
+    "type": "article",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "04",
+      "01"
+    ],
+    "roles": [
+      "creator"
+    ],
+    "desc": "五步驟讓 ChatGPT 擔任寫作教練",
+    "date": "2026-01-12"
+  },
+  {
+    "id": "post-ai-reading-revolution",
+    "title": "別再「努力讀書」了，AI 正在改寫你的閱讀效率與知識吸收方式",
+    "url": "https://www.vista.tw/blog/ai-reading-revolution/",
+    "type": "article",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "05"
+    ],
+    "roles": [
+      "student",
+      "workplace"
+    ],
+    "desc": "用 AI 建立適合現在的閱讀與吸收系統",
+    "date": "2026-01-11"
+  },
+  {
+    "id": "post-let-ai-become-a-thinking-partner",
+    "title": "讓 AI 成為思考夥伴，而非只是產製答案的機器",
+    "url": "https://www.vista.tw/blog/let-ai-become-a-thinking-partner/",
+    "type": "article",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "02",
+      "05"
+    ],
+    "roles": [
+      "workplace"
+    ],
+    "desc": "簡單事自己做，複雜事交框架給 AI",
+    "date": "2025-11-04"
+  },
+  {
+    "id": "post-ai-note-taking-is-not-only-fast-but",
+    "title": "AI 筆記除了快，更是幫你建立長期優勢的祕密武器",
+    "url": "https://www.vista.tw/blog/ai-note-taking-is-not-only-fast-but/",
+    "type": "article",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "05"
+    ],
+    "roles": [
+      "workplace",
+      "student"
+    ],
+    "desc": "用 AI 筆記累積長期優勢的做法",
+    "date": "2025-10-29"
+  },
+  {
+    "id": "post-how-to-use-ai-tools-to",
+    "title": "如何運用 AI 工具快速摘要、整理講座內容",
+    "url": "https://www.vista.tw/blog/how-to-use-ai-tools-to/",
+    "type": "article",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "03",
+      "05"
+    ],
+    "roles": [
+      "workplace",
+      "student"
+    ],
+    "desc": "用 AI 工具摘要與整理講座內容",
+    "date": "2025-10-26"
+  },
+  {
+    "id": "post-ask-questions-like-an-expert-and",
+    "title": "像專家一樣提問，並且獲得專業的回饋",
+    "url": "https://www.vista.tw/blog/ask-questions-like-an-expert-and/",
+    "type": "article",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "02"
+    ],
+    "roles": [
+      "workplace"
+    ],
+    "desc": "像專家一樣向生成式 AI 提問",
+    "date": "2025-10-24"
+  },
+  {
+    "id": "post-facing-the-advent-of-the-era",
+    "title": "因應生成式人工智慧的時代來臨：職場人士的 AI 行動指南",
+    "url": "https://www.vista.tw/blog/facing-the-advent-of-the-era/",
+    "type": "article",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "01"
+    ],
+    "roles": [
+      "workplace"
+    ],
+    "desc": "職場人士使用生成式 AI 的行動指南",
+    "date": "2025-10-24"
+  },
+  {
+    "id": "post-notebooklm-evolution-guide-from-note-taking-tool-to",
+    "title": "Gemini Notebook 進化指南：從筆記工具到語音學習教練，打造你的 AI 智慧工作室",
+    "url": "https://www.vista.tw/blog/notebooklm-evolution-guide-from-note-taking-tool-to/",
+    "type": "article",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "05"
+    ],
+    "roles": [
+      "student",
+      "workplace"
+    ],
+    "desc": "Gemini Notebook 從筆記到語音學習的用法",
+    "date": "2025-05-24"
+  },
+  {
+    "id": "post-ai-action-guide-to-learning-and-application",
+    "title": "AI 學習與應用的行動指南：獻給職場人士的實戰手冊",
+    "url": "https://www.vista.tw/blog/ai-action-guide-to-learning-and-application/",
+    "type": "article",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "01"
+    ],
+    "roles": [
+      "workplace"
+    ],
+    "desc": "職場人士學習與應用 AI 的行動指南",
+    "date": "2025-05-22"
+  },
+  {
+    "id": "post-turn-ai-into-your-second-brain",
+    "title": "把 AI 變成你的第二大腦：你不是在做簡報，你在設計影響力！",
+    "url": "https://www.vista.tw/blog/turn-ai-into-your-second-brain/",
+    "type": "article",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "03"
+    ],
+    "roles": [
+      "workplace"
+    ],
+    "desc": "用 AI 協助簡報的說服與故事設計",
+    "date": "2025-03-31"
+  },
+  {
+    "id": "post-writing-coach-vista-teaches-you-to",
+    "title": "寫作教練Vista教你用ChatGPT寫出引人入勝的銷售文案",
+    "url": "https://www.vista.tw/blog/writing-coach-vista-teaches-you-to/",
+    "type": "article",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "04",
+      "02"
+    ],
+    "roles": [
+      "creator",
+      "owner"
+    ],
+    "desc": "用 ChatGPT 寫銷售文案的方法",
+    "date": "2025-01-30"
+  },
+  {
+    "id": "post-collaborate-with-ai-to-write-an",
+    "title": "與AI協作寫一篇充滿乾貨的精彩文章吧！",
+    "url": "https://www.vista.tw/blog/collaborate-with-ai-to-write-an/",
+    "type": "article",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "04",
+      "00"
+    ],
+    "roles": [
+      "creator"
+    ],
+    "desc": "與 AI 協作寫文章並避開幻覺",
+    "date": "2025-08-22"
+  },
+  {
+    "id": "post-ai-asking-power-and-voice",
+    "title": "提示詞會過期，你不會：AI 把執行變便宜後，真正值錢的是提問力與你的聲音",
+    "url": "https://www.vista.tw/blog/ai-asking-power-and-voice/",
+    "type": "article",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "02"
+    ],
+    "roles": [
+      "workplace",
+      "creator"
+    ],
+    "desc": "AI 把執行變便宜後，提問力與個人聲音的價值",
+    "date": "2026-06-01"
+  },
+  {
+    "id": "vista-resources-library",
+    "title": "免費資源庫",
+    "url": "https://www.vista.tw/resources",
+    "type": "site",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "01"
+    ],
+    "roles": [
+      "workplace",
+      "creator",
+      "owner",
+      "teacher"
+    ],
+    "desc": "Vista 整理的免費下載資源總索引"
+  },
+  {
+    "id": "vista-topic-ai",
+    "title": "AI 實戰應用指南",
+    "url": "https://www.vista.tw/topic/ai",
+    "type": "site",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "01"
+    ],
+    "roles": [
+      "workplace",
+      "creator",
+      "owner"
+    ],
+    "desc": "依主題整理 Vista 的 AI 文章入口"
+  },
+  {
+    "id": "free-ai-content-system-blueprint",
+    "title": "AI 內容產製系統藍圖",
+    "url": "https://www.vista.tw/ai-content-system-starter",
+    "type": "template",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "04",
+      "06"
+    ],
+    "roles": [
+      "creator",
+      "owner"
+    ],
+    "desc": "一張圖說明五層內容產線與四大敘事框架",
+    "date": "2026-07-13"
+  },
+  {
+    "id": "free-company-of-none-kit",
+    "title": "無人公司啟動包",
+    "url": "https://www.vista.tw/company-of-none-kit",
+    "type": "template",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "06",
+      "08"
+    ],
+    "roles": [
+      "owner"
+    ],
+    "desc": "含工作盤點表、AI 員工設定卡與九十天計畫",
+    "date": "2026-10-06"
+  },
+  {
+    "id": "free-teaching-ai-prep-checklist",
+    "title": "講師 AI 備課自我檢核清單",
+    "url": "https://www.vista.tw/teaching-ai-prep-checklist",
+    "type": "template",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "09"
+    ],
+    "roles": [
+      "teacher"
+    ],
+    "desc": "講師課前自問的 28 條檢核項",
+    "date": "2026-07-11"
+  },
+  {
+    "id": "free-lecture-recording-checklist",
+    "title": "線上課程錄製檢查清單",
+    "url": "https://www.vista.tw/lecture-recording-checklist",
+    "type": "template",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "09",
+      "04"
+    ],
+    "roles": [
+      "teacher",
+      "creator"
+    ],
+    "desc": "開錄前、錄製中、錄完後各五項檢查",
+    "date": "2026-11-19"
+  },
+  {
+    "id": "free-ai-brand-guide",
+    "title": "AI 時代的個人品牌打造指南",
+    "url": "https://www.vista.tw/ai-brand",
+    "type": "handbook",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "04"
+    ],
+    "roles": [
+      "creator",
+      "owner"
+    ],
+    "desc": "品牌定位五步驟與 AI 工具應用的精華手冊"
+  },
+  {
+    "id": "free-ai-startup-leadership",
+    "title": "AI 時代的創業領導學（精華版）",
+    "url": "https://www.vista.tw/ai-startup-leadership",
+    "type": "handbook",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "09"
+    ],
+    "roles": [
+      "owner"
+    ],
+    "desc": "談組織新形狀與把概念變成收入的精華版",
+    "date": "2026-06-20"
+  },
+  {
+    "id": "free-vibecoding-slides",
+    "title": "免費教學簡報：零基礎學 Vibe Coding",
+    "url": "https://www.vista.tw/books/vibecoding/slides",
+    "type": "free-course",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "07"
+    ],
+    "roles": [
+      "workplace",
+      "creator"
+    ],
+    "desc": "書籍配套的線上教學簡報，可直接翻閱",
+    "featured": true
+  },
+  {
+    "id": "book-vibecoding",
+    "title": "零基礎學 Vibe Coding",
+    "url": "https://www.vista.tw/books/vibecoding",
+    "type": "book",
+    "free": false,
+    "creator": "vista",
+    "stations": [
+      "07"
+    ],
+    "roles": [
+      "workplace",
+      "creator",
+      "owner"
+    ],
+    "desc": "教你用 AI 做網站、App 與自動化工具的書",
+    "date": "2026-09-01"
+  },
+  {
+    "id": "book-company-of-none",
+    "title": "AI 無人公司",
+    "url": "https://www.vista.tw/books/companyofnone",
+    "type": "book",
+    "free": false,
+    "creator": "vista",
+    "stations": [
+      "08",
+      "09"
+    ],
+    "roles": [
+      "owner"
+    ],
+    "desc": "一個人加一支 AI 團隊如何運作，2027-01-07 上市"
+  },
+  {
+    "id": "book-copywriting",
+    "title": "慢讀秒懂數位好文案",
+    "url": "https://www.vista.tw/books/copywriting",
+    "type": "book",
+    "free": false,
+    "creator": "vista",
+    "stations": [
+      "04"
+    ],
+    "roles": [
+      "creator"
+    ],
+    "desc": "文案寫作入門書，第三版談 AI 時代的寫法",
+    "date": "2026-09-14"
+  },
+  {
+    "id": "newsletter-vista",
+    "title": "Vista 電子報",
+    "url": "https://iamvista.substack.com/",
+    "type": "newsletter",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "01"
+    ],
+    "roles": [
+      "workplace",
+      "creator",
+      "owner"
+    ],
+    "desc": "Vista 的電子報，在信箱收文章與資源更新"
+  },
+  {
+    "id": "channel-youtube-vistacheng",
+    "title": "Vista Cheng YouTube 頻道",
+    "url": "https://www.youtube.com/@vistacheng",
+    "type": "channel",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "01"
+    ],
+    "roles": [
+      "workplace",
+      "creator"
+    ],
+    "desc": "Vista 的 YouTube 頻道入口"
+  },
+  {
+    "id": "handbook-ai-agent-skill",
+    "title": "AI Agent 與 skill 學術工作手冊",
+    "url": "https://go.vista.tw/product/sWNk6K1WX1SOSV73fQjB",
+    "type": "handbook",
+    "free": false,
+    "creator": "vista",
+    "stations": [
+      "08"
+    ],
+    "roles": [
+      "student"
+    ],
+    "desc": "Claude Code 交辦文獻查證與撰寫，附 skill"
+  },
+  {
+    "id": "handbook-career-year-end-review",
+    "title": "年終考核自評與面談包",
+    "url": "https://go.vista.tw/product/d3UdSPjYh1rXYq3k7jWD",
+    "type": "handbook",
+    "free": false,
+    "creator": "vista",
+    "stations": [
+      "03"
+    ],
+    "roles": [
+      "workplace"
+    ],
+    "desc": "盤點成果、寫自評，AI 協助整理與檢查"
+  },
+  {
+    "id": "handbook-career-resume-tech-interview",
+    "title": "履歷與技術面試包",
+    "url": "https://go.vista.tw/product/9yfg6tWnl6GbmaDx09NQ",
+    "type": "handbook",
+    "free": false,
+    "creator": "vista",
+    "stations": [
+      "03"
+    ],
+    "roles": [
+      "workplace"
+    ],
+    "desc": "把真實經歷寫成履歷，AI 協助客製與追問"
+  },
+  {
+    "id": "handbook-career-interview-prep",
+    "title": "求職面試準備包",
+    "url": "https://go.vista.tw/product/xFAdQKt9OI8BWh6ARJUT",
+    "type": "handbook",
+    "free": false,
+    "creator": "vista",
+    "stations": [
+      "03"
+    ],
+    "roles": [
+      "workplace"
+    ],
+    "desc": "拆解職缺、建立面試故事庫，AI 模擬面試官"
+  },
+  {
+    "id": "handbook-career-salary-offer",
+    "title": "談薪與 offer 評估包",
+    "url": "https://go.vista.tw/product/aqPiaLRcPQXNKkDFvyUA",
+    "type": "handbook",
+    "free": false,
+    "creator": "vista",
+    "stations": [
+      "03"
+    ],
+    "roles": [
+      "workplace"
+    ],
+    "desc": "用試算表比較 offer，AI 協助整理與練習"
+  },
+  {
+    "id": "handbook-career-annual-review",
+    "title": "年度回顧與明年目標包",
+    "url": "https://go.vista.tw/product/tNvcGCcbNrgp7j6N4SBs",
+    "type": "handbook",
+    "free": false,
+    "creator": "vista",
+    "stations": [
+      "03",
+      "05"
+    ],
+    "roles": [
+      "workplace"
+    ],
+    "desc": "工作與生活一起覆盤，AI 整理紀錄"
+  },
+  {
+    "id": "handbook-career-manager-annual-plan",
+    "title": "主管年度計畫包",
+    "url": "https://go.vista.tw/product/tnPtQJs8eqnkRpDbKR5B",
+    "type": "handbook",
+    "free": false,
+    "creator": "vista",
+    "stations": [
+      "03",
+      "09"
+    ],
+    "roles": [
+      "workplace",
+      "owner"
+    ],
+    "desc": "拆解上級交辦，寫出部門年度計畫"
+  },
+  {
+    "id": "lab-idea",
+    "title": "點子體質自測包",
+    "url": "https://lab.vista.tw/idea/",
+    "type": "tool",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "04"
+    ],
+    "roles": [
+      "creator",
+      "owner"
+    ],
+    "desc": "測出你卡在觀察、捕捉、思辨、淬鍊或行動哪一力",
+    "date": "2026-05-18"
+  },
+  {
+    "id": "lab-persona",
+    "title": "AI 人格產生器",
+    "url": "https://lab.vista.tw/persona/",
+    "type": "tool",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "01",
+      "02"
+    ],
+    "roles": [
+      "workplace",
+      "creator"
+    ],
+    "desc": "對話式導引，產出多重 AI 分身設定",
+    "date": "2026-05-30"
+  },
+  {
+    "id": "lab-delegate",
+    "title": "AI 委派地圖",
+    "url": "https://lab.vista.tw/m/delegate/",
+    "type": "tool",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "03",
+      "06"
+    ],
+    "roles": [
+      "workplace",
+      "owner"
+    ],
+    "desc": "把工作放進四象限，分出該交給 AI 或自己留",
+    "date": "2026-08-17",
+    "featured": true
+  },
+  {
+    "id": "lab-recipe",
+    "title": "拿手絕活食譜卡",
+    "url": "https://lab.vista.tw/m/recipe/",
+    "type": "tool",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "02",
+      "08"
+    ],
+    "roles": [
+      "workplace",
+      "creator"
+    ],
+    "desc": "回答問題，把拿手絕活寫成 AI 可用的食譜卡",
+    "date": "2026-07-19"
+  },
+  {
+    "id": "lab-viewpoint",
+    "title": "觀點先決器",
+    "url": "https://lab.vista.tw/m/viewpoint/",
+    "type": "tool",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "02",
+      "04"
+    ],
+    "roles": [
+      "creator"
+    ],
+    "desc": "整理靈感、逼出觀點，產生 AI 放大用的 prompt",
+    "date": "2026-06-25"
+  },
+  {
+    "id": "lab-readertime",
+    "title": "讀者時間三關",
+    "url": "https://lab.vista.tw/m/readertime/",
+    "type": "tool",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "04"
+    ],
+    "roles": [
+      "creator"
+    ],
+    "desc": "貼上草稿，過三關檢查讀者值不值得花時間",
+    "date": "2026-08-25"
+  },
+  {
+    "id": "lab-discipline",
+    "title": "寫作紀律系統設計器",
+    "url": "https://lab.vista.tw/m/discipline/",
+    "type": "tool",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "04"
+    ],
+    "roles": [
+      "creator"
+    ],
+    "desc": "設計專屬寫作系統，產出寫作紀律契約",
+    "date": "2026-06-25"
+  },
+  {
+    "id": "lab-vault",
+    "title": "靈感存摺",
+    "url": "https://lab.vista.tw/m/vault/",
+    "type": "tool",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "05",
+      "04"
+    ],
+    "roles": [
+      "creator"
+    ],
+    "desc": "收集靈感碎片並自動分類，寫作時再提領",
+    "date": "2026-10-25"
+  },
+  {
+    "id": "lab-future-press",
+    "title": "未來新聞稿產生器",
+    "url": "https://lab.vista.tw/m/future-press/",
+    "type": "tool",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "04"
+    ],
+    "roles": [
+      "owner",
+      "creator"
+    ],
+    "desc": "為還沒開始的計畫先寫一篇未來新聞稿",
+    "date": "2026-06-25"
+  },
+  {
+    "id": "lab-story",
+    "title": "故事產生器",
+    "url": "https://lab.vista.tw/m/story/",
+    "type": "tool",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "04"
+    ],
+    "roles": [
+      "creator"
+    ],
+    "desc": "用故事結構框架，把一段經歷整理成故事",
+    "date": "2026-06-26"
+  },
+  {
+    "id": "lab-morning-idea",
+    "title": "早晨點子變現器",
+    "url": "https://lab.vista.tw/m/morning-idea/",
+    "type": "tool",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "03"
+    ],
+    "roles": [
+      "owner"
+    ],
+    "desc": "把早晨記下的點子拆成三階產品階梯",
+    "date": "2026-08-27"
+  },
+  {
+    "id": "lab-handoff",
+    "title": "這事該不該交出去",
+    "url": "https://lab.vista.tw/m/handoff/",
+    "type": "tool",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "03",
+      "06"
+    ],
+    "roles": [
+      "workplace",
+      "owner"
+    ],
+    "desc": "用八個訊號判斷事情該自己做或交給人與 AI",
+    "date": "2026-09-27"
+  },
+  {
+    "id": "lab-grounding",
+    "title": "想法落地器",
+    "url": "https://lab.vista.tw/m/grounding/",
+    "type": "tool",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "03"
+    ],
+    "roles": [
+      "workplace",
+      "owner"
+    ],
+    "desc": "用七個步驟把腦中點子整理成可執行企畫",
+    "date": "2026-06-28"
+  },
+  {
+    "id": "lab-converge",
+    "title": "定位收斂器",
+    "url": "https://lab.vista.tw/m/converge/",
+    "type": "tool",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "04"
+    ],
+    "roles": [
+      "creator",
+      "owner"
+    ],
+    "desc": "用三環收斂法找出你的定位",
+    "date": "2026-06-29"
+  },
+  {
+    "id": "lab-output-note",
+    "title": "輸出筆記器",
+    "url": "https://lab.vista.tw/m/output-note/",
+    "type": "tool",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "05"
+    ],
+    "roles": [
+      "student",
+      "workplace"
+    ],
+    "desc": "用輸出筆記四步，把讀過的書轉成行動",
+    "date": "2026-06-29"
+  },
+  {
+    "id": "lab-good-question",
+    "title": "好問題改造器",
+    "url": "https://lab.vista.tw/m/good-question/",
+    "type": "tool",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "02"
+    ],
+    "roles": [
+      "workplace",
+      "student",
+      "creator"
+    ],
+    "desc": "貼上原本的問題，三步改造成更好的 AI 提問",
+    "date": "2026-07-02",
+    "featured": true
+  },
+  {
+    "id": "lab-geo-check",
+    "title": "GEO 體檢器",
+    "url": "https://lab.vista.tw/m/geo-check/",
+    "type": "tool",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "04"
+    ],
+    "roles": [
+      "creator",
+      "owner"
+    ],
+    "desc": "實際搜尋自己的名字，檢查是否出現在 AI 答案",
+    "date": "2026-07-06"
+  },
+  {
+    "id": "lab-pillars",
+    "title": "內容支柱規劃器",
+    "url": "https://lab.vista.tw/m/pillars/",
+    "type": "tool",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "04"
+    ],
+    "roles": [
+      "creator"
+    ],
+    "desc": "用三問盤點，選出三到四根內容支柱",
+    "date": "2026-09-07"
+  },
+  {
+    "id": "lab-plan90",
+    "title": "90 天標籤計畫產生器",
+    "url": "https://lab.vista.tw/m/plan90/",
+    "type": "tool",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "04"
+    ],
+    "roles": [
+      "creator"
+    ],
+    "desc": "盤點起點並排出 90 天標籤計畫",
+    "date": "2026-10-07"
+  },
+  {
+    "id": "lab-army",
+    "title": "AI 軍團編制器",
+    "url": "https://lab.vista.tw/m/army/",
+    "type": "tool",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "06",
+      "08"
+    ],
+    "roles": [
+      "owner"
+    ],
+    "desc": "把日常任務分給自己、AI 或人機協作",
+    "date": "2026-07-11"
+  },
+  {
+    "id": "lab-first-build",
+    "title": "Vibe Coding 選案器",
+    "url": "https://lab.vista.tw/m/first-build/",
+    "type": "tool",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "07"
+    ],
+    "roles": [
+      "workplace",
+      "creator"
+    ],
+    "desc": "回答三題，挑出適合的第一個 Vibe Coding 專案",
+    "date": "2026-07-11",
+    "featured": true
+  },
+  {
+    "id": "lab-sub-detox",
+    "title": "AI 訂閱斷捨離體檢",
+    "url": "https://lab.vista.tw/m/sub-detox/",
+    "type": "tool",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "01"
+    ],
+    "roles": [
+      "workplace",
+      "owner"
+    ],
+    "desc": "盤點訂閱，判出該留用、觀察或砍掉",
+    "date": "2026-07-11"
+  },
+  {
+    "id": "lab-commander",
+    "title": "AI 軍團指揮官控制檯",
+    "url": "https://lab.vista.tw/m/commander/",
+    "type": "tool",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "08",
+      "09"
+    ],
+    "roles": [
+      "owner"
+    ],
+    "desc": "設定指揮哲學與委派範本，下載四份制度檔",
+    "date": "2026-09-12"
+  },
+  {
+    "id": "lab-blindspot",
+    "title": "盲點巡查器",
+    "url": "https://lab.vista.tw/blindspot/",
+    "type": "tool",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "02"
+    ],
+    "roles": [
+      "workplace",
+      "creator"
+    ],
+    "desc": "動工前做四象限盲點巡查，補齊沒講的需求",
+    "date": "2026-07-13"
+  },
+  {
+    "id": "lab-video-starter",
+    "title": "影音創作起步四要素",
+    "url": "https://lab.vista.tw/m/video-starter/",
+    "type": "tool",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "04"
+    ],
+    "roles": [
+      "creator"
+    ],
+    "desc": "回答四題，拿到定位一句話與每週工作流",
+    "date": "2026-10-19"
+  },
+  {
+    "id": "lab-short-hook",
+    "title": "短影音小確幸鉤子器",
+    "url": "https://lab.vista.tw/m/short-hook/",
+    "type": "tool",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "04"
+    ],
+    "roles": [
+      "creator"
+    ],
+    "desc": "回答四題，產出三個 15 秒短影音鉤子腳本",
+    "date": "2026-10-19"
+  },
+  {
+    "id": "lab-video-qa",
+    "title": "影片對抗性驗收器",
+    "url": "https://lab.vista.tw/m/video-qa/",
+    "type": "tool",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "04"
+    ],
+    "roles": [
+      "creator"
+    ],
+    "desc": "派五個對抗角色，審查剪好的影片",
+    "date": "2026-08-12"
+  },
+  {
+    "id": "lab-prompt-skeleton",
+    "title": "提示詞骨架器",
+    "url": "https://lab.vista.tw/prompt-skeleton/",
+    "type": "tool",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "02"
+    ],
+    "roles": [
+      "workplace"
+    ],
+    "desc": "補齊角色、任務、脈絡、格式，對照提示詞前後差異",
+    "date": "2026-07-23",
+    "featured": true
+  },
+  {
+    "id": "lab-dashboard",
+    "title": "每天早上那一頁",
+    "url": "https://lab.vista.tw/dashboard/",
+    "type": "tool",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "06"
+    ],
+    "roles": [
+      "owner"
+    ],
+    "desc": "填七個指標，算出每月花多少時間湊報表",
+    "date": "2026-08-11"
+  },
+  {
+    "id": "lab-taste-check",
+    "title": "網頁設計 AI 味健檢器",
+    "url": "https://lab.vista.tw/taste-check/",
+    "type": "tool",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "07"
+    ],
+    "roles": [
+      "creator",
+      "workplace"
+    ],
+    "desc": "輸入網址，用十條規則檢查網頁設計的 AI 味",
+    "date": "2026-09-07"
+  },
+  {
+    "id": "lab-factcheck",
+    "title": "轉傳消息查證器",
+    "url": "https://lab.vista.tw/factcheck/",
+    "type": "tool",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "00"
+    ],
+    "roles": [
+      "creator",
+      "workplace"
+    ],
+    "desc": "照 SIFT 查證法追查轉傳消息的來源",
+    "date": "2026-10-06",
+    "featured": true
+  },
+  {
+    "id": "lab-prepublish",
+    "title": "報導發布前風險自檢",
+    "url": "https://lab.vista.tw/prepublish/",
+    "type": "tool",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "00"
+    ],
+    "roles": [
+      "creator"
+    ],
+    "desc": "勾選報導內容，檢查發布前的法律與倫理風險",
+    "date": "2026-10-06"
+  },
+  {
+    "id": "lab-line-group-post",
+    "title": "LINE 群組分眾文案產生器",
+    "url": "https://lab.vista.tw/line-group-post/",
+    "type": "tool",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "04"
+    ],
+    "roles": [
+      "creator"
+    ],
+    "desc": "貼上文章網址，產生各 LINE 群組的分眾文案",
+    "date": "2026-11-14"
+  },
+  {
+    "id": "builder-quiz",
+    "title": "MVP 選題器：你的第一個 AI 作品該做什麼？",
+    "url": "https://builder.tw/quiz/",
+    "type": "tool",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "07"
+    ],
+    "roles": [
+      "workplace",
+      "creator",
+      "owner"
+    ],
+    "desc": "回答六個問題，得到第一版該做什麼的建造藍圖"
+  },
+  {
+    "id": "builder-guides",
+    "title": "Vibe Coding 指南：非工程師從想法到上線",
+    "url": "https://builder.tw/guides/",
+    "type": "article",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "07"
+    ],
+    "roles": [
+      "workplace",
+      "creator",
+      "owner"
+    ],
+    "desc": "說明 Vibe Coding 的定義、選題、工具選擇與驗收"
+  },
+  {
+    "id": "builder-mini-course-vibe-coding",
+    "title": "零基礎學 Vibe Coding（線上迷你課）",
+    "url": "https://share.minicoursegenerator.com/category/c/e441a757-2035-4ef2-a513-7c7ec06ed5f6",
+    "type": "free-course",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "07"
+    ],
+    "roles": [
+      "workplace",
+      "creator",
+      "owner"
+    ],
+    "desc": "五章二十一課，從需求描述、除錯走到部署上線",
+    "featured": true
+  },
+  {
+    "id": "builder-mini-course-ai-work",
+    "title": "預見未來的 AI 工作術（線上迷你課）",
+    "url": "https://share.minicoursegenerator.com/yu-jian-wei-lai-de-aigong-zuo-shu-f61ca7",
+    "type": "free-course",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "03",
+      "06"
+    ],
+    "roles": [
+      "workplace"
+    ],
+    "desc": "七章十八課，把 AI 接進日常工作流程",
+    "featured": true
+  },
+  {
+    "id": "builder-workshops",
+    "title": "零基礎 AI Builder 工作坊：6 小時做出你的第一個 AI 作品",
+    "url": "https://builder.tw/workshops/",
+    "type": "paid-course",
+    "free": false,
+    "creator": "vista",
+    "stations": [
+      "07"
+    ],
+    "roles": [
+      "workplace",
+      "creator",
+      "owner"
+    ],
+    "desc": "六小時小班實作工作坊，離場時帶走一個可上線作品"
+  },
+  {
+    "id": "builder-blog-vibe-coding-2027-trends",
+    "title": "2027 年的 Vibe Coding：當人人都做得出東西之後，差距會出現在哪裡",
+    "url": "https://builder.tw/blog/vibe-coding-2027-trends/",
+    "type": "article",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "07"
+    ],
+    "roles": [
+      "workplace",
+      "creator",
+      "owner"
+    ],
+    "desc": "整理四個 Vibe Coding 趨勢與一套練習方法",
+    "date": "2026-10-24"
+  },
+  {
+    "id": "builder-blog-why-ai-made-websites-look-alike",
+    "title": "你用 AI 做的網站，為什麼看起來跟別人一樣？",
+    "url": "https://builder.tw/blog/why-ai-made-websites-look-alike/",
+    "type": "article",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "07",
+      "04"
+    ],
+    "roles": [
+      "creator",
+      "owner"
+    ],
+    "desc": "拆解 AI 味的長相，附十三條規則的網站檢查工具",
+    "date": "2026-09-07"
+  },
+  {
+    "id": "builder-blog-vibe-coding-demo-to-product",
+    "title": "你用 Vibe Coding 做的東西，為什麼只能當 Demo？",
+    "url": "https://builder.tw/blog/vibe-coding-demo-to-product/",
+    "type": "article",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "07"
+    ],
+    "roles": [
+      "workplace",
+      "owner"
+    ],
+    "desc": "用一個週末練習，分辨玩具與產品的四個問題",
+    "date": "2026-09-06"
+  },
+  {
+    "id": "builder-blog-vibe-coding-first-usable-system",
+    "title": "Vibe Coding 怎麼開始：非工程師做出第一個能用的系統，難的不是技術",
+    "url": "https://builder.tw/blog/vibe-coding-first-usable-system/",
+    "type": "article",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "07"
+    ],
+    "roles": [
+      "workplace",
+      "owner"
+    ],
+    "desc": "談把需求講具體，以及金流、個資與交接問題",
+    "date": "2026-08-28"
+  },
+  {
+    "id": "builder-blog-google-preferred-sources-guide",
+    "title": "Google 偏好來源是什麼？網站站長用 AI 加上按鈕的完整實作指南",
+    "url": "https://builder.tw/blog/google-preferred-sources-guide/",
+    "type": "article",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "07",
+      "04"
+    ],
+    "roles": [
+      "creator",
+      "owner"
+    ],
+    "desc": "教站長用 AI 為網站加上偏好來源按鈕",
+    "date": "2026-08-24"
+  },
+  {
+    "id": "builder-blog-vibe-coding-to-agentic-engineering-2026",
+    "title": "從憑感覺寫程式，到有紀律的 Agent 工程：2026 年 Vibe Coding 全面進化指南",
+    "url": "https://builder.tw/blog/vibe-coding-to-agentic-engineering-2026/",
+    "type": "article",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "07",
+      "08"
+    ],
+    "roles": [
+      "workplace",
+      "owner"
+    ],
+    "desc": "整理 Agentic Engineering 採用數據與案例",
+    "date": "2026-08-23"
+  },
+  {
+    "id": "builder-blog-boss-vibe-coding-class",
+    "title": "一屋子老闆來學 Vibe Coding：卡住他們的不是預算，是不知道 AI 能拿來做什麼",
+    "url": "https://builder.tw/blog/boss-vibe-coding-class/",
+    "type": "article",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "09",
+      "07"
+    ],
+    "roles": [
+      "owner",
+      "teacher"
+    ],
+    "desc": "經營者學 Vibe Coding 的課堂紀實與提醒",
+    "date": "2026-08-14"
+  },
+  {
+    "id": "builder-blog-karin-live-stream-vibe-coding",
+    "title": "日本偶像轉型記：她連一行程式碼都不懂，卻在十天內做出了整套直播系統",
+    "url": "https://builder.tw/blog/karin-live-stream-vibe-coding/",
+    "type": "article",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "07",
+      "08"
+    ],
+    "roles": [
+      "creator"
+    ],
+    "desc": "一位非工程師用 Claude Code 十天做出直播系統",
+    "date": "2026-08-08"
+  },
+  {
+    "id": "builder-blog-lead-magnet-email-sequence",
+    "title": "從陌生人到客戶：創作者如何用 AI 自建名單磁鐵與 Email 自動化序列",
+    "url": "https://builder.tw/blog/lead-magnet-email-sequence/",
+    "type": "article",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "06",
+      "04"
+    ],
+    "roles": [
+      "creator",
+      "owner"
+    ],
+    "desc": "說明名單磁鐵與 Email 序列的自建做法",
+    "date": "2026-07-26"
+  },
+  {
+    "id": "empower-map",
+    "title": "AI 能力地圖：五個等級的完整定義",
+    "url": "https://empower.tw/map/",
+    "type": "article",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "01",
+      "09"
+    ],
+    "roles": [
+      "workplace",
+      "owner",
+      "teacher"
+    ],
+    "desc": "定義 AI Beginner 到 Leader 五級能力",
+    "featured": true
+  },
+  {
+    "id": "empower-paths",
+    "title": "學習路徑：三條路線，都通往山頂",
+    "url": "https://empower.tw/paths/",
+    "type": "article",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "01",
+      "09"
+    ],
+    "roles": [
+      "workplace",
+      "creator",
+      "student"
+    ],
+    "desc": "Builder、Content、Research 三條路徑"
+  },
+  {
+    "id": "empower-paths-builder",
+    "title": "Builder 路徑：從零做出第一個 AI 作品",
+    "url": "https://empower.tw/paths/builder/",
+    "type": "article",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "07"
+    ],
+    "roles": [
+      "workplace",
+      "owner"
+    ],
+    "desc": "Builder 路徑四階段，每階段以作品收尾"
+  },
+  {
+    "id": "empower-paths-content",
+    "title": "Content 路徑：建立會自己運轉的內容系統",
+    "url": "https://empower.tw/paths/content/",
+    "type": "article",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "04"
+    ],
+    "roles": [
+      "creator",
+      "owner"
+    ],
+    "desc": "Content 路徑四階段，從策略到內容系統"
+  },
+  {
+    "id": "content-article-time-capsule",
+    "title": "讓時間替你的內容工作：一種很少人用的再利用方式",
+    "url": "https://content.tw/articles/content-time-capsule/",
+    "type": "article",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "04"
+    ],
+    "roles": [
+      "creator",
+      "owner"
+    ],
+    "desc": "談用時間標記讓舊內容成為證據的再利用做法",
+    "date": "2026-09-03"
+  },
+  {
+    "id": "founders-article-labor-divide",
+    "title": "證照貶值、判斷升值：AI 時代四份關鍵報告，給靠專業吃飯的你",
+    "url": "https://founders.tw/articles/ai-labor-divide-2026/",
+    "type": "article",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "00",
+      "09"
+    ],
+    "roles": [
+      "workplace",
+      "owner"
+    ],
+    "desc": "整理四份 2026 年報告，談 AI 對專業工作者的影響",
+    "date": "2026-08-09"
+  },
+  {
+    "id": "writers-deai-checklist",
+    "title": "中文寫作去 AI 味檢查表",
+    "url": "https://writers.tw/#checklist",
+    "type": "template",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "04"
+    ],
+    "roles": [
+      "creator",
+      "workplace"
+    ],
+    "desc": "完成初稿或 AI 潤飾後逐項檢查的免費清單"
+  },
+  {
+    "id": "writers-tools",
+    "title": "writers.tw 工具區：六個寫作用瀏覽器工具",
+    "url": "https://writers.tw/tools/",
+    "type": "tool",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "04"
+    ],
+    "roles": [
+      "creator",
+      "workplace"
+    ],
+    "desc": "依寫作六階段分類的免費工具，本地執行不上傳"
+  },
+  {
+    "id": "writers-tool-ai-taste-check",
+    "title": "AI 味自檢器：貼上文字，抓出讀得出來的 AI 腔",
+    "url": "https://writers.tw/tools/ai-taste-check/",
+    "type": "tool",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "04"
+    ],
+    "roles": [
+      "creator",
+      "workplace"
+    ],
+    "desc": "逐句檢查臺灣用字、半形標點與 AI 腔套路",
+    "featured": true
+  },
+  {
+    "id": "writers-tool-opening-remix",
+    "title": "開場白改造器：抓出公式化起手式，換一個具體的改法",
+    "url": "https://writers.tw/tools/opening-remix/",
+    "type": "tool",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "04"
+    ],
+    "roles": [
+      "creator",
+      "workplace"
+    ],
+    "desc": "比對套路開場與連接詞，給具體改寫方向"
+  },
+  {
+    "id": "writers-tool-rhythm-map",
+    "title": "稿件節奏圖：看見句子長短的節奏，不是只看長度",
+    "url": "https://writers.tw/tools/rhythm-map/",
+    "type": "tool",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "04"
+    ],
+    "roles": [
+      "creator",
+      "workplace"
+    ],
+    "desc": "畫出句子與段落長度分布，看節奏是否太整齊"
+  },
+  {
+    "id": "writers-tool-topic-scaffold",
+    "title": "選題鷹架：把念頭收斂成一個寫得完的題目",
+    "url": "https://writers.tw/tools/topic-scaffold/",
+    "type": "tool",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "04",
+      "02"
+    ],
+    "roles": [
+      "creator",
+      "workplace"
+    ],
+    "desc": "填四個欄位，檢查題目是否寫得完"
+  },
+  {
+    "id": "writers-tool-writing-boundary",
+    "title": "寫作 AI 界線卡：八個階段，你交出去多少給 AI",
+    "url": "https://writers.tw/tools/writing-boundary/",
+    "type": "tool",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "00",
+      "04"
+    ],
+    "roles": [
+      "creator",
+      "workplace"
+    ],
+    "desc": "標出寫作八階段交給 AI 的程度並產出畫像"
+  },
+  {
+    "id": "writers-tool-quote-harvest",
+    "title": "金句萃取器：從長文抓出適合單獨拿出來發的句子",
+    "url": "https://writers.tw/tools/quote-harvest/",
+    "type": "tool",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "04"
+    ],
+    "roles": [
+      "creator",
+      "workplace"
+    ],
+    "desc": "依訊號排序長文中適合發社群的候選句"
+  },
+  {
+    "id": "writers-resources",
+    "title": "資源庫：36 項中文寫作工具",
+    "url": "https://writers.tw/resources/",
+    "type": "tool",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "04"
+    ],
+    "roles": [
+      "creator",
+      "workplace"
+    ],
+    "desc": "依寫作六階段整理三十六項中文寫作工具"
+  },
+  {
+    "id": "inno-free-course",
+    "title": "拆解創新：六個可以帶走的方法（線上課）",
+    "url": "https://share.minicoursegenerator.com/category/c/d9a8dee7-0f12-4cc2-a448-9b78ab2ef47c",
+    "type": "free-course",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "09"
+    ],
+    "roles": [
+      "owner",
+      "workplace"
+    ],
+    "desc": "用十三個案例還原成六個可執行的創新方法"
+  },
+  {
+    "id": "inno-teardown-ai-transformation-rewrite-decision-rights",
+    "title": "真正的 AI 轉型不是買工具，是改寫誰做決策",
+    "url": "https://inno.tw/teardowns/ai-transformation-rewrite-decision-rights/",
+    "type": "article",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "09",
+      "00"
+    ],
+    "roles": [
+      "owner",
+      "workplace"
+    ],
+    "desc": "從三個案例談導入 AI 時決策權的換手",
+    "date": "2026-10-20"
+  },
+  {
+    "id": "inno-teardown-klarna-ai-boomerang",
+    "title": "Klarna 沒有為了 AI 裁掉 700 人：一個被講錯的故事，與它真正的教訓",
+    "url": "https://inno.tw/teardowns/klarna-ai-boomerang/",
+    "type": "article",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "09",
+      "00"
+    ],
+    "roles": [
+      "owner",
+      "workplace"
+    ],
+    "desc": "查證 Klarna 案例，給評估 AI 導入的企業參考",
+    "date": "2026-08-01"
+  },
+  {
+    "id": "inno-teardown-moderna-adoption-first",
+    "title": "買了沒人用怎麼辦：Moderna 先自己做了一個堪用的版本，才去買好用的",
+    "url": "https://inno.tw/teardowns/moderna-adoption-first/",
+    "type": "article",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "09"
+    ],
+    "roles": [
+      "owner",
+      "workplace"
+    ],
+    "desc": "談 AI 專案的採用率與 Moderna 的作法",
+    "date": "2026-08-01"
+  },
+  {
+    "id": "inno-teardown-shopify-duolingo-ai-memo",
+    "title": "同一份 AI 備忘錄，兩種下場：Shopify 與 Duolingo",
+    "url": "https://inno.tw/teardowns/shopify-duolingo-ai-memo/",
+    "type": "article",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "09"
+    ],
+    "roles": [
+      "owner",
+      "workplace"
+    ],
+    "desc": "比較兩家公司 AI 政策備忘錄的不同下場",
+    "date": "2026-08-01"
+  },
+  {
+    "id": "learn-diagnose",
+    "title": "無人公司診斷：七題看出你的下一步",
+    "url": "https://learn.vista.tw/diagnose",
+    "type": "tool",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "09"
+    ],
+    "roles": [
+      "owner",
+      "creator"
+    ],
+    "desc": "七題自評定位、交付、信任、變現與續航"
+  },
+  {
+    "id": "learn-ai-context-library",
+    "title": "AI 個人脈絡庫：兩份免費模板",
+    "url": "https://learn.vista.tw/tools/ai-context-library",
+    "type": "template",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "02",
+      "04"
+    ],
+    "roles": [
+      "creator",
+      "workplace"
+    ],
+    "desc": "個人定位卡與寫作風格檔案兩份 Markdown 模板"
+  },
+  {
+    "id": "slides-campus-ai-agent-2026",
+    "title": "擁抱 AI Agent 時代：大學生與研究生的 vibe coding 入門",
+    "url": "https://slides.vista.tw/campus-ai-agent-2026/",
+    "type": "deck",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "08",
+      "07"
+    ],
+    "roles": [
+      "student",
+      "workplace"
+    ],
+    "desc": "給學生的 AI Agent 與 Vibe Coding 入門",
+    "date": "2026-05-26"
+  },
+  {
+    "id": "slides-claude-code-install-guide",
+    "title": "Claude Code 完全安裝指南",
+    "url": "https://slides.vista.tw/claude-code-install-guide/",
+    "type": "deck",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "08",
+      "01"
+    ],
+    "roles": [
+      "workplace",
+      "creator"
+    ],
+    "desc": "一步步教你安裝 Claude Code，不需程式基礎",
+    "date": "2026-08-16",
+    "featured": true
+  },
+  {
+    "id": "slides-google-antigravity-guide",
+    "title": "Google Antigravity 完全攻略",
+    "url": "https://slides.vista.tw/google-antigravity-guide/",
+    "type": "deck",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "07",
+      "08"
+    ],
+    "roles": [
+      "workplace",
+      "creator"
+    ],
+    "desc": "介紹 Google Antigravity 的功能與上手方式",
+    "date": "2026-06-11"
+  },
+  {
+    "id": "slides-claude-code-anytype",
+    "title": "Claude Code × Anytype：打造職場第二大腦",
+    "url": "https://slides.vista.tw/claude-code-anytype/",
+    "type": "deck",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "05",
+      "08"
+    ],
+    "roles": [
+      "workplace"
+    ],
+    "desc": "用 Claude Code 與 Anytype 建第二大腦",
+    "date": "2026-06-26"
+  },
+  {
+    "id": "slides-progress-copilot",
+    "title": "打造你的「專案進度副駕」｜用 Claude Code 養一個跟得上你的工作大腦",
+    "url": "https://slides.vista.tw/progress-copilot/",
+    "type": "deck",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "08",
+      "06"
+    ],
+    "roles": [
+      "workplace"
+    ],
+    "desc": "用 Claude Code 做一個記得專案進度的副駕",
+    "date": "2026-06-27"
+  },
+  {
+    "id": "slides-gemini-notebook-beginner-guide",
+    "title": "Google Gemini Notebook 新手入門：只讀你給的資料，回答都附原文引註",
+    "url": "https://slides.vista.tw/gemini-notebook-beginner-guide/",
+    "type": "deck",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "05",
+      "01"
+    ],
+    "roles": [
+      "student",
+      "workplace"
+    ],
+    "desc": "Gemini Notebook 新手入門，回答附原文引註",
+    "date": "2026-04-30",
+    "featured": true
+  },
+  {
+    "id": "slides-vibe-coding-idea-alignment",
+    "title": "你的點子，AI 做得出來嗎？職場人士自學 Vibe Coding 的心法",
+    "url": "https://slides.vista.tw/vibe-coding-idea-alignment/",
+    "type": "deck",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "07"
+    ],
+    "roles": [
+      "workplace"
+    ],
+    "desc": "談為何做出來的東西與腦中不同，附 CLEAR 檢查環節",
+    "date": "2026-09-02"
+  },
+  {
+    "id": "slides-vibe-coding-book-companion",
+    "title": "零基礎學 Vibe Coding：新書補充教材",
+    "url": "https://slides.vista.tw/vibe-coding-book-companion/",
+    "type": "deck",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "07"
+    ],
+    "roles": [
+      "workplace",
+      "creator",
+      "owner"
+    ],
+    "desc": "《零基礎學 Vibe Coding》的補充教材簡報",
+    "date": "2026-08-25"
+  },
+  {
+    "id": "slides-vibe-coding-teaching-kit",
+    "title": "《零基礎學 Vibe Coding》教師授課簡報：逐章逐節對照教材",
+    "url": "https://slides.vista.tw/vibe-coding-teaching-kit/",
+    "type": "deck",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "07",
+      "09"
+    ],
+    "roles": [
+      "teacher"
+    ],
+    "desc": "用書授課的教師簡報，逐章逐節對照教材",
+    "date": "2026-09-02"
+  },
+  {
+    "id": "slides-sme-ai-agent-2026",
+    "title": "中小企業如何用 AI Agent 提升營運效率",
+    "url": "https://slides.vista.tw/sme-ai-agent-2026/",
+    "type": "deck",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "09",
+      "08"
+    ],
+    "roles": [
+      "owner"
+    ],
+    "desc": "中小企業如何用 AI Agent 提升營運效率",
+    "date": "2026-05-06"
+  },
+  {
+    "id": "slides-b2b-ai-marketing",
+    "title": "B2B 行銷的 AI 突圍",
+    "url": "https://slides.vista.tw/b2b-ai-marketing/",
+    "type": "deck",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "09",
+      "03"
+    ],
+    "roles": [
+      "workplace",
+      "owner"
+    ],
+    "desc": "B2B 行銷團隊如何把 AI 從個人技巧變成系統",
+    "date": "2026-08-26"
+  },
+  {
+    "id": "slides-ai-changes-your-customers",
+    "title": "你的客戶已經換人了",
+    "url": "https://slides.vista.tw/ai-changes-your-customers/",
+    "type": "deck",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "04",
+      "09"
+    ],
+    "roles": [
+      "owner",
+      "creator"
+    ],
+    "desc": "談 AI 如何改變客戶行為與行銷方式",
+    "date": "2026-08-14"
+  },
+  {
+    "id": "slides-creative-method-talk",
+    "title": "創意有方法：用 AI 跑完創意五步",
+    "url": "https://slides.vista.tw/creative-method-talk/",
+    "type": "deck",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "03",
+      "04"
+    ],
+    "roles": [
+      "workplace",
+      "creator"
+    ],
+    "desc": "用 AI 跑完創意五步的講座簡報",
+    "date": "2026-06-09"
+  },
+  {
+    "id": "gh-video-notes",
+    "title": "video-notes：YouTube 影片轉重點筆記與逐字稿",
+    "url": "https://github.com/iamvista/video-notes",
+    "type": "open-source",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "05",
+      "04"
+    ],
+    "roles": [
+      "creator",
+      "student",
+      "workplace"
+    ],
+    "desc": "Claude Code skill，影片轉重點與逐字稿",
+    "date": "2026-06-19"
+  },
+  {
+    "id": "gh-line-sticker-maker-skill",
+    "title": "line-sticker-maker-skill：用 AI 設計 LINE 貼圖",
+    "url": "https://github.com/iamvista/line-sticker-maker-skill",
+    "type": "open-source",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "04"
+    ],
+    "roles": [
+      "creator"
+    ],
+    "desc": "Claude Code skill，從概念到上架檔的貼圖流程",
+    "date": "2026-03-20"
+  },
+  {
+    "id": "gh-ai-content-skills",
+    "title": "ai-content-skills：AI 內容自動化 Skills",
+    "url": "https://github.com/iamvista/ai-content-skills",
+    "type": "open-source",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "04",
+      "06"
+    ],
+    "roles": [
+      "creator"
+    ],
+    "desc": "七支 Claude Code skills，串起內容生產流程",
+    "date": "2026-03-26"
+  },
+  {
+    "id": "gh-copywriting-checker",
+    "title": "copywriting-checker：Vista 文案健檢工具",
+    "url": "https://github.com/iamvista/copywriting-checker",
+    "type": "open-source",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "04"
+    ],
+    "roles": [
+      "creator",
+      "owner"
+    ],
+    "desc": "依六個維度分析文案並給改善建議的開源專案",
+    "date": "2026-01-06"
+  },
+  {
+    "id": "rdeck-ai-academic-pitfalls",
+    "title": "為什麼通用型 AI 做不了學術研究",
+    "url": "https://deck.researcher.tw/decks/ai-academic-pitfalls/",
+    "type": "deck",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "00"
+    ],
+    "roles": [
+      "student",
+      "teacher"
+    ],
+    "desc": "拆解聊天機器人用於學術研究的結構性風險"
+  },
+  {
+    "id": "rdeck-phd-not-prompt",
+    "title": "博士的 P 不是 prompt：研究生的判斷力保衛戰",
+    "url": "https://deck.researcher.tw/decks/phd-not-prompt/",
+    "type": "deck",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "00"
+    ],
+    "roles": [
+      "student",
+      "teacher"
+    ],
+    "desc": "談思考外包的風險與三個外包判準的百頁簡報"
+  },
+  {
+    "id": "rdeck-research-copilot",
+    "title": "讓 AI Agent 當你的研究副駕駛",
+    "url": "https://deck.researcher.tw/decks/research-copilot/",
+    "type": "deck",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "08",
+      "00"
+    ],
+    "roles": [
+      "student"
+    ],
+    "desc": "聊天工具與 Agent 的差別、副駕駛與代寫的界線"
+  },
+  {
+    "id": "rdeck-gemini-notebook",
+    "title": "Gemini Notebook 學術用法指南：把文獻變成能追問的語料庫",
+    "url": "https://deck.researcher.tw/decks/gemini-notebook-research-guide/",
+    "type": "deck",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "05"
+    ],
+    "roles": [
+      "student",
+      "teacher"
+    ],
+    "desc": "筆記本怎麼切、哪些資料不能上傳與五種用法"
+  },
+  {
+    "id": "rdeck-lit-search-skill",
+    "title": "從零開發文獻搜尋 Skill：給教授與研究生的實作指南",
+    "url": "https://deck.researcher.tw/decks/lit-search-skill/",
+    "type": "deck",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "08"
+    ],
+    "roles": [
+      "student",
+      "teacher"
+    ],
+    "desc": "六步驟打造呼叫學術資料庫 API 的 Skill"
+  },
+  {
+    "id": "rdeck-paperbrain",
+    "title": "PaperBrain 論文腦：把讀過的論文變成第二大腦",
+    "url": "https://deck.researcher.tw/decks/paperbrain/",
+    "type": "deck",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "05",
+      "08"
+    ],
+    "roles": [
+      "student"
+    ],
+    "desc": "讓 AI 讀論文的產出帶出處並用程式驗證"
+  },
+  {
+    "id": "rtool-ai-boundary",
+    "title": "AI 協作界線卡",
+    "url": "https://researcher.tw/tools/ai-boundary/",
+    "type": "tool",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "00"
+    ],
+    "roles": [
+      "student",
+      "teacher"
+    ],
+    "desc": "盤點八個研究環節，標出 AI 協作的界線",
+    "featured": true
+  },
+  {
+    "id": "rtool-ai-disclosure",
+    "title": "AI 使用揭露＋倫理自檢",
+    "url": "https://researcher.tw/tools/ai-disclosure/",
+    "type": "tool",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "00"
+    ],
+    "roles": [
+      "student"
+    ],
+    "desc": "勾選 AI 使用情境，產出中英文揭露聲明草稿"
+  },
+  {
+    "id": "rtool-research-prompt",
+    "title": "研究提問鷹架",
+    "url": "https://researcher.tw/tools/research-prompt/",
+    "type": "tool",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "02"
+    ],
+    "roles": [
+      "student"
+    ],
+    "desc": "用角色、脈絡、任務、格式四格搭研究提問"
+  },
+  {
+    "id": "rtool-litmatrix",
+    "title": "文獻回顧矩陣",
+    "url": "https://researcher.tw/tools/litmatrix/",
+    "type": "tool",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "05"
+    ],
+    "roles": [
+      "student"
+    ],
+    "desc": "逐篇拆解文獻，自動排成論文與維度矩陣"
+  },
+  {
+    "id": "rtool-summary-chain",
+    "title": "摘要串燒偵測",
+    "url": "https://researcher.tw/tools/summary-chain/",
+    "type": "tool",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "05"
+    ],
+    "roles": [
+      "student"
+    ],
+    "desc": "逐句標出文獻回顧裡只在轉述單篇的句子"
+  },
+  {
+    "id": "rtool-thesis-planner",
+    "title": "論文倒推排程",
+    "url": "https://researcher.tw/tools/thesis-planner/",
+    "type": "tool",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "03"
+    ],
+    "roles": [
+      "student"
+    ],
+    "desc": "從口試日期倒推各章完成日與每週字數"
+  },
+  {
+    "id": "rcourse-fendeqing",
+    "title": "免費課〈分得清〉",
+    "url": "https://share.minicoursegenerator.com/ai-38378725",
+    "type": "free-course",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "00"
+    ],
+    "roles": [
+      "student"
+    ],
+    "desc": "副駕駛與代寫的分界、三條紅線與揭露寫法"
+  },
+  {
+    "id": "rcourse-wendezhun",
+    "title": "免費課〈問得準〉",
+    "url": "https://share.minicoursegenerator.com/-42501575",
+    "type": "free-course",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "02"
+    ],
+    "roles": [
+      "student"
+    ],
+    "desc": "用三軸評分卡找出研究題目最弱的一環"
+  },
+  {
+    "id": "rcourse-dudedong",
+    "title": "免費課〈讀得懂〉",
+    "url": "https://share.minicoursegenerator.com/-29231973",
+    "type": "free-course",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "05"
+    ],
+    "roles": [
+      "student"
+    ],
+    "desc": "哪些研究環節適合交給 AI，哪些交出去會出事"
+  },
+  {
+    "id": "rcourse-xiedezhu",
+    "title": "免費課〈寫得住〉",
+    "url": "https://share.minicoursegenerator.com/-25215910",
+    "type": "free-course",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "03"
+    ],
+    "roles": [
+      "student"
+    ],
+    "desc": "讓 AI 改稿而不是換掉整篇的三個層級"
+  },
+  {
+    "id": "rcourse-zuodedong",
+    "title": "免費課〈做得動〉",
+    "url": "https://share.minicoursegenerator.com/-30393949",
+    "type": "free-course",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "00",
+      "08"
+    ],
+    "roles": [
+      "student"
+    ],
+    "desc": "AI 結果不對時的診斷紀律與四階段驗證"
+  },
+  {
+    "id": "rlearn-phd-not-prompt",
+    "title": "博士的 P 不是 prompt（互動學習單元）",
+    "url": "https://researcher.tw/learn/phd-not-prompt/",
+    "type": "free-course",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "00"
+    ],
+    "roles": [
+      "student",
+      "teacher"
+    ],
+    "desc": "八站互動旅程，談研究生為何不宜外包思考"
+  }
+]

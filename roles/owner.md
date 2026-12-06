@@ -1,0 +1,51 @@
+<!-- 本檔由 scripts/build.mjs 自動產生，請改 data/ 後重跑，不要手改 -->
+
+# 老闆與創業者
+
+[回到總覽](../README.md)
+
+想知道 AI 能替公司做什麼，從自己用到帶團隊用，再到用 Agent 接手整段流程。
+
+建議路線：第 00 站 → 第 03 站 → 第 06 站 → 第 08 站 → 第 09 站
+
+## [第 00 站｜先修：AI 的界線、隱私與查證](../stations/00-boundaries.md)
+
+- [真正的 AI 轉型不是買工具，是改寫誰做決策](https://inno.tw/teardowns/ai-transformation-rewrite-decision-rights/)：從三個案例談導入 AI 時決策權的換手
+- [證照貶值、判斷升值：AI 時代四份關鍵報告，給靠專業吃飯的你](https://founders.tw/articles/ai-labor-divide-2026/)：整理四份 2026 年報告，談 AI 對專業工作者的影響
+- [Klarna 沒有為了 AI 裁掉 700 人：一個被講錯的故事，與它真正的教訓](https://inno.tw/teardowns/klarna-ai-boomerang/)：查證 Klarna 案例，給評估 AI 導入的企業參考
+
+## [第 03 站｜日常工作：寫作、簡報、會議與資料整理](../stations/03-daily-work.md)
+
+- [AI 委派地圖](https://lab.vista.tw/m/delegate/)：把工作放進四象限，分出該交給 AI 或自己留　⭐
+- [這事該不該交出去](https://lab.vista.tw/m/handoff/)：用八個訊號判斷事情該自己做或交給人與 AI
+- [早晨點子變現器](https://lab.vista.tw/m/morning-idea/)：把早晨記下的點子拆成三階產品階梯
+- [B2B 行銷的 AI 突圍](https://slides.vista.tw/b2b-ai-marketing/)：B2B 行銷團隊如何把 AI 從個人技巧變成系統
+- [外銷團隊怎麼用 AI？把工作量減半的 5 個情境](https://www.vista.tw/blog/ai-for-export-teams/)：外銷團隊用 AI 減半工作量的五個情境
+- [想法落地器](https://lab.vista.tw/m/grounding/)：用七個步驟把腦中點子整理成可執行企畫
+
+## [第 06 站｜自動化與工作流程](../stations/06-automation.md)
+
+- [AI 委派地圖](https://lab.vista.tw/m/delegate/)：把工作放進四象限，分出該交給 AI 或自己留　⭐
+- [一人公司的下一步：沒有員工，也能運作得像一個團隊的 AI 無人公司](https://www.vista.tw/blog/ai-unmanned-company/)：以晨報管家為例，說明無人公司怎麼運作
+- [別再把 AI 當問答機：一個人經營多平臺，靠內容產製五層系統撐住產能](https://www.vista.tw/blog/ai-content-five-layer-system/)：把內容產製拆成五層架構，一人撐多平臺
+- [無人公司啟動包](https://www.vista.tw/company-of-none-kit)：含工作盤點表、AI 員工設定卡與九十天計畫
+- [這事該不該交出去](https://lab.vista.tw/m/handoff/)：用八個訊號判斷事情該自己做或交給人與 AI
+- [每天早上那一頁](https://lab.vista.tw/dashboard/)：填七個指標，算出每月花多少時間湊報表
+
+## [第 08 站｜AI Agent 與 Claude Code](../stations/08-agent.md)
+
+- [一人公司的下一步：沒有員工，也能運作得像一個團隊的 AI 無人公司](https://www.vista.tw/blog/ai-unmanned-company/)：以晨報管家為例，說明無人公司怎麼運作
+- [無人公司啟動包](https://www.vista.tw/company-of-none-kit)：含工作盤點表、AI 員工設定卡與九十天計畫
+- [AI 軍團指揮官控制檯](https://lab.vista.tw/m/commander/)：設定指揮哲學與委派範本，下載四份制度檔
+- [從憑感覺寫程式，到有紀律的 Agent 工程：2026 年 Vibe Coding 全面進化指南](https://builder.tw/blog/vibe-coding-to-agentic-engineering-2026/)：整理 Agentic Engineering 採用數據與案例
+- [別再什麼都自己扛：把工作交給 AI 軍團的六步工作流](https://www.vista.tw/blog/ai-army-delegation-pipeline/)：把工作交給 AI 軍團的六步工作流
+- [三個月，一個人，一支名為 Claude Code 的軍隊：我怎麼用 AI 蓋出一整季的事業地基](https://www.vista.tw/blog/claude-code-army-three-months/)：一個人用 Claude Code 三個月建事業地基
+
+## [第 09 站｜導入團隊與教學現場](../stations/09-adoption.md)
+
+- [AI 能力地圖：五個等級的完整定義](https://empower.tw/map/)：定義 AI Beginner 到 Leader 五級能力　⭐
+- [真正的 AI 轉型不是買工具，是改寫誰做決策](https://inno.tw/teardowns/ai-transformation-rewrite-decision-rights/)：從三個案例談導入 AI 時決策權的換手
+- [導入 AI，從工作痛點下手：中小企業別再坐等奇蹟發生](https://www.vista.tw/blog/ai-adoption-start-from-pain-points/)：中小企業導入 AI，從工作痛點下手
+- [AI 軍團指揮官控制檯](https://lab.vista.tw/m/commander/)：設定指揮哲學與委派範本，下載四份制度檔
+- [B2B 行銷的 AI 突圍](https://slides.vista.tw/b2b-ai-marketing/)：B2B 行銷團隊如何把 AI 從個人技巧變成系統
+- [一屋子老闆來學 Vibe Coding：卡住他們的不是預算，是不知道 AI 能拿來做什麼](https://builder.tw/blog/boss-vibe-coding-class/)：經營者學 Vibe Coding 的課堂紀實與提醒

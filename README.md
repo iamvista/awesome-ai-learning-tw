@@ -1,0 +1,88 @@
+# 臺灣 AI 學習資源地圖
+
+[![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](LICENSE)
+[![語言：繁體中文](https://img.shields.io/badge/語言-繁體中文-blue.svg)](README.md)
+
+給臺灣上班族、老師、創作者與老闆的開源 AI 學習地圖：照學 AI 實際會經過的順序，一站一站整理**該讀什麼、能用什麼、要注意什麼**。全部以繁體中文、臺灣情境為主。
+
+<!-- BEGIN:stats -->
+10 站學習路線｜192 項免費資源｜11 項付費延伸｜1 位作者
+<!-- END:stats -->
+
+---
+
+## 這份地圖的三個原則
+
+1. **免費優先。** 每一站都可以只靠免費資源走完。付費課程與手冊集中在 [PRODUCTS.md](PRODUCTS.md)，並標明是作者自製。
+2. **你做判斷，AI 打底。** 對外送出的文件、教學內容與決策，最後都由人負責。第 00 站先講清楚界線。
+3. **以資源為主，不以人為主。** 每一項資源都標出處；作者資料由作者本人確認，收錄標準公開在 [CONTRIBUTING.md](CONTRIBUTING.md)。
+
+---
+
+## 現在就開始
+
+**依你現在卡住的事：**
+
+<!-- BEGIN:tasks -->
+| 你現在…… | 從這一站開始 |
+|---|---|
+| 我怕不小心把公司資料或個資貼給 AI | [第 00 站｜先修：AI 的界線、隱私與查證](stations/00-boundaries.md) |
+| 工具太多，不知道先學哪一個 | [第 01 站｜起步：選工具、開始跟 AI 對話](stations/01-getting-started.md) |
+| AI 給的答案總是很空泛 | [第 02 站｜提問：把需求說清楚](stations/02-prompting.md) |
+| 每天被信件、報告和簡報追著跑 | [第 03 站｜日常工作：寫作、簡報、會議與資料整理](stations/03-daily-work.md) |
+| 想經營自媒體，卻一直卡在產不出內容 | [第 04 站｜內容創作：文章、社群、影音與圖像](stations/04-content.md) |
+| 書籤和筆記一大堆，要用時找不到 | [第 05 站｜學習與知識管理](stations/05-knowledge.md) |
+| 同一件事每天都要手動重做一次 | [第 06 站｜自動化與工作流程](stations/06-automation.md) |
+| 想做一個小工具，但不會寫程式 | [第 07 站｜用 AI 做出小工具（Vibe Coding）](stations/07-vibe-coding.md) |
+| 聽說 Agent 很強，但不知道它跟 ChatGPT 差在哪 | [第 08 站｜AI Agent 與 Claude Code](stations/08-agent.md) |
+| 主管要我帶全公司導入 AI | [第 09 站｜導入團隊與教學現場](stations/09-adoption.md) |
+<!-- END:tasks -->
+
+**依你的身分：**
+
+<!-- BEGIN:roles -->
+- **[職場工作者](roles/workplace.md)**：想把每天的文書、簡報、會議與資料整理做得更快，把時間留給需要判斷的工作。
+- **[教師與講師](roles/teacher.md)**：想用 AI 備課、做教材，並且教學生負責任地使用 AI。
+- **[內容創作者](roles/creator.md)**：經營文章、社群、Podcast 或影片，想讓產出穩定，又保有自己的聲音。
+- **[老闆與創業者](roles/owner.md)**：想知道 AI 能替公司做什麼，從自己用到帶團隊用，再到用 Agent 接手整段流程。
+- **[學生與研究者](roles/student.md)**：學習、寫報告、做研究。學術研究與論文寫作另有一份專門的地圖。
+<!-- END:roles -->
+
+**不知道從哪裡下手，先看這幾項：**
+
+<!-- BEGIN:featured -->
+- [讓 AI 動手之前，先寫好交辦單](https://www.vista.tw/blog/brief-ai-agent-before-it-acts/)：交辦 AI Agent 前，先寫目標、材料、格式的做法　⭐
+- [轉傳消息查證器](https://lab.vista.tw/factcheck/)：照 SIFT 查證法追查轉傳消息的來源　⭐
+- [AI 委派地圖](https://lab.vista.tw/m/delegate/)：把工作放進四象限，分出該交給 AI 或自己留　⭐
+- [Claude Code 完全安裝指南](https://slides.vista.tw/claude-code-install-guide/)：一步步教你安裝 Claude Code，不需程式基礎　⭐
+- [提示詞骨架器](https://lab.vista.tw/prompt-skeleton/)：補齊角色、任務、脈絡、格式，對照提示詞前後差異　⭐
+- [Vibe Coding 選案器](https://lab.vista.tw/m/first-build/)：回答三題，挑出適合的第一個 Vibe Coding 專案　⭐
+- [好問題改造器](https://lab.vista.tw/m/good-question/)：貼上原本的問題，三步改造成更好的 AI 提問　⭐
+- [Google Gemini Notebook 新手入門：只讀你給的資料，回答都附原文引註](https://slides.vista.tw/gemini-notebook-beginner-guide/)：Gemini Notebook 新手入門，回答附原文引註　⭐
+- [免費教學簡報：零基礎學 Vibe Coding](https://www.vista.tw/books/vibecoding/slides)：書籍配套的線上教學簡報，可直接翻閱　⭐
+- [零基礎學 Vibe Coding（線上迷你課）](https://share.minicoursegenerator.com/category/c/e441a757-2035-4ef2-a513-7c7ec06ed5f6)：五章二十一課，從需求描述、除錯走到部署上線　⭐
+<!-- END:featured -->
+
+---
+
+## 全部清單
+
+- [免費資源總表](RESOURCES.md)：依類型排列的全部免費資源
+- [收錄作者](CREATORS.md)：每位作者的網站與頻道
+- [付費延伸](PRODUCTS.md)：作者自製的課程、手冊與書
+
+## 收錄作者
+
+<!-- BEGIN:creators -->
+- **Vista Cheng（鄭緯筌）**：作家、講師，本地圖維護者。教職場工作者、創作者、老闆與研究者把 AI 接進自己的工作，從提問、內容創作、Vibe Coding 到 AI Agent。
+<!-- END:creators -->
+
+想推薦資源，或你自己是有公開免費資源的 AI 講師，想被收錄：請看 [CONTRIBUTING.md](CONTRIBUTING.md)。
+
+## 相關地圖
+
+- [AI 賦能學術研究與寫作：研究生與研究者的資源地圖](https://github.com/iamvista/awesome-ai-academic-research-zh)：做研究、寫論文的人看這一份。
+
+## 授權
+
+文字內容以 [CC BY 4.0](LICENSE) 釋出，`scripts/` 程式碼以 MIT 釋出。各資源的著作權屬於原作者。

@@ -1,0 +1,9 @@
+{
+  "name": "awesome-ai-learning-tw",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "check": "node scripts/build.mjs --check && node scripts/lint-zh.mjs"
+  }
+}

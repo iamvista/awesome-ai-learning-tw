@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "如果這份資源地圖對你的學習或教學有幫助，歡迎依下列資訊引用。"
+title: "臺灣 AI 學習資源地圖"
+type: dataset
+authors:
+  - family-names: Cheng
+    given-names: Vista
+license: CC-BY-4.0
+repository-code: "https://github.com/iamvista/awesome-ai-learning-tw"
+date-released: 2026-12-06
+keywords:
+  - generative AI
+  - AI literacy
+  - learning resources
+  - Taiwan

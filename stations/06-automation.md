@@ -26,10 +26,6 @@
 - [無人公司啟動包](https://www.vista.tw/company-of-none-kit)：含工作盤點表、AI 員工設定卡與九十天計畫
 - [AI 內容產製系統藍圖](https://www.vista.tw/ai-content-system-starter)：一張圖說明五層內容產線與四大敘事框架
 
-## 開源專案
-
-- [ai-content-skills：AI 內容自動化 Skills](https://github.com/iamvista/ai-content-skills)：七支 Claude Code skills，串起內容生產流程
-
 ## 簡報
 
 - [打造你的「專案進度副駕」｜用 Claude Code 養一個跟得上你的工作大腦](https://slides.vista.tw/progress-copilot/)：用 Claude Code 做一個記得專案進度的副駕

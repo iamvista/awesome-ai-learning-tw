@@ -4,7 +4,7 @@
 
 [回到總覽](README.md)
 
-共 192 項，依類型排列。⭐ 是各類型裡建議先看的項目。付費課程與手冊另列在 [PRODUCTS.md](PRODUCTS.md)。
+共 190 項，依類型排列。⭐ 是各類型裡建議先看的項目。付費課程與手冊另列在 [PRODUCTS.md](PRODUCTS.md)。
 
 ## 免費工具（49）
 
@@ -86,14 +86,12 @@
 | [中文寫作去 AI 味檢查表](https://writers.tw/#checklist) | 完成初稿或 AI 潤飾後逐項檢查的免費清單 | [04](stations/04-content.md) |
 | [AI 個人脈絡庫：兩份免費模板](https://learn.vista.tw/tools/ai-context-library) | 個人定位卡與寫作風格檔案兩份 Markdown 模板 | [02](stations/02-prompting.md)、[04](stations/04-content.md) |
 
-## 開源專案（4）
+## 開源專案（2）
 
 | 資源 | 說明 | 站別 |
 |---|---|---|
 | [video-notes：YouTube 影片轉重點筆記與逐字稿](https://github.com/iamvista/video-notes) | Claude Code skill，影片轉重點與逐字稿 | [05](stations/05-knowledge.md)、[04](stations/04-content.md) |
-| [ai-content-skills：AI 內容自動化 Skills](https://github.com/iamvista/ai-content-skills) | 七支 Claude Code skills，串起內容生產流程 | [04](stations/04-content.md)、[06](stations/06-automation.md) |
 | [line-sticker-maker-skill：用 AI 設計 LINE 貼圖](https://github.com/iamvista/line-sticker-maker-skill) | Claude Code skill，從概念到上架檔的貼圖流程 | [04](stations/04-content.md) |
-| [copywriting-checker：Vista 文案健檢工具](https://github.com/iamvista/copywriting-checker) | 依六個維度分析文案並給改善建議的開源專案 | [04](stations/04-content.md) |
 
 ## 簡報（19）
 

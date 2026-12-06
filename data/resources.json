@@ -3117,40 +3117,6 @@
     "date": "2026-03-20"
   },
   {
-    "id": "gh-ai-content-skills",
-    "title": "ai-content-skills：AI 內容自動化 Skills",
-    "url": "https://github.com/iamvista/ai-content-skills",
-    "type": "open-source",
-    "free": true,
-    "creator": "vista",
-    "stations": [
-      "04",
-      "06"
-    ],
-    "roles": [
-      "creator"
-    ],
-    "desc": "七支 Claude Code skills，串起內容生產流程",
-    "date": "2026-03-26"
-  },
-  {
-    "id": "gh-copywriting-checker",
-    "title": "copywriting-checker：Vista 文案健檢工具",
-    "url": "https://github.com/iamvista/copywriting-checker",
-    "type": "open-source",
-    "free": true,
-    "creator": "vista",
-    "stations": [
-      "04"
-    ],
-    "roles": [
-      "creator",
-      "owner"
-    ],
-    "desc": "依六個維度分析文案並給改善建議的開源專案",
-    "date": "2026-01-06"
-  },
-  {
     "id": "rdeck-ai-academic-pitfalls",
     "title": "為什麼通用型 AI 做不了學術研究",
     "url": "https://deck.researcher.tw/decks/ai-academic-pitfalls/",

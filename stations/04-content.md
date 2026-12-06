@@ -46,9 +46,7 @@
 ## 開源專案
 
 - [video-notes：YouTube 影片轉重點筆記與逐字稿](https://github.com/iamvista/video-notes)：Claude Code skill，影片轉重點與逐字稿
-- [ai-content-skills：AI 內容自動化 Skills](https://github.com/iamvista/ai-content-skills)：七支 Claude Code skills，串起內容生產流程
 - [line-sticker-maker-skill：用 AI 設計 LINE 貼圖](https://github.com/iamvista/line-sticker-maker-skill)：Claude Code skill，從概念到上架檔的貼圖流程
-- [copywriting-checker：Vista 文案健檢工具](https://github.com/iamvista/copywriting-checker)：依六個維度分析文案並給改善建議的開源專案
 
 ## 簡報
 

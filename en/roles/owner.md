@@ -10,6 +10,7 @@ Suggested route: Stage 00 → Stage 03 → Stage 06 → Stage 08 → Stage 09
 
 ## [Stage 00 · Prerequisites: AI's Limits, Privacy and Fact-Checking](../stations/00-boundaries.md)
 
+- [A Chatbot Is Not a Separate Legal Entity: The Air Canada Chatbot Ruling](https://inno.tw/teardowns/air-canada-chatbot-is-not-a-separate-entity/): Reading the tribunal decision on who is liable when an AI customer service bot gets it wrong | Vista Cheng (鄭緯筌)
 - [Real AI Transformation Isn't Buying Tools, It's Rewriting Who Decides](https://inno.tw/teardowns/ai-transformation-rewrite-decision-rights/): Three cases on how decision rights shift when adopting AI | Vista Cheng (鄭緯筌)
 - [Certificates Lose Value, Judgment Gains It: Four Key Reports on the AI Era for Professionals](https://founders.tw/articles/ai-labor-divide-2026/): Four 2026 reports on AI's impact on professional work | Vista Cheng (鄭緯筌)
 - [Klarna Didn't Lay Off 700 People for AI: A Misreported Story and Its Real Lesson](https://inno.tw/teardowns/klarna-ai-boomerang/): Fact-checks the Klarna case, a reference for companies assessing AI adoption | Vista Cheng (鄭緯筌)
@@ -45,8 +46,8 @@ Suggested route: Stage 00 → Stage 03 → Stage 06 → Stage 08 → Stage 09
 ## [Stage 09 · Bringing AI to Teams and Classrooms](../stations/09-adoption.md)
 
 - [AI Skills Map: Full Definitions of Five Levels](https://empower.tw/map/): Defines five levels, from AI Beginner to Leader　⭐ | Vista Cheng (鄭緯筌)
+- [A Chatbot Is Not a Separate Legal Entity: The Air Canada Chatbot Ruling](https://inno.tw/teardowns/air-canada-chatbot-is-not-a-separate-entity/): Reading the tribunal decision on who is liable when an AI customer service bot gets it wrong | Vista Cheng (鄭緯筌)
 - [AI Leaders’ Private Salon: No Pomp, Just Chemistry, from AI Co-Learning to Cross-Border Business](https://vocus.cc/article/6b0e8433fd897800017702b9): A record of AILeader Hub, from online co-learning to in-person meetups | Chung Ting (鍾婷)
 - [Real AI Transformation Isn't Buying Tools, It's Rewriting Who Decides](https://inno.tw/teardowns/ai-transformation-rewrite-decision-rights/): Three cases on how decision rights shift when adopting AI | Vista Cheng (鄭緯筌)
 - [Adopt AI Starting from Work Pain Points: SMEs, Stop Waiting for a Miracle](https://www.vista.tw/blog/ai-adoption-start-from-pain-points/): How small and midsize businesses can start adopting AI from work pain points | Vista Cheng (鄭緯筌)
 - [AI Army Commander Console](https://lab.vista.tw/m/commander/): Set a command philosophy and delegation templates, and download four system files | Vista Cheng (鄭緯筌)
-- [Breaking Through in B2B Marketing with AI](https://slides.vista.tw/b2b-ai-marketing/): How B2B marketing teams can turn AI from personal tricks into a system | Vista Cheng (鄭緯筌)

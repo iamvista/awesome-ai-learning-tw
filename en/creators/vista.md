@@ -8,7 +8,7 @@ Author and trainer, and maintainer of this map. Teaches office workers, creators
 
 - **Brands and communities**: AI好好用、Vibe Coding 實戰社群
 - **For**: Office workers, content creators, business owners and founders, teachers, graduate students and researchers
-- **Listed**: 192 free resources, 11 paid extras
+- **Listed**: 193 free resources, 11 paid extras
 
 ## Websites
 
@@ -41,6 +41,7 @@ Author and trainer, and maintainer of this map. Teaches office workers, creators
 
 - [Forwarded Message Fact-Checker](https://lab.vista.tw/factcheck/): Trace the source of a forwarded message using the SIFT method　⭐
 - [AI Collaboration Boundary Card](https://researcher.tw/tools/ai-boundary/): Take stock of eight research stages and mark where AI collaboration stops　⭐
+- [A Chatbot Is Not a Separate Legal Entity: The Air Canada Chatbot Ruling](https://inno.tw/teardowns/air-canada-chatbot-is-not-a-separate-entity/): Reading the tribunal decision on who is liable when an AI customer service bot gets it wrong
 - [How Many of the References AI Gave You Did You Actually Open?](https://www.vista.tw/blog/ai-fake-references-check/): How to check whether the references AI gives you really exist
 - [Pre-Publication Risk Self-Check for Reporting](https://lab.vista.tw/prepublish/): Tick the report's contents to check legal and ethical risks before publishing
 - [Certificates Lose Value, Judgment Gains It: Four Key Reports on the AI Era for Professionals](https://founders.tw/articles/ai-labor-divide-2026/): Four 2026 reports on AI's impact on professional work

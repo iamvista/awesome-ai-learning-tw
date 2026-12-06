@@ -34,6 +34,7 @@
 
 ## Articles
 
+- [A Chatbot Is Not a Separate Legal Entity: The Air Canada Chatbot Ruling](https://inno.tw/teardowns/air-canada-chatbot-is-not-a-separate-entity/): Reading the tribunal decision on who is liable when an AI customer service bot gets it wrong | Vista Cheng (鄭緯筌)
 - [Real AI Transformation Isn't Buying Tools, It's Rewriting Who Decides](https://inno.tw/teardowns/ai-transformation-rewrite-decision-rights/): Three cases on how decision rights shift when adopting AI | Vista Cheng (鄭緯筌)
 - [How Many of the References AI Gave You Did You Actually Open?](https://www.vista.tw/blog/ai-fake-references-check/): How to check whether the references AI gives you really exist | Vista Cheng (鄭緯筌)
 - [Certificates Lose Value, Judgment Gains It: Four Key Reports on the AI Era for Professionals](https://founders.tw/articles/ai-labor-divide-2026/): Four 2026 reports on AI's impact on professional work | Vista Cheng (鄭緯筌)

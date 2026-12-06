@@ -11,11 +11,11 @@ Suggested route: Stage 00 → Stage 01 → Stage 02 → Stage 03 → Stage 06
 ## [Stage 00 · Prerequisites: AI's Limits, Privacy and Fact-Checking](../stations/00-boundaries.md)
 
 - [Forwarded Message Fact-Checker](https://lab.vista.tw/factcheck/): Trace the source of a forwarded message using the SIFT method　⭐ | Vista Cheng (鄭緯筌)
+- [A Chatbot Is Not a Separate Legal Entity: The Air Canada Chatbot Ruling](https://inno.tw/teardowns/air-canada-chatbot-is-not-a-separate-entity/): Reading the tribunal decision on who is liable when an AI customer service bot gets it wrong | Vista Cheng (鄭緯筌)
 - [Real AI Transformation Isn't Buying Tools, It's Rewriting Who Decides](https://inno.tw/teardowns/ai-transformation-rewrite-decision-rights/): Three cases on how decision rights shift when adopting AI | Vista Cheng (鄭緯筌)
 - [How Many of the References AI Gave You Did You Actually Open?](https://www.vista.tw/blog/ai-fake-references-check/): How to check whether the references AI gives you really exist | Vista Cheng (鄭緯筌)
 - [Certificates Lose Value, Judgment Gains It: Four Key Reports on the AI Era for Professionals](https://founders.tw/articles/ai-labor-divide-2026/): Four 2026 reports on AI's impact on professional work | Vista Cheng (鄭緯筌)
 - [Klarna Didn't Lay Off 700 People for AI: A Misreported Story and Its Real Lesson](https://inno.tw/teardowns/klarna-ai-boomerang/): Fact-checks the Klarna case, a reference for companies assessing AI adoption | Vista Cheng (鄭緯筌)
-- [AI Is Rising: Have You Been Replaced, or Have You Evolved?](https://vocus.cc/article/67d1141afd89780001b8f89c): Work and skills in the AI era, from a podcast episode | Chung Ting (鍾婷)
 
 ## [Stage 01 · Getting Started: Choosing a Tool and Starting the Conversation](../stations/01-getting-started.md)
 

@@ -8,7 +8,7 @@
 
 - **品牌与社区**：AI好好用、Vibe Coding 实战社区
 - **适合**：职场工作者、内容创作者、老板与创业者、教师、研究生与研究者
-- **收录**：192 项免费资源、11 项付费延伸
+- **收录**：193 项免费资源、11 项付费延伸
 
 ## 网站
 
@@ -41,6 +41,7 @@
 
 - [转传消息查证器](https://lab.vista.tw/factcheck/)：照 SIFT 查证法追查转传消息的来源　⭐
 - [AI 协作界线卡](https://researcher.tw/tools/ai-boundary/)：盘点八个研究环节，标出 AI 协作的界线　⭐
+- [聊天机器人不是另一个法人：加拿大航空聊天机器人判决](https://inno.tw/teardowns/air-canada-chatbot-is-not-a-separate-entity/)：从判决原文看 AI 客服说错话时，责任由谁承担
 - [AI 给的参考文献，你点开过几篇？](https://www.vista.tw/blog/ai-fake-references-check/)：检查 AI 给的参考文献是否真实存在
 - [报导发布前风险自检](https://lab.vista.tw/prepublish/)：勾选报导内容，检查发布前的法律与伦理风险
 - [证照贬值、判断升值：AI 时代四份关键报告，给靠专业吃饭的你](https://founders.tw/articles/ai-labor-divide-2026/)：整理四份 2026 年报告，谈 AI 对专业工作者的影响

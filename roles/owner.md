@@ -10,6 +10,7 @@
 
 ## [第 00 站｜先修：AI 的界線、隱私與查證](../stations/00-boundaries.md)
 
+- [聊天機器人不是另一個法人：加拿大航空聊天機器人判決](https://inno.tw/teardowns/air-canada-chatbot-is-not-a-separate-entity/)：從判決原文看 AI 客服說錯話時，責任由誰承擔｜Vista Cheng（鄭緯筌）
 - [真正的 AI 轉型不是買工具，是改寫誰做決策](https://inno.tw/teardowns/ai-transformation-rewrite-decision-rights/)：從三個案例談導入 AI 時決策權的換手｜Vista Cheng（鄭緯筌）
 - [證照貶值、判斷升值：AI 時代四份關鍵報告，給靠專業吃飯的你](https://founders.tw/articles/ai-labor-divide-2026/)：整理四份 2026 年報告，談 AI 對專業工作者的影響｜Vista Cheng（鄭緯筌）
 - [Klarna 沒有為了 AI 裁掉 700 人：一個被講錯的故事，與它真正的教訓](https://inno.tw/teardowns/klarna-ai-boomerang/)：查證 Klarna 案例，給評估 AI 導入的企業參考｜Vista Cheng（鄭緯筌）
@@ -45,8 +46,8 @@
 ## [第 09 站｜導入團隊與教學現場](../stations/09-adoption.md)
 
 - [AI 能力地圖：五個等級的完整定義](https://empower.tw/map/)：定義 AI Beginner 到 Leader 五級能力　⭐｜Vista Cheng（鄭緯筌）
+- [聊天機器人不是另一個法人：加拿大航空聊天機器人判決](https://inno.tw/teardowns/air-canada-chatbot-is-not-a-separate-entity/)：從判決原文看 AI 客服說錯話時，責任由誰承擔｜Vista Cheng（鄭緯筌）
 - [【AI領袖私享匯】沒有排場，只有磁場！從AI共學到跨境商業共榮](https://vocus.cc/article/6b0e8433fd897800017702b9)：AILeader Hub 從線上共學到實體交流的紀錄｜鍾婷
 - [真正的 AI 轉型不是買工具，是改寫誰做決策](https://inno.tw/teardowns/ai-transformation-rewrite-decision-rights/)：從三個案例談導入 AI 時決策權的換手｜Vista Cheng（鄭緯筌）
 - [導入 AI，從工作痛點下手：中小企業別再坐等奇蹟發生](https://www.vista.tw/blog/ai-adoption-start-from-pain-points/)：中小企業導入 AI，從工作痛點下手｜Vista Cheng（鄭緯筌）
 - [AI 軍團指揮官控制檯](https://lab.vista.tw/m/commander/)：設定指揮哲學與委派範本，下載四份制度檔｜Vista Cheng（鄭緯筌）
-- [B2B 行銷的 AI 突圍](https://slides.vista.tw/b2b-ai-marketing/)：B2B 行銷團隊如何把 AI 從個人技巧變成系統｜Vista Cheng（鄭緯筌）

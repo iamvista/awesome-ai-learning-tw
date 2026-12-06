@@ -2749,6 +2749,24 @@
     "desc": "用十三個案例還原成六個可執行的創新方法"
   },
   {
+    "id": "inno-teardown-air-canada-chatbot-is-not-a-separate-entity",
+    "title": "聊天機器人不是另一個法人：加拿大航空聊天機器人判決",
+    "url": "https://inno.tw/teardowns/air-canada-chatbot-is-not-a-separate-entity/",
+    "type": "article",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "00",
+      "09"
+    ],
+    "roles": [
+      "owner",
+      "workplace"
+    ],
+    "desc": "從判決原文看 AI 客服說錯話時，責任由誰承擔",
+    "date": "2026-12-06"
+  },
+  {
     "id": "inno-teardown-ai-transformation-rewrite-decision-rights",
     "title": "真正的 AI 轉型不是買工具，是改寫誰做決策",
     "url": "https://inno.tw/teardowns/ai-transformation-rewrite-decision-rights/",

@@ -10,6 +10,7 @@ AI が会社のために何をできるかを知りたい人。自分で使う�
 
 ## [ステージ 00｜準備：AI の限界・プライバシー・事実確認](../stations/00-boundaries.md)
 
+- [チャットボットは別の法人ではない：エア・カナダのチャットボット判決](https://inno.tw/teardowns/air-canada-chatbot-is-not-a-separate-entity/)：判決原文から、AI カスタマーサービスが誤った案内をしたときの責任の所在を読み解く｜Vista Cheng（鄭緯筌）
 - [本当の AI 変革はツールを買うことではなく、誰が決めるかを書き換えること](https://inno.tw/teardowns/ai-transformation-rewrite-decision-rights/)：3つの事例から、AI 導入での意思決定権の移り変わりを論じる｜Vista Cheng（鄭緯筌）
 - [資格は値下がりし、判断は値上がりする：AI 時代の4つの重要レポート。専門で食べていく人へ](https://founders.tw/articles/ai-labor-divide-2026/)：2026年の4つのレポートから、AI が専門職に与える影響を整理｜Vista Cheng（鄭緯筌）
 - [Klarna は AI のために700人を解雇したわけではない：誤って伝わった話と、本当の教訓](https://inno.tw/teardowns/klarna-ai-boomerang/)：Klarna の事例を検証し、AI 導入を考える企業の参考にする｜Vista Cheng（鄭緯筌）
@@ -45,8 +46,8 @@ AI が会社のために何をできるかを知りたい人。自分で使う�
 ## [ステージ 09｜チームと教育現場への導入](../stations/09-adoption.md)
 
 - [AI 能力マップ：5段階のレベル定義](https://empower.tw/map/)：AI Beginner から Leader までの5段階の能力を定義　⭐｜Vista Cheng（鄭緯筌）
+- [チャットボットは別の法人ではない：エア・カナダのチャットボット判決](https://inno.tw/teardowns/air-canada-chatbot-is-not-a-separate-entity/)：判決原文から、AI カスタマーサービスが誤った案内をしたときの責任の所在を読み解く｜Vista Cheng（鄭緯筌）
 - [【AI リーダー私的サロン】派手さはなくても引き合う力：AI の共学から越境ビジネスの共栄へ](https://vocus.cc/article/6b0e8433fd897800017702b9)：AILeader Hub のオンライン共学からリアル交流までの記録｜鍾婷
 - [本当の AI 変革はツールを買うことではなく、誰が決めるかを書き換えること](https://inno.tw/teardowns/ai-transformation-rewrite-decision-rights/)：3つの事例から、AI 導入での意思決定権の移り変わりを論じる｜Vista Cheng（鄭緯筌）
 - [AI 導入は仕事の困りごとから：中小企業は奇跡を待たない](https://www.vista.tw/blog/ai-adoption-start-from-pain-points/)：中小企業が仕事の困りごとから AI 導入を始める方法｜Vista Cheng（鄭緯筌）
 - [AI 軍団司令官コンソール](https://lab.vista.tw/m/commander/)：指揮方針と委任テンプレートを設定し、4つの制度ファイルをダウンロード｜Vista Cheng（鄭緯筌）
-- [B2B マーケティングの AI 突破口](https://slides.vista.tw/b2b-ai-marketing/)：B2B チームが AI を個人技からシステムに変える方法｜Vista Cheng（鄭緯筌）

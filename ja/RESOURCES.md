@@ -6,7 +6,7 @@
 
 > 掲載リソースのほとんどは繁体字中国語です。タイトルと説明は日本語訳です。
 
-全 199 件を種類別に並べています。⭐ は各種類でまず見てほしいものです。有料の講座とハンドブックは [PRODUCTS.md](PRODUCTS.md) にあります。
+全 200 件を種類別に並べています。⭐ は各種類でまず見てほしいものです。有料の講座とハンドブックは [PRODUCTS.md](PRODUCTS.md) にあります。
 
 ## 無料ツール（49）
 
@@ -126,12 +126,13 @@
 | [博士の P は prompt の P ではない：大学院生の判断力を守る戦い](https://deck.researcher.tw/decks/phd-not-prompt/) | 思考の外注のリスクと、3つの外注基準を扱う百枚のスライド | [00](stations/00-boundaries.md) |
 | [AI エージェントを研究の副操縦士に](https://deck.researcher.tw/decks/research-copilot/) | チャットツールとエージェントの違い、副操縦士と代筆の境界 | [08](stations/08-agent.md)、[00](stations/00-boundaries.md) |
 
-## 記事（102）
+## 記事（103）
 
 | リソース | 説明 | ステージ |
 |---|---|---|
 | [AI に動いてもらう前に、依頼書を書いておく](https://www.vista.tw/blog/brief-ai-agent-before-it-acts/) ⭐ | AI エージェントに任せる前に、目的・材料・形式を書き出す方法 | [08](stations/08-agent.md) |
 | [AI 能力マップ：5段階のレベル定義](https://empower.tw/map/) ⭐ | AI Beginner から Leader までの5段階の能力を定義 | [01](stations/01-getting-started.md)、[09](stations/09-adoption.md) |
+| [チャットボットは別の法人ではない：エア・カナダのチャットボット判決](https://inno.tw/teardowns/air-canada-chatbot-is-not-a-separate-entity/) | 判決原文から、AI カスタマーサービスが誤った案内をしたときの責任の所在を読み解く | [00](stations/00-boundaries.md)、[09](stations/09-adoption.md) |
 | [【AI リーダー私的サロン】派手さはなくても引き合う力：AI の共学から越境ビジネスの共栄へ](https://vocus.cc/article/6b0e8433fd897800017702b9) | AILeader Hub のオンライン共学からリアル交流までの記録 | [09](stations/09-adoption.md) |
 | [同じ作業を5回やったら、ツールにする時だ](https://www.vista.tw/blog/turn-repeated-work-into-tools/) | 5回目の繰り返し作業を Claude Code のスキルに変える方法 | [08](stations/08-agent.md)、[06](stations/06-automation.md) |
 | [一人会社の次の一歩：社員がいなくてもチームのように回る、AI 無人会社](https://www.vista.tw/blog/ai-unmanned-company/) | 朝のレポート担当の執事を例に、無人会社の仕組みを説明 | [08](stations/08-agent.md)、[06](stations/06-automation.md) |

@@ -842,5 +842,9 @@
   "fb-group-vibecoding-club": {
     "title": "Vibe Coding 實戰社群 (Facebook group)",
     "desc": "A hands-on group on building websites and small tools with AI, 6,347 members (December 2026)"
+  },
+  "inno-teardown-air-canada-chatbot-is-not-a-separate-entity": {
+    "title": "A Chatbot Is Not a Separate Legal Entity: The Air Canada Chatbot Ruling",
+    "desc": "Reading the tribunal decision on who is liable when an AI customer service bot gets it wrong"
   }
 }

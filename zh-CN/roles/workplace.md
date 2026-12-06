@@ -11,11 +11,11 @@
 ## [第 00 站｜先修：AI 的界线、隐私与查证](../stations/00-boundaries.md)
 
 - [转传消息查证器](https://lab.vista.tw/factcheck/)：照 SIFT 查证法追查转传消息的来源　⭐｜Vista Cheng（郑纬筌）
+- [聊天机器人不是另一个法人：加拿大航空聊天机器人判决](https://inno.tw/teardowns/air-canada-chatbot-is-not-a-separate-entity/)：从判决原文看 AI 客服说错话时，责任由谁承担｜Vista Cheng（郑纬筌）
 - [真正的 AI 转型不是买工具，是改写谁做决策](https://inno.tw/teardowns/ai-transformation-rewrite-decision-rights/)：从三个案例谈导入 AI 时决策权的换手｜Vista Cheng（郑纬筌）
 - [AI 给的参考文献，你点开过几篇？](https://www.vista.tw/blog/ai-fake-references-check/)：检查 AI 给的参考文献是否真实存在｜Vista Cheng（郑纬筌）
 - [证照贬值、判断升值：AI 时代四份关键报告，给靠专业吃饭的你](https://founders.tw/articles/ai-labor-divide-2026/)：整理四份 2026 年报告，谈 AI 对专业工作者的影响｜Vista Cheng（郑纬筌）
 - [Klarna 没有为了 AI 裁掉 700 人：一个被讲错的故事，与它真正的教训](https://inno.tw/teardowns/klarna-ai-boomerang/)：查证 Klarna 案例，给评估 AI 导入的企业参考｜Vista Cheng（郑纬筌）
-- [AI 崛起，你被取代了？还是进化了？](https://vocus.cc/article/67d1141afd89780001b8f89c)：从 Podcast 内容谈 AI 时代的工作与能力｜钟婷
 
 ## [第 01 站｜起步：选工具、开始跟 AI 对话](../stations/01-getting-started.md)
 

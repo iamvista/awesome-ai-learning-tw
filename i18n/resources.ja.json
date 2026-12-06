@@ -842,5 +842,9 @@
   "fb-group-vibecoding-club": {
     "title": "Vibe Coding 實戰社群（Facebook グループ）",
     "desc": "AI でウェブサイトや小さなツールを作る実践グループ。メンバー 6,347 人（2026 年 12 月時点）"
+  },
+  "inno-teardown-air-canada-chatbot-is-not-a-separate-entity": {
+    "title": "チャットボットは別の法人ではない：エア・カナダのチャットボット判決",
+    "desc": "判決原文から、AI カスタマーサービスが誤った案内をしたときの責任の所在を読み解く"
   }
 }

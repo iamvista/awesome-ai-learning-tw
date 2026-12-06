@@ -6,6 +6,7 @@
 
 Author and trainer, and maintainer of this map. Teaches office workers, creators, business owners and researchers to bring AI into their own work, from prompting and content creation to vibe coding and AI agents.
 
+- **Brands and communities**: AI好好用、Vibe Coding 實戰社群
 - **For**: Office workers, content creators, business owners and founders, teachers, graduate students and researchers
 - **Listed**: 192 free resources, 11 paid extras
 

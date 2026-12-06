@@ -11,7 +11,7 @@ An open-source AI learning map for office workers, teachers, creators and busine
 > **About this English edition**: the map is written for Taiwanese readers, and almost every resource it lists is in Traditional Chinese. Titles and descriptions are translated here so you can decide what to open; browser translation works well on most of the linked pages.
 
 <!-- BEGIN:stats -->
-10 learning stages | 190 free resources | 11 paid extras | 1 author
+10 learning stages | 197 free resources | 12 paid extras | 4 authors
 <!-- END:stats -->
 
 ---
@@ -56,16 +56,16 @@ An open-source AI learning map for office workers, teachers, creators and busine
 **Not sure where to begin? Try these first:**
 
 <!-- BEGIN:featured -->
-- [Before You Let AI Act, Write It a Brief](https://www.vista.tw/blog/brief-ai-agent-before-it-acts/): How to state the goal, materials and format before handing a task to an AI agent　⭐
-- [Forwarded Message Fact-Checker](https://lab.vista.tw/factcheck/): Trace the source of a forwarded message using the SIFT method　⭐
-- [AI Delegation Map](https://lab.vista.tw/m/delegate/): Sort work into four quadrants to see what to give AI and what to keep　⭐
-- [Complete Claude Code Installation Guide](https://slides.vista.tw/claude-code-install-guide/): Step-by-step Claude Code installation, no programming background needed　⭐
-- [Prompt Skeleton Builder](https://lab.vista.tw/prompt-skeleton/): Fill in role, task, context and format, and compare prompts before and after　⭐
-- [Vibe Coding Project Picker](https://lab.vista.tw/m/first-build/): Answer three questions to pick a suitable first Vibe Coding project　⭐
-- [Better Question Maker](https://lab.vista.tw/m/good-question/): Paste your original question and improve it into a better AI prompt in three steps　⭐
-- [Google Gemini Notebook for Beginners: It Reads Only What You Give It, and Every Answer Cites the Source](https://slides.vista.tw/gemini-notebook-beginner-guide/): Gemini Notebook for beginners, with answers cited to the original text　⭐
-- [AI Work Skills for the Future (Online Mini Course)](https://share.minicoursegenerator.com/yu-jian-wei-lai-de-aigong-zuo-shu-f61ca7): Seven chapters, 18 lessons on bringing AI into your daily workflow　⭐
-- [Vibe Coding from Zero (Online Mini Course)](https://share.minicoursegenerator.com/category/c/e441a757-2035-4ef2-a513-7c7ec06ed5f6): Five chapters, 21 lessons, from describing needs and debugging to deployment　⭐
+- [Before You Let AI Act, Write It a Brief](https://www.vista.tw/blog/brief-ai-agent-before-it-acts/): How to state the goal, materials and format before handing a task to an AI agent　⭐, Vista Cheng (鄭緯筌)
+- [Forwarded Message Fact-Checker](https://lab.vista.tw/factcheck/): Trace the source of a forwarded message using the SIFT method　⭐, Vista Cheng (鄭緯筌)
+- [AI Delegation Map](https://lab.vista.tw/m/delegate/): Sort work into four quadrants to see what to give AI and what to keep　⭐, Vista Cheng (鄭緯筌)
+- [Complete Claude Code Installation Guide](https://slides.vista.tw/claude-code-install-guide/): Step-by-step Claude Code installation, no programming background needed　⭐, Vista Cheng (鄭緯筌)
+- [Prompt Skeleton Builder](https://lab.vista.tw/prompt-skeleton/): Fill in role, task, context and format, and compare prompts before and after　⭐, Vista Cheng (鄭緯筌)
+- [Vibe Coding Project Picker](https://lab.vista.tw/m/first-build/): Answer three questions to pick a suitable first Vibe Coding project　⭐, Vista Cheng (鄭緯筌)
+- [Better Question Maker](https://lab.vista.tw/m/good-question/): Paste your original question and improve it into a better AI prompt in three steps　⭐, Vista Cheng (鄭緯筌)
+- [Google Gemini Notebook for Beginners: It Reads Only What You Give It, and Every Answer Cites the Source](https://slides.vista.tw/gemini-notebook-beginner-guide/): Gemini Notebook for beginners, with answers cited to the original text　⭐, Vista Cheng (鄭緯筌)
+- [AI Work Skills for the Future (Online Mini Course)](https://share.minicoursegenerator.com/yu-jian-wei-lai-de-aigong-zuo-shu-f61ca7): Seven chapters, 18 lessons on bringing AI into your daily workflow　⭐, Vista Cheng (鄭緯筌)
+- [Vibe Coding from Zero (Online Mini Course)](https://share.minicoursegenerator.com/category/c/e441a757-2035-4ef2-a513-7c7ec06ed5f6): Five chapters, 21 lessons, from describing needs and debugging to deployment　⭐, Vista Cheng (鄭緯筌)
 <!-- END:featured -->
 
 ---
@@ -80,6 +80,9 @@ An open-source AI learning map for office workers, teachers, creators and busine
 
 <!-- BEGIN:creators -->
 - **Vista Cheng (鄭緯筌)**: Author and trainer, and maintainer of this map. Teaches office workers, creators, business owners and researchers to bring AI into their own work, from prompting and content creation to vibe coding and AI agents.
+- **Chung Ting (鍾婷)**: Media professional, marketer, author and trainer-consultant with nearly 20 years in retail marketing, and president of the 中華自媒體暨部落客協會 (a self-media and blogger association). As an AI empowerment strategy consultant, she writes about AI and human–machine collaboration, self-media and digital transformation.
+- **Mr. Corn (黃昱銘)**: Trainer and cross-disciplinary consultant who helps small businesses and universities solve problems, combining cross-industry experience, a director’s eye and a consultant’s thinking into AI solutions. Founder of the YouTube channel AI is Fun!
+- **Teacher Piaopiao (蔡雅琦)**: The first teacher of creative LINE sticker design and a bestselling author, dedicated to showing the world the best of Taiwan and enriching lives through design and imagination. Lately she shares how she uses AI for education, creativity and everyday life.
 <!-- END:creators -->
 
 **Are you an AI trainer or teacher?** If you have at least 5 public, free AI learning resources, you can apply to join, no coding required. See [JOIN.md](JOIN.md) for the criteria and how to apply.

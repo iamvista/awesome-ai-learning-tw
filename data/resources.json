@@ -3395,5 +3395,133 @@
       "teacher"
     ],
     "desc": "八站互動旅程，談研究生為何不宜外包思考"
+  },
+  {
+    "id": "anngus-ai-human-collab-six",
+    "title": "別再問AI會不會取代人類？－人機協作的六大核心思維",
+    "url": "https://vocus.cc/article/67477087fd89780001a03291",
+    "type": "article",
+    "free": true,
+    "creator": "anngus",
+    "stations": [
+      "00"
+    ],
+    "roles": [
+      "workplace",
+      "owner"
+    ],
+    "desc": "談人機協作的六個核心思維",
+    "date": "2024-11-28"
+  },
+  {
+    "id": "anngus-ai-creator-freedom",
+    "title": "AI如何幫助自媒體人實現創作自由？",
+    "url": "https://vocus.cc/article/67901851fd89780001c5000a",
+    "type": "article",
+    "free": true,
+    "creator": "anngus",
+    "stations": [
+      "04"
+    ],
+    "roles": [
+      "creator"
+    ],
+    "desc": "自媒體人怎麼用 AI 經營內容",
+    "date": "2025-01-22"
+  },
+  {
+    "id": "anngus-ai-replaced-or-evolved",
+    "title": "AI 崛起，你被取代了？還是進化了？",
+    "url": "https://vocus.cc/article/67d1141afd89780001b8f89c",
+    "type": "article",
+    "free": true,
+    "creator": "anngus",
+    "stations": [
+      "00"
+    ],
+    "roles": [
+      "workplace"
+    ],
+    "desc": "從 Podcast 內容談 AI 時代的工作與能力",
+    "date": "2025-03-12"
+  },
+  {
+    "id": "anngus-aileader-hub-salon",
+    "title": "【AI領袖私享匯】沒有排場，只有磁場！從AI共學到跨境商業共榮",
+    "url": "https://vocus.cc/article/6b0e8433fd897800017702b9",
+    "type": "article",
+    "free": true,
+    "creator": "anngus",
+    "stations": [
+      "09"
+    ],
+    "roles": [
+      "owner"
+    ],
+    "desc": "AILeader Hub 從線上共學到實體交流的紀錄",
+    "date": "2026-12-01"
+  },
+  {
+    "id": "anngus-salon",
+    "title": "鍾婷的AI元宇宙（方格子沙龍）",
+    "url": "https://vocus.cc/salon/anngus",
+    "type": "paid-course",
+    "free": false,
+    "creator": "anngus",
+    "stations": [
+      "04"
+    ],
+    "roles": [
+      "creator"
+    ],
+    "desc": "會員制沙龍，AI 與自媒體主題內容"
+  },
+  {
+    "id": "mr-corn-youtube",
+    "title": "AI 好好玩 - AI is Fun!（YouTube 頻道）",
+    "url": "https://www.youtube.com/@AIisFunAI",
+    "type": "channel",
+    "free": true,
+    "creator": "mr-corn",
+    "stations": [
+      "01"
+    ],
+    "roles": [
+      "workplace",
+      "creator",
+      "owner"
+    ],
+    "desc": "玉米老師的 AI 教學影片頻道"
+  },
+  {
+    "id": "piaopiao-youtube",
+    "title": "漂漂老師 YouTube 頻道",
+    "url": "https://www.youtube.com/@piaopiao",
+    "type": "channel",
+    "free": true,
+    "creator": "piaopiao",
+    "stations": [
+      "04"
+    ],
+    "roles": [
+      "creator",
+      "student"
+    ],
+    "desc": "創意設計與 AI 應用教學影片"
+  },
+  {
+    "id": "piaopiao-line-today",
+    "title": "漂漂老師 LINE TODAY 頻道",
+    "url": "https://today.line.me/tw/v3/publisher/109260",
+    "type": "channel",
+    "free": true,
+    "creator": "piaopiao",
+    "stations": [
+      "04"
+    ],
+    "roles": [
+      "creator"
+    ],
+    "desc": "用 AI 玩教育、創意與生活的文章"
   }
 ]

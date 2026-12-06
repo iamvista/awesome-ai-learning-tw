@@ -14,36 +14,36 @@
 
 ## Free tools
 
-- [Prompt Skeleton Builder](https://lab.vista.tw/prompt-skeleton/): Fill in role, task, context and format, and compare prompts before and after　⭐
-- [Better Question Maker](https://lab.vista.tw/m/good-question/): Paste your original question and improve it into a better AI prompt in three steps　⭐
-- [Specialty Recipe Card](https://lab.vista.tw/m/recipe/): Answer questions to write your specialty as a recipe card AI can use
-- [Blind Spot Scanner](https://lab.vista.tw/blindspot/): Scan blind spots in four quadrants before starting, to fill in unstated requirements
-- [Viewpoint First](https://lab.vista.tw/m/viewpoint/): Organize ideas, pin down your viewpoint, and generate a prompt for AI to amplify it
-- [AI Persona Generator](https://lab.vista.tw/persona/): A guided conversation that produces settings for multiple AI personas
-- [Research Question Scaffold](https://researcher.tw/tools/research-prompt/): Build research questions with four boxes: role, context, task and format
-- [Topic Scaffold: Narrow a Hunch into a Topic You Can Finish](https://writers.tw/tools/topic-scaffold/): Fill in four fields to check whether a topic is finishable
+- [Prompt Skeleton Builder](https://lab.vista.tw/prompt-skeleton/): Fill in role, task, context and format, and compare prompts before and after　⭐, Vista Cheng (鄭緯筌)
+- [Better Question Maker](https://lab.vista.tw/m/good-question/): Paste your original question and improve it into a better AI prompt in three steps　⭐, Vista Cheng (鄭緯筌)
+- [Specialty Recipe Card](https://lab.vista.tw/m/recipe/): Answer questions to write your specialty as a recipe card AI can use, Vista Cheng (鄭緯筌)
+- [Blind Spot Scanner](https://lab.vista.tw/blindspot/): Scan blind spots in four quadrants before starting, to fill in unstated requirements, Vista Cheng (鄭緯筌)
+- [Viewpoint First](https://lab.vista.tw/m/viewpoint/): Organize ideas, pin down your viewpoint, and generate a prompt for AI to amplify it, Vista Cheng (鄭緯筌)
+- [AI Persona Generator](https://lab.vista.tw/persona/): A guided conversation that produces settings for multiple AI personas, Vista Cheng (鄭緯筌)
+- [Research Question Scaffold](https://researcher.tw/tools/research-prompt/): Build research questions with four boxes: role, context, task and format, Vista Cheng (鄭緯筌)
+- [Topic Scaffold: Narrow a Hunch into a Topic You Can Finish](https://writers.tw/tools/topic-scaffold/): Fill in four fields to check whether a topic is finishable, Vista Cheng (鄭緯筌)
 
 ## Free courses
 
-- [Free Course 〈問得準〉: Asking Precisely](https://share.minicoursegenerator.com/-42501575): Use a three-axis scorecard to find the weakest link in your research question
+- [Free Course 〈問得準〉: Asking Precisely](https://share.minicoursegenerator.com/-42501575): Use a three-axis scorecard to find the weakest link in your research question, Vista Cheng (鄭緯筌)
 
 ## Templates
 
-- [AI Personal Context Library: Two Free Templates](https://learn.vista.tw/tools/ai-context-library): Two Markdown templates: a personal positioning card and a writing style profile
+- [AI Personal Context Library: Two Free Templates](https://learn.vista.tw/tools/ai-context-library): Two Markdown templates: a personal positioning card and a writing style profile, Vista Cheng (鄭緯筌)
 
 ## Articles
 
-- [When AI Can't Build What You Want, Your Requirements Are Usually Unclear](https://www.vista.tw/blog/ai-tool-requirements-five-part-spec/): A five-part spec to write before asking AI to build a small tool
-- [The Biggest Barrier to AI Product Development Is Not Technology but Saying Clearly What You Want](https://www.vista.tw/blog/ai-product-development-clarity-over-code/): The barrier in AI product development is stating requirements clearly
-- [Why Does AI Copy Always Sound Like a Social Media Intern? Add Four Elements: Role, Task, Context, Format](https://www.vista.tw/blog/ai-copywriting-four-elements/): Adding role, task, context and format makes AI copy hit the mark
-- [The Thing You Know but Must Re-Explain Every Time Deserves a Card: Turn Your Specialty into Instructions for AI](https://www.vista.tw/blog/turn-your-skill-into-a-recipe-card/): Writing your specialty up as instructions for AI
-- [Prompts Expire, You Don't: Once AI Makes Execution Cheap, What's Valuable Is Your Questioning and Your Voice](https://www.vista.tw/blog/ai-asking-power-and-voice/): Once AI makes execution cheap, questioning skill and personal voice gain value
-- [One Person, Living as a Team: I Built an "AI Persona Generator" That Sets Up Multiple AI Alter Egos in 10 Minutes](https://www.vista.tw/blog/ai-persona-generator-guide/): Using a tool to set up several AI personas
-- [A Four-Step Method for AI Copywriting: From Correct but Cold to Copy People Want to Read Twice](https://www.vista.tw/blog/ai-copywriting-method/): A four-step method for writing copy with AI
-- [The AI Board Meeting Method: A Dialogue Technique That Gets Clearer the More You Debate](https://www.vista.tw/blog/ai-board-meeting-method/): Have AI play three roles and debate to clarify your idea
-- [Let AI Be a Thinking Partner, Not Just a Machine That Produces Answers](https://www.vista.tw/blog/let-ai-become-a-thinking-partner/): Do simple things yourself; give AI a framework for complex ones
-- [Ask Questions Like an Expert and Get Professional Feedback](https://www.vista.tw/blog/ask-questions-like-an-expert-and/): Asking generative AI questions the way an expert would
-- [Writing Coach Vista Shows You How to Write Engaging Sales Copy with ChatGPT](https://www.vista.tw/blog/writing-coach-vista-teaches-you-to/): How to write sales copy with ChatGPT
+- [When AI Can't Build What You Want, Your Requirements Are Usually Unclear](https://www.vista.tw/blog/ai-tool-requirements-five-part-spec/): A five-part spec to write before asking AI to build a small tool, Vista Cheng (鄭緯筌)
+- [The Biggest Barrier to AI Product Development Is Not Technology but Saying Clearly What You Want](https://www.vista.tw/blog/ai-product-development-clarity-over-code/): The barrier in AI product development is stating requirements clearly, Vista Cheng (鄭緯筌)
+- [Why Does AI Copy Always Sound Like a Social Media Intern? Add Four Elements: Role, Task, Context, Format](https://www.vista.tw/blog/ai-copywriting-four-elements/): Adding role, task, context and format makes AI copy hit the mark, Vista Cheng (鄭緯筌)
+- [The Thing You Know but Must Re-Explain Every Time Deserves a Card: Turn Your Specialty into Instructions for AI](https://www.vista.tw/blog/turn-your-skill-into-a-recipe-card/): Writing your specialty up as instructions for AI, Vista Cheng (鄭緯筌)
+- [Prompts Expire, You Don't: Once AI Makes Execution Cheap, What's Valuable Is Your Questioning and Your Voice](https://www.vista.tw/blog/ai-asking-power-and-voice/): Once AI makes execution cheap, questioning skill and personal voice gain value, Vista Cheng (鄭緯筌)
+- [One Person, Living as a Team: I Built an "AI Persona Generator" That Sets Up Multiple AI Alter Egos in 10 Minutes](https://www.vista.tw/blog/ai-persona-generator-guide/): Using a tool to set up several AI personas, Vista Cheng (鄭緯筌)
+- [A Four-Step Method for AI Copywriting: From Correct but Cold to Copy People Want to Read Twice](https://www.vista.tw/blog/ai-copywriting-method/): A four-step method for writing copy with AI, Vista Cheng (鄭緯筌)
+- [The AI Board Meeting Method: A Dialogue Technique That Gets Clearer the More You Debate](https://www.vista.tw/blog/ai-board-meeting-method/): Have AI play three roles and debate to clarify your idea, Vista Cheng (鄭緯筌)
+- [Let AI Be a Thinking Partner, Not Just a Machine That Produces Answers](https://www.vista.tw/blog/let-ai-become-a-thinking-partner/): Do simple things yourself; give AI a framework for complex ones, Vista Cheng (鄭緯筌)
+- [Ask Questions Like an Expert and Get Professional Feedback](https://www.vista.tw/blog/ask-questions-like-an-expert-and/): Asking generative AI questions the way an expert would, Vista Cheng (鄭緯筌)
+- [Writing Coach Vista Shows You How to Write Engaging Sales Copy with ChatGPT](https://www.vista.tw/blog/writing-coach-vista-teaches-you-to/): How to write sales copy with ChatGPT, Vista Cheng (鄭緯筌)
 
 ---
 

@@ -4,7 +4,7 @@
 
 [回到总览](README.md)
 
-共 190 项，依类型排列。⭐ 是各类型里建议先看的项目。付费课程与手册另列在 [PRODUCTS.md](PRODUCTS.md)。
+共 197 项，依类型排列。⭐ 是各类型里建议先看的项目。付费课程与手册另列在 [PRODUCTS.md](PRODUCTS.md)。
 
 ## 免费工具（49）
 
@@ -117,12 +117,13 @@
 | [博士的 P 不是 prompt：研究生的判断力保卫战](https://deck.researcher.tw/decks/phd-not-prompt/) | 谈思考外包的风险与三个外包判准的百页演示文稿 | [00](stations/00-boundaries.md) |
 | [让 AI Agent 当你的研究副驾驶](https://deck.researcher.tw/decks/research-copilot/) | 聊天工具与 Agent 的差别、副驾驶与代写的界线 | [08](stations/08-agent.md)、[00](stations/00-boundaries.md) |
 
-## 文章（98）
+## 文章（102）
 
 | 资源 | 说明 | 站别 |
 |---|---|---|
 | [让 AI 动手之前，先写好交办单](https://www.vista.tw/blog/brief-ai-agent-before-it-acts/) ⭐ | 交办 AI Agent 前，先写目标、材料、格式的做法 | [08](stations/08-agent.md) |
 | [AI 能力地图：五个等级的完整定义](https://empower.tw/map/) ⭐ | 定义 AI Beginner 到 Leader 五级能力 | [01](stations/01-getting-started.md)、[09](stations/09-adoption.md) |
+| [【AI领袖私享汇】没有排场，只有磁场！从AI共学到跨境商业共荣](https://vocus.cc/article/6b0e8433fd897800017702b9) | AILeader Hub 从在线共学到实体交流的纪录 | [09](stations/09-adoption.md) |
 | [同一件事做到第五次，就该把它变成工具](https://www.vista.tw/blog/turn-repeated-work-into-tools/) | 第五次重复做的事，改成 Claude Code skill | [08](stations/08-agent.md)、[06](stations/06-automation.md) |
 | [一人公司的下一步：没有员工，也能运作得像一个团队的 AI 无人公司](https://www.vista.tw/blog/ai-unmanned-company/) | 以晨报管家为例，说明无人公司怎么运作 | [08](stations/08-agent.md)、[06](stations/06-automation.md) |
 | [自学 Vibe Coding 十个月，我做了 52 个项目](https://www.vista.tw/blog/vibe-coding-ten-months-52-projects/) | 十个月自学 Vibe Coding 的项目与时间轴覆盘 | [07](stations/07-vibe-coding.md) |
@@ -214,17 +215,23 @@
 | [Gemini Notebook 进化指南：从笔记工具到语音学习教练，打造你的 AI 智能工作室](https://www.vista.tw/blog/notebooklm-evolution-guide-from-note-taking-tool-to/) | Gemini Notebook 从笔记到语音学习的用法 | [05](stations/05-knowledge.md) |
 | [AI 学习与应用的行动指南：献给职场人士的实战手册](https://www.vista.tw/blog/ai-action-guide-to-learning-and-application/) | 职场人士学习与应用 AI 的行动指南 | [01](stations/01-getting-started.md) |
 | [把 AI 变成你的第二大脑：你不是在做演示文稿，你在设计影响力！](https://www.vista.tw/blog/turn-ai-into-your-second-brain/) | 用 AI 协助演示文稿的说服与故事设计 | [03](stations/03-daily-work.md) |
+| [AI 崛起，你被取代了？还是进化了？](https://vocus.cc/article/67d1141afd89780001b8f89c) | 从 Podcast 内容谈 AI 时代的工作与能力 | [00](stations/00-boundaries.md) |
 | [写作教练Vista教你用ChatGPT写出引人入胜的销售文案](https://www.vista.tw/blog/writing-coach-vista-teaches-you-to/) | 用 ChatGPT 写销售文案的方法 | [04](stations/04-content.md)、[02](stations/02-prompting.md) |
+| [AI如何帮助自媒体人实现创作自由？](https://vocus.cc/article/67901851fd89780001c5000a) | 自媒体人怎么用 AI 经营内容 | [04](stations/04-content.md) |
+| [别再问AI会不会取代人类？－人机协作的六大核心思维](https://vocus.cc/article/67477087fd89780001a03291) | 谈人机协作的六个核心思维 | [00](stations/00-boundaries.md) |
 | [Vibe Coding 指南：非工程师从想法到上线](https://builder.tw/guides/) | 说明 Vibe Coding 的定义、选题、工具选择与验收 | [07](stations/07-vibe-coding.md) |
 | [学习路径：三条路线，都通往山顶](https://empower.tw/paths/) | Builder、Content、Research 三条路径 | [01](stations/01-getting-started.md)、[09](stations/09-adoption.md) |
 | [Builder 路径：从零做出第一个 AI 作品](https://empower.tw/paths/builder/) | Builder 路径四阶段，每阶段以作品收尾 | [07](stations/07-vibe-coding.md) |
 | [Content 路径：创建会自己运转的内容系统](https://empower.tw/paths/content/) | Content 路径四阶段，从策略到内容系统 | [04](stations/04-content.md) |
 
-## 频道（1）
+## 频道（4）
 
 | 资源 | 说明 | 站别 |
 |---|---|---|
 | [Vista Cheng YouTube 频道](https://www.youtube.com/@vistacheng) | Vista 的 YouTube 频道入口 | [01](stations/01-getting-started.md) |
+| [AI 好好玩 - AI is Fun!（YouTube 频道）](https://www.youtube.com/@AIisFunAI) | 玉米老师的 AI 教学视频频道 | [01](stations/01-getting-started.md) |
+| [漂漂老师 LINE TODAY 频道](https://today.line.me/tw/v3/publisher/109260) | 用 AI 玩教育、创意与生活的文章 | [04](stations/04-content.md) |
+| [漂漂老师 YouTube 频道](https://www.youtube.com/@piaopiao) | 创意设计与 AI 应用教学视频 | [04](stations/04-content.md) |
 
 ## 电子报（1）
 

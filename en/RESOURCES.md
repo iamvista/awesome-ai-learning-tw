@@ -6,7 +6,7 @@
 
 > Almost every resource listed here is in Traditional Chinese. Titles and descriptions are translated.
 
-190 resources, grouped by type. ⭐ marks where to start in each group. Paid courses and handbooks are listed in [PRODUCTS.md](PRODUCTS.md).
+197 resources, grouped by type. ⭐ marks where to start in each group. Paid courses and handbooks are listed in [PRODUCTS.md](PRODUCTS.md).
 
 ## Free tools (49)
 
@@ -119,12 +119,13 @@
 | [The P in PhD Is Not Prompt: Defending Graduate Students' Judgment](https://deck.researcher.tw/decks/phd-not-prompt/) | A 100-page deck on the risks of outsourcing thinking and three criteria for outsourcing | [00](stations/00-boundaries.md) |
 | [Let an AI Agent Be Your Research Copilot](https://deck.researcher.tw/decks/research-copilot/) | Chat tools versus agents, and the line between a copilot and ghostwriting | [08](stations/08-agent.md), [00](stations/00-boundaries.md) |
 
-## Articles (98)
+## Articles (102)
 
 | Resource | Description | Stage |
 |---|---|---|
 | [Before You Let AI Act, Write It a Brief](https://www.vista.tw/blog/brief-ai-agent-before-it-acts/) ⭐ | How to state the goal, materials and format before handing a task to an AI agent | [08](stations/08-agent.md) |
 | [AI Skills Map: Full Definitions of Five Levels](https://empower.tw/map/) ⭐ | Defines five levels, from AI Beginner to Leader | [01](stations/01-getting-started.md), [09](stations/09-adoption.md) |
+| [AI Leaders’ Private Salon: No Pomp, Just Chemistry, from AI Co-Learning to Cross-Border Business](https://vocus.cc/article/6b0e8433fd897800017702b9) | A record of AILeader Hub, from online co-learning to in-person meetups | [09](stations/09-adoption.md) |
 | [By the Fifth Time You Do It, Turn It Into a Tool](https://www.vista.tw/blog/turn-repeated-work-into-tools/) | Turn a task you repeat for the fifth time into a Claude Code skill | [08](stations/08-agent.md), [06](stations/06-automation.md) |
 | [The Next Step for One-Person Companies: An AI Company of None That Runs Like a Team](https://www.vista.tw/blog/ai-unmanned-company/) | Uses a morning-briefing butler to show how a company of none works | [08](stations/08-agent.md), [06](stations/06-automation.md) |
 | [Ten Months of Teaching Myself Vibe Coding: 52 Projects](https://www.vista.tw/blog/vibe-coding-ten-months-52-projects/) | A review of the projects and timeline from ten months of self-taught Vibe Coding | [07](stations/07-vibe-coding.md) |
@@ -216,17 +217,23 @@
 | [Gemini Notebook Evolution Guide: From Note-Taking Tool to Voice Learning Coach, Your AI Studio](https://www.vista.tw/blog/notebooklm-evolution-guide-from-note-taking-tool-to/) | How to use Gemini Notebook from notes to voice-based learning | [05](stations/05-knowledge.md) |
 | [An Action Guide to Learning and Applying AI: A Practical Handbook for Professionals](https://www.vista.tw/blog/ai-action-guide-to-learning-and-application/) | A guide for professionals to learn and apply AI | [01](stations/01-getting-started.md) |
 | [Turn AI into Your Second Brain: You're Not Making Slides, You're Designing Influence!](https://www.vista.tw/blog/turn-ai-into-your-second-brain/) | Using AI to help with persuasion and story design in presentations | [03](stations/03-daily-work.md) |
+| [AI Is Rising: Have You Been Replaced, or Have You Evolved?](https://vocus.cc/article/67d1141afd89780001b8f89c) | Work and skills in the AI era, from a podcast episode | [00](stations/00-boundaries.md) |
 | [Writing Coach Vista Shows You How to Write Engaging Sales Copy with ChatGPT](https://www.vista.tw/blog/writing-coach-vista-teaches-you-to/) | How to write sales copy with ChatGPT | [04](stations/04-content.md), [02](stations/02-prompting.md) |
+| [How Can AI Give Independent Creators Creative Freedom?](https://vocus.cc/article/67901851fd89780001c5000a) | How self-media creators can use AI to run their content | [04](stations/04-content.md) |
+| [Stop Asking Whether AI Will Replace Humans: Six Core Mindsets for Human–AI Collaboration](https://vocus.cc/article/67477087fd89780001a03291) | Six core ways of thinking about working alongside AI | [00](stations/00-boundaries.md) |
 | [Vibe Coding Guide: From Idea to Launch for Non-Engineers](https://builder.tw/guides/) | Covers what Vibe Coding is, choosing a project, choosing tools and acceptance checks | [07](stations/07-vibe-coding.md) |
 | [Learning Paths: Three Routes, All Leading to the Summit](https://empower.tw/paths/) | Three paths: Builder, Content and Research | [01](stations/01-getting-started.md), [09](stations/09-adoption.md) |
 | [Builder Path: Make Your First AI Project from Zero](https://empower.tw/paths/builder/) | Four stages on the Builder path, each ending with a finished piece of work | [07](stations/07-vibe-coding.md) |
 | [Content Path: Build a Content System That Runs on Its Own](https://empower.tw/paths/content/) | Four stages on the Content path, from strategy to a content system | [04](stations/04-content.md) |
 
-## Channels (1)
+## Channels (4)
 
 | Resource | Description | Stage |
 |---|---|---|
 | [Vista Cheng YouTube Channel](https://www.youtube.com/@vistacheng) | Entry point to Vista's YouTube channel | [01](stations/01-getting-started.md) |
+| [AI 好好玩 - AI is Fun! (YouTube channel)](https://www.youtube.com/@AIisFunAI) | Mr. Corn’s AI tutorial videos | [01](stations/01-getting-started.md) |
+| [Teacher Piaopiao on LINE TODAY](https://today.line.me/tw/v3/publisher/109260) | Articles on using AI for education, creativity and everyday life | [04](stations/04-content.md) |
+| [Teacher Piaopiao on YouTube](https://www.youtube.com/@piaopiao) | Videos on creative design and AI applications | [04](stations/04-content.md) |
 
 ## Newsletters (1)
 

@@ -14,81 +14,88 @@
 
 ## Free tools
 
-- [AI Tone Self-Check: Paste Text and Catch the Telltale AI Voice](https://writers.tw/tools/ai-taste-check/): Checks sentence by sentence for Taiwan usage, half-width punctuation and AI patterns　⭐
-- [LINE Group Audience Copy Generator](https://lab.vista.tw/line-group-post/): Paste an article URL to generate tailored copy for each LINE group
-- [Idea Passbook](https://lab.vista.tw/m/vault/): Collect idea fragments, auto-sort them, and withdraw them when you write
-- [Short Video Hook Maker](https://lab.vista.tw/m/short-hook/): Answer four questions to get three 15-second short video hook scripts
-- [Four Essentials for Starting Video Creation](https://lab.vista.tw/m/video-starter/): Answer four questions to get a one-line positioning and a weekly workflow
-- [90-Day Tag Plan Generator](https://lab.vista.tw/m/plan90/): Take stock of your starting point and lay out a 90-day tag plan
-- [Content Pillar Planner](https://lab.vista.tw/m/pillars/): Take stock with three questions and choose three to four content pillars
-- [Reader's Time: Three Gates](https://lab.vista.tw/m/readertime/): Paste a draft and pass three gates to check if it is worth the reader's time
-- [Adversarial Video Review](https://lab.vista.tw/m/video-qa/): Send five adversarial reviewer roles to examine an edited video
-- [GEO Checker](https://lab.vista.tw/m/geo-check/): Search your own name to see if it appears in AI answers
-- [Positioning Converger](https://lab.vista.tw/m/converge/): Find your positioning with a three-circle convergence method
-- [Story Generator](https://lab.vista.tw/m/story/): Use a story structure framework to shape an experience into a story
-- [Writing Discipline System Designer](https://lab.vista.tw/m/discipline/): Design your own writing system and produce a writing discipline contract
-- [Future Press Release Generator](https://lab.vista.tw/m/future-press/): Write a future press release for a project before it starts
-- [Viewpoint First](https://lab.vista.tw/m/viewpoint/): Organize ideas, pin down your viewpoint, and generate a prompt for AI to amplify it
-- [Idea Aptitude Self-Test](https://lab.vista.tw/idea/): Find out whether you are stuck on observing, capturing, thinking, refining or acting
-- [Resource Library: 36 Chinese Writing Tools](https://writers.tw/resources/): Thirty-six Chinese writing tools organized by six writing stages
-- [Opening Remix: Catch Formulaic Openers and Swap in a Specific Rewrite](https://writers.tw/tools/opening-remix/): Compares stock openers and connectors, and suggests concrete rewrites
-- [Quote Harvester: Pull Standalone Lines from Long Articles](https://writers.tw/tools/quote-harvest/): Ranks candidate lines in a long text for social posts by signals
-- [Draft Rhythm Map: See the Rhythm of Sentence Length, Not Just the Length](https://writers.tw/tools/rhythm-map/): Plots sentence and paragraph length to show if the rhythm is too even
-- [Topic Scaffold: Narrow a Hunch into a Topic You Can Finish](https://writers.tw/tools/topic-scaffold/): Fill in four fields to check whether a topic is finishable
-- [Writing AI Boundary Card: Eight Stages, How Much You Hand to AI](https://writers.tw/tools/writing-boundary/): Mark how much of eight writing stages you give AI and get a profile
-- [writers.tw Tools: Six Browser Tools for Writing](https://writers.tw/tools/): Free tools sorted by six writing stages, run locally with no upload
+- [AI Tone Self-Check: Paste Text and Catch the Telltale AI Voice](https://writers.tw/tools/ai-taste-check/): Checks sentence by sentence for Taiwan usage, half-width punctuation and AI patterns　⭐, Vista Cheng (鄭緯筌)
+- [LINE Group Audience Copy Generator](https://lab.vista.tw/line-group-post/): Paste an article URL to generate tailored copy for each LINE group, Vista Cheng (鄭緯筌)
+- [Idea Passbook](https://lab.vista.tw/m/vault/): Collect idea fragments, auto-sort them, and withdraw them when you write, Vista Cheng (鄭緯筌)
+- [Short Video Hook Maker](https://lab.vista.tw/m/short-hook/): Answer four questions to get three 15-second short video hook scripts, Vista Cheng (鄭緯筌)
+- [Four Essentials for Starting Video Creation](https://lab.vista.tw/m/video-starter/): Answer four questions to get a one-line positioning and a weekly workflow, Vista Cheng (鄭緯筌)
+- [90-Day Tag Plan Generator](https://lab.vista.tw/m/plan90/): Take stock of your starting point and lay out a 90-day tag plan, Vista Cheng (鄭緯筌)
+- [Content Pillar Planner](https://lab.vista.tw/m/pillars/): Take stock with three questions and choose three to four content pillars, Vista Cheng (鄭緯筌)
+- [Reader's Time: Three Gates](https://lab.vista.tw/m/readertime/): Paste a draft and pass three gates to check if it is worth the reader's time, Vista Cheng (鄭緯筌)
+- [Adversarial Video Review](https://lab.vista.tw/m/video-qa/): Send five adversarial reviewer roles to examine an edited video, Vista Cheng (鄭緯筌)
+- [GEO Checker](https://lab.vista.tw/m/geo-check/): Search your own name to see if it appears in AI answers, Vista Cheng (鄭緯筌)
+- [Positioning Converger](https://lab.vista.tw/m/converge/): Find your positioning with a three-circle convergence method, Vista Cheng (鄭緯筌)
+- [Story Generator](https://lab.vista.tw/m/story/): Use a story structure framework to shape an experience into a story, Vista Cheng (鄭緯筌)
+- [Writing Discipline System Designer](https://lab.vista.tw/m/discipline/): Design your own writing system and produce a writing discipline contract, Vista Cheng (鄭緯筌)
+- [Future Press Release Generator](https://lab.vista.tw/m/future-press/): Write a future press release for a project before it starts, Vista Cheng (鄭緯筌)
+- [Viewpoint First](https://lab.vista.tw/m/viewpoint/): Organize ideas, pin down your viewpoint, and generate a prompt for AI to amplify it, Vista Cheng (鄭緯筌)
+- [Idea Aptitude Self-Test](https://lab.vista.tw/idea/): Find out whether you are stuck on observing, capturing, thinking, refining or acting, Vista Cheng (鄭緯筌)
+- [Resource Library: 36 Chinese Writing Tools](https://writers.tw/resources/): Thirty-six Chinese writing tools organized by six writing stages, Vista Cheng (鄭緯筌)
+- [Opening Remix: Catch Formulaic Openers and Swap in a Specific Rewrite](https://writers.tw/tools/opening-remix/): Compares stock openers and connectors, and suggests concrete rewrites, Vista Cheng (鄭緯筌)
+- [Quote Harvester: Pull Standalone Lines from Long Articles](https://writers.tw/tools/quote-harvest/): Ranks candidate lines in a long text for social posts by signals, Vista Cheng (鄭緯筌)
+- [Draft Rhythm Map: See the Rhythm of Sentence Length, Not Just the Length](https://writers.tw/tools/rhythm-map/): Plots sentence and paragraph length to show if the rhythm is too even, Vista Cheng (鄭緯筌)
+- [Topic Scaffold: Narrow a Hunch into a Topic You Can Finish](https://writers.tw/tools/topic-scaffold/): Fill in four fields to check whether a topic is finishable, Vista Cheng (鄭緯筌)
+- [Writing AI Boundary Card: Eight Stages, How Much You Hand to AI](https://writers.tw/tools/writing-boundary/): Mark how much of eight writing stages you give AI and get a profile, Vista Cheng (鄭緯筌)
+- [writers.tw Tools: Six Browser Tools for Writing](https://writers.tw/tools/): Free tools sorted by six writing stages, run locally with no upload, Vista Cheng (鄭緯筌)
 
 ## Templates
 
-- [Online Course Recording Checklist](https://www.vista.tw/lecture-recording-checklist): Five checks each before, during and after recording
-- [AI Content Production System Blueprint](https://www.vista.tw/ai-content-system-starter): One diagram of a five-layer content line and four narrative frameworks
-- [AI Personal Context Library: Two Free Templates](https://learn.vista.tw/tools/ai-context-library): Two Markdown templates: a personal positioning card and a writing style profile
-- [Checklist for Removing the "AI Tone" from Chinese Writing](https://writers.tw/#checklist): A free checklist to run through after a first draft or AI polish
+- [Online Course Recording Checklist](https://www.vista.tw/lecture-recording-checklist): Five checks each before, during and after recording, Vista Cheng (鄭緯筌)
+- [AI Content Production System Blueprint](https://www.vista.tw/ai-content-system-starter): One diagram of a five-layer content line and four narrative frameworks, Vista Cheng (鄭緯筌)
+- [AI Personal Context Library: Two Free Templates](https://learn.vista.tw/tools/ai-context-library): Two Markdown templates: a personal positioning card and a writing style profile, Vista Cheng (鄭緯筌)
+- [Checklist for Removing the "AI Tone" from Chinese Writing](https://writers.tw/#checklist): A free checklist to run through after a first draft or AI polish, Vista Cheng (鄭緯筌)
 
 ## Open-source projects
 
-- [video-notes: Turn YouTube Videos into Key-Point Notes and Transcripts](https://github.com/iamvista/video-notes): A Claude Code skill that turns videos into key points and transcripts
-- [line-sticker-maker-skill: Design LINE Stickers with AI](https://github.com/iamvista/line-sticker-maker-skill): A Claude Code skill for the sticker workflow, from concept to upload-ready files
+- [video-notes: Turn YouTube Videos into Key-Point Notes and Transcripts](https://github.com/iamvista/video-notes): A Claude Code skill that turns videos into key points and transcripts, Vista Cheng (鄭緯筌)
+- [line-sticker-maker-skill: Design LINE Stickers with AI](https://github.com/iamvista/line-sticker-maker-skill): A Claude Code skill for the sticker workflow, from concept to upload-ready files, Vista Cheng (鄭緯筌)
 
 ## Slide decks
 
-- [Your Customers Have Already Changed](https://slides.vista.tw/ai-changes-your-customers/): How AI is changing customer behavior and marketing
-- [Creativity Has a Method: Run the Five Creative Steps with AI](https://slides.vista.tw/creative-method-talk/): Talk slides on running the five creative steps with AI
+- [Your Customers Have Already Changed](https://slides.vista.tw/ai-changes-your-customers/): How AI is changing customer behavior and marketing, Vista Cheng (鄭緯筌)
+- [Creativity Has a Method: Run the Five Creative Steps with AI](https://slides.vista.tw/creative-method-talk/): Talk slides on running the five creative steps with AI, Vista Cheng (鄭緯筌)
 
 ## Articles
 
-- [Stop Treating AI as a Q&A Machine: A Five-Layer System Keeps One Person Producing on Many Platforms](https://www.vista.tw/blog/ai-content-five-layer-system/): Splits content production into five layers so one person can cover many platforms
-- [2027 SEO, AEO and GEO Playbook: Seven Things to Do Before Year-End So Google and ChatGPT Can Both Find Your Site](https://www.vista.tw/blog/seo-geo-trends-2026/): Seven things to finish before year-end so search engines and AI can find your site
-- [Why Does Your AI-Built Website Look Like Everyone Else's?](https://builder.tw/blog/why-ai-made-websites-look-alike/): What the AI look looks like, with a website checking tool of thirteen rules
-- [Let Time Work for Your Content: A Rarely Used Way to Reuse It](https://content.tw/articles/content-time-capsule/): Using time stamps to turn old content into evidence for reuse
-- [What Is Google Preferred Sources? A Full Guide for Webmasters Adding the Button with AI](https://builder.tw/blog/google-preferred-sources-guide/): Teaches site owners to add a Preferred Sources button using AI
-- [Why Does AI Copy Always Sound Like a Social Media Intern? Add Four Elements: Role, Task, Context, Format](https://www.vista.tw/blog/ai-copywriting-four-elements/): Adding role, task, context and format makes AI copy hit the mark
-- [How to Cover Six Platforms? You Need a Production Line, Not Better Prose](https://www.vista.tw/blog/six-platforms-content-production-line/): Think in production lines: one piece of content published on six platforms
-- [AI-Assisted Video Marketing, Fast and Cheap: A Three-Stage Path to Cut Editing from Five Hours to Thirty Minutes](https://www.vista.tw/blog/ai-video-marketing-fast-cheap/): A three-stage path for SMEs to edit video with AI
-- [A Beginner's Guide to AEO for Creators](https://www.vista.tw/blog/aeo-for-content-creators/): An introduction to AEO, getting your content cited by AI search
-- [When Readers Say Your Writing Sounds Like AI: A Checklist for Removing the "AI Tone" from Chinese Writing](https://www.vista.tw/blog/de-ai-writing-checklist/): A checklist for Chinese writers on removing the "AI tone"
-- [From Stranger to Customer: How Creators Build Their Own Lead Magnet and Email Automation with AI](https://builder.tw/blog/lead-magnet-email-sequence/): How to build your own lead magnet and email sequence
-- [I Let AI Take Over Video Editing: Half a Day to a "Footage In, Final Cut Out" Workflow](https://www.vista.tw/blog/ai-video-editing-workflow/): A footage-in, final-cut-out video editing workflow built with AI in half a day
-- [GEO Checker Tutorial: Will Your Name Show Up in AI's Answers?](https://www.vista.tw/blog/geo-check-tutorial/): A tutorial for the GEO checker, which tests whether your name appears in AI answers
-- [I Ran My First Facebook Ad with Claude Code: Five Pitfalls for Beginners and the Path That Finally Worked](https://www.vista.tw/blog/claude-code-first-facebook-ad/): Five pitfalls when running Facebook ads with Claude Code
-- [How to Turn One AI Image-Making Experience into a Reusable Codex Skill](https://www.vista.tw/blog/codex-skill-commercial-visuals/): Turning an AI image-making process into a reusable Codex skill
-- [Never Run Out of Ideas, Publish Without Strain: Build a Content Flywheel with Free AI Tools](https://www.vista.tw/blog/ai-content-flywheel/): Linking free AI tools into a nine-step content production line
-- [Ideas Won't Wait: Connect Voicenotes to Content Production Skills with MCP and Turn Voice into Articles](https://www.vista.tw/blog/voicenotes-mcp-content-production-pipeline/): Using MCP to turn voice notes into articles
-- [A Four-Step Method for AI Copywriting: From Correct but Cold to Copy People Want to Read Twice](https://www.vista.tw/blog/ai-copywriting-method/): A four-step method for writing copy with AI
-- [How I Designed an AI Publishing Pipeline: 6 Stages That Cut Writing an Article from 4 Hours to 40 Minutes](https://www.vista.tw/blog/how-i-designed-ai-publish-pipeline/): The design thinking behind a six-stage AI publishing pipeline
-- [I Built a Whole Content Production Line with AI: One Article Automatically Becomes Six Outputs](https://www.vista.tw/blog/ai-content-factory-system/): A content system that turns one article into six outputs
-- [When AI Doesn't Just Write but Also Researches, Formats and Publishes: My Content Production Line Built with Claude Code](https://www.vista.tw/blog/claude-code-content-creation-workflow/): A content line that links research to publishing with Claude Code
-- [Ulysses + Claude + MCP: Build an AI-Driven Writing System That Doubles Output](https://www.vista.tw/blog/ulysses-claude-mcp-writing-workflow/): A writing system that pairs Ulysses with Claude and MCP
-- [Let ChatGPT Be Your Writing Coach! Five Steps to Spark Creative Ideas](https://www.vista.tw/blog/chatgpt-writing-coach/): Five steps to make ChatGPT your writing coach
-- [Write a Content-Rich Article in Collaboration with AI!](https://www.vista.tw/blog/collaborate-with-ai-to-write-an/): Writing an article with AI while avoiding hallucinations
-- [Writing Coach Vista Shows You How to Write Engaging Sales Copy with ChatGPT](https://www.vista.tw/blog/writing-coach-vista-teaches-you-to/): How to write sales copy with ChatGPT
-- [Content Path: Build a Content System That Runs on Its Own](https://empower.tw/paths/content/): Four stages on the Content path, from strategy to a content system
+- [Stop Treating AI as a Q&A Machine: A Five-Layer System Keeps One Person Producing on Many Platforms](https://www.vista.tw/blog/ai-content-five-layer-system/): Splits content production into five layers so one person can cover many platforms, Vista Cheng (鄭緯筌)
+- [2027 SEO, AEO and GEO Playbook: Seven Things to Do Before Year-End So Google and ChatGPT Can Both Find Your Site](https://www.vista.tw/blog/seo-geo-trends-2026/): Seven things to finish before year-end so search engines and AI can find your site, Vista Cheng (鄭緯筌)
+- [Why Does Your AI-Built Website Look Like Everyone Else's?](https://builder.tw/blog/why-ai-made-websites-look-alike/): What the AI look looks like, with a website checking tool of thirteen rules, Vista Cheng (鄭緯筌)
+- [Let Time Work for Your Content: A Rarely Used Way to Reuse It](https://content.tw/articles/content-time-capsule/): Using time stamps to turn old content into evidence for reuse, Vista Cheng (鄭緯筌)
+- [What Is Google Preferred Sources? A Full Guide for Webmasters Adding the Button with AI](https://builder.tw/blog/google-preferred-sources-guide/): Teaches site owners to add a Preferred Sources button using AI, Vista Cheng (鄭緯筌)
+- [Why Does AI Copy Always Sound Like a Social Media Intern? Add Four Elements: Role, Task, Context, Format](https://www.vista.tw/blog/ai-copywriting-four-elements/): Adding role, task, context and format makes AI copy hit the mark, Vista Cheng (鄭緯筌)
+- [How to Cover Six Platforms? You Need a Production Line, Not Better Prose](https://www.vista.tw/blog/six-platforms-content-production-line/): Think in production lines: one piece of content published on six platforms, Vista Cheng (鄭緯筌)
+- [AI-Assisted Video Marketing, Fast and Cheap: A Three-Stage Path to Cut Editing from Five Hours to Thirty Minutes](https://www.vista.tw/blog/ai-video-marketing-fast-cheap/): A three-stage path for SMEs to edit video with AI, Vista Cheng (鄭緯筌)
+- [A Beginner's Guide to AEO for Creators](https://www.vista.tw/blog/aeo-for-content-creators/): An introduction to AEO, getting your content cited by AI search, Vista Cheng (鄭緯筌)
+- [When Readers Say Your Writing Sounds Like AI: A Checklist for Removing the "AI Tone" from Chinese Writing](https://www.vista.tw/blog/de-ai-writing-checklist/): A checklist for Chinese writers on removing the "AI tone", Vista Cheng (鄭緯筌)
+- [From Stranger to Customer: How Creators Build Their Own Lead Magnet and Email Automation with AI](https://builder.tw/blog/lead-magnet-email-sequence/): How to build your own lead magnet and email sequence, Vista Cheng (鄭緯筌)
+- [I Let AI Take Over Video Editing: Half a Day to a "Footage In, Final Cut Out" Workflow](https://www.vista.tw/blog/ai-video-editing-workflow/): A footage-in, final-cut-out video editing workflow built with AI in half a day, Vista Cheng (鄭緯筌)
+- [GEO Checker Tutorial: Will Your Name Show Up in AI's Answers?](https://www.vista.tw/blog/geo-check-tutorial/): A tutorial for the GEO checker, which tests whether your name appears in AI answers, Vista Cheng (鄭緯筌)
+- [I Ran My First Facebook Ad with Claude Code: Five Pitfalls for Beginners and the Path That Finally Worked](https://www.vista.tw/blog/claude-code-first-facebook-ad/): Five pitfalls when running Facebook ads with Claude Code, Vista Cheng (鄭緯筌)
+- [How to Turn One AI Image-Making Experience into a Reusable Codex Skill](https://www.vista.tw/blog/codex-skill-commercial-visuals/): Turning an AI image-making process into a reusable Codex skill, Vista Cheng (鄭緯筌)
+- [Never Run Out of Ideas, Publish Without Strain: Build a Content Flywheel with Free AI Tools](https://www.vista.tw/blog/ai-content-flywheel/): Linking free AI tools into a nine-step content production line, Vista Cheng (鄭緯筌)
+- [Ideas Won't Wait: Connect Voicenotes to Content Production Skills with MCP and Turn Voice into Articles](https://www.vista.tw/blog/voicenotes-mcp-content-production-pipeline/): Using MCP to turn voice notes into articles, Vista Cheng (鄭緯筌)
+- [A Four-Step Method for AI Copywriting: From Correct but Cold to Copy People Want to Read Twice](https://www.vista.tw/blog/ai-copywriting-method/): A four-step method for writing copy with AI, Vista Cheng (鄭緯筌)
+- [How I Designed an AI Publishing Pipeline: 6 Stages That Cut Writing an Article from 4 Hours to 40 Minutes](https://www.vista.tw/blog/how-i-designed-ai-publish-pipeline/): The design thinking behind a six-stage AI publishing pipeline, Vista Cheng (鄭緯筌)
+- [I Built a Whole Content Production Line with AI: One Article Automatically Becomes Six Outputs](https://www.vista.tw/blog/ai-content-factory-system/): A content system that turns one article into six outputs, Vista Cheng (鄭緯筌)
+- [When AI Doesn't Just Write but Also Researches, Formats and Publishes: My Content Production Line Built with Claude Code](https://www.vista.tw/blog/claude-code-content-creation-workflow/): A content line that links research to publishing with Claude Code, Vista Cheng (鄭緯筌)
+- [Ulysses + Claude + MCP: Build an AI-Driven Writing System That Doubles Output](https://www.vista.tw/blog/ulysses-claude-mcp-writing-workflow/): A writing system that pairs Ulysses with Claude and MCP, Vista Cheng (鄭緯筌)
+- [Let ChatGPT Be Your Writing Coach! Five Steps to Spark Creative Ideas](https://www.vista.tw/blog/chatgpt-writing-coach/): Five steps to make ChatGPT your writing coach, Vista Cheng (鄭緯筌)
+- [Write a Content-Rich Article in Collaboration with AI!](https://www.vista.tw/blog/collaborate-with-ai-to-write-an/): Writing an article with AI while avoiding hallucinations, Vista Cheng (鄭緯筌)
+- [Writing Coach Vista Shows You How to Write Engaging Sales Copy with ChatGPT](https://www.vista.tw/blog/writing-coach-vista-teaches-you-to/): How to write sales copy with ChatGPT, Vista Cheng (鄭緯筌)
+- [How Can AI Give Independent Creators Creative Freedom?](https://vocus.cc/article/67901851fd89780001c5000a): How self-media creators can use AI to run their content, Chung Ting (鍾婷)
+- [Content Path: Build a Content System That Runs on Its Own](https://empower.tw/paths/content/): Four stages on the Content path, from strategy to a content system, Vista Cheng (鄭緯筌)
+
+## Channels
+
+- [Teacher Piaopiao on LINE TODAY](https://today.line.me/tw/v3/publisher/109260): Articles on using AI for education, creativity and everyday life, Teacher Piaopiao (蔡雅琦)
+- [Teacher Piaopiao on YouTube](https://www.youtube.com/@piaopiao): Videos on creative design and AI applications, Teacher Piaopiao (蔡雅琦)
 
 ## Paid extras (by the author)
 
 Paid courses and handbooks made by the listed authors, for those who want to go deeper. None of them is required for this stage.
 
-- [《慢讀秒懂數位好文案》 (*Read Slowly, Grasp Quickly: Great Digital Copy*)](https://www.vista.tw/books/copywriting): An intro to copywriting; the third edition covers writing in the AI era
+- [《慢讀秒懂數位好文案》 (*Read Slowly, Grasp Quickly: Great Digital Copy*)](https://www.vista.tw/books/copywriting): An intro to copywriting; the third edition covers writing in the AI era, Vista Cheng (鄭緯筌)
+- [鍾婷的AI元宇宙 (vocus salon)](https://vocus.cc/salon/anngus): Membership salon with content on AI and self-media, Chung Ting (鍾婷)
 
 ---
 

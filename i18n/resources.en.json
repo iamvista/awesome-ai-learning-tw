@@ -802,5 +802,37 @@
   "rlearn-phd-not-prompt": {
     "title": "The P in PhD Is Not Prompt (Interactive Learning Unit)",
     "desc": "An eight-stop interactive journey on why graduate students shouldn't outsource thinking"
+  },
+  "anngus-ai-human-collab-six": {
+    "title": "Stop Asking Whether AI Will Replace Humans: Six Core Mindsets for Human–AI Collaboration",
+    "desc": "Six core ways of thinking about working alongside AI"
+  },
+  "anngus-ai-creator-freedom": {
+    "title": "How Can AI Give Independent Creators Creative Freedom?",
+    "desc": "How self-media creators can use AI to run their content"
+  },
+  "anngus-ai-replaced-or-evolved": {
+    "title": "AI Is Rising: Have You Been Replaced, or Have You Evolved?",
+    "desc": "Work and skills in the AI era, from a podcast episode"
+  },
+  "anngus-aileader-hub-salon": {
+    "title": "AI Leaders’ Private Salon: No Pomp, Just Chemistry, from AI Co-Learning to Cross-Border Business",
+    "desc": "A record of AILeader Hub, from online co-learning to in-person meetups"
+  },
+  "anngus-salon": {
+    "title": "鍾婷的AI元宇宙 (vocus salon)",
+    "desc": "Membership salon with content on AI and self-media"
+  },
+  "mr-corn-youtube": {
+    "title": "AI 好好玩 - AI is Fun! (YouTube channel)",
+    "desc": "Mr. Corn’s AI tutorial videos"
+  },
+  "piaopiao-youtube": {
+    "title": "Teacher Piaopiao on YouTube",
+    "desc": "Videos on creative design and AI applications"
+  },
+  "piaopiao-line-today": {
+    "title": "Teacher Piaopiao on LINE TODAY",
+    "desc": "Articles on using AI for education, creativity and everyday life"
   }
 }

@@ -11,7 +11,7 @@
 > **日本語版について**：このマップは台湾の読者向けに作られており、掲載しているリソースのほとんどは繁体字中国語です。開くかどうかを判断できるよう、タイトルと説明を日本語に訳しています。リンク先の多くはブラウザの翻訳機能で読めます。
 
 <!-- BEGIN:stats -->
-学習ステージ 10｜無料リソース 190 件｜有料の発展教材 11 件｜作者 1 名
+学習ステージ 10｜無料リソース 197 件｜有料の発展教材 12 件｜作者 4 名
 <!-- END:stats -->
 
 ---
@@ -56,16 +56,16 @@
 **どこから始めればいいかわからなければ、まずこちら：**
 
 <!-- BEGIN:featured -->
-- [AI に動いてもらう前に、依頼書を書いておく](https://www.vista.tw/blog/brief-ai-agent-before-it-acts/)：AI エージェントに任せる前に、目的・材料・形式を書き出す方法　⭐
-- [転送情報ファクトチェッカー](https://lab.vista.tw/factcheck/)：SIFT の検証法で、転送された情報の出どころを追う　⭐
-- [AI 委任マップ](https://lab.vista.tw/m/delegate/)：仕事を4象限に置き、AI に任せるものと自分で持つものを分ける　⭐
-- [Claude Code インストール完全ガイド](https://slides.vista.tw/claude-code-install-guide/)：Claude Code のインストールを一歩ずつ解説。プログラミング知識は不要　⭐
-- [プロンプト骨組みビルダー](https://lab.vista.tw/prompt-skeleton/)：役割・タスク・文脈・形式を補い、プロンプトの前後差を比較　⭐
-- [Vibe Coding プロジェクト選びツール](https://lab.vista.tw/m/first-build/)：3つの質問に答え、最初の Vibe Coding プロジェクトを選ぶ　⭐
-- [良い質問への作り直しツール](https://lab.vista.tw/m/good-question/)：元の質問を貼り、3ステップでより良い AI への質問に直す　⭐
-- [Google Gemini Notebook 初心者入門：渡した資料だけを読み、回答には原文の出典が付く](https://slides.vista.tw/gemini-notebook-beginner-guide/)：Gemini Notebook の初心者入門。回答に原文の出典が付く　⭐
-- [未来を見据えた AI 仕事術（オンラインミニ講座）](https://share.minicoursegenerator.com/yu-jian-wei-lai-de-aigong-zuo-shu-f61ca7)：7章18レッスン。AI を日々の仕事の流れに組み込む　⭐
-- [ゼロから学ぶ Vibe Coding（オンラインミニ講座）](https://share.minicoursegenerator.com/category/c/e441a757-2035-4ef2-a513-7c7ec06ed5f6)：5章21レッスン。要件の伝え方、デバッグから公開まで　⭐
+- [AI に動いてもらう前に、依頼書を書いておく](https://www.vista.tw/blog/brief-ai-agent-before-it-acts/)：AI エージェントに任せる前に、目的・材料・形式を書き出す方法　⭐、Vista Cheng（鄭緯筌）
+- [転送情報ファクトチェッカー](https://lab.vista.tw/factcheck/)：SIFT の検証法で、転送された情報の出どころを追う　⭐、Vista Cheng（鄭緯筌）
+- [AI 委任マップ](https://lab.vista.tw/m/delegate/)：仕事を4象限に置き、AI に任せるものと自分で持つものを分ける　⭐、Vista Cheng（鄭緯筌）
+- [Claude Code インストール完全ガイド](https://slides.vista.tw/claude-code-install-guide/)：Claude Code のインストールを一歩ずつ解説。プログラミング知識は不要　⭐、Vista Cheng（鄭緯筌）
+- [プロンプト骨組みビルダー](https://lab.vista.tw/prompt-skeleton/)：役割・タスク・文脈・形式を補い、プロンプトの前後差を比較　⭐、Vista Cheng（鄭緯筌）
+- [Vibe Coding プロジェクト選びツール](https://lab.vista.tw/m/first-build/)：3つの質問に答え、最初の Vibe Coding プロジェクトを選ぶ　⭐、Vista Cheng（鄭緯筌）
+- [良い質問への作り直しツール](https://lab.vista.tw/m/good-question/)：元の質問を貼り、3ステップでより良い AI への質問に直す　⭐、Vista Cheng（鄭緯筌）
+- [Google Gemini Notebook 初心者入門：渡した資料だけを読み、回答には原文の出典が付く](https://slides.vista.tw/gemini-notebook-beginner-guide/)：Gemini Notebook の初心者入門。回答に原文の出典が付く　⭐、Vista Cheng（鄭緯筌）
+- [未来を見据えた AI 仕事術（オンラインミニ講座）](https://share.minicoursegenerator.com/yu-jian-wei-lai-de-aigong-zuo-shu-f61ca7)：7章18レッスン。AI を日々の仕事の流れに組み込む　⭐、Vista Cheng（鄭緯筌）
+- [ゼロから学ぶ Vibe Coding（オンラインミニ講座）](https://share.minicoursegenerator.com/category/c/e441a757-2035-4ef2-a513-7c7ec06ed5f6)：5章21レッスン。要件の伝え方、デバッグから公開まで　⭐、Vista Cheng（鄭緯筌）
 <!-- END:featured -->
 
 ---
@@ -80,6 +80,9 @@
 
 <!-- BEGIN:creators -->
 - **Vista Cheng（鄭緯筌）**：作家・講師で、このマップの管理者。会社員、クリエイター、経営者、研究者が自分の仕事に AI を取り入れる方法を、プロンプト、コンテンツ制作から Vibe Coding、AI エージェントまで教えています。
+- **鍾婷**：メディア人、マーケター、作家、講師・コンサルタント。小売マーケティングで約 20 年の経験を持ち、中華自媒体・ブロガー協会の理事長を務めています。AI 活用戦略コンサルタントとして、AI と人間の協働、個人メディア運営、デジタル変革について発信しています。
+- **玉米老師（黃昱銘）**：中小企業や大学の課題解決を支援する講師・分野横断コンサルタント。分野をまたぐ経験、映像監督の視点、コンサルタントの思考を組み合わせて AI による解決策を提案しています。YouTube チャンネル『AI 好好玩 - AI is Fun!』の創設者。
+- **漂漂老師（蔡雅琦）**：LINE オリジナルスタンプのクリエイティブ講座を初めて手がけた講師で、ベストセラー作家。台湾の魅力を世界に伝え、デザインと想像力で人々の暮らしを豊かにすることに取り組み、近年は AI を教育・創作・生活に生かす方法を発信しています。
 <!-- END:creators -->
 
 **AI 講師・教師の方へ**：無料の公開 AI 学習リソースが 5 件以上あれば、掲載を申し込めます。プログラミングの知識は不要です。掲載基準と応募方法は [JOIN.md](JOIN.md) をご覧ください。

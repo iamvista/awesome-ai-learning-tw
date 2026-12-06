@@ -6,23 +6,198 @@
     "intro": "作家、講師，本地圖維護者。教職場工作者、創作者、老闆與研究者把 AI 接進自己的工作，從提問、內容創作、Vibe Coding 到 AI Agent。",
     "audience": "職場工作者、內容創作者、老闆與創業者、教師、研究生與研究者",
     "sites": [
-      { "name": "vista.tw", "url": "https://www.vista.tw/", "desc": "個人網站，AI 實戰文章、免費資源庫與手冊", "audience": "所有人" },
-      { "name": "lab.vista.tw", "url": "https://lab.vista.tw/", "desc": "免費瀏覽器小工具，從提示詞、委派到內容創作", "audience": "職場工作者、創作者" },
-      { "name": "builder.tw", "url": "https://builder.tw/", "desc": "給非工程師的 AI Builder 學院，用 AI 把東西做出來", "audience": "職場工作者、創作者、老闆" },
-      { "name": "writers.tw", "url": "https://writers.tw/", "desc": "AI 時代的中文寫作，用 AI 提速但保留自己的語氣", "audience": "寫作者、創作者" },
-      { "name": "inno.tw", "url": "https://inno.tw/", "desc": "拆解企業與個人如何用 AI 重新設計商業模式與工作方式", "audience": "老闆、職場工作者" },
-      { "name": "researcher.tw", "url": "https://researcher.tw/", "desc": "研究者基地，學術研究與寫作的 AI 資源", "audience": "研究生、研究者、大學教師" },
-      { "name": "slides.vista.tw", "url": "https://slides.vista.tw/", "desc": "公開閱讀的 AI 主題簡報", "audience": "職場工作者、教師、講師" },
-      { "name": "deck.researcher.tw", "url": "https://deck.researcher.tw/", "desc": "研究者基地教學簡報庫", "audience": "研究生、大學教師" },
-      { "name": "empower.tw", "url": "https://empower.tw/", "desc": "攻頂會，AI 能力地圖與學習路徑", "audience": "職場工作者、專業工作者" },
-      { "name": "content.tw", "url": "https://content.tw/", "desc": "企業與團隊的 AI 內容作業系統", "audience": "企業、團隊" },
-      { "name": "founders.tw", "url": "https://founders.tw/", "desc": "《創辦人》會員制線上沙龍", "audience": "想把專業變成事業的人" },
-      { "name": "learn.vista.tw", "url": "https://learn.vista.tw/", "desc": "Vista 學院，課程報名與學員專區", "audience": "想上課的學員" }
+      {
+        "name": "vista.tw",
+        "url": "https://www.vista.tw/",
+        "desc": "個人網站，AI 實戰文章、免費資源庫與手冊",
+        "audience": "所有人"
+      },
+      {
+        "name": "lab.vista.tw",
+        "url": "https://lab.vista.tw/",
+        "desc": "免費瀏覽器小工具，從提示詞、委派到內容創作",
+        "audience": "職場工作者、創作者"
+      },
+      {
+        "name": "builder.tw",
+        "url": "https://builder.tw/",
+        "desc": "給非工程師的 AI Builder 學院，用 AI 把東西做出來",
+        "audience": "職場工作者、創作者、老闆"
+      },
+      {
+        "name": "writers.tw",
+        "url": "https://writers.tw/",
+        "desc": "AI 時代的中文寫作，用 AI 提速但保留自己的語氣",
+        "audience": "寫作者、創作者"
+      },
+      {
+        "name": "inno.tw",
+        "url": "https://inno.tw/",
+        "desc": "拆解企業與個人如何用 AI 重新設計商業模式與工作方式",
+        "audience": "老闆、職場工作者"
+      },
+      {
+        "name": "researcher.tw",
+        "url": "https://researcher.tw/",
+        "desc": "研究者基地，學術研究與寫作的 AI 資源",
+        "audience": "研究生、研究者、大學教師"
+      },
+      {
+        "name": "slides.vista.tw",
+        "url": "https://slides.vista.tw/",
+        "desc": "公開閱讀的 AI 主題簡報",
+        "audience": "職場工作者、教師、講師"
+      },
+      {
+        "name": "deck.researcher.tw",
+        "url": "https://deck.researcher.tw/",
+        "desc": "研究者基地教學簡報庫",
+        "audience": "研究生、大學教師"
+      },
+      {
+        "name": "empower.tw",
+        "url": "https://empower.tw/",
+        "desc": "攻頂會，AI 能力地圖與學習路徑",
+        "audience": "職場工作者、專業工作者"
+      },
+      {
+        "name": "content.tw",
+        "url": "https://content.tw/",
+        "desc": "企業與團隊的 AI 內容作業系統",
+        "audience": "企業、團隊"
+      },
+      {
+        "name": "founders.tw",
+        "url": "https://founders.tw/",
+        "desc": "《創辦人》會員制線上沙龍",
+        "audience": "想把專業變成事業的人"
+      },
+      {
+        "name": "learn.vista.tw",
+        "url": "https://learn.vista.tw/",
+        "desc": "Vista 學院，課程報名與學員專區",
+        "audience": "想上課的學員"
+      }
     ],
     "channels": [
-      { "label": "YouTube：Vista Cheng", "url": "https://www.youtube.com/@vistacheng" },
-      { "label": "電子報（Substack）", "url": "https://iamvista.substack.com/" },
-      { "label": "GitHub：iamvista", "url": "https://github.com/iamvista" }
+      {
+        "label": "YouTube：Vista Cheng",
+        "url": "https://www.youtube.com/@vistacheng"
+      },
+      {
+        "label": "電子報（Substack）",
+        "url": "https://iamvista.substack.com/"
+      },
+      {
+        "label": "GitHub：iamvista",
+        "url": "https://github.com/iamvista"
+      }
+    ]
+  },
+  {
+    "slug": "anngus",
+    "status": "draft",
+    "name": "鍾婷",
+    "brand": "鍾婷的AI元宇宙、AILeader Hub",
+    "intro": "媒體人、營銷人、作家與講師顧問，近 20 年零售營銷經驗，現任中華自媒體暨部落客協會理事長。以 AI 賦能策略顧問的身分，分享 AI 與人機協作、自媒體經營與數位轉型。",
+    "audience": "自媒體人、內容創作者、企業主與品牌人員",
+    "sites": [
+      {
+        "name": "方格子：鍾婷的AI元宇宙",
+        "url": "https://vocus.cc/user/@anngus",
+        "desc": "AI、自媒體與品牌觀察文章",
+        "audience": "創作者、品牌人員"
+      },
+      {
+        "name": "SpeakerMedia 部落格",
+        "url": "https://speakermedia.mystrikingly.com/blog/ai",
+        "desc": "AI 主題文章",
+        "audience": "待作者確認"
+      }
+    ],
+    "channels": [
+      {
+        "label": "YouTube",
+        "url": "https://www.youtube.com/channel/UCqnrhCrZaZ4OGTdbLTjzIlQ"
+      },
+      {
+        "label": "Facebook",
+        "url": "https://www.facebook.com/anngus8"
+      },
+      {
+        "label": "LinkedIn",
+        "url": "https://www.linkedin.com/in/anngus8/"
+      },
+      {
+        "label": "Portaly",
+        "url": "https://portaly.cc/anngus"
+      }
+    ]
+  },
+  {
+    "slug": "mr-corn",
+    "status": "draft",
+    "name": "玉米老師（黃昱銘）",
+    "brand": "AI好好玩、AI咒術師",
+    "intro": "協助中小企業與大專院校解決問題的講師與跨域整合顧問，結合跨域經驗、導演眼光與顧問思維提供 AI 解方。YouTube 頻道《AI 好好玩》創立人。",
+    "audience": "中小企業、大專院校與社區大學學員、影音內容創作者",
+    "sites": [],
+    "channels": [
+      {
+        "label": "YouTube：AI 好好玩 - AI is Fun!",
+        "url": "https://www.youtube.com/@AIisFunAI"
+      },
+      {
+        "label": "Facebook：AI咒術師",
+        "url": "https://www.facebook.com/aipromptertw"
+      },
+      {
+        "label": "Instagram：AI咒術師",
+        "url": "https://www.instagram.com/aipromptertw/"
+      },
+      {
+        "label": "TikTok：AI咒術師",
+        "url": "https://www.tiktok.com/@aipromptertw"
+      },
+      {
+        "label": "Facebook：玉米老師",
+        "url": "https://www.facebook.com/mr.corn4u/"
+      },
+      {
+        "label": "Portaly",
+        "url": "https://portaly.cc/mr.corn"
+      }
+    ]
+  },
+  {
+    "slug": "piaopiao",
+    "status": "draft",
+    "name": "漂漂老師（蔡雅琦）",
+    "brand": "",
+    "intro": "首位 LINE 原創貼圖創意教學與暢銷書作者，致力讓世界看見臺灣的美好，用設計與想像力豐富大家的生命，近年分享用 AI 玩教育、創意與生活。",
+    "audience": "想學創意設計與 AI 應用的學生與粉絲",
+    "sites": [],
+    "channels": [
+      {
+        "label": "YouTube",
+        "url": "https://www.youtube.com/@piaopiao"
+      },
+      {
+        "label": "Facebook",
+        "url": "https://www.facebook.com/piaopiaoclass"
+      },
+      {
+        "label": "Instagram",
+        "url": "https://www.instagram.com/piaopiaoclass/"
+      },
+      {
+        "label": "LINE TODAY 頻道",
+        "url": "https://today.line.me/tw/v3/publisher/109260"
+      },
+      {
+        "label": "Linktree",
+        "url": "https://linktr.ee/piaopiaoclass"
+      }
     ]
   }
 ]

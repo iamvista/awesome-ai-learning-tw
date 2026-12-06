@@ -43,4 +43,12 @@ Choose one:
 2. Your resources are assigned to stages and audiences, and you are asked to review the result.
 3. Nothing is published until you confirm. The maintainer adds the English and Japanese translations.
 
+## Found a page about you that you never applied for?
+
+The maintainer sometimes prepares a page for a teacher from public web pages, marks it "Preview draft", and then invites the person to confirm. If you see your own page:
+
+- **To join**: confirm using one of the methods above, or add more resources, and the preview label will be removed.
+- **To change it**: tell us what to change; your information always takes precedence.
+- **To opt out**: open an issue or send a message and the whole page will be removed promptly, no reason needed.
+
 Your listing always follows the information you provide. To change or remove it, open an issue or send a message at any time.

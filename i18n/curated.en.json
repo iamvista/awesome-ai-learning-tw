@@ -100,20 +100,108 @@
       "intro": "Author and trainer, and maintainer of this map. Teaches office workers, creators, business owners and researchers to bring AI into their own work, from prompting and content creation to vibe coding and AI agents.",
       "audience": "Office workers, content creators, business owners and founders, teachers, graduate students and researchers",
       "sites": {
-        "vista.tw": ["Personal site: practical AI articles, a free resource library and handbooks", "Everyone"],
-        "lab.vista.tw": ["Free in-browser tools, from prompting and delegation to content creation", "Office workers, creators"],
-        "builder.tw": ["AI Builder Academy for non-engineers: use AI to actually build things", "Office workers, creators, business owners"],
-        "writers.tw": ["Chinese writing in the AI era: use AI for speed while keeping your own voice", "Writers, creators"],
-        "inno.tw": ["Teardowns of how companies and individuals use AI to redesign business models and work", "Business owners, office workers"],
-        "researcher.tw": ["Researcher Base: AI resources for academic research and writing", "Graduate students, researchers, university faculty"],
-        "slides.vista.tw": ["Public slide decks on AI topics", "Office workers, teachers, trainers"],
-        "deck.researcher.tw": ["Researcher Base teaching slide library", "Graduate students, university faculty"],
-        "empower.tw": ["Empower Academy: an AI skills map and learning paths", "Office workers, professionals"],
-        "content.tw": ["An AI content operating system for companies and teams", "Companies, teams"],
-        "founders.tw": ["Founders: a membership-based online salon", "Professionals turning their expertise into a business"],
-        "learn.vista.tw": ["Vista Academy: course registration and the student area", "Course participants"]
+        "vista.tw": [
+          "Personal site: practical AI articles, a free resource library and handbooks",
+          "Everyone"
+        ],
+        "lab.vista.tw": [
+          "Free in-browser tools, from prompting and delegation to content creation",
+          "Office workers, creators"
+        ],
+        "builder.tw": [
+          "AI Builder Academy for non-engineers: use AI to actually build things",
+          "Office workers, creators, business owners"
+        ],
+        "writers.tw": [
+          "Chinese writing in the AI era: use AI for speed while keeping your own voice",
+          "Writers, creators"
+        ],
+        "inno.tw": [
+          "Teardowns of how companies and individuals use AI to redesign business models and work",
+          "Business owners, office workers"
+        ],
+        "researcher.tw": [
+          "Researcher Base: AI resources for academic research and writing",
+          "Graduate students, researchers, university faculty"
+        ],
+        "slides.vista.tw": [
+          "Public slide decks on AI topics",
+          "Office workers, teachers, trainers"
+        ],
+        "deck.researcher.tw": [
+          "Researcher Base teaching slide library",
+          "Graduate students, university faculty"
+        ],
+        "empower.tw": [
+          "Empower Academy: an AI skills map and learning paths",
+          "Office workers, professionals"
+        ],
+        "content.tw": [
+          "An AI content operating system for companies and teams",
+          "Companies, teams"
+        ],
+        "founders.tw": [
+          "Founders: a membership-based online salon",
+          "Professionals turning their expertise into a business"
+        ],
+        "learn.vista.tw": [
+          "Vista Academy: course registration and the student area",
+          "Course participants"
+        ]
       },
-      "channels": ["YouTube: Vista Cheng", "Newsletter (Substack)", "GitHub: iamvista"]
+      "channels": [
+        "YouTube: Vista Cheng",
+        "Newsletter (Substack)",
+        "GitHub: iamvista"
+      ]
+    },
+    "anngus": {
+      "name": "Chung Ting (鍾婷)",
+      "intro": "Media professional, marketer, author and trainer-consultant with nearly 20 years in retail marketing, and president of the 中華自媒體暨部落客協會 (a self-media and blogger association). As an AI empowerment strategy consultant, she writes about AI and human–machine collaboration, self-media and digital transformation.",
+      "audience": "Independent media creators, content creators, business owners and brand teams",
+      "sites": {
+        "方格子：鍾婷的AI元宇宙": [
+          "Articles on AI, self-media and brand observation (vocus)",
+          "Creators, brand teams"
+        ],
+        "SpeakerMedia 部落格": [
+          "Articles on AI",
+          "To be confirmed by the author"
+        ]
+      },
+      "channels": [
+        "YouTube",
+        "Facebook",
+        "LinkedIn",
+        "Portaly"
+      ]
+    },
+    "mr-corn": {
+      "name": "Mr. Corn (黃昱銘)",
+      "intro": "Trainer and cross-disciplinary consultant who helps small businesses and universities solve problems, combining cross-industry experience, a director’s eye and a consultant’s thinking into AI solutions. Founder of the YouTube channel AI is Fun!",
+      "audience": "Small and medium businesses, university and community college learners, video creators",
+      "sites": {},
+      "channels": [
+        "YouTube: AI 好好玩 - AI is Fun!",
+        "Facebook: AI咒術師 (AI Prompter)",
+        "Instagram: AI咒術師 (AI Prompter)",
+        "TikTok: AI咒術師 (AI Prompter)",
+        "Facebook: Mr. Corn",
+        "Portaly"
+      ]
+    },
+    "piaopiao": {
+      "name": "Teacher Piaopiao (蔡雅琦)",
+      "intro": "The first teacher of creative LINE sticker design and a bestselling author, dedicated to showing the world the best of Taiwan and enriching lives through design and imagination. Lately she shares how she uses AI for education, creativity and everyday life.",
+      "audience": "Students and followers learning creative design and AI applications",
+      "sites": {},
+      "channels": [
+        "YouTube",
+        "Facebook",
+        "Instagram",
+        "LINE TODAY channel",
+        "Linktree"
+      ]
     }
   }
 }

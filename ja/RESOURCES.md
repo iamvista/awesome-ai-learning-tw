@@ -6,7 +6,7 @@
 
 > 掲載リソースのほとんどは繁体字中国語です。タイトルと説明は日本語訳です。
 
-全 190 件を種類別に並べています。⭐ は各種類でまず見てほしいものです。有料の講座とハンドブックは [PRODUCTS.md](PRODUCTS.md) にあります。
+全 197 件を種類別に並べています。⭐ は各種類でまず見てほしいものです。有料の講座とハンドブックは [PRODUCTS.md](PRODUCTS.md) にあります。
 
 ## 無料ツール（49）
 
@@ -119,12 +119,13 @@
 | [博士の P は prompt の P ではない：大学院生の判断力を守る戦い](https://deck.researcher.tw/decks/phd-not-prompt/) | 思考の外注のリスクと、3つの外注基準を扱う百枚のスライド | [00](stations/00-boundaries.md) |
 | [AI エージェントを研究の副操縦士に](https://deck.researcher.tw/decks/research-copilot/) | チャットツールとエージェントの違い、副操縦士と代筆の境界 | [08](stations/08-agent.md)、[00](stations/00-boundaries.md) |
 
-## 記事（98）
+## 記事（102）
 
 | リソース | 説明 | ステージ |
 |---|---|---|
 | [AI に動いてもらう前に、依頼書を書いておく](https://www.vista.tw/blog/brief-ai-agent-before-it-acts/) ⭐ | AI エージェントに任せる前に、目的・材料・形式を書き出す方法 | [08](stations/08-agent.md) |
 | [AI 能力マップ：5段階のレベル定義](https://empower.tw/map/) ⭐ | AI Beginner から Leader までの5段階の能力を定義 | [01](stations/01-getting-started.md)、[09](stations/09-adoption.md) |
+| [【AI リーダー私的サロン】派手さはなくても引き合う力：AI の共学から越境ビジネスの共栄へ](https://vocus.cc/article/6b0e8433fd897800017702b9) | AILeader Hub のオンライン共学からリアル交流までの記録 | [09](stations/09-adoption.md) |
 | [同じ作業を5回やったら、ツールにする時だ](https://www.vista.tw/blog/turn-repeated-work-into-tools/) | 5回目の繰り返し作業を Claude Code のスキルに変える方法 | [08](stations/08-agent.md)、[06](stations/06-automation.md) |
 | [一人会社の次の一歩：社員がいなくてもチームのように回る、AI 無人会社](https://www.vista.tw/blog/ai-unmanned-company/) | 朝のレポート担当の執事を例に、無人会社の仕組みを説明 | [08](stations/08-agent.md)、[06](stations/06-automation.md) |
 | [Vibe Coding を独学して10か月、52のプロジェクトを作った](https://www.vista.tw/blog/vibe-coding-ten-months-52-projects/) | 10か月の Vibe Coding 独学で作ったプロジェクトと時系列の振り返り | [07](stations/07-vibe-coding.md) |
@@ -216,17 +217,23 @@
 | [Gemini Notebook 進化ガイド：ノートツールから音声学習コーチへ、自分だけの AI スタジオを作る](https://www.vista.tw/blog/notebooklm-evolution-guide-from-note-taking-tool-to/) | Gemini Notebook をノートから音声学習まで使う方法 | [05](stations/05-knowledge.md) |
 | [AI 学習と活用の行動ガイド：会社員のための実践ハンドブック](https://www.vista.tw/blog/ai-action-guide-to-learning-and-application/) | 会社員が AI を学び、活用するための行動ガイド | [01](stations/01-getting-started.md) |
 | [AI を第二の脳に：スライドを作っているのではなく、影響力を設計している！](https://www.vista.tw/blog/turn-ai-into-your-second-brain/) | AI で説得力とストーリーを設計し、プレゼンを作る | [03](stations/03-daily-work.md) |
+| [AI の台頭で、あなたは置き換えられた？それとも進化した？](https://vocus.cc/article/67d1141afd89780001b8f89c) | ポッドキャストから考える AI 時代の仕事と能力 | [00](stations/00-boundaries.md) |
 | [執筆コーチ Vista が教える、ChatGPT で引き込まれるセールスコピーを書く方法](https://www.vista.tw/blog/writing-coach-vista-teaches-you-to/) | ChatGPT でセールスコピーを書く方法 | [04](stations/04-content.md)、[02](stations/02-prompting.md) |
+| [AI は個人メディアの創作の自由をどう支えるか](https://vocus.cc/article/67901851fd89780001c5000a) | 個人メディア運営者が AI でコンテンツを回す方法 | [04](stations/04-content.md) |
+| [AI が人間に取って代わるかを問うのはもうやめよう：人と AI の協働を支える六つの考え方](https://vocus.cc/article/67477087fd89780001a03291) | AI と協働するための六つの核となる考え方 | [00](stations/00-boundaries.md) |
 | [Vibe Coding ガイド：非エンジニアが、アイデアから公開まで](https://builder.tw/guides/) | Vibe Coding の定義、テーマ選び、ツール選び、検収を解説 | [07](stations/07-vibe-coding.md) |
 | [学習パス：3つのルート、行き先は同じ山頂](https://empower.tw/paths/) | Builder、Content、Research の3つのパス | [01](stations/01-getting-started.md)、[09](stations/09-adoption.md) |
 | [Builder パス：ゼロから最初の AI 作品を作る](https://empower.tw/paths/builder/) | Builder パスの4段階。各段階が作品で締めくくられる | [07](stations/07-vibe-coding.md) |
 | [Content パス：自走するコンテンツシステムを作る](https://empower.tw/paths/content/) | Content パスの4段階。戦略からコンテンツシステムまで | [04](stations/04-content.md) |
 
-## チャンネル（1）
+## チャンネル（4）
 
 | リソース | 説明 | ステージ |
 |---|---|---|
 | [Vista Cheng YouTube チャンネル](https://www.youtube.com/@vistacheng) | Vista の YouTube チャンネルの入口 | [01](stations/01-getting-started.md) |
+| [AI 好好玩 - AI is Fun!（YouTube チャンネル）](https://www.youtube.com/@AIisFunAI) | 玉米老師の AI 解説動画チャンネル | [01](stations/01-getting-started.md) |
+| [漂漂老師の LINE TODAY チャンネル](https://today.line.me/tw/v3/publisher/109260) | AI を教育・創作・生活に生かす記事 | [04](stations/04-content.md) |
+| [漂漂老師の YouTube チャンネル](https://www.youtube.com/@piaopiao) | クリエイティブデザインと AI 活用の解説動画 | [04](stations/04-content.md) |
 
 ## ニュースレター（1）
 

@@ -12,26 +12,36 @@ Author and trainer, and maintainer of this map. Teaches office workers, creators
 
 - **For**: Office workers, content creators, business owners and founders, teachers, graduate students and researchers
 - **Listed**: 190 free resources, 11 paid extras
+- [Full page](creators/vista.md)
 
-### Websites
+## Chung Ting (鍾婷)
 
-| Site | What it offers | For |
-|---|---|---|
-| [vista.tw](https://www.vista.tw/) | Personal site: practical AI articles, a free resource library and handbooks | Everyone |
-| [lab.vista.tw](https://lab.vista.tw/) | Free in-browser tools, from prompting and delegation to content creation | Office workers, creators |
-| [builder.tw](https://builder.tw/) | AI Builder Academy for non-engineers: use AI to actually build things | Office workers, creators, business owners |
-| [writers.tw](https://writers.tw/) | Chinese writing in the AI era: use AI for speed while keeping your own voice | Writers, creators |
-| [inno.tw](https://inno.tw/) | Teardowns of how companies and individuals use AI to redesign business models and work | Business owners, office workers |
-| [researcher.tw](https://researcher.tw/) | Researcher Base: AI resources for academic research and writing | Graduate students, researchers, university faculty |
-| [slides.vista.tw](https://slides.vista.tw/) | Public slide decks on AI topics | Office workers, teachers, trainers |
-| [deck.researcher.tw](https://deck.researcher.tw/) | Researcher Base teaching slide library | Graduate students, university faculty |
-| [empower.tw](https://empower.tw/) | Empower Academy: an AI skills map and learning paths | Office workers, professionals |
-| [content.tw](https://content.tw/) | An AI content operating system for companies and teams | Companies, teams |
-| [founders.tw](https://founders.tw/) | Founders: a membership-based online salon | Professionals turning their expertise into a business |
-| [learn.vista.tw](https://learn.vista.tw/) | Vista Academy: course registration and the student area | Course participants |
+> **Preview draft**: compiled by the maintainer from public pages and awaiting the author's confirmation. Authors who want changes or removal: see JOIN.md.
 
-### Channels
+Media professional, marketer, author and trainer-consultant with nearly 20 years in retail marketing, and president of the 中華自媒體暨部落客協會 (a self-media and blogger association). As an AI empowerment strategy consultant, she writes about AI and human–machine collaboration, self-media and digital transformation.
 
-- [YouTube: Vista Cheng](https://www.youtube.com/@vistacheng)
-- [Newsletter (Substack)](https://iamvista.substack.com/)
-- [GitHub: iamvista](https://github.com/iamvista)
+- **Brands and communities**: 鍾婷的AI元宇宙、AILeader Hub
+- **For**: Independent media creators, content creators, business owners and brand teams
+- **Listed**: 4 free resources, 1 paid extras
+- [Full page](creators/anngus.md)
+
+## Mr. Corn (黃昱銘)
+
+> **Preview draft**: compiled by the maintainer from public pages and awaiting the author's confirmation. Authors who want changes or removal: see JOIN.md.
+
+Trainer and cross-disciplinary consultant who helps small businesses and universities solve problems, combining cross-industry experience, a director’s eye and a consultant’s thinking into AI solutions. Founder of the YouTube channel AI is Fun!
+
+- **Brands and communities**: AI好好玩、AI咒術師
+- **For**: Small and medium businesses, university and community college learners, video creators
+- **Listed**: 1 free resources, 0 paid extras
+- [Full page](creators/mr-corn.md)
+
+## Teacher Piaopiao (蔡雅琦)
+
+> **Preview draft**: compiled by the maintainer from public pages and awaiting the author's confirmation. Authors who want changes or removal: see JOIN.md.
+
+The first teacher of creative LINE sticker design and a bestselling author, dedicated to showing the world the best of Taiwan and enriching lives through design and imagination. Lately she shares how she uses AI for education, creativity and everyday life.
+
+- **For**: Students and followers learning creative design and AI applications
+- **Listed**: 2 free resources, 0 paid extras
+- [Full page](creators/piaopiao.md)

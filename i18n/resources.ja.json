@@ -1,203 +1,838 @@
 {
-"post-brief-ai-agent-before-it-acts": {"title":"AI に動いてもらう前に、依頼書を書いておく","desc":"AI エージェントに任せる前に、目的・材料・形式を書き出す方法"},
-"post-turn-repeated-work-into-tools": {"title":"同じ作業を5回やったら、ツールにする時だ","desc":"5回目の繰り返し作業を Claude Code のスキルに変える方法"},
-"post-ai-unmanned-company": {"title":"一人会社の次の一歩：社員がいなくてもチームのように回る、AI 無人会社","desc":"朝のレポート担当の執事を例に、無人会社の仕組みを説明"},
-"post-vibe-coding-ten-months-52-projects": {"title":"Vibe Coding を独学して10か月、52のプロジェクトを作った","desc":"10か月の Vibe Coding 独学で作ったプロジェクトと時系列の振り返り"},
-"post-vibe-coding-knowledge-islands": {"title":"800本超の資源を、歩いて回れる島に作り上げた","desc":"Vibe Coding で800本の資源を3Dの群島にした記録"},
-"post-ai-fake-references-check": {"title":"AI が挙げた参考文献、何本開いて確かめましたか？","desc":"AI が示した参考文献が実在するかを確かめる方法"},
-"post-ai-content-five-layer-system": {"title":"AI を質問応答マシンにするのはやめよう：一人で複数プラットフォームを回す、コンテンツ制作の5層システム","desc":"コンテンツ制作を5層に分け、一人で複数プラットフォームを支える構成"},
-"post-ai-tool-requirements-five-part-spec": {"title":"AI が思い通りに作れないのは、要件が伝わっていないから","desc":"AI に小さなツールを頼む前に書く、5段構成の要件"},
-"post-seo-geo-trends-2026": {"title":"2027年の SEO・AEO・GEO 攻略：年内に済ませたい7つのこと。Google にも ChatGPT にも見つけてもらうために","desc":"年内に7つの対策を済ませ、検索にも AI にも見つかるサイトにする"},
-"post-course-recording-system-two-hotkeys": {"title":"自分用の講座収録システムを作ったら、最後に残ったのは2つのキーだけだった","desc":"2つのキーだけで動く講座収録システムの作り方"},
-"post-ai-adoption-start-from-pain-points": {"title":"AI 導入は仕事の困りごとから：中小企業は奇跡を待たない","desc":"中小企業が仕事の困りごとから AI 導入を始める方法"},
-"post-ai-product-development-clarity-over-code": {"title":"AI プロダクト開発で最大の壁は技術ではなく、言葉にして伝えること","desc":"AI プロダクト開発の壁は、要件をはっきり伝えること"},
-"post-ai-copywriting-four-elements": {"title":"AI の文章が「広報担当っぽい」のはなぜ？ 役割・タスク・文脈・形式の4つを足すと変わる","desc":"役割・タスク・文脈・形式を足して、AI のコピーを的確にする"},
-"post-six-platforms-content-production-line": {"title":"6つのプラットフォームをどう両立する？ 必要なのは文才ではなく、効率のよい制作ライン","desc":"制作ラインの発想で、1本の内容を6つのプラットフォームに展開"},
-"post-ai-video-marketing-fast-cheap": {"title":"AI で動画マーケティングを速く安く：編集を5時間から30分に縮める中小企業の3段階","desc":"中小企業が AI で動画編集を短縮する3段階の道筋"},
-"post-ai-for-export-teams": {"title":"輸出チームはどう AI を使う？ 作業量を半分にする5つの場面","desc":"輸出チームが AI で作業量を半減させる5つの場面"},
-"post-aeo-for-content-creators": {"title":"クリエイターのための AEO 入門ガイド","desc":"内容が AI 検索に引用されるようにする AEO の入門"},
-"post-de-ai-writing-checklist": {"title":"「AI が書いた文章みたい」と読者に言われたら：中国語書き手のための「AI っぽさ」消しチェックリスト","desc":"中国語で書く人向けの、「AI っぽさ」を消すチェックリスト"},
-"post-vibe-coding-idea-sources": {"title":"私の Vibe Coding のアイデアはこうして生まれた：40の AI ツールの裏にある4つの源","desc":"Vibe Coding のアイデアが生まれる4つの源を整理"},
-"post-ai-army-delegation-pipeline": {"title":"何でも自分で抱えない：AI 軍団に仕事を任せる6ステップのワークフロー","desc":"仕事を AI 軍団に任せるための6ステップのワークフロー"},
-"post-ai-video-editing-workflow": {"title":"動画編集を AI に任せた：半日で「素材を入れれば完成品が出る」編集ワークフローができた","desc":"AI に編集を任せる「素材から完成品まで」のワークフロー"},
-"post-vibe-coding-quotes-wall": {"title":"2000本超の記事から、名言の壁を作った：プログラムが書けなくても Vibe Coding でプロダクトは作れる","desc":"Vibe Coding で2000本の記事を名言の壁にした事例"},
-"post-knowledge-worker-digital-assets": {"title":"ナレッジワーカーのデジタル資産：AI でスライド庫とツール実験室を作った","desc":"AI でスライドとツールを長期のデジタル資産に育てる"},
-"post-claude-code-army-three-months": {"title":"3か月、一人、Claude Code という軍隊：AI で一シーズン分の事業の土台を築いた方法","desc":"一人が Claude Code で3か月かけて事業の土台を築いた記録"},
-"post-daily-review-pulse-dashboard": {"title":"毎日の振り返りが、声をかけてくれるダッシュボードに育つまで：コードを1行も書かない無人会社の記録","desc":"音声での振り返りを、リマインドするダッシュボードにつなぐ"},
-"post-geo-check-tutorial": {"title":"GEO チェッカーの使い方：あなたの名前は AI の答えに出てくる？","desc":"GEO チェッカーの使い方。名前が AI の答えに出るかを確認"},
-"post-claude-code-first-facebook-ad": {"title":"Claude Code で人生初の Facebook 広告を出した：初心者が踏んだ5つの落とし穴と、見つけた抜け道","desc":"Claude Code で Facebook 広告を出す時の5つの落とし穴"},
-"post-houlong-vibe-coding": {"title":"4時間で、後龍の人たちが自分たちの公式サイトを作った","desc":"未経験の受講者が4時間で自分のサイトを作った講座の記録"},
-"post-ai-marketing-workflow": {"title":"職場サバイバルガイド：AI はあなたを奪わないが、AI ワークフローを持つ人は奪う","desc":"AI マーケティングのワークフローを作る、職場向け実践ガイド"},
-"post-vibe-coding-lawyer-website": {"title":"ある弁護士の2.5時間：「プログラムは自分に関係ない」から、自分の手でサイトを公開するまで","desc":"非エンジニアが2.5時間でサイトを公開するまでの過程"},
-"post-codex-skill-commercial-visuals": {"title":"AI での画像生成の経験を、繰り返し使える Codex スキルにする方法","desc":"AI 画像生成の流れを、再利用できる Codex スキルにする"},
-"post-sme-ai-agent-efficiency": {"title":"AI とおしゃべりするのはやめよう：中小企業が AI エージェントで業務効率を上げる方法","desc":"中小企業が仕事を AI エージェントに任せるやり方"},
-"post-clean-youtube-transcript-tool": {"title":"YouTube の文字起こしが汚くて重複だらけ？ 午前中でクリーンなオープンソースツール video-notes を作った","desc":"Vibe Coding で作った、きれいな YouTube 文字起こしツール"},
-"post-ai-content-flywheel": {"title":"ひらめきは尽きず、発信は楽に：無料の AI ツールでコンテンツのフライホイールを作る","desc":"無料の AI ツールで9工程のコンテンツ制作ラインをつなぐ"},
-"post-turn-your-skill-into-a-recipe-card": {"title":"できるのに毎回説明し直していることは、1枚のカードにする価値がある：得意技を AI の取扱説明書にする","desc":"得意技を AI 向けの取扱説明書として書き出す方法"},
-"post-turn-your-workflow-into-a-skill": {"title":"コンテンツ制作ラインを1つのスキルにした：AI にレシピカードを渡せば、毎回プロンプトを打ち直さなくていい","desc":"コンテンツ制作ラインをワンコマンドで呼べるスキルにまとめる"},
-"post-marketer-vibe-coding": {"title":"マーケターの頭に、ようやく手が追いついた：Vibe Coding でアイデアを当日に公開作品へ","desc":"マーケターが Vibe Coding でアイデアを当日に公開する"},
-"post-where-smes-start-ai-transformation": {"title":"中小企業のデジタル化はどこから？ 経営者がまず AI を使う、頻度の高い5つの場面","desc":"中小企業の経営者が最初に AI を使う、よくある5つの場面"},
-"post-claude-anytype-notes-that-talk-back": {"title":"ノートが返事をし始めたら：Claude × Anytype の9つの活用法で、第二の脳を考える仕事仲間に","desc":"Claude と Anytype をつなぐ、仕事での9つの使い方"},
-"post-claude-read-your-notes-anytype-mcp-guide": {"title":"Claude にノートを読ませる：会社員のための Anytype × MCP 第二の脳入門","desc":"初心者が Claude を Anytype につなぐ入門手順"},
-"post-ai-persona-generator-guide": {"title":"一人で、チームとして生きる：10分で複数の AI 分身を設定できる「AI ペルソナジェネレーター」を作った","desc":"ツールで複数の AI 分身のペルソナを設定する方法"},
-"post-ai-agent-era-decompose-your-workflow": {"title":"AI 活用の出発点はツール選びではなく、ワークフローの分解：AI エージェントと Vibe Coding 元年のあなたへ","desc":"AI を使う前に、自分のワークフローを分解する"},
-"post-voicenotes-mcp-content-production-pipeline": {"title":"ひらめきは待ってくれない：MCP で Voicenotes とコンテンツ制作スキルをつなぎ、音声を記事にする完全な方法","desc":"MCP で音声メモを記事にする流れ"},
-"post-mcp-second-brain-obsidian-anytype": {"title":"第二の脳の次の一歩：Obsidian と Anytype に MCP を入れる","desc":"Obsidian と Anytype に MCP を入れる方法"},
-"post-vibe-coding-personal-site": {"title":"ゼロから Vibe Coding で個人サイトを作る：書き手も週末に自分の看板を公開できる","desc":"書き手が Vibe Coding で週末に個人サイトを公開する"},
-"post-stop-collecting-design-ai-workflow": {"title":"AI ツールを集めるだけはやめよう：4ステップでワークフローを設計し、第二の AI 波に乗る","desc":"4ステップで自分の AI ワークフローを設計する"},
-"post-ai-copywriting-method": {"title":"AI コピーライティングの4ステップ：正しいけれど温度がない文章から、もう一度読みたくなる文章へ","desc":"AI でコピーを書くための4ステップの方法"},
-"post-knowledge-coach-system": {"title":"160本の記事を Claude Code に取り込んだら、個人の実践コーチができた","desc":"記事を Claude Code に取り込み、個人の実践コーチにする"},
-"post-ai-secretary-team": {"title":"Claude Code で8人の秘書チームを作った","desc":"Claude Code で8人の仮想秘書チームを組む方法"},
-"post-why-now-best-time-learn-claude-code": {"title":"なぜ今が Claude Code を学ぶ最良のタイミングなのか？","desc":"今 Claude Code を学び始めるのがよい理由を説明"},
-"post-claude-code-liberal-arts-guide": {"title":"Claude Code でプログラミング：文系・ゼロからの完全独学ガイド（プラン、インストール、ロードマップ）","desc":"文系の初心者が Claude Code を独学するプランとロードマップ"},
-"post-how-i-designed-ai-publish-pipeline": {"title":"AI 公開パイプラインの設計方法：6段階で、記事づくりを4時間から40分に","desc":"AI 公開パイプラインを6段階で設計した考え方"},
-"post-how-professionals-leverage-ai-agents": {"title":"会社員は AI エージェントをどう使う？ AI に聞くから、AI にやってもらうへの転換","desc":"AI エージェントとチャットボットの違いと、3つの導入場面"},
-"post-vibe-coding-build-event-registration": {"title":"Vibe Coding でイベント申込システムを作る：非エンジニアの実開発レビュー","desc":"非エンジニアが Vibe Coding でイベント申込システムを作った"},
-"post-vibe-coding-natural-language-creation": {"title":"Vibe Coding：プログラムが書けなくても、自然言語でデジタル作品を作れる","desc":"コードを書かず、自然言語でデジタル作品を作る"},
-"post-ai-content-factory-system": {"title":"AI でコンテンツ制作ライン一式を組んだ：1本の記事が自動で6種類の成果物に","desc":"1本の記事が自動で6種類の成果物になるコンテンツシステム"},
-"post-claude-code-content-creation-workflow": {"title":"AI が書くだけでなく、調査・レイアウト・公開までやってくれたら：Claude Code で作ったコンテンツ制作ライン","desc":"Claude Code で調査から公開までをつなぐコンテンツライン"},
-"post-claude-code-for-knowledge-workers": {"title":"Claude Code はエンジニア専用ではない：ナレッジワーカーが驚く5つの実践的な使い方","desc":"ナレッジワーカーが Claude Code を使う5つの実践例"},
-"post-sme-ai-adoption-key-points": {"title":"中小企業の AI 導入、5つの要点：AI のための AI にせず、現実的な活用を","desc":"中小企業が AI を導入する際の5つの現実的な提案"},
-"post-ai-voice-diary-database": {"title":"もう日記を「書く」のはやめた：AI のおかげで「話す」ようになり、人生がデータベースになった","desc":"音声と AI で日記を整理し、検索できるデータベースにする"},
-"post-ai-learning-not-making-you-dumb": {"title":"AI はあなたを愚かにしないが、強くもしない：脳を守る AI 学習法","desc":"認知の丸投げを避ける、脳を守る AI 学習法"},
-"post-ulysses-claude-mcp-writing-workflow": {"title":"Ulysses + Claude + MCP：AI で動くスマートな執筆システムを作り、生産性を倍にする","desc":"Ulysses に Claude と MCP を組み合わせた執筆システム"},
-"post-ai-board-meeting-method": {"title":"AI 役員会メソッド：議論するほど考えが明確になる対話法","desc":"AI に3つの役を演じさせて議論し、アイデアを練る"},
-"post-anytype-claude-second-brain": {"title":"Anytype を使ってみて：Claude と組み合わせ、AI で動く第二の脳を作ってノートを生きたものに","desc":"Anytype と Claude で第二の脳を作る"},
-"post-turn-teaching-into-long-term-assets-with-ai": {"title":"講師のデジタル資産管理術：AI で授業の経験を、複利で育つ仕組みにする","desc":"講師が AI で授業の経験を整理し、長期の資産にする"},
-"post-chatgpt-writing-coach": {"title":"ChatGPT を執筆コーチに！ 5ステップで創作のひらめきを引き出す","desc":"5ステップで ChatGPT を執筆コーチにする"},
-"post-ai-reading-revolution": {"title":"「頑張って読む」のはもうやめよう。AI が読書効率と知識の吸収を書き換えている","desc":"AI で今の時代に合う読書と吸収の仕組みを作る"},
-"post-let-ai-become-a-thinking-partner": {"title":"AI を答えを出す機械ではなく、考える相棒に","desc":"簡単なことは自分で、複雑なことは枠組みを渡して AI に"},
-"post-ai-note-taking-is-not-only-fast-but": {"title":"AI ノートは速いだけではない。長期的な強みを作る秘密兵器","desc":"AI ノートで長期的な強みを積み上げる方法"},
-"post-how-to-use-ai-tools-to": {"title":"AI ツールで講演内容を素早く要約・整理する方法","desc":"AI ツールで講演の内容を要約し、整理する方法"},
-"post-ask-questions-like-an-expert-and": {"title":"専門家のように質問し、専門的なフィードバックを得る","desc":"専門家のように生成 AI へ質問する方法"},
-"post-facing-the-advent-of-the-era": {"title":"生成 AI の時代に向き合う：会社員のための AI 行動ガイド","desc":"会社員が生成 AI を使うための行動ガイド"},
-"post-notebooklm-evolution-guide-from-note-taking-tool-to": {"title":"Gemini Notebook 進化ガイド：ノートツールから音声学習コーチへ、自分だけの AI スタジオを作る","desc":"Gemini Notebook をノートから音声学習まで使う方法"},
-"post-ai-action-guide-to-learning-and-application": {"title":"AI 学習と活用の行動ガイド：会社員のための実践ハンドブック","desc":"会社員が AI を学び、活用するための行動ガイド"},
-"post-turn-ai-into-your-second-brain": {"title":"AI を第二の脳に：スライドを作っているのではなく、影響力を設計している！","desc":"AI で説得力とストーリーを設計し、プレゼンを作る"},
-"post-writing-coach-vista-teaches-you-to": {"title":"執筆コーチ Vista が教える、ChatGPT で引き込まれるセールスコピーを書く方法","desc":"ChatGPT でセールスコピーを書く方法"},
-"post-collaborate-with-ai-to-write-an": {"title":"AI と協力して、中身の濃い記事を書こう！","desc":"AI と協力して記事を書き、ハルシネーションを避ける"},
-"post-ai-asking-power-and-voice": {"title":"プロンプトは古くなるが、あなたは古くならない：AI で実行が安くなった後に価値を持つのは、問う力と自分の声","desc":"AI で実行が安くなった後に価値を持つ、問う力と自分の声"},
-"vista-resources-library": {"title":"無料リソースライブラリ","desc":"Vista がまとめた無料ダウンロード資料の総合インデックス"},
-"vista-topic-ai": {"title":"AI 実践活用ガイド","desc":"テーマ別に Vista の AI 記事を集めた入口"},
-"free-ai-content-system-blueprint": {"title":"AI コンテンツ制作システムの設計図","desc":"5層の制作ラインと4つのストーリー枠組みを1枚の図で説明"},
-"free-company-of-none-kit": {"title":"無人会社スタートキット","desc":"業務の棚卸し表、AI 社員の設定カード、90日計画を収録"},
-"free-teaching-ai-prep-checklist": {"title":"講師向け AI 授業準備セルフチェックリスト","desc":"講師が授業前に自問する28項目のチェックリスト"},
-"free-lecture-recording-checklist": {"title":"オンライン講座の収録チェックリスト","desc":"収録前・収録中・収録後に各5項目を確認"},
-"free-ai-brand-guide": {"title":"AI 時代のパーソナルブランド構築ガイド","desc":"ブランドの位置づけ5ステップと AI ツール活用のエッセンス"},
-"free-ai-startup-leadership": {"title":"AI 時代の起業リーダーシップ（エッセンス版）","desc":"組織の新しい形と、アイデアを収入に変える方法のエッセンス版"},
-"free-vibecoding-slides": {"title":"無料の解説スライド：ゼロから学ぶ Vibe Coding","desc":"書籍に対応したオンライン解説スライドで、そのまま閲覧可能"},
-"book-vibecoding": {"title":"『零基礎學 Vibe Coding』（ゼロから学ぶ Vibe Coding）","desc":"AI でサイト、アプリ、自動化ツールを作る方法を学ぶ本"},
-"book-company-of-none": {"title":"『AI 無人公司』（AI 無人会社）","desc":"一人と AI チームでの会社運営を解説、2027年1月7日発売"},
-"book-copywriting": {"title":"『慢讀秒懂數位好文案』（じっくり読んで秒で分かるデジタル文案）","desc":"文案づくりの入門書。第3版で AI 時代の書き方を扱う"},
-"newsletter-vista": {"title":"Vista ニュースレター","desc":"Vista のニュースレター。記事と資源の更新をメールで受信"},
-"channel-youtube-vistacheng": {"title":"Vista Cheng YouTube チャンネル","desc":"Vista の YouTube チャンネルの入口"},
-"handbook-ai-agent-skill": {"title":"AI エージェントとスキルの学術ワークブック","desc":"Claude Code に文献確認と執筆を任せる方法。スキル付き"},
-"handbook-career-year-end-review": {"title":"年末の自己評価と面談パック","desc":"成果を棚卸しして自己評価を書く。AI が整理と点検を支援"},
-"handbook-career-resume-tech-interview": {"title":"履歴書と技術面接パック","desc":"実際の経験を履歴書にまとめる。AI が応募先向けの調整と深掘り質問を支援"},
-"handbook-career-interview-prep": {"title":"就職面接の準備パック","desc":"求人を分解して面接用のストーリー集を作る。AI が面接官役"},
-"handbook-career-salary-offer": {"title":"給与交渉とオファー評価パック","desc":"表計算でオファーを比較する。AI が整理と練習を支援"},
-"handbook-career-annual-review": {"title":"年間の振り返りと来年の目標パック","desc":"仕事と生活をまとめて振り返る。AI が記録を整理"},
-"handbook-career-manager-annual-plan": {"title":"管理職の年間計画パック","desc":"上位からの依頼を分解し、部門の年間計画を書く"},
-"lab-idea": {"title":"アイデア体質セルフチェック","desc":"観察・記録・思考・精錬・実行のどの力で詰まっているかを診断"},
-"lab-persona": {"title":"AI ペルソナジェネレーター","desc":"対話形式で、複数の AI 分身の設定を作成"},
-"lab-delegate": {"title":"AI 委任マップ","desc":"仕事を4象限に置き、AI に任せるものと自分で持つものを分ける"},
-"lab-recipe": {"title":"得意技のレシピカード","desc":"質問に答えて、得意技を AI が使えるレシピカードに書き出す"},
-"lab-viewpoint": {"title":"視点ファースト・ツール","desc":"ひらめきを整理して視点を絞り込み、AI 向けのプロンプトを作成"},
-"lab-readertime": {"title":"読者の時間・3つの関門","desc":"下書きを貼り、読者の時間を使う価値があるか3つの関門で確認"},
-"lab-discipline": {"title":"執筆習慣システム設計ツール","desc":"自分用の執筆システムを設計し、執筆習慣の契約書を作成"},
-"lab-vault": {"title":"ひらめき貯金帳","desc":"ひらめきの断片を集めて自動で分類し、執筆時に引き出す"},
-"lab-future-press": {"title":"未来のプレスリリース・ジェネレーター","desc":"まだ始まっていない計画のために、未来のプレスリリースを先に書く"},
-"lab-story": {"title":"ストーリー・ジェネレーター","desc":"物語の構造の枠組みで、ある経験をストーリーに整理"},
-"lab-morning-idea": {"title":"朝のアイデア収益化ツール","desc":"朝に書き留めたアイデアを3段階の商品ラダーに分解"},
-"lab-handoff": {"title":"これは任せるべき？ 判定ツール","desc":"8つのサインで、自分でやるか人と AI に任せるかを判断"},
-"lab-grounding": {"title":"アイデア具体化ツール","desc":"7ステップで頭の中のアイデアを実行可能な企画に整理"},
-"lab-converge": {"title":"ポジショニング絞り込みツール","desc":"3つの輪を使う絞り込み法で、自分の位置づけを見つける"},
-"lab-output-note": {"title":"アウトプットノート・ツール","desc":"アウトプットノートの4ステップで、読んだ本を行動に変える"},
-"lab-good-question": {"title":"良い質問への作り直しツール","desc":"元の質問を貼り、3ステップでより良い AI への質問に直す"},
-"lab-geo-check": {"title":"GEO チェッカー","desc":"自分の名前を実際に検索し、AI の答えに出るかを確認"},
-"lab-pillars": {"title":"コンテンツの柱プランナー","desc":"3つの問いで棚卸しし、3、4本のコンテンツの柱を選ぶ"},
-"lab-plan90": {"title":"90日タグ計画ジェネレーター","desc":"現在地を棚卸しして、90日のタグ計画を組む"},
-"lab-army": {"title":"AI 軍団編成ツール","desc":"日々のタスクを、自分・AI・人と AI の協力に振り分ける"},
-"lab-first-build": {"title":"Vibe Coding プロジェクト選びツール","desc":"3つの質問に答え、最初の Vibe Coding プロジェクトを選ぶ"},
-"lab-sub-detox": {"title":"AI サブスク断捨離チェック","desc":"契約を棚卸しし、継続・様子見・解約を判定"},
-"lab-commander": {"title":"AI 軍団司令官コンソール","desc":"指揮方針と委任テンプレートを設定し、4つの制度ファイルをダウンロード"},
-"lab-blindspot": {"title":"死角パトロール・ツール","desc":"着手前に4象限で死角を点検し、言い漏らした要件を補う"},
-"lab-video-starter": {"title":"映像制作スタートの4要素","desc":"4つの質問に答え、位置づけの一言と毎週のワークフローを入手"},
-"lab-short-hook": {"title":"ショート動画「小さな幸せ」フック・ジェネレーター","desc":"4つの質問に答え、15秒ショート動画のフック台本を3本作成"},
-"lab-video-qa": {"title":"動画の敵対的検収ツール","desc":"5つの敵対的な役を立て、編集済みの動画を審査"},
-"lab-prompt-skeleton": {"title":"プロンプト骨組みビルダー","desc":"役割・タスク・文脈・形式を補い、プロンプトの前後差を比較"},
-"lab-dashboard": {"title":"毎朝のあの1ページ","desc":"7つの指標を入力し、レポート作りに毎月かかる時間を算出"},
-"lab-taste-check": {"title":"Web デザインの「AI っぽさ」チェッカー","desc":"URL を入力し、10のルールで Web デザインの AI っぽさを点検"},
-"lab-factcheck": {"title":"転送情報ファクトチェッカー","desc":"SIFT の検証法で、転送された情報の出どころを追う"},
-"lab-prepublish": {"title":"報道の公開前リスクセルフチェック","desc":"報道内容にチェックを入れ、公開前の法的・倫理的リスクを点検"},
-"lab-line-group-post": {"title":"LINE グループ向けセグメント文案ジェネレーター","desc":"記事の URL を貼り、LINE グループごとの文案を作成"},
-"builder-quiz": {"title":"MVP 選びツール：最初の AI 作品は何を作るべき？","desc":"6つの質問に答え、最初に作るものの設計図を入手"},
-"builder-guides": {"title":"Vibe Coding ガイド：非エンジニアが、アイデアから公開まで","desc":"Vibe Coding の定義、テーマ選び、ツール選び、検収を解説"},
-"builder-mini-course-vibe-coding": {"title":"ゼロから学ぶ Vibe Coding（オンラインミニ講座）","desc":"5章21レッスン。要件の伝え方、デバッグから公開まで"},
-"builder-mini-course-ai-work": {"title":"未来を見据えた AI 仕事術（オンラインミニ講座）","desc":"7章18レッスン。AI を日々の仕事の流れに組み込む"},
-"builder-workshops": {"title":"ゼロから AI Builder ワークショップ：6時間で最初の AI 作品を作る","desc":"6時間の少人数実践ワークショップ。公開できる作品を持ち帰る"},
-"builder-blog-vibe-coding-2027-trends": {"title":"2027年の Vibe Coding：誰もが作れるようになった後、差はどこに出るのか","desc":"Vibe Coding の4つのトレンドと、1つの練習法を整理"},
-"builder-blog-why-ai-made-websites-look-alike": {"title":"AI で作ったサイトが、なぜ他の人と同じに見えるのか？","desc":"AI っぽさの見た目を分解。13のルールのサイト点検ツール付き"},
-"builder-blog-vibe-coding-demo-to-product": {"title":"Vibe Coding で作ったものが、なぜデモ止まりなのか？","desc":"週末の練習で、おもちゃとプロダクトを分ける4つの問い"},
-"builder-blog-vibe-coding-first-usable-system": {"title":"Vibe Coding の始め方：非エンジニアが最初の使えるシステムを作る。難しいのは技術ではない","desc":"要件を具体化する方法と、決済・個人情報・引き継ぎの問題"},
-"builder-blog-google-preferred-sources-guide": {"title":"Google の優先ソースとは？ サイト運営者が AI でボタンを追加する実践ガイド","desc":"AI でサイトに優先ソースのボタンを追加する方法"},
-"builder-blog-vibe-coding-to-agentic-engineering-2026": {"title":"勢い任せのコーディングから、規律あるエージェントエンジニアリングへ：2026年 Vibe Coding 進化ガイド","desc":"Agentic Engineering の採用データと事例を整理"},
-"builder-blog-boss-vibe-coding-class": {"title":"経営者が集まって Vibe Coding を学ぶ：壁は予算ではなく、AI を何に使えるか分からないこと","desc":"経営者が Vibe Coding を学んだ講座の記録と注意点"},
-"builder-blog-karin-live-stream-vibe-coding": {"title":"日本のアイドルの転身記：コードを1行も知らなかった彼女が、10日で配信システム一式を作った","desc":"非エンジニアが Claude Code で10日間かけて配信システムを作った"},
-"builder-blog-lead-magnet-email-sequence": {"title":"見知らぬ人から顧客へ：クリエイターが AI でリードマグネットとメール自動配信を自作する方法","desc":"リードマグネットとメール配信シーケンスを自作する方法"},
-"empower-map": {"title":"AI 能力マップ：5段階のレベル定義","desc":"AI Beginner から Leader までの5段階の能力を定義"},
-"empower-paths": {"title":"学習パス：3つのルート、行き先は同じ山頂","desc":"Builder、Content、Research の3つのパス"},
-"empower-paths-builder": {"title":"Builder パス：ゼロから最初の AI 作品を作る","desc":"Builder パスの4段階。各段階が作品で締めくくられる"},
-"empower-paths-content": {"title":"Content パス：自走するコンテンツシステムを作る","desc":"Content パスの4段階。戦略からコンテンツシステムまで"},
-"content-article-time-capsule": {"title":"時間にコンテンツを働かせる：あまり使われていない再利用の方法","desc":"時間の記録を付け、古いコンテンツを証拠として再利用する方法"},
-"founders-article-labor-divide": {"title":"資格は値下がりし、判断は値上がりする：AI 時代の4つの重要レポート。専門で食べていく人へ","desc":"2026年の4つのレポートから、AI が専門職に与える影響を整理"},
-"writers-deai-checklist": {"title":"中国語執筆の「AI っぽさ」消しチェックリスト","desc":"初稿や AI での推敲の後に、項目ごとに確認できる無料のリスト"},
-"writers-tools": {"title":"writers.tw ツールコーナー：執筆のための6つのブラウザツール","desc":"執筆の6段階別に分けた無料ツール。ローカルで動作しアップロードなし"},
-"writers-tool-ai-taste-check": {"title":"AI っぽさセルフチェッカー：文章を貼って、読み取れる AI 調を見つける","desc":"台湾の用字、半角句読点、AI 調の型を一文ずつ点検"},
-"writers-tool-opening-remix": {"title":"書き出しリメイク・ツール：型どおりの出だしを見つけて、具体的に書き直す","desc":"型どおりの書き出しと接続詞を照合し、具体的な書き直しの方向を示す"},
-"writers-tool-rhythm-map": {"title":"原稿のリズムマップ：長さだけでなく、文のリズムを見る","desc":"文と段落の長さの分布を描き、リズムが揃いすぎていないか確認"},
-"writers-tool-topic-scaffold": {"title":"テーマ選びの足場：思いつきを、書き切れる1つの題に絞る","desc":"4つの欄を埋めて、題が書き切れるかを確認"},
-"writers-tool-writing-boundary": {"title":"執筆の AI 境界カード：8つの段階で、どこまで AI に任せるか","desc":"執筆の8段階で AI に任せる度合いを示し、プロフィールを作成"},
-"writers-tool-quote-harvest": {"title":"名言抽出ツール：長文から、単独で発信できる一文を拾う","desc":"長文から SNS 向きの候補の一文を、サイン順に並べる"},
-"writers-resources": {"title":"リソースライブラリ：36の中国語執筆ツール","desc":"執筆の6段階別に、中国語執筆ツール36点を整理"},
-"inno-free-course": {"title":"イノベーションを分解する：持ち帰れる6つの方法（オンライン講座）","desc":"13の事例から、実行できる6つのイノベーション手法を再現"},
-"inno-teardown-ai-transformation-rewrite-decision-rights": {"title":"本当の AI 変革はツールを買うことではなく、誰が決めるかを書き換えること","desc":"3つの事例から、AI 導入での意思決定権の移り変わりを論じる"},
-"inno-teardown-klarna-ai-boomerang": {"title":"Klarna は AI のために700人を解雇したわけではない：誤って伝わった話と、本当の教訓","desc":"Klarna の事例を検証し、AI 導入を考える企業の参考にする"},
-"inno-teardown-moderna-adoption-first": {"title":"買ったのに誰も使わない時は：Moderna はまず自前で使える版を作り、そのうえで良いものを買った","desc":"AI プロジェクトの定着率と、Moderna のやり方を論じる"},
-"inno-teardown-shopify-duolingo-ai-memo": {"title":"同じ AI メモ、2つの結末：Shopify と Duolingo","desc":"2社の AI 方針メモが、なぜ違う結果になったかを比較"},
-"learn-diagnose": {"title":"無人会社診断：7つの質問で次の一歩が見える","desc":"7つの質問で、位置づけ・提供・信頼・収益化・継続を自己評価"},
-"learn-ai-context-library": {"title":"AI パーソナルコンテキスト庫：無料テンプレート2点","desc":"個人の位置づけカードと文体ファイルの Markdown テンプレート2点"},
-"slides-campus-ai-agent-2026": {"title":"AI エージェント時代を迎える：大学生・大学院生のための Vibe Coding 入門","desc":"学生向けの AI エージェントと Vibe Coding の入門"},
-"slides-claude-code-install-guide": {"title":"Claude Code インストール完全ガイド","desc":"Claude Code のインストールを一歩ずつ解説。プログラミング知識は不要"},
-"slides-google-antigravity-guide": {"title":"Google Antigravity 完全攻略","desc":"Google Antigravity の機能と使い始め方を紹介"},
-"slides-claude-code-anytype": {"title":"Claude Code × Anytype：職場の第二の脳を作る","desc":"Claude Code と Anytype で第二の脳を作る"},
-"slides-progress-copilot": {"title":"「プロジェクト進捗の副操縦士」を作る｜Claude Code で、あなたに付いてくる仕事の頭脳を育てる","desc":"Claude Code で、プロジェクトの進捗を覚えている副操縦士を作る"},
-"slides-gemini-notebook-beginner-guide": {"title":"Google Gemini Notebook 初心者入門：渡した資料だけを読み、回答には原文の出典が付く","desc":"Gemini Notebook の初心者入門。回答に原文の出典が付く"},
-"slides-vibe-coding-idea-alignment": {"title":"あなたのアイデア、AI は作れる？ 会社員が Vibe Coding を独学する心得","desc":"作ったものが頭の中と違う理由と、CLEAR の点検項目"},
-"slides-vibe-coding-book-companion": {"title":"ゼロから学ぶ Vibe Coding：新刊の補足教材","desc":"『零基礎學 Vibe Coding』の補足教材スライド"},
-"slides-vibe-coding-teaching-kit": {"title":"『零基礎學 Vibe Coding』教師用授業スライド：章・節ごとに教材と対応","desc":"本を使って教える教師用スライド。章・節ごとに教材と対応"},
-"slides-sme-ai-agent-2026": {"title":"中小企業が AI エージェントで業務効率を上げる方法","desc":"中小企業が AI エージェントで業務効率を上げる方法"},
-"slides-b2b-ai-marketing": {"title":"B2B マーケティングの AI 突破口","desc":"B2B チームが AI を個人技からシステムに変える方法"},
-"slides-ai-changes-your-customers": {"title":"あなたの顧客は、もう入れ替わっている","desc":"AI が顧客の行動とマーケティングをどう変えるかを論じる"},
-"slides-creative-method-talk": {"title":"創造には方法がある：AI で創造の5ステップを回す","desc":"AI で創造の5ステップを回す講演スライド"},
-"gh-video-notes": {"title":"video-notes：YouTube 動画を要点ノートと文字起こしに","desc":"動画を要点と文字起こしにする Claude Code スキル"},
-"gh-line-sticker-maker-skill": {"title":"line-sticker-maker-skill：AI で LINE スタンプを設計","desc":"コンセプトから申請用ファイルまで進める Claude Code スキル"},
-"rdeck-ai-academic-pitfalls": {"title":"汎用 AI では学術研究ができない理由","desc":"チャットボットを学術研究に使う際の構造的なリスクを分解"},
-"rdeck-phd-not-prompt": {"title":"博士の P は prompt の P ではない：大学院生の判断力を守る戦い","desc":"思考の外注のリスクと、3つの外注基準を扱う百枚のスライド"},
-"rdeck-research-copilot": {"title":"AI エージェントを研究の副操縦士に","desc":"チャットツールとエージェントの違い、副操縦士と代筆の境界"},
-"rdeck-gemini-notebook": {"title":"Gemini Notebook 学術活用ガイド：文献を、追加で質問できる資料集にする","desc":"ノートの分け方、アップロードしてはいけない資料、5つの使い方"},
-"rdeck-lit-search-skill": {"title":"文献検索スキルをゼロから開発：教授と大学院生のための実践ガイド","desc":"学術データベースの API を呼ぶスキルを6ステップで作る"},
-"rdeck-paperbrain": {"title":"PaperBrain 論文脳：読んだ論文を第二の脳にする","desc":"AI の論文読解に出典を付け、プログラムで検証する"},
-"rtool-ai-boundary": {"title":"AI 協働の境界カード","desc":"8つの研究工程を棚卸しし、AI と協働する境界を示す"},
-"rtool-ai-disclosure": {"title":"AI 使用の開示と倫理セルフチェック","desc":"AI の使用場面にチェックを入れ、中英の開示声明の草稿を作成"},
-"rtool-research-prompt": {"title":"研究の問いの足場","desc":"役割・文脈・タスク・形式の4つの欄で研究の問いを組み立てる"},
-"rtool-litmatrix": {"title":"文献レビュー・マトリクス","desc":"文献を1本ずつ分解し、論文と観点のマトリクスに自動で並べる"},
-"rtool-summary-chain": {"title":"要約の羅列検出","desc":"文献レビューのうち、1本の論文を言い換えただけの文に印を付ける"},
-"rtool-thesis-planner": {"title":"論文の逆算スケジュール","desc":"口頭試問の日から、各章の完成日と週ごとの文字数を逆算"},
-"rcourse-fendeqing": {"title":"無料講座〈分得清〉（見分ける）","desc":"副操縦士と代筆の境界、3つのレッドライン、開示の書き方"},
-"rcourse-wendezhun": {"title":"無料講座〈問得準〉（的確に問う）","desc":"3軸の採点カードで、研究テーマの最も弱い点を見つける"},
-"rcourse-dudedong": {"title":"無料講座〈讀得懂〉（読んで分かる）","desc":"AI に任せてよい研究工程と、任せると問題になる工程"},
-"rcourse-xiedezhu": {"title":"無料講座〈寫得住〉（書き切る）","desc":"AI に全文を書き換えさせず、推敲させるための3つのレベル"},
-"rcourse-zuodedong": {"title":"無料講座〈做得動〉（動かせる）","desc":"AI の結果が合わない時の診断の規律と、4段階の検証"},
-"rlearn-phd-not-prompt": {"title":"博士の P は prompt の P ではない（インタラクティブ学習ユニット）","desc":"8つの駅をめぐる対話型の旅で、大学院生が思考を外注すべきでない理由を扱う"}
+  "post-brief-ai-agent-before-it-acts": {
+    "title": "AI に動いてもらう前に、依頼書を書いておく",
+    "desc": "AI エージェントに任せる前に、目的・材料・形式を書き出す方法"
+  },
+  "post-turn-repeated-work-into-tools": {
+    "title": "同じ作業を5回やったら、ツールにする時だ",
+    "desc": "5回目の繰り返し作業を Claude Code のスキルに変える方法"
+  },
+  "post-ai-unmanned-company": {
+    "title": "一人会社の次の一歩：社員がいなくてもチームのように回る、AI 無人会社",
+    "desc": "朝のレポート担当の執事を例に、無人会社の仕組みを説明"
+  },
+  "post-vibe-coding-ten-months-52-projects": {
+    "title": "Vibe Coding を独学して10か月、52のプロジェクトを作った",
+    "desc": "10か月の Vibe Coding 独学で作ったプロジェクトと時系列の振り返り"
+  },
+  "post-vibe-coding-knowledge-islands": {
+    "title": "800本超の資源を、歩いて回れる島に作り上げた",
+    "desc": "Vibe Coding で800本の資源を3Dの群島にした記録"
+  },
+  "post-ai-fake-references-check": {
+    "title": "AI が挙げた参考文献、何本開いて確かめましたか？",
+    "desc": "AI が示した参考文献が実在するかを確かめる方法"
+  },
+  "post-ai-content-five-layer-system": {
+    "title": "AI を質問応答マシンにするのはやめよう：一人で複数プラットフォームを回す、コンテンツ制作の5層システム",
+    "desc": "コンテンツ制作を5層に分け、一人で複数プラットフォームを支える構成"
+  },
+  "post-ai-tool-requirements-five-part-spec": {
+    "title": "AI が思い通りに作れないのは、要件が伝わっていないから",
+    "desc": "AI に小さなツールを頼む前に書く、5段構成の要件"
+  },
+  "post-seo-geo-trends-2026": {
+    "title": "2027年の SEO・AEO・GEO 攻略：年内に済ませたい7つのこと。Google にも ChatGPT にも見つけてもらうために",
+    "desc": "年内に7つの対策を済ませ、検索にも AI にも見つかるサイトにする"
+  },
+  "post-course-recording-system-two-hotkeys": {
+    "title": "自分用の講座収録システムを作ったら、最後に残ったのは2つのキーだけだった",
+    "desc": "2つのキーだけで動く講座収録システムの作り方"
+  },
+  "post-ai-adoption-start-from-pain-points": {
+    "title": "AI 導入は仕事の困りごとから：中小企業は奇跡を待たない",
+    "desc": "中小企業が仕事の困りごとから AI 導入を始める方法"
+  },
+  "post-ai-product-development-clarity-over-code": {
+    "title": "AI プロダクト開発で最大の壁は技術ではなく、言葉にして伝えること",
+    "desc": "AI プロダクト開発の壁は、要件をはっきり伝えること"
+  },
+  "post-ai-copywriting-four-elements": {
+    "title": "AI の文章が「広報担当っぽい」のはなぜ？ 役割・タスク・文脈・形式の4つを足すと変わる",
+    "desc": "役割・タスク・文脈・形式を足して、AI のコピーを的確にする"
+  },
+  "post-six-platforms-content-production-line": {
+    "title": "6つのプラットフォームをどう両立する？ 必要なのは文才ではなく、効率のよい制作ライン",
+    "desc": "制作ラインの発想で、1本の内容を6つのプラットフォームに展開"
+  },
+  "post-ai-video-marketing-fast-cheap": {
+    "title": "AI で動画マーケティングを速く安く：編集を5時間から30分に縮める中小企業の3段階",
+    "desc": "中小企業が AI で動画編集を短縮する3段階の道筋"
+  },
+  "post-ai-for-export-teams": {
+    "title": "輸出チームはどう AI を使う？ 作業量を半分にする5つの場面",
+    "desc": "輸出チームが AI で作業量を半減させる5つの場面"
+  },
+  "post-aeo-for-content-creators": {
+    "title": "クリエイターのための AEO 入門ガイド",
+    "desc": "内容が AI 検索に引用されるようにする AEO の入門"
+  },
+  "post-de-ai-writing-checklist": {
+    "title": "「AI が書いた文章みたい」と読者に言われたら：中国語書き手のための「AI っぽさ」消しチェックリスト",
+    "desc": "中国語で書く人向けの、「AI っぽさ」を消すチェックリスト"
+  },
+  "post-vibe-coding-idea-sources": {
+    "title": "私の Vibe Coding のアイデアはこうして生まれた：40の AI ツールの裏にある4つの源",
+    "desc": "Vibe Coding のアイデアが生まれる4つの源を整理"
+  },
+  "post-ai-army-delegation-pipeline": {
+    "title": "何でも自分で抱えない：AI 軍団に仕事を任せる6ステップのワークフロー",
+    "desc": "仕事を AI 軍団に任せるための6ステップのワークフロー"
+  },
+  "post-ai-video-editing-workflow": {
+    "title": "動画編集を AI に任せた：半日で「素材を入れれば完成品が出る」編集ワークフローができた",
+    "desc": "AI に編集を任せる「素材から完成品まで」のワークフロー"
+  },
+  "post-vibe-coding-quotes-wall": {
+    "title": "2000本超の記事から、名言の壁を作った：プログラムが書けなくても Vibe Coding でプロダクトは作れる",
+    "desc": "Vibe Coding で2000本の記事を名言の壁にした事例"
+  },
+  "post-knowledge-worker-digital-assets": {
+    "title": "ナレッジワーカーのデジタル資産：AI でスライド庫とツール実験室を作った",
+    "desc": "AI でスライドとツールを長期のデジタル資産に育てる"
+  },
+  "post-claude-code-army-three-months": {
+    "title": "3か月、一人、Claude Code という軍隊：AI で一シーズン分の事業の土台を築いた方法",
+    "desc": "一人が Claude Code で3か月かけて事業の土台を築いた記録"
+  },
+  "post-daily-review-pulse-dashboard": {
+    "title": "毎日の振り返りが、声をかけてくれるダッシュボードに育つまで：コードを1行も書かない無人会社の記録",
+    "desc": "音声での振り返りを、リマインドするダッシュボードにつなぐ"
+  },
+  "post-geo-check-tutorial": {
+    "title": "GEO チェッカーの使い方：あなたの名前は AI の答えに出てくる？",
+    "desc": "GEO チェッカーの使い方。名前が AI の答えに出るかを確認"
+  },
+  "post-claude-code-first-facebook-ad": {
+    "title": "Claude Code で人生初の Facebook 広告を出した：初心者が踏んだ5つの落とし穴と、見つけた抜け道",
+    "desc": "Claude Code で Facebook 広告を出す時の5つの落とし穴"
+  },
+  "post-houlong-vibe-coding": {
+    "title": "4時間で、後龍の人たちが自分たちの公式サイトを作った",
+    "desc": "未経験の受講者が4時間で自分のサイトを作った講座の記録"
+  },
+  "post-ai-marketing-workflow": {
+    "title": "職場サバイバルガイド：AI はあなたを奪わないが、AI ワークフローを持つ人は奪う",
+    "desc": "AI マーケティングのワークフローを作る、職場向け実践ガイド"
+  },
+  "post-vibe-coding-lawyer-website": {
+    "title": "ある弁護士の2.5時間：「プログラムは自分に関係ない」から、自分の手でサイトを公開するまで",
+    "desc": "非エンジニアが2.5時間でサイトを公開するまでの過程"
+  },
+  "post-codex-skill-commercial-visuals": {
+    "title": "AI での画像生成の経験を、繰り返し使える Codex スキルにする方法",
+    "desc": "AI 画像生成の流れを、再利用できる Codex スキルにする"
+  },
+  "post-sme-ai-agent-efficiency": {
+    "title": "AI とおしゃべりするのはやめよう：中小企業が AI エージェントで業務効率を上げる方法",
+    "desc": "中小企業が仕事を AI エージェントに任せるやり方"
+  },
+  "post-clean-youtube-transcript-tool": {
+    "title": "YouTube の文字起こしが汚くて重複だらけ？ 午前中でクリーンなオープンソースツール video-notes を作った",
+    "desc": "Vibe Coding で作った、きれいな YouTube 文字起こしツール"
+  },
+  "post-ai-content-flywheel": {
+    "title": "ひらめきは尽きず、発信は楽に：無料の AI ツールでコンテンツのフライホイールを作る",
+    "desc": "無料の AI ツールで9工程のコンテンツ制作ラインをつなぐ"
+  },
+  "post-turn-your-skill-into-a-recipe-card": {
+    "title": "できるのに毎回説明し直していることは、1枚のカードにする価値がある：得意技を AI の取扱説明書にする",
+    "desc": "得意技を AI 向けの取扱説明書として書き出す方法"
+  },
+  "post-turn-your-workflow-into-a-skill": {
+    "title": "コンテンツ制作ラインを1つのスキルにした：AI にレシピカードを渡せば、毎回プロンプトを打ち直さなくていい",
+    "desc": "コンテンツ制作ラインをワンコマンドで呼べるスキルにまとめる"
+  },
+  "post-marketer-vibe-coding": {
+    "title": "マーケターの頭に、ようやく手が追いついた：Vibe Coding でアイデアを当日に公開作品へ",
+    "desc": "マーケターが Vibe Coding でアイデアを当日に公開する"
+  },
+  "post-where-smes-start-ai-transformation": {
+    "title": "中小企業のデジタル化はどこから？ 経営者がまず AI を使う、頻度の高い5つの場面",
+    "desc": "中小企業の経営者が最初に AI を使う、よくある5つの場面"
+  },
+  "post-claude-anytype-notes-that-talk-back": {
+    "title": "ノートが返事をし始めたら：Claude × Anytype の9つの活用法で、第二の脳を考える仕事仲間に",
+    "desc": "Claude と Anytype をつなぐ、仕事での9つの使い方"
+  },
+  "post-claude-read-your-notes-anytype-mcp-guide": {
+    "title": "Claude にノートを読ませる：会社員のための Anytype × MCP 第二の脳入門",
+    "desc": "初心者が Claude を Anytype につなぐ入門手順"
+  },
+  "post-ai-persona-generator-guide": {
+    "title": "一人で、チームとして生きる：10分で複数の AI 分身を設定できる「AI ペルソナジェネレーター」を作った",
+    "desc": "ツールで複数の AI 分身のペルソナを設定する方法"
+  },
+  "post-ai-agent-era-decompose-your-workflow": {
+    "title": "AI 活用の出発点はツール選びではなく、ワークフローの分解：AI エージェントと Vibe Coding 元年のあなたへ",
+    "desc": "AI を使う前に、自分のワークフローを分解する"
+  },
+  "post-voicenotes-mcp-content-production-pipeline": {
+    "title": "ひらめきは待ってくれない：MCP で Voicenotes とコンテンツ制作スキルをつなぎ、音声を記事にする完全な方法",
+    "desc": "MCP で音声メモを記事にする流れ"
+  },
+  "post-mcp-second-brain-obsidian-anytype": {
+    "title": "第二の脳の次の一歩：Obsidian と Anytype に MCP を入れる",
+    "desc": "Obsidian と Anytype に MCP を入れる方法"
+  },
+  "post-vibe-coding-personal-site": {
+    "title": "ゼロから Vibe Coding で個人サイトを作る：書き手も週末に自分の看板を公開できる",
+    "desc": "書き手が Vibe Coding で週末に個人サイトを公開する"
+  },
+  "post-stop-collecting-design-ai-workflow": {
+    "title": "AI ツールを集めるだけはやめよう：4ステップでワークフローを設計し、第二の AI 波に乗る",
+    "desc": "4ステップで自分の AI ワークフローを設計する"
+  },
+  "post-ai-copywriting-method": {
+    "title": "AI コピーライティングの4ステップ：正しいけれど温度がない文章から、もう一度読みたくなる文章へ",
+    "desc": "AI でコピーを書くための4ステップの方法"
+  },
+  "post-knowledge-coach-system": {
+    "title": "160本の記事を Claude Code に取り込んだら、個人の実践コーチができた",
+    "desc": "記事を Claude Code に取り込み、個人の実践コーチにする"
+  },
+  "post-ai-secretary-team": {
+    "title": "Claude Code で8人の秘書チームを作った",
+    "desc": "Claude Code で8人の仮想秘書チームを組む方法"
+  },
+  "post-why-now-best-time-learn-claude-code": {
+    "title": "なぜ今が Claude Code を学ぶ最良のタイミングなのか？",
+    "desc": "今 Claude Code を学び始めるのがよい理由を説明"
+  },
+  "post-claude-code-liberal-arts-guide": {
+    "title": "Claude Code でプログラミング：文系・ゼロからの完全独学ガイド（プラン、インストール、ロードマップ）",
+    "desc": "文系の初心者が Claude Code を独学するプランとロードマップ"
+  },
+  "post-how-i-designed-ai-publish-pipeline": {
+    "title": "AI 公開パイプラインの設計方法：6段階で、記事づくりを4時間から40分に",
+    "desc": "AI 公開パイプラインを6段階で設計した考え方"
+  },
+  "post-how-professionals-leverage-ai-agents": {
+    "title": "会社員は AI エージェントをどう使う？ AI に聞くから、AI にやってもらうへの転換",
+    "desc": "AI エージェントとチャットボットの違いと、3つの導入場面"
+  },
+  "post-vibe-coding-build-event-registration": {
+    "title": "Vibe Coding でイベント申込システムを作る：非エンジニアの実開発レビュー",
+    "desc": "非エンジニアが Vibe Coding でイベント申込システムを作った"
+  },
+  "post-vibe-coding-natural-language-creation": {
+    "title": "Vibe Coding：プログラムが書けなくても、自然言語でデジタル作品を作れる",
+    "desc": "コードを書かず、自然言語でデジタル作品を作る"
+  },
+  "post-ai-content-factory-system": {
+    "title": "AI でコンテンツ制作ライン一式を組んだ：1本の記事が自動で6種類の成果物に",
+    "desc": "1本の記事が自動で6種類の成果物になるコンテンツシステム"
+  },
+  "post-claude-code-content-creation-workflow": {
+    "title": "AI が書くだけでなく、調査・レイアウト・公開までやってくれたら：Claude Code で作ったコンテンツ制作ライン",
+    "desc": "Claude Code で調査から公開までをつなぐコンテンツライン"
+  },
+  "post-claude-code-for-knowledge-workers": {
+    "title": "Claude Code はエンジニア専用ではない：ナレッジワーカーが驚く5つの実践的な使い方",
+    "desc": "ナレッジワーカーが Claude Code を使う5つの実践例"
+  },
+  "post-sme-ai-adoption-key-points": {
+    "title": "中小企業の AI 導入、5つの要点：AI のための AI にせず、現実的な活用を",
+    "desc": "中小企業が AI を導入する際の5つの現実的な提案"
+  },
+  "post-ai-voice-diary-database": {
+    "title": "もう日記を「書く」のはやめた：AI のおかげで「話す」ようになり、人生がデータベースになった",
+    "desc": "音声と AI で日記を整理し、検索できるデータベースにする"
+  },
+  "post-ai-learning-not-making-you-dumb": {
+    "title": "AI はあなたを愚かにしないが、強くもしない：脳を守る AI 学習法",
+    "desc": "認知の丸投げを避ける、脳を守る AI 学習法"
+  },
+  "post-ulysses-claude-mcp-writing-workflow": {
+    "title": "Ulysses + Claude + MCP：AI で動くスマートな執筆システムを作り、生産性を倍にする",
+    "desc": "Ulysses に Claude と MCP を組み合わせた執筆システム"
+  },
+  "post-ai-board-meeting-method": {
+    "title": "AI 役員会メソッド：議論するほど考えが明確になる対話法",
+    "desc": "AI に3つの役を演じさせて議論し、アイデアを練る"
+  },
+  "post-anytype-claude-second-brain": {
+    "title": "Anytype を使ってみて：Claude と組み合わせ、AI で動く第二の脳を作ってノートを生きたものに",
+    "desc": "Anytype と Claude で第二の脳を作る"
+  },
+  "post-turn-teaching-into-long-term-assets-with-ai": {
+    "title": "講師のデジタル資産管理術：AI で授業の経験を、複利で育つ仕組みにする",
+    "desc": "講師が AI で授業の経験を整理し、長期の資産にする"
+  },
+  "post-chatgpt-writing-coach": {
+    "title": "ChatGPT を執筆コーチに！ 5ステップで創作のひらめきを引き出す",
+    "desc": "5ステップで ChatGPT を執筆コーチにする"
+  },
+  "post-ai-reading-revolution": {
+    "title": "「頑張って読む」のはもうやめよう。AI が読書効率と知識の吸収を書き換えている",
+    "desc": "AI で今の時代に合う読書と吸収の仕組みを作る"
+  },
+  "post-let-ai-become-a-thinking-partner": {
+    "title": "AI を答えを出す機械ではなく、考える相棒に",
+    "desc": "簡単なことは自分で、複雑なことは枠組みを渡して AI に"
+  },
+  "post-ai-note-taking-is-not-only-fast-but": {
+    "title": "AI ノートは速いだけではない。長期的な強みを作る秘密兵器",
+    "desc": "AI ノートで長期的な強みを積み上げる方法"
+  },
+  "post-how-to-use-ai-tools-to": {
+    "title": "AI ツールで講演内容を素早く要約・整理する方法",
+    "desc": "AI ツールで講演の内容を要約し、整理する方法"
+  },
+  "post-ask-questions-like-an-expert-and": {
+    "title": "専門家のように質問し、専門的なフィードバックを得る",
+    "desc": "専門家のように生成 AI へ質問する方法"
+  },
+  "post-facing-the-advent-of-the-era": {
+    "title": "生成 AI の時代に向き合う：会社員のための AI 行動ガイド",
+    "desc": "会社員が生成 AI を使うための行動ガイド"
+  },
+  "post-notebooklm-evolution-guide-from-note-taking-tool-to": {
+    "title": "Gemini Notebook 進化ガイド：ノートツールから音声学習コーチへ、自分だけの AI スタジオを作る",
+    "desc": "Gemini Notebook をノートから音声学習まで使う方法"
+  },
+  "post-ai-action-guide-to-learning-and-application": {
+    "title": "AI 学習と活用の行動ガイド：会社員のための実践ハンドブック",
+    "desc": "会社員が AI を学び、活用するための行動ガイド"
+  },
+  "post-turn-ai-into-your-second-brain": {
+    "title": "AI を第二の脳に：スライドを作っているのではなく、影響力を設計している！",
+    "desc": "AI で説得力とストーリーを設計し、プレゼンを作る"
+  },
+  "post-writing-coach-vista-teaches-you-to": {
+    "title": "執筆コーチ Vista が教える、ChatGPT で引き込まれるセールスコピーを書く方法",
+    "desc": "ChatGPT でセールスコピーを書く方法"
+  },
+  "post-collaborate-with-ai-to-write-an": {
+    "title": "AI と協力して、中身の濃い記事を書こう！",
+    "desc": "AI と協力して記事を書き、ハルシネーションを避ける"
+  },
+  "post-ai-asking-power-and-voice": {
+    "title": "プロンプトは古くなるが、あなたは古くならない：AI で実行が安くなった後に価値を持つのは、問う力と自分の声",
+    "desc": "AI で実行が安くなった後に価値を持つ、問う力と自分の声"
+  },
+  "vista-resources-library": {
+    "title": "無料リソースライブラリ",
+    "desc": "Vista がまとめた無料ダウンロード資料の総合インデックス"
+  },
+  "vista-topic-ai": {
+    "title": "AI 実践活用ガイド",
+    "desc": "テーマ別に Vista の AI 記事を集めた入口"
+  },
+  "free-ai-content-system-blueprint": {
+    "title": "AI コンテンツ制作システムの設計図",
+    "desc": "5層の制作ラインと4つのストーリー枠組みを1枚の図で説明"
+  },
+  "free-company-of-none-kit": {
+    "title": "無人会社スタートキット",
+    "desc": "業務の棚卸し表、AI 社員の設定カード、90日計画を収録"
+  },
+  "free-teaching-ai-prep-checklist": {
+    "title": "講師向け AI 授業準備セルフチェックリスト",
+    "desc": "講師が授業前に自問する28項目のチェックリスト"
+  },
+  "free-lecture-recording-checklist": {
+    "title": "オンライン講座の収録チェックリスト",
+    "desc": "収録前・収録中・収録後に各5項目を確認"
+  },
+  "free-ai-brand-guide": {
+    "title": "AI 時代のパーソナルブランド構築ガイド",
+    "desc": "ブランドの位置づけ5ステップと AI ツール活用のエッセンス"
+  },
+  "free-ai-startup-leadership": {
+    "title": "AI 時代の起業リーダーシップ（エッセンス版）",
+    "desc": "組織の新しい形と、アイデアを収入に変える方法のエッセンス版"
+  },
+  "free-vibecoding-slides": {
+    "title": "無料の解説スライド：ゼロから学ぶ Vibe Coding",
+    "desc": "書籍に対応したオンライン解説スライドで、そのまま閲覧可能"
+  },
+  "book-vibecoding": {
+    "title": "『零基礎學 Vibe Coding』（ゼロから学ぶ Vibe Coding）",
+    "desc": "AI でサイト、アプリ、自動化ツールを作る方法を学ぶ本"
+  },
+  "book-company-of-none": {
+    "title": "『AI 無人公司』（AI 無人会社）",
+    "desc": "一人と AI チームでの会社運営を解説、2027年1月7日発売"
+  },
+  "book-copywriting": {
+    "title": "『慢讀秒懂數位好文案』（じっくり読んで秒で分かるデジタル文案）",
+    "desc": "文案づくりの入門書。第3版で AI 時代の書き方を扱う"
+  },
+  "newsletter-vista": {
+    "title": "Vista ニュースレター",
+    "desc": "Vista のニュースレター。記事と資源の更新をメールで受信"
+  },
+  "channel-youtube-vistacheng": {
+    "title": "Vista Cheng YouTube チャンネル",
+    "desc": "Vista の YouTube チャンネルの入口"
+  },
+  "handbook-ai-agent-skill": {
+    "title": "AI エージェントとスキルの学術ワークブック",
+    "desc": "Claude Code に文献確認と執筆を任せる方法。スキル付き"
+  },
+  "handbook-career-year-end-review": {
+    "title": "年末の自己評価と面談パック",
+    "desc": "成果を棚卸しして自己評価を書く。AI が整理と点検を支援"
+  },
+  "handbook-career-resume-tech-interview": {
+    "title": "履歴書と技術面接パック",
+    "desc": "実際の経験を履歴書にまとめる。AI が応募先向けの調整と深掘り質問を支援"
+  },
+  "handbook-career-interview-prep": {
+    "title": "就職面接の準備パック",
+    "desc": "求人を分解して面接用のストーリー集を作る。AI が面接官役"
+  },
+  "handbook-career-salary-offer": {
+    "title": "給与交渉とオファー評価パック",
+    "desc": "表計算でオファーを比較する。AI が整理と練習を支援"
+  },
+  "handbook-career-annual-review": {
+    "title": "年間の振り返りと来年の目標パック",
+    "desc": "仕事と生活をまとめて振り返る。AI が記録を整理"
+  },
+  "handbook-career-manager-annual-plan": {
+    "title": "管理職の年間計画パック",
+    "desc": "上位からの依頼を分解し、部門の年間計画を書く"
+  },
+  "lab-idea": {
+    "title": "アイデア体質セルフチェック",
+    "desc": "観察・記録・思考・精錬・実行のどの力で詰まっているかを診断"
+  },
+  "lab-persona": {
+    "title": "AI ペルソナジェネレーター",
+    "desc": "対話形式で、複数の AI 分身の設定を作成"
+  },
+  "lab-delegate": {
+    "title": "AI 委任マップ",
+    "desc": "仕事を4象限に置き、AI に任せるものと自分で持つものを分ける"
+  },
+  "lab-recipe": {
+    "title": "得意技のレシピカード",
+    "desc": "質問に答えて、得意技を AI が使えるレシピカードに書き出す"
+  },
+  "lab-viewpoint": {
+    "title": "視点ファースト・ツール",
+    "desc": "ひらめきを整理して視点を絞り込み、AI 向けのプロンプトを作成"
+  },
+  "lab-readertime": {
+    "title": "読者の時間・3つの関門",
+    "desc": "下書きを貼り、読者の時間を使う価値があるか3つの関門で確認"
+  },
+  "lab-discipline": {
+    "title": "執筆習慣システム設計ツール",
+    "desc": "自分用の執筆システムを設計し、執筆習慣の契約書を作成"
+  },
+  "lab-vault": {
+    "title": "ひらめき貯金帳",
+    "desc": "ひらめきの断片を集めて自動で分類し、執筆時に引き出す"
+  },
+  "lab-future-press": {
+    "title": "未来のプレスリリース・ジェネレーター",
+    "desc": "まだ始まっていない計画のために、未来のプレスリリースを先に書く"
+  },
+  "lab-story": {
+    "title": "ストーリー・ジェネレーター",
+    "desc": "物語の構造の枠組みで、ある経験をストーリーに整理"
+  },
+  "lab-morning-idea": {
+    "title": "朝のアイデア収益化ツール",
+    "desc": "朝に書き留めたアイデアを3段階の商品ラダーに分解"
+  },
+  "lab-handoff": {
+    "title": "これは任せるべき？ 判定ツール",
+    "desc": "8つのサインで、自分でやるか人と AI に任せるかを判断"
+  },
+  "lab-grounding": {
+    "title": "アイデア具体化ツール",
+    "desc": "7ステップで頭の中のアイデアを実行可能な企画に整理"
+  },
+  "lab-converge": {
+    "title": "ポジショニング絞り込みツール",
+    "desc": "3つの輪を使う絞り込み法で、自分の位置づけを見つける"
+  },
+  "lab-output-note": {
+    "title": "アウトプットノート・ツール",
+    "desc": "アウトプットノートの4ステップで、読んだ本を行動に変える"
+  },
+  "lab-good-question": {
+    "title": "良い質問への作り直しツール",
+    "desc": "元の質問を貼り、3ステップでより良い AI への質問に直す"
+  },
+  "lab-geo-check": {
+    "title": "GEO チェッカー",
+    "desc": "自分の名前を実際に検索し、AI の答えに出るかを確認"
+  },
+  "lab-pillars": {
+    "title": "コンテンツの柱プランナー",
+    "desc": "3つの問いで棚卸しし、3、4本のコンテンツの柱を選ぶ"
+  },
+  "lab-plan90": {
+    "title": "90日タグ計画ジェネレーター",
+    "desc": "現在地を棚卸しして、90日のタグ計画を組む"
+  },
+  "lab-army": {
+    "title": "AI 軍団編成ツール",
+    "desc": "日々のタスクを、自分・AI・人と AI の協力に振り分ける"
+  },
+  "lab-first-build": {
+    "title": "Vibe Coding プロジェクト選びツール",
+    "desc": "3つの質問に答え、最初の Vibe Coding プロジェクトを選ぶ"
+  },
+  "lab-sub-detox": {
+    "title": "AI サブスク断捨離チェック",
+    "desc": "契約を棚卸しし、継続・様子見・解約を判定"
+  },
+  "lab-commander": {
+    "title": "AI 軍団司令官コンソール",
+    "desc": "指揮方針と委任テンプレートを設定し、4つの制度ファイルをダウンロード"
+  },
+  "lab-blindspot": {
+    "title": "死角パトロール・ツール",
+    "desc": "着手前に4象限で死角を点検し、言い漏らした要件を補う"
+  },
+  "lab-video-starter": {
+    "title": "映像制作スタートの4要素",
+    "desc": "4つの質問に答え、位置づけの一言と毎週のワークフローを入手"
+  },
+  "lab-short-hook": {
+    "title": "ショート動画「小さな幸せ」フック・ジェネレーター",
+    "desc": "4つの質問に答え、15秒ショート動画のフック台本を3本作成"
+  },
+  "lab-video-qa": {
+    "title": "動画の敵対的検収ツール",
+    "desc": "5つの敵対的な役を立て、編集済みの動画を審査"
+  },
+  "lab-prompt-skeleton": {
+    "title": "プロンプト骨組みビルダー",
+    "desc": "役割・タスク・文脈・形式を補い、プロンプトの前後差を比較"
+  },
+  "lab-dashboard": {
+    "title": "毎朝のあの1ページ",
+    "desc": "7つの指標を入力し、レポート作りに毎月かかる時間を算出"
+  },
+  "lab-taste-check": {
+    "title": "Web デザインの「AI っぽさ」チェッカー",
+    "desc": "URL を入力し、10のルールで Web デザインの AI っぽさを点検"
+  },
+  "lab-factcheck": {
+    "title": "転送情報ファクトチェッカー",
+    "desc": "SIFT の検証法で、転送された情報の出どころを追う"
+  },
+  "lab-prepublish": {
+    "title": "報道の公開前リスクセルフチェック",
+    "desc": "報道内容にチェックを入れ、公開前の法的・倫理的リスクを点検"
+  },
+  "lab-line-group-post": {
+    "title": "LINE グループ向けセグメント文案ジェネレーター",
+    "desc": "記事の URL を貼り、LINE グループごとの文案を作成"
+  },
+  "builder-quiz": {
+    "title": "MVP 選びツール：最初の AI 作品は何を作るべき？",
+    "desc": "6つの質問に答え、最初に作るものの設計図を入手"
+  },
+  "builder-guides": {
+    "title": "Vibe Coding ガイド：非エンジニアが、アイデアから公開まで",
+    "desc": "Vibe Coding の定義、テーマ選び、ツール選び、検収を解説"
+  },
+  "builder-mini-course-vibe-coding": {
+    "title": "ゼロから学ぶ Vibe Coding（オンラインミニ講座）",
+    "desc": "5章21レッスン。要件の伝え方、デバッグから公開まで"
+  },
+  "builder-mini-course-ai-work": {
+    "title": "未来を見据えた AI 仕事術（オンラインミニ講座）",
+    "desc": "7章18レッスン。AI を日々の仕事の流れに組み込む"
+  },
+  "builder-workshops": {
+    "title": "ゼロから AI Builder ワークショップ：6時間で最初の AI 作品を作る",
+    "desc": "6時間の少人数実践ワークショップ。公開できる作品を持ち帰る"
+  },
+  "builder-blog-vibe-coding-2027-trends": {
+    "title": "2027年の Vibe Coding：誰もが作れるようになった後、差はどこに出るのか",
+    "desc": "Vibe Coding の4つのトレンドと、1つの練習法を整理"
+  },
+  "builder-blog-why-ai-made-websites-look-alike": {
+    "title": "AI で作ったサイトが、なぜ他の人と同じに見えるのか？",
+    "desc": "AI っぽさの見た目を分解。13のルールのサイト点検ツール付き"
+  },
+  "builder-blog-vibe-coding-demo-to-product": {
+    "title": "Vibe Coding で作ったものが、なぜデモ止まりなのか？",
+    "desc": "週末の練習で、おもちゃとプロダクトを分ける4つの問い"
+  },
+  "builder-blog-vibe-coding-first-usable-system": {
+    "title": "Vibe Coding の始め方：非エンジニアが最初の使えるシステムを作る。難しいのは技術ではない",
+    "desc": "要件を具体化する方法と、決済・個人情報・引き継ぎの問題"
+  },
+  "builder-blog-google-preferred-sources-guide": {
+    "title": "Google の優先ソースとは？ サイト運営者が AI でボタンを追加する実践ガイド",
+    "desc": "AI でサイトに優先ソースのボタンを追加する方法"
+  },
+  "builder-blog-vibe-coding-to-agentic-engineering-2026": {
+    "title": "勢い任せのコーディングから、規律あるエージェントエンジニアリングへ：2026年 Vibe Coding 進化ガイド",
+    "desc": "Agentic Engineering の採用データと事例を整理"
+  },
+  "builder-blog-boss-vibe-coding-class": {
+    "title": "経営者が集まって Vibe Coding を学ぶ：壁は予算ではなく、AI を何に使えるか分からないこと",
+    "desc": "経営者が Vibe Coding を学んだ講座の記録と注意点"
+  },
+  "builder-blog-karin-live-stream-vibe-coding": {
+    "title": "日本のアイドルの転身記：コードを1行も知らなかった彼女が、10日で配信システム一式を作った",
+    "desc": "非エンジニアが Claude Code で10日間かけて配信システムを作った"
+  },
+  "builder-blog-lead-magnet-email-sequence": {
+    "title": "見知らぬ人から顧客へ：クリエイターが AI でリードマグネットとメール自動配信を自作する方法",
+    "desc": "リードマグネットとメール配信シーケンスを自作する方法"
+  },
+  "empower-map": {
+    "title": "AI 能力マップ：5段階のレベル定義",
+    "desc": "AI Beginner から Leader までの5段階の能力を定義"
+  },
+  "empower-paths": {
+    "title": "学習パス：3つのルート、行き先は同じ山頂",
+    "desc": "Builder、Content、Research の3つのパス"
+  },
+  "empower-paths-builder": {
+    "title": "Builder パス：ゼロから最初の AI 作品を作る",
+    "desc": "Builder パスの4段階。各段階が作品で締めくくられる"
+  },
+  "empower-paths-content": {
+    "title": "Content パス：自走するコンテンツシステムを作る",
+    "desc": "Content パスの4段階。戦略からコンテンツシステムまで"
+  },
+  "content-article-time-capsule": {
+    "title": "時間にコンテンツを働かせる：あまり使われていない再利用の方法",
+    "desc": "時間の記録を付け、古いコンテンツを証拠として再利用する方法"
+  },
+  "founders-article-labor-divide": {
+    "title": "資格は値下がりし、判断は値上がりする：AI 時代の4つの重要レポート。専門で食べていく人へ",
+    "desc": "2026年の4つのレポートから、AI が専門職に与える影響を整理"
+  },
+  "writers-deai-checklist": {
+    "title": "中国語執筆の「AI っぽさ」消しチェックリスト",
+    "desc": "初稿や AI での推敲の後に、項目ごとに確認できる無料のリスト"
+  },
+  "writers-tools": {
+    "title": "writers.tw ツールコーナー：執筆のための6つのブラウザツール",
+    "desc": "執筆の6段階別に分けた無料ツール。ローカルで動作しアップロードなし"
+  },
+  "writers-tool-ai-taste-check": {
+    "title": "AI っぽさセルフチェッカー：文章を貼って、読み取れる AI 調を見つける",
+    "desc": "台湾の用字、半角句読点、AI 調の型を一文ずつ点検"
+  },
+  "writers-tool-opening-remix": {
+    "title": "書き出しリメイク・ツール：型どおりの出だしを見つけて、具体的に書き直す",
+    "desc": "型どおりの書き出しと接続詞を照合し、具体的な書き直しの方向を示す"
+  },
+  "writers-tool-rhythm-map": {
+    "title": "原稿のリズムマップ：長さだけでなく、文のリズムを見る",
+    "desc": "文と段落の長さの分布を描き、リズムが揃いすぎていないか確認"
+  },
+  "writers-tool-topic-scaffold": {
+    "title": "テーマ選びの足場：思いつきを、書き切れる1つの題に絞る",
+    "desc": "4つの欄を埋めて、題が書き切れるかを確認"
+  },
+  "writers-tool-writing-boundary": {
+    "title": "執筆の AI 境界カード：8つの段階で、どこまで AI に任せるか",
+    "desc": "執筆の8段階で AI に任せる度合いを示し、プロフィールを作成"
+  },
+  "writers-tool-quote-harvest": {
+    "title": "名言抽出ツール：長文から、単独で発信できる一文を拾う",
+    "desc": "長文から SNS 向きの候補の一文を、サイン順に並べる"
+  },
+  "writers-resources": {
+    "title": "リソースライブラリ：36の中国語執筆ツール",
+    "desc": "執筆の6段階別に、中国語執筆ツール36点を整理"
+  },
+  "inno-free-course": {
+    "title": "イノベーションを分解する：持ち帰れる6つの方法（オンライン講座）",
+    "desc": "13の事例から、実行できる6つのイノベーション手法を再現"
+  },
+  "inno-teardown-ai-transformation-rewrite-decision-rights": {
+    "title": "本当の AI 変革はツールを買うことではなく、誰が決めるかを書き換えること",
+    "desc": "3つの事例から、AI 導入での意思決定権の移り変わりを論じる"
+  },
+  "inno-teardown-klarna-ai-boomerang": {
+    "title": "Klarna は AI のために700人を解雇したわけではない：誤って伝わった話と、本当の教訓",
+    "desc": "Klarna の事例を検証し、AI 導入を考える企業の参考にする"
+  },
+  "inno-teardown-moderna-adoption-first": {
+    "title": "買ったのに誰も使わない時は：Moderna はまず自前で使える版を作り、そのうえで良いものを買った",
+    "desc": "AI プロジェクトの定着率と、Moderna のやり方を論じる"
+  },
+  "inno-teardown-shopify-duolingo-ai-memo": {
+    "title": "同じ AI メモ、2つの結末：Shopify と Duolingo",
+    "desc": "2社の AI 方針メモが、なぜ違う結果になったかを比較"
+  },
+  "learn-diagnose": {
+    "title": "無人会社診断：7つの質問で次の一歩が見える",
+    "desc": "7つの質問で、位置づけ・提供・信頼・収益化・継続を自己評価"
+  },
+  "learn-ai-context-library": {
+    "title": "AI パーソナルコンテキスト庫：無料テンプレート2点",
+    "desc": "個人の位置づけカードと文体ファイルの Markdown テンプレート2点"
+  },
+  "slides-campus-ai-agent-2026": {
+    "title": "AI エージェント時代を迎える：大学生・大学院生のための Vibe Coding 入門",
+    "desc": "学生向けの AI エージェントと Vibe Coding の入門"
+  },
+  "slides-claude-code-install-guide": {
+    "title": "Claude Code インストール完全ガイド",
+    "desc": "Claude Code のインストールを一歩ずつ解説。プログラミング知識は不要"
+  },
+  "slides-google-antigravity-guide": {
+    "title": "Google Antigravity 完全攻略",
+    "desc": "Google Antigravity の機能と使い始め方を紹介"
+  },
+  "slides-claude-code-anytype": {
+    "title": "Claude Code × Anytype：職場の第二の脳を作る",
+    "desc": "Claude Code と Anytype で第二の脳を作る"
+  },
+  "slides-progress-copilot": {
+    "title": "「プロジェクト進捗の副操縦士」を作る｜Claude Code で、あなたに付いてくる仕事の頭脳を育てる",
+    "desc": "Claude Code で、プロジェクトの進捗を覚えている副操縦士を作る"
+  },
+  "slides-gemini-notebook-beginner-guide": {
+    "title": "Google Gemini Notebook 初心者入門：渡した資料だけを読み、回答には原文の出典が付く",
+    "desc": "Gemini Notebook の初心者入門。回答に原文の出典が付く"
+  },
+  "slides-vibe-coding-idea-alignment": {
+    "title": "あなたのアイデア、AI は作れる？ 会社員が Vibe Coding を独学する心得",
+    "desc": "作ったものが頭の中と違う理由と、CLEAR の点検項目"
+  },
+  "slides-vibe-coding-book-companion": {
+    "title": "ゼロから学ぶ Vibe Coding：新刊の補足教材",
+    "desc": "『零基礎學 Vibe Coding』の補足教材スライド"
+  },
+  "slides-vibe-coding-teaching-kit": {
+    "title": "『零基礎學 Vibe Coding』教師用授業スライド：章・節ごとに教材と対応",
+    "desc": "本を使って教える教師用スライド。章・節ごとに教材と対応"
+  },
+  "slides-sme-ai-agent-2026": {
+    "title": "中小企業が AI エージェントで業務効率を上げる方法",
+    "desc": "中小企業が AI エージェントで業務効率を上げる方法"
+  },
+  "slides-b2b-ai-marketing": {
+    "title": "B2B マーケティングの AI 突破口",
+    "desc": "B2B チームが AI を個人技からシステムに変える方法"
+  },
+  "slides-ai-changes-your-customers": {
+    "title": "あなたの顧客は、もう入れ替わっている",
+    "desc": "AI が顧客の行動とマーケティングをどう変えるかを論じる"
+  },
+  "slides-creative-method-talk": {
+    "title": "創造には方法がある：AI で創造の5ステップを回す",
+    "desc": "AI で創造の5ステップを回す講演スライド"
+  },
+  "gh-video-notes": {
+    "title": "video-notes：YouTube 動画を要点ノートと文字起こしに",
+    "desc": "動画を要点と文字起こしにする Claude Code スキル"
+  },
+  "gh-line-sticker-maker-skill": {
+    "title": "line-sticker-maker-skill：AI で LINE スタンプを設計",
+    "desc": "コンセプトから申請用ファイルまで進める Claude Code スキル"
+  },
+  "rdeck-ai-academic-pitfalls": {
+    "title": "汎用 AI では学術研究ができない理由",
+    "desc": "チャットボットを学術研究に使う際の構造的なリスクを分解"
+  },
+  "rdeck-phd-not-prompt": {
+    "title": "博士の P は prompt の P ではない：大学院生の判断力を守る戦い",
+    "desc": "思考の外注のリスクと、3つの外注基準を扱う百枚のスライド"
+  },
+  "rdeck-research-copilot": {
+    "title": "AI エージェントを研究の副操縦士に",
+    "desc": "チャットツールとエージェントの違い、副操縦士と代筆の境界"
+  },
+  "rdeck-gemini-notebook": {
+    "title": "Gemini Notebook 学術活用ガイド：文献を、追加で質問できる資料集にする",
+    "desc": "ノートの分け方、アップロードしてはいけない資料、5つの使い方"
+  },
+  "rdeck-lit-search-skill": {
+    "title": "文献検索スキルをゼロから開発：教授と大学院生のための実践ガイド",
+    "desc": "学術データベースの API を呼ぶスキルを6ステップで作る"
+  },
+  "rdeck-paperbrain": {
+    "title": "PaperBrain 論文脳：読んだ論文を第二の脳にする",
+    "desc": "AI の論文読解に出典を付け、プログラムで検証する"
+  },
+  "rtool-ai-boundary": {
+    "title": "AI 協働の境界カード",
+    "desc": "8つの研究工程を棚卸しし、AI と協働する境界を示す"
+  },
+  "rtool-ai-disclosure": {
+    "title": "AI 使用の開示と倫理セルフチェック",
+    "desc": "AI の使用場面にチェックを入れ、中英の開示声明の草稿を作成"
+  },
+  "rtool-research-prompt": {
+    "title": "研究の問いの足場",
+    "desc": "役割・文脈・タスク・形式の4つの欄で研究の問いを組み立てる"
+  },
+  "rtool-litmatrix": {
+    "title": "文献レビュー・マトリクス",
+    "desc": "文献を1本ずつ分解し、論文と観点のマトリクスに自動で並べる"
+  },
+  "rtool-summary-chain": {
+    "title": "要約の羅列検出",
+    "desc": "文献レビューのうち、1本の論文を言い換えただけの文に印を付ける"
+  },
+  "rtool-thesis-planner": {
+    "title": "論文の逆算スケジュール",
+    "desc": "口頭試問の日から、各章の完成日と週ごとの文字数を逆算"
+  },
+  "rcourse-fendeqing": {
+    "title": "無料講座〈分得清〉（見分ける）",
+    "desc": "副操縦士と代筆の境界、3つのレッドライン、開示の書き方"
+  },
+  "rcourse-wendezhun": {
+    "title": "無料講座〈問得準〉（的確に問う）",
+    "desc": "3軸の採点カードで、研究テーマの最も弱い点を見つける"
+  },
+  "rcourse-dudedong": {
+    "title": "無料講座〈讀得懂〉（読んで分かる）",
+    "desc": "AI に任せてよい研究工程と、任せると問題になる工程"
+  },
+  "rcourse-xiedezhu": {
+    "title": "無料講座〈寫得住〉（書き切る）",
+    "desc": "AI に全文を書き換えさせず、推敲させるための3つのレベル"
+  },
+  "rcourse-zuodedong": {
+    "title": "無料講座〈做得動〉（動かせる）",
+    "desc": "AI の結果が合わない時の診断の規律と、4段階の検証"
+  },
+  "rlearn-phd-not-prompt": {
+    "title": "博士の P は prompt の P ではない（インタラクティブ学習ユニット）",
+    "desc": "8つの駅をめぐる対話型の旅で、大学院生が思考を外注すべきでない理由を扱う"
+  },
+  "anngus-ai-human-collab-six": {
+    "title": "AI が人間に取って代わるかを問うのはもうやめよう：人と AI の協働を支える六つの考え方",
+    "desc": "AI と協働するための六つの核となる考え方"
+  },
+  "anngus-ai-creator-freedom": {
+    "title": "AI は個人メディアの創作の自由をどう支えるか",
+    "desc": "個人メディア運営者が AI でコンテンツを回す方法"
+  },
+  "anngus-ai-replaced-or-evolved": {
+    "title": "AI の台頭で、あなたは置き換えられた？それとも進化した？",
+    "desc": "ポッドキャストから考える AI 時代の仕事と能力"
+  },
+  "anngus-aileader-hub-salon": {
+    "title": "【AI リーダー私的サロン】派手さはなくても引き合う力：AI の共学から越境ビジネスの共栄へ",
+    "desc": "AILeader Hub のオンライン共学からリアル交流までの記録"
+  },
+  "anngus-salon": {
+    "title": "鍾婷的AI元宇宙（方格子サロン）",
+    "desc": "AI と個人メディアをテーマにした会員制サロン"
+  },
+  "mr-corn-youtube": {
+    "title": "AI 好好玩 - AI is Fun!（YouTube チャンネル）",
+    "desc": "玉米老師の AI 解説動画チャンネル"
+  },
+  "piaopiao-youtube": {
+    "title": "漂漂老師の YouTube チャンネル",
+    "desc": "クリエイティブデザインと AI 活用の解説動画"
+  },
+  "piaopiao-line-today": {
+    "title": "漂漂老師の LINE TODAY チャンネル",
+    "desc": "AI を教育・創作・生活に生かす記事"
+  }
 }

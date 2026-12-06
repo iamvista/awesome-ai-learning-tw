@@ -14,6 +14,8 @@ import { dirname } from "node:path";
 import * as OpenCC from "opencc-js";
 
 const CHECK = process.argv.includes("--check");
+// --preview：併入 data/drafts/（不進 git 的草稿作者），只產生繁中到 preview/，給作者確認用
+const PREVIEW = process.argv.includes("--preview");
 const root = new URL("../", import.meta.url);
 const read = (p) => JSON.parse(readFileSync(new URL(p, root), "utf8"));
 const readOpt = (p) => (existsSync(new URL(p, root)) ? read(p) : {});
@@ -21,6 +23,10 @@ const readOpt = (p) => (existsSync(new URL(p, root)) ? read(p) : {});
 const { stations: STATIONS, roles: ROLES } = read("data/curated.json");
 const creators = read("data/creators.json");
 const resources = read("data/resources.json");
+if (PREVIEW) {
+  creators.push(...(readOpt("data/drafts/creators.json").length ? read("data/drafts/creators.json") : []));
+  resources.push(...(readOpt("data/drafts/resources.json").length ? read("data/drafts/resources.json") : []));
+}
 
 // ---------- 介面文字 ----------
 const UI = {
@@ -47,10 +53,15 @@ const UI = {
     crTitle: "收錄作者",
     crIntro: "這份地圖以資源為主，作者是資源的出處。每位作者的資料由作者本人確認，想加入請看 [JOIN.md](JOIN.md)。",
     crFit: "**適合**：",
+    crBrand: "**品牌與社群**：",
     crCount: (f, p) => `**收錄**：${f} 項免費資源、${p} 項付費延伸`,
     crSites: "網站",
     crSiteCols: "| 網站 | 內容 | 適合 |",
     crChannels: "頻道",
+    crMore: "看完整頁面",
+    crBack: "回到收錄作者",
+    crFree: "免費資源（依站別）",
+    draft: "> **預覽稿**：本頁資料由維護者整理自公開網頁，尚待作者本人確認。作者如需修改或撤下，請見加入說明（JOIN.md）。\n",
     prTitle: "付費延伸（作者自製）",
     prIntro: "**利益揭露**：以下是收錄作者自己的付費課程、手冊與書，由作者本人提供，不是這份地圖的推薦排名。地圖裡的每一站都可以只靠免費資源走完。",
     stats: (s, f, p, c) => `${s} 站學習路線｜${f} 項免費資源｜${p} 項付費延伸｜${c} 位作者`,
@@ -81,10 +92,15 @@ const UI = {
     crTitle: "Authors",
     crIntro: "This map is organized around resources; authors are their sources. Each author's profile is confirmed by the author, and anyone who meets the criteria can apply: see [JOIN.md](JOIN.md).",
     crFit: "**For**: ",
+    crBrand: "**Brands and communities**: ",
     crCount: (f, p) => `**Listed**: ${f} free resources, ${p} paid extras`,
     crSites: "Websites",
     crSiteCols: "| Site | What it offers | For |",
     crChannels: "Channels",
+    crMore: "Full page",
+    crBack: "Back to authors",
+    crFree: "Free resources by stage",
+    draft: "> **Preview draft**: compiled by the maintainer from public pages and awaiting the author's confirmation. Authors who want changes or removal: see JOIN.md.\n",
     prTitle: "Paid Extras (by the Authors)",
     prIntro: "**Disclosure**: these are paid courses, handbooks and books made by the listed authors themselves. They are not a ranking or recommendation; every stage of the map can be completed with free resources alone.",
     stats: (s, f, p, c) => `${s} learning stages | ${f} free resources | ${p} paid extras | ${c} author${c > 1 ? "s" : ""}`,
@@ -115,10 +131,15 @@ const UI = {
     crTitle: "掲載作者",
     crIntro: "このマップの主役はリソースで、作者はその出典です。作者情報は作者本人が確認しています。掲載を希望する方は [JOIN.md](JOIN.md) をご覧ください。",
     crFit: "**対象**：",
+    crBrand: "**ブランド・コミュニティ**：",
     crCount: (f, p) => `**掲載数**：無料リソース ${f} 件、有料の発展教材 ${p} 件`,
     crSites: "サイト",
     crSiteCols: "| サイト | 内容 | 対象 |",
     crChannels: "チャンネル",
+    crMore: "詳しいページ",
+    crBack: "掲載作者に戻る",
+    crFree: "ステージ別の無料リソース",
+    draft: "> **プレビュー版**：管理者が公開ページから整理した内容で、作者本人の確認待ちです。修正や削除のご希望は JOIN.md をご覧ください。\n",
     prTitle: "有料の発展教材（作者制作）",
     prIntro: "**利益相反の開示**：以下は掲載作者自身の有料講座・ハンドブック・書籍で、作者本人が提供したものです。おすすめ順位ではありません。マップのどのステージも無料リソースだけで進められます。",
     stats: (s, f, p, c) => `学習ステージ ${s}｜無料リソース ${f} 件｜有料の発展教材 ${p} 件｜作者 ${c} 名`,
@@ -211,7 +232,8 @@ function render(lang) {
   const fileOf = (no) => `stations/${no}-${ST[no].slug}.md`;
   const stLink = (no, base = "") => `[${u.stageFull(no, st(no).title)}](${base}${fileOf(no)})`;
   const by = (r) => (cr.length > 1 ? `${u.list}${CRL[r.creator].name}` : "");
-  const item = (r) => `- [${r.title}](${r.url})${u.sep}${r.desc}${r.featured ? "　⭐" : ""}${by(r)}`;
+  const itemPlain = (r) => `- [${r.title}](${r.url})${u.sep}${r.desc}${r.featured ? "　⭐" : ""}`;
+  const item = (r) => `${itemPlain(r)}${by(r)}`;
   const groupByType = (list, order) => order.map((t) => [t, list.filter((r) => r.type === t).sort(sortRes)]).filter(([, l]) => l.length);
 
   const out = new Map();
@@ -258,16 +280,34 @@ function render(lang) {
     emit("RESOURCES.md", body);
   }
 
-  // CREATORS.md
+  // CREATORS.md：作者索引；creators/<slug>.md：每位作者的專屬頁
   {
-    let body = `# ${u.crTitle}\n\n[${u.home}](README.md)\n\n${u.crIntro}\n`;
-    for (const c of cr) {
+    const counts = (c) => {
       const n = rs.filter((r) => r.creator === c.slug);
-      body += `\n## ${c.name}${c.brand ? `（${c.brand}）` : ""}\n\n${c.intro}\n\n- ${u.crFit}${c.audience}\n- ${u.crCount(n.filter((r) => r.free).length, n.filter((r) => !r.free).length)}\n`;
-      if (c.sites.length) body += `\n### ${u.crSites}\n\n${u.crSiteCols}\n|---|---|---|\n${c.sites.map((s) => `| [${s.name}](${s.url}) | ${s.desc} | ${s.audience} |`).join("\n")}\n`;
-      if (c.channels.length) body += `\n### ${u.crChannels}\n\n${c.channels.map((h) => `- [${h.label}](${h.url})`).join("\n")}\n`;
-    }
+      return u.crCount(n.filter((r) => r.free).length, n.filter((r) => !r.free).length);
+    };
+    const head = (c) => c.name;
+    const brand = (c) => (c.brand ? `- ${u.crBrand}${c.brand}\n` : "");
+    let body = `# ${u.crTitle}\n\n[${u.home}](README.md)\n\n${u.crIntro}\n`;
+    for (const c of cr) body += `\n## ${head(c)}\n\n${c.status === "draft" ? `${u.draft}\n` : ""}${c.intro}\n\n${brand(c)}- ${u.crFit}${c.audience}\n- ${counts(c)}\n- [${u.crMore}](creators/${c.slug}.md)\n`;
     emit("CREATORS.md", body);
+
+    for (const c of cr) {
+      let page = `# ${head(c)}\n\n[${u.crBack}](../CREATORS.md)${u.navSep}[${u.home}](../README.md)\n\n${c.status === "draft" ? `${u.draft}\n` : ""}${c.intro}\n\n${brand(c)}- ${u.crFit}${c.audience}\n- ${counts(c)}\n`;
+      if (c.sites.length) page += `\n## ${u.crSites}\n\n${u.crSiteCols}\n|---|---|---|\n${c.sites.map((x) => `| [${x.name}](${x.url}) | ${x.desc} | ${x.audience} |`).join("\n")}\n`;
+      if (c.channels.length) page += `\n## ${u.crChannels}\n\n${c.channels.map((h) => `- [${h.label}](${h.url})`).join("\n")}\n`;
+      const mine = free.filter((r) => r.creator === c.slug);
+      if (mine.length) {
+        page += `\n## ${u.crFree}\n`;
+        for (const s0 of STATIONS) {
+          const l = mine.filter((r) => r.stations[0] === s0.no).sort(sortRes);
+          if (l.length) page += `\n### ${stLink(s0.no, "../")}\n\n${l.map(itemPlain).join("\n")}\n`;
+        }
+      }
+      const myPaid = paid.filter((r) => r.creator === c.slug).sort(sortRes);
+      if (myPaid.length) page += `\n## ${u.paidHead}\n\n${myPaid.map(itemPlain).join("\n")}\n`;
+      emit(`creators/${c.slug}.md`, page);
+    }
   }
 
   // PRODUCTS.md
@@ -332,6 +372,18 @@ function convertCN(md, path) {
   return body;
 }
 
+// ---------- 預覽模式：只產生繁中到 preview/ ----------
+if (PREVIEW) {
+  const outDir = new URL("preview/", root);
+  for (const [p, b] of render("zh")) {
+    const u = new URL(p, outDir);
+    mkdirSync(dirname(u.pathname), { recursive: true });
+    writeFileSync(u, b);
+  }
+  console.log(`預覽已產生到 preview/（含草稿作者 ${creators.filter((c) => c.status === "draft").length} 位，不進 git）`);
+  process.exit(0);
+}
+
 // ---------- 組合全部輸出 ----------
 const all = new Map();
 const zh = render("zh");
@@ -343,7 +395,7 @@ bail();
 
 // 每個語言資料夾的 stations/、roles/：已無對應資料的舊檔要清掉
 for (const base of ["", "zh-CN/", "en/", "ja/"]) {
-  for (const dir of ["stations", "roles"]) {
+  for (const dir of ["stations", "roles", "creators"]) {
     const d = new URL(`${base}${dir}/`, root);
     if (!existsSync(d)) continue;
     for (const f of readdirSync(d)) {

@@ -14,49 +14,49 @@
 
 ## Free tools
 
-- [Idea Passbook](https://lab.vista.tw/m/vault/): Collect idea fragments, auto-sort them, and withdraw them when you write
-- [Output Note Maker](https://lab.vista.tw/m/output-note/): Turn books you have read into action with a four-step output note
-- [Literature Review Matrix](https://researcher.tw/tools/litmatrix/): Break down papers one by one and auto-arrange them into a paper-by-dimension matrix
-- [Summary Chain Detector](https://researcher.tw/tools/summary-chain/): Flags sentences in a literature review that only paraphrase a single paper
+- [Idea Passbook](https://lab.vista.tw/m/vault/): Collect idea fragments, auto-sort them, and withdraw them when you write, Vista Cheng (鄭緯筌)
+- [Output Note Maker](https://lab.vista.tw/m/output-note/): Turn books you have read into action with a four-step output note, Vista Cheng (鄭緯筌)
+- [Literature Review Matrix](https://researcher.tw/tools/litmatrix/): Break down papers one by one and auto-arrange them into a paper-by-dimension matrix, Vista Cheng (鄭緯筌)
+- [Summary Chain Detector](https://researcher.tw/tools/summary-chain/): Flags sentences in a literature review that only paraphrase a single paper, Vista Cheng (鄭緯筌)
 
 ## Free courses
 
-- [Free Course 〈讀得懂〉: Reading to Understand](https://share.minicoursegenerator.com/-29231973): Which research steps suit AI and which go wrong if handed off
+- [Free Course 〈讀得懂〉: Reading to Understand](https://share.minicoursegenerator.com/-29231973): Which research steps suit AI and which go wrong if handed off, Vista Cheng (鄭緯筌)
 
 ## Open-source projects
 
-- [video-notes: Turn YouTube Videos into Key-Point Notes and Transcripts](https://github.com/iamvista/video-notes): A Claude Code skill that turns videos into key points and transcripts
+- [video-notes: Turn YouTube Videos into Key-Point Notes and Transcripts](https://github.com/iamvista/video-notes): A Claude Code skill that turns videos into key points and transcripts, Vista Cheng (鄭緯筌)
 
 ## Slide decks
 
-- [Google Gemini Notebook for Beginners: It Reads Only What You Give It, and Every Answer Cites the Source](https://slides.vista.tw/gemini-notebook-beginner-guide/): Gemini Notebook for beginners, with answers cited to the original text　⭐
-- [Claude Code × Anytype: Build a Second Brain for Work](https://slides.vista.tw/claude-code-anytype/): Using Claude Code and Anytype to build a second brain
-- [Gemini Notebook for Academic Use: Turn Literature into a Corpus You Can Question](https://deck.researcher.tw/decks/gemini-notebook-research-guide/): How to split notebooks, what not to upload, and five uses
-- [PaperBrain: Turn the Papers You Read into a Second Brain](https://deck.researcher.tw/decks/paperbrain/): AI reads papers, output cites sources, and code verifies them
+- [Google Gemini Notebook for Beginners: It Reads Only What You Give It, and Every Answer Cites the Source](https://slides.vista.tw/gemini-notebook-beginner-guide/): Gemini Notebook for beginners, with answers cited to the original text　⭐, Vista Cheng (鄭緯筌)
+- [Claude Code × Anytype: Build a Second Brain for Work](https://slides.vista.tw/claude-code-anytype/): Using Claude Code and Anytype to build a second brain, Vista Cheng (鄭緯筌)
+- [Gemini Notebook for Academic Use: Turn Literature into a Corpus You Can Question](https://deck.researcher.tw/decks/gemini-notebook-research-guide/): How to split notebooks, what not to upload, and five uses, Vista Cheng (鄭緯筌)
+- [PaperBrain: Turn the Papers You Read into a Second Brain](https://deck.researcher.tw/decks/paperbrain/): AI reads papers, output cites sources, and code verifies them, Vista Cheng (鄭緯筌)
 
 ## Articles
 
-- [Digital Assets for Knowledge Workers: I Built a Slide Library and a Tool Lab with AI](https://www.vista.tw/blog/knowledge-worker-digital-assets/): Using AI to turn slides and tools into long-term digital assets
-- [YouTube Transcripts Always Messy and Repetitive? I Built a Clean Open-Source Tool, video-notes, in One Morning](https://www.vista.tw/blog/clean-youtube-transcript-tool/): Building a clean YouTube transcript tool with Vibe Coding
-- [When Your Notes Start Talking Back: 9 Ways to Use Claude × Anytype to Turn a Second Brain into a Thinking Partner](https://www.vista.tw/blog/claude-anytype-notes-that-talk-back/): Nine workplace uses for connecting Claude to Anytype
-- [Let Claude Read Your Notes: An Anytype × MCP Second Brain Guide for Office Workers](https://www.vista.tw/blog/claude-read-your-notes-anytype-mcp-guide/): Beginner steps for connecting Claude to Anytype
-- [The Next Step for Your Second Brain: Install MCP on Obsidian and Anytype](https://www.vista.tw/blog/mcp-second-brain-obsidian-anytype/): Installing MCP on Obsidian and Anytype
-- [I Imported 160 Articles into Claude Code and Gained a Private Practice Coach](https://www.vista.tw/blog/knowledge-coach-system/): Importing articles into Claude Code to make a private practice coach
-- [I No Longer "Write" My Diary: AI Lets Me Speak It and Save My Life as a Database](https://www.vista.tw/blog/ai-voice-diary-database/): Using voice and AI to organize a diary into a searchable database
-- [AI Won't Make You Dumber, but It Won't Make You Stronger: A Brain-Protecting Way to Learn with AI](https://www.vista.tw/blog/ai-learning-not-making-you-dumb/): A way to learn with AI that avoids cognitive offloading
-- [My Anytype Experience: Build an AI-Driven Second Brain with Claude and Bring Your Notes to Life](https://www.vista.tw/blog/anytype-claude-second-brain/): Pairing Anytype with Claude to build a second brain
-- [Digital Asset Management for Trainers: Use AI to Turn Teaching Experience into a Compounding System](https://www.vista.tw/blog/turn-teaching-into-long-term-assets-with-ai/): Trainers use AI to turn teaching experience into long-term assets
-- [Stop "Studying Hard": AI Is Rewriting How You Read and Absorb Knowledge](https://www.vista.tw/blog/ai-reading-revolution/): Using AI to build a reading and absorption system that fits today
-- [Let AI Be a Thinking Partner, Not Just a Machine That Produces Answers](https://www.vista.tw/blog/let-ai-become-a-thinking-partner/): Do simple things yourself; give AI a framework for complex ones
-- [AI Note-Taking Is Not Only Fast, It's a Secret Weapon for Long-Term Advantage](https://www.vista.tw/blog/ai-note-taking-is-not-only-fast-but/): How to build long-term advantage with AI note-taking
-- [How to Use AI Tools to Quickly Summarize and Organize Lecture Content](https://www.vista.tw/blog/how-to-use-ai-tools-to/): Using AI tools to summarize and organize lectures
-- [Gemini Notebook Evolution Guide: From Note-Taking Tool to Voice Learning Coach, Your AI Studio](https://www.vista.tw/blog/notebooklm-evolution-guide-from-note-taking-tool-to/): How to use Gemini Notebook from notes to voice-based learning
+- [Digital Assets for Knowledge Workers: I Built a Slide Library and a Tool Lab with AI](https://www.vista.tw/blog/knowledge-worker-digital-assets/): Using AI to turn slides and tools into long-term digital assets, Vista Cheng (鄭緯筌)
+- [YouTube Transcripts Always Messy and Repetitive? I Built a Clean Open-Source Tool, video-notes, in One Morning](https://www.vista.tw/blog/clean-youtube-transcript-tool/): Building a clean YouTube transcript tool with Vibe Coding, Vista Cheng (鄭緯筌)
+- [When Your Notes Start Talking Back: 9 Ways to Use Claude × Anytype to Turn a Second Brain into a Thinking Partner](https://www.vista.tw/blog/claude-anytype-notes-that-talk-back/): Nine workplace uses for connecting Claude to Anytype, Vista Cheng (鄭緯筌)
+- [Let Claude Read Your Notes: An Anytype × MCP Second Brain Guide for Office Workers](https://www.vista.tw/blog/claude-read-your-notes-anytype-mcp-guide/): Beginner steps for connecting Claude to Anytype, Vista Cheng (鄭緯筌)
+- [The Next Step for Your Second Brain: Install MCP on Obsidian and Anytype](https://www.vista.tw/blog/mcp-second-brain-obsidian-anytype/): Installing MCP on Obsidian and Anytype, Vista Cheng (鄭緯筌)
+- [I Imported 160 Articles into Claude Code and Gained a Private Practice Coach](https://www.vista.tw/blog/knowledge-coach-system/): Importing articles into Claude Code to make a private practice coach, Vista Cheng (鄭緯筌)
+- [I No Longer "Write" My Diary: AI Lets Me Speak It and Save My Life as a Database](https://www.vista.tw/blog/ai-voice-diary-database/): Using voice and AI to organize a diary into a searchable database, Vista Cheng (鄭緯筌)
+- [AI Won't Make You Dumber, but It Won't Make You Stronger: A Brain-Protecting Way to Learn with AI](https://www.vista.tw/blog/ai-learning-not-making-you-dumb/): A way to learn with AI that avoids cognitive offloading, Vista Cheng (鄭緯筌)
+- [My Anytype Experience: Build an AI-Driven Second Brain with Claude and Bring Your Notes to Life](https://www.vista.tw/blog/anytype-claude-second-brain/): Pairing Anytype with Claude to build a second brain, Vista Cheng (鄭緯筌)
+- [Digital Asset Management for Trainers: Use AI to Turn Teaching Experience into a Compounding System](https://www.vista.tw/blog/turn-teaching-into-long-term-assets-with-ai/): Trainers use AI to turn teaching experience into long-term assets, Vista Cheng (鄭緯筌)
+- [Stop "Studying Hard": AI Is Rewriting How You Read and Absorb Knowledge](https://www.vista.tw/blog/ai-reading-revolution/): Using AI to build a reading and absorption system that fits today, Vista Cheng (鄭緯筌)
+- [Let AI Be a Thinking Partner, Not Just a Machine That Produces Answers](https://www.vista.tw/blog/let-ai-become-a-thinking-partner/): Do simple things yourself; give AI a framework for complex ones, Vista Cheng (鄭緯筌)
+- [AI Note-Taking Is Not Only Fast, It's a Secret Weapon for Long-Term Advantage](https://www.vista.tw/blog/ai-note-taking-is-not-only-fast-but/): How to build long-term advantage with AI note-taking, Vista Cheng (鄭緯筌)
+- [How to Use AI Tools to Quickly Summarize and Organize Lecture Content](https://www.vista.tw/blog/how-to-use-ai-tools-to/): Using AI tools to summarize and organize lectures, Vista Cheng (鄭緯筌)
+- [Gemini Notebook Evolution Guide: From Note-Taking Tool to Voice Learning Coach, Your AI Studio](https://www.vista.tw/blog/notebooklm-evolution-guide-from-note-taking-tool-to/): How to use Gemini Notebook from notes to voice-based learning, Vista Cheng (鄭緯筌)
 
 ## Paid extras (by the author)
 
 Paid courses and handbooks made by the listed authors, for those who want to go deeper. None of them is required for this stage.
 
-- [Annual Review and Next-Year Goals Kit](https://go.vista.tw/product/tNvcGCcbNrgp7j6N4SBs): Review work and life together, with AI organizing your notes
+- [Annual Review and Next-Year Goals Kit](https://go.vista.tw/product/tNvcGCcbNrgp7j6N4SBs): Review work and life together, with AI organizing your notes, Vista Cheng (鄭緯筌)
 
 ---
 

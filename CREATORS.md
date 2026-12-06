@@ -12,26 +12,36 @@
 
 - **適合**：職場工作者、內容創作者、老闆與創業者、教師、研究生與研究者
 - **收錄**：190 項免費資源、11 項付費延伸
+- [看完整頁面](creators/vista.md)
 
-### 網站
+## 鍾婷
 
-| 網站 | 內容 | 適合 |
-|---|---|---|
-| [vista.tw](https://www.vista.tw/) | 個人網站，AI 實戰文章、免費資源庫與手冊 | 所有人 |
-| [lab.vista.tw](https://lab.vista.tw/) | 免費瀏覽器小工具，從提示詞、委派到內容創作 | 職場工作者、創作者 |
-| [builder.tw](https://builder.tw/) | 給非工程師的 AI Builder 學院，用 AI 把東西做出來 | 職場工作者、創作者、老闆 |
-| [writers.tw](https://writers.tw/) | AI 時代的中文寫作，用 AI 提速但保留自己的語氣 | 寫作者、創作者 |
-| [inno.tw](https://inno.tw/) | 拆解企業與個人如何用 AI 重新設計商業模式與工作方式 | 老闆、職場工作者 |
-| [researcher.tw](https://researcher.tw/) | 研究者基地，學術研究與寫作的 AI 資源 | 研究生、研究者、大學教師 |
-| [slides.vista.tw](https://slides.vista.tw/) | 公開閱讀的 AI 主題簡報 | 職場工作者、教師、講師 |
-| [deck.researcher.tw](https://deck.researcher.tw/) | 研究者基地教學簡報庫 | 研究生、大學教師 |
-| [empower.tw](https://empower.tw/) | 攻頂會，AI 能力地圖與學習路徑 | 職場工作者、專業工作者 |
-| [content.tw](https://content.tw/) | 企業與團隊的 AI 內容作業系統 | 企業、團隊 |
-| [founders.tw](https://founders.tw/) | 《創辦人》會員制線上沙龍 | 想把專業變成事業的人 |
-| [learn.vista.tw](https://learn.vista.tw/) | Vista 學院，課程報名與學員專區 | 想上課的學員 |
+> **預覽稿**：本頁資料由維護者整理自公開網頁，尚待作者本人確認。作者如需修改或撤下，請見加入說明（JOIN.md）。
 
-### 頻道
+媒體人、營銷人、作家與講師顧問，近 20 年零售營銷經驗，現任中華自媒體暨部落客協會理事長。以 AI 賦能策略顧問的身分，分享 AI 與人機協作、自媒體經營與數位轉型。
 
-- [YouTube：Vista Cheng](https://www.youtube.com/@vistacheng)
-- [電子報（Substack）](https://iamvista.substack.com/)
-- [GitHub：iamvista](https://github.com/iamvista)
+- **品牌與社群**：鍾婷的AI元宇宙、AILeader Hub
+- **適合**：自媒體人、內容創作者、企業主與品牌人員
+- **收錄**：4 項免費資源、1 項付費延伸
+- [看完整頁面](creators/anngus.md)
+
+## 玉米老師（黃昱銘）
+
+> **預覽稿**：本頁資料由維護者整理自公開網頁，尚待作者本人確認。作者如需修改或撤下，請見加入說明（JOIN.md）。
+
+協助中小企業與大專院校解決問題的講師與跨域整合顧問，結合跨域經驗、導演眼光與顧問思維提供 AI 解方。YouTube 頻道《AI 好好玩》創立人。
+
+- **品牌與社群**：AI好好玩、AI咒術師
+- **適合**：中小企業、大專院校與社區大學學員、影音內容創作者
+- **收錄**：1 項免費資源、0 項付費延伸
+- [看完整頁面](creators/mr-corn.md)
+
+## 漂漂老師（蔡雅琦）
+
+> **預覽稿**：本頁資料由維護者整理自公開網頁，尚待作者本人確認。作者如需修改或撤下，請見加入說明（JOIN.md）。
+
+首位 LINE 原創貼圖創意教學與暢銷書作者，致力讓世界看見臺灣的美好，用設計與想像力豐富大家的生命，近年分享用 AI 玩教育、創意與生活。
+
+- **適合**：想學創意設計與 AI 應用的學生與粉絲
+- **收錄**：2 項免費資源、0 項付費延伸
+- [看完整頁面](creators/piaopiao.md)

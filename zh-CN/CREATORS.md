@@ -12,26 +12,36 @@
 
 - **适合**：职场工作者、内容创作者、老板与创业者、教师、研究生与研究者
 - **收录**：190 项免费资源、11 项付费延伸
+- [看完整页面](creators/vista.md)
 
-### 网站
+## 钟婷
 
-| 网站 | 内容 | 适合 |
-|---|---|---|
-| [vista.tw](https://www.vista.tw/) | 个人网站，AI 实战文章、免费资源库与手册 | 所有人 |
-| [lab.vista.tw](https://lab.vista.tw/) | 免费浏览器小工具，从提示词、委派到内容创作 | 职场工作者、创作者 |
-| [builder.tw](https://builder.tw/) | 给非工程师的 AI Builder 学院，用 AI 把东西做出来 | 职场工作者、创作者、老板 |
-| [writers.tw](https://writers.tw/) | AI 时代的中文写作，用 AI 提速但保留自己的语气 | 写作者、创作者 |
-| [inno.tw](https://inno.tw/) | 拆解企业与个人如何用 AI 重新设计商业模式与工作方式 | 老板、职场工作者 |
-| [researcher.tw](https://researcher.tw/) | 研究者基地，学术研究与写作的 AI 资源 | 研究生、研究者、大学教师 |
-| [slides.vista.tw](https://slides.vista.tw/) | 公开阅读的 AI 主题演示文稿 | 职场工作者、教师、讲师 |
-| [deck.researcher.tw](https://deck.researcher.tw/) | 研究者基地教学演示文稿库 | 研究生、大学教师 |
-| [empower.tw](https://empower.tw/) | 攻顶会，AI 能力地图与学习路径 | 职场工作者、专业工作者 |
-| [content.tw](https://content.tw/) | 企业与团队的 AI 内容操作系统 | 企业、团队 |
-| [founders.tw](https://founders.tw/) | 《创办人》会员制在线沙龙 | 想把专业变成事业的人 |
-| [learn.vista.tw](https://learn.vista.tw/) | Vista 学院，课程报名与学员专区 | 想上课的学员 |
+> **预览稿**：本页数据由维护者整理自公开网页，尚待作者本人确认。作者如需修改或撤下，请见加入说明（JOIN.md）。
 
-### 频道
+媒体人、营销人、作家与讲师顾问，近 20 年零售营销经验，现任中华自媒体暨部落客协会理事长。以 AI 赋能策略顾问的身分，分享 AI 与人机协作、自媒体经营与数字转型。
 
-- [YouTube：Vista Cheng](https://www.youtube.com/@vistacheng)
-- [电子报（Substack）](https://iamvista.substack.com/)
-- [GitHub：iamvista](https://github.com/iamvista)
+- **品牌与社区**：钟婷的AI元宇宙、AILeader Hub
+- **适合**：自媒体人、内容创作者、企业主与品牌人员
+- **收录**：4 项免费资源、1 项付费延伸
+- [看完整页面](creators/anngus.md)
+
+## 玉米老师（黄昱铭）
+
+> **预览稿**：本页数据由维护者整理自公开网页，尚待作者本人确认。作者如需修改或撤下，请见加入说明（JOIN.md）。
+
+协助中小企业与大专院校解决问题的讲师与跨域集成顾问，结合跨域经验、导演眼光与顾问思维提供 AI 解方。YouTube 频道《AI 好好玩》创立人。
+
+- **品牌与社区**：AI好好玩、AI咒术师
+- **适合**：中小企业、大专院校与社区大学学员、影音内容创作者
+- **收录**：1 项免费资源、0 项付费延伸
+- [看完整页面](creators/mr-corn.md)
+
+## 漂漂老师（蔡雅琦）
+
+> **预览稿**：本页数据由维护者整理自公开网页，尚待作者本人确认。作者如需修改或撤下，请见加入说明（JOIN.md）。
+
+首位 LINE 原创贴图创意教学与畅销书作者，致力让世界看见台湾的美好，用设计与想像力丰富大家的生命，近年分享用 AI 玩教育、创意与生活。
+
+- **适合**：想学创意设计与 AI 应用的学生与粉丝
+- **收录**：2 项免费资源、0 项付费延伸
+- [看完整页面](creators/piaopiao.md)

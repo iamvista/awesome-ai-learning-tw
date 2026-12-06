@@ -10,7 +10,7 @@
 給臺灣上班族、老師、創作者與老闆的開源 AI 學習地圖：照學 AI 實際會經過的順序，一站一站整理**該讀什麼、能用什麼、要注意什麼**。全部以繁體中文、臺灣情境為主。
 
 <!-- BEGIN:stats -->
-10 站學習路線｜190 項免費資源｜11 項付費延伸｜1 位作者
+10 站學習路線｜197 項免費資源｜12 項付費延伸｜4 位作者
 <!-- END:stats -->
 
 ---
@@ -55,16 +55,16 @@
 **不知道從哪裡下手，先看這幾項：**
 
 <!-- BEGIN:featured -->
-- [讓 AI 動手之前，先寫好交辦單](https://www.vista.tw/blog/brief-ai-agent-before-it-acts/)：交辦 AI Agent 前，先寫目標、材料、格式的做法　⭐
-- [轉傳消息查證器](https://lab.vista.tw/factcheck/)：照 SIFT 查證法追查轉傳消息的來源　⭐
-- [AI 委派地圖](https://lab.vista.tw/m/delegate/)：把工作放進四象限，分出該交給 AI 或自己留　⭐
-- [Claude Code 完全安裝指南](https://slides.vista.tw/claude-code-install-guide/)：一步步教你安裝 Claude Code，不需程式基礎　⭐
-- [提示詞骨架器](https://lab.vista.tw/prompt-skeleton/)：補齊角色、任務、脈絡、格式，對照提示詞前後差異　⭐
-- [Vibe Coding 選案器](https://lab.vista.tw/m/first-build/)：回答三題，挑出適合的第一個 Vibe Coding 專案　⭐
-- [好問題改造器](https://lab.vista.tw/m/good-question/)：貼上原本的問題，三步改造成更好的 AI 提問　⭐
-- [Google Gemini Notebook 新手入門：只讀你給的資料，回答都附原文引註](https://slides.vista.tw/gemini-notebook-beginner-guide/)：Gemini Notebook 新手入門，回答附原文引註　⭐
-- [預見未來的 AI 工作術（線上迷你課）](https://share.minicoursegenerator.com/yu-jian-wei-lai-de-aigong-zuo-shu-f61ca7)：七章十八課，把 AI 接進日常工作流程　⭐
-- [零基礎學 Vibe Coding（線上迷你課）](https://share.minicoursegenerator.com/category/c/e441a757-2035-4ef2-a513-7c7ec06ed5f6)：五章二十一課，從需求描述、除錯走到部署上線　⭐
+- [讓 AI 動手之前，先寫好交辦單](https://www.vista.tw/blog/brief-ai-agent-before-it-acts/)：交辦 AI Agent 前，先寫目標、材料、格式的做法　⭐、Vista Cheng（鄭緯筌）
+- [轉傳消息查證器](https://lab.vista.tw/factcheck/)：照 SIFT 查證法追查轉傳消息的來源　⭐、Vista Cheng（鄭緯筌）
+- [AI 委派地圖](https://lab.vista.tw/m/delegate/)：把工作放進四象限，分出該交給 AI 或自己留　⭐、Vista Cheng（鄭緯筌）
+- [Claude Code 完全安裝指南](https://slides.vista.tw/claude-code-install-guide/)：一步步教你安裝 Claude Code，不需程式基礎　⭐、Vista Cheng（鄭緯筌）
+- [提示詞骨架器](https://lab.vista.tw/prompt-skeleton/)：補齊角色、任務、脈絡、格式，對照提示詞前後差異　⭐、Vista Cheng（鄭緯筌）
+- [Vibe Coding 選案器](https://lab.vista.tw/m/first-build/)：回答三題，挑出適合的第一個 Vibe Coding 專案　⭐、Vista Cheng（鄭緯筌）
+- [好問題改造器](https://lab.vista.tw/m/good-question/)：貼上原本的問題，三步改造成更好的 AI 提問　⭐、Vista Cheng（鄭緯筌）
+- [Google Gemini Notebook 新手入門：只讀你給的資料，回答都附原文引註](https://slides.vista.tw/gemini-notebook-beginner-guide/)：Gemini Notebook 新手入門，回答附原文引註　⭐、Vista Cheng（鄭緯筌）
+- [預見未來的 AI 工作術（線上迷你課）](https://share.minicoursegenerator.com/yu-jian-wei-lai-de-aigong-zuo-shu-f61ca7)：七章十八課，把 AI 接進日常工作流程　⭐、Vista Cheng（鄭緯筌）
+- [零基礎學 Vibe Coding（線上迷你課）](https://share.minicoursegenerator.com/category/c/e441a757-2035-4ef2-a513-7c7ec06ed5f6)：五章二十一課，從需求描述、除錯走到部署上線　⭐、Vista Cheng（鄭緯筌）
 <!-- END:featured -->
 
 ---
@@ -79,6 +79,9 @@
 
 <!-- BEGIN:creators -->
 - **Vista Cheng（鄭緯筌）**：作家、講師，本地圖維護者。教職場工作者、創作者、老闆與研究者把 AI 接進自己的工作，從提問、內容創作、Vibe Coding 到 AI Agent。
+- **鍾婷**：媒體人、營銷人、作家與講師顧問，近 20 年零售營銷經驗，現任中華自媒體暨部落客協會理事長。以 AI 賦能策略顧問的身分，分享 AI 與人機協作、自媒體經營與數位轉型。
+- **玉米老師（黃昱銘）**：協助中小企業與大專院校解決問題的講師與跨域整合顧問，結合跨域經驗、導演眼光與顧問思維提供 AI 解方。YouTube 頻道《AI 好好玩》創立人。
+- **漂漂老師（蔡雅琦）**：首位 LINE 原創貼圖創意教學與暢銷書作者，致力讓世界看見臺灣的美好，用設計與想像力豐富大家的生命，近年分享用 AI 玩教育、創意與生活。
 <!-- END:creators -->
 
 **你也是 AI 講師或老師？** 只要有 5 項以上公開的免費 AI 教學資源，就可以申請加入，不需要會寫程式。收錄標準與報名方式見 [JOIN.md](JOIN.md)。

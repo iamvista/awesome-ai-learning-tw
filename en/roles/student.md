@@ -12,29 +12,29 @@ Suggested route: Stage 00 → Stage 02 → Stage 05 → Stage 07
 
 ## [Stage 00 · Prerequisites: AI's Limits, Privacy and Fact-Checking](../stations/00-boundaries.md)
 
-- [AI Collaboration Boundary Card](https://researcher.tw/tools/ai-boundary/): Take stock of eight research stages and mark where AI collaboration stops　⭐
-- [How Many of the References AI Gave You Did You Actually Open?](https://www.vista.tw/blog/ai-fake-references-check/): How to check whether the references AI gives you really exist
-- [AI Won't Make You Dumber, but It Won't Make You Stronger: A Brain-Protecting Way to Learn with AI](https://www.vista.tw/blog/ai-learning-not-making-you-dumb/): A way to learn with AI that avoids cognitive offloading
-- [Free Course 〈分得清〉: Drawing the Line](https://share.minicoursegenerator.com/ai-38378725): The line between copilot and ghostwriter, three red lines and how to disclose
-- [Free Course 〈做得動〉: Making It Work](https://share.minicoursegenerator.com/-30393949): Diagnostic discipline and four-stage verification when AI results are wrong
-- [Why General-Purpose AI Can't Do Academic Research](https://deck.researcher.tw/decks/ai-academic-pitfalls/): Breaks down the structural risks of using chatbots for academic research
+- [AI Collaboration Boundary Card](https://researcher.tw/tools/ai-boundary/): Take stock of eight research stages and mark where AI collaboration stops　⭐, Vista Cheng (鄭緯筌)
+- [How Many of the References AI Gave You Did You Actually Open?](https://www.vista.tw/blog/ai-fake-references-check/): How to check whether the references AI gives you really exist, Vista Cheng (鄭緯筌)
+- [AI Won't Make You Dumber, but It Won't Make You Stronger: A Brain-Protecting Way to Learn with AI](https://www.vista.tw/blog/ai-learning-not-making-you-dumb/): A way to learn with AI that avoids cognitive offloading, Vista Cheng (鄭緯筌)
+- [Free Course 〈分得清〉: Drawing the Line](https://share.minicoursegenerator.com/ai-38378725): The line between copilot and ghostwriter, three red lines and how to disclose, Vista Cheng (鄭緯筌)
+- [Free Course 〈做得動〉: Making It Work](https://share.minicoursegenerator.com/-30393949): Diagnostic discipline and four-stage verification when AI results are wrong, Vista Cheng (鄭緯筌)
+- [Why General-Purpose AI Can't Do Academic Research](https://deck.researcher.tw/decks/ai-academic-pitfalls/): Breaks down the structural risks of using chatbots for academic research, Vista Cheng (鄭緯筌)
 
 ## [Stage 02 · Prompting: Saying Clearly What You Need](../stations/02-prompting.md)
 
-- [Better Question Maker](https://lab.vista.tw/m/good-question/): Paste your original question and improve it into a better AI prompt in three steps　⭐
-- [Free Course 〈問得準〉: Asking Precisely](https://share.minicoursegenerator.com/-42501575): Use a three-axis scorecard to find the weakest link in your research question
-- [Research Question Scaffold](https://researcher.tw/tools/research-prompt/): Build research questions with four boxes: role, context, task and format
+- [Better Question Maker](https://lab.vista.tw/m/good-question/): Paste your original question and improve it into a better AI prompt in three steps　⭐, Vista Cheng (鄭緯筌)
+- [Free Course 〈問得準〉: Asking Precisely](https://share.minicoursegenerator.com/-42501575): Use a three-axis scorecard to find the weakest link in your research question, Vista Cheng (鄭緯筌)
+- [Research Question Scaffold](https://researcher.tw/tools/research-prompt/): Build research questions with four boxes: role, context, task and format, Vista Cheng (鄭緯筌)
 
 ## [Stage 05 · Learning and Knowledge Management](../stations/05-knowledge.md)
 
-- [Google Gemini Notebook for Beginners: It Reads Only What You Give It, and Every Answer Cites the Source](https://slides.vista.tw/gemini-notebook-beginner-guide/): Gemini Notebook for beginners, with answers cited to the original text　⭐
-- [Output Note Maker](https://lab.vista.tw/m/output-note/): Turn books you have read into action with a four-step output note
-- [video-notes: Turn YouTube Videos into Key-Point Notes and Transcripts](https://github.com/iamvista/video-notes): A Claude Code skill that turns videos into key points and transcripts
-- [YouTube Transcripts Always Messy and Repetitive? I Built a Clean Open-Source Tool, video-notes, in One Morning](https://www.vista.tw/blog/clean-youtube-transcript-tool/): Building a clean YouTube transcript tool with Vibe Coding
-- [The Next Step for Your Second Brain: Install MCP on Obsidian and Anytype](https://www.vista.tw/blog/mcp-second-brain-obsidian-anytype/): Installing MCP on Obsidian and Anytype
-- [AI Won't Make You Dumber, but It Won't Make You Stronger: A Brain-Protecting Way to Learn with AI](https://www.vista.tw/blog/ai-learning-not-making-you-dumb/): A way to learn with AI that avoids cognitive offloading
+- [Google Gemini Notebook for Beginners: It Reads Only What You Give It, and Every Answer Cites the Source](https://slides.vista.tw/gemini-notebook-beginner-guide/): Gemini Notebook for beginners, with answers cited to the original text　⭐, Vista Cheng (鄭緯筌)
+- [Output Note Maker](https://lab.vista.tw/m/output-note/): Turn books you have read into action with a four-step output note, Vista Cheng (鄭緯筌)
+- [video-notes: Turn YouTube Videos into Key-Point Notes and Transcripts](https://github.com/iamvista/video-notes): A Claude Code skill that turns videos into key points and transcripts, Vista Cheng (鄭緯筌)
+- [YouTube Transcripts Always Messy and Repetitive? I Built a Clean Open-Source Tool, video-notes, in One Morning](https://www.vista.tw/blog/clean-youtube-transcript-tool/): Building a clean YouTube transcript tool with Vibe Coding, Vista Cheng (鄭緯筌)
+- [The Next Step for Your Second Brain: Install MCP on Obsidian and Anytype](https://www.vista.tw/blog/mcp-second-brain-obsidian-anytype/): Installing MCP on Obsidian and Anytype, Vista Cheng (鄭緯筌)
+- [AI Won't Make You Dumber, but It Won't Make You Stronger: A Brain-Protecting Way to Learn with AI](https://www.vista.tw/blog/ai-learning-not-making-you-dumb/): A way to learn with AI that avoids cognitive offloading, Vista Cheng (鄭緯筌)
 
 ## [Stage 07 · Building Small Tools with AI (Vibe Coding)](../stations/07-vibe-coding.md)
 
-- [YouTube Transcripts Always Messy and Repetitive? I Built a Clean Open-Source Tool, video-notes, in One Morning](https://www.vista.tw/blog/clean-youtube-transcript-tool/): Building a clean YouTube transcript tool with Vibe Coding
-- [Embracing the Era of AI Agents: Vibe Coding for Undergraduates and Graduate Students](https://slides.vista.tw/campus-ai-agent-2026/): An introduction to AI agents and Vibe Coding for students
+- [YouTube Transcripts Always Messy and Repetitive? I Built a Clean Open-Source Tool, video-notes, in One Morning](https://www.vista.tw/blog/clean-youtube-transcript-tool/): Building a clean YouTube transcript tool with Vibe Coding, Vista Cheng (鄭緯筌)
+- [Embracing the Era of AI Agents: Vibe Coding for Undergraduates and Graduate Students](https://slides.vista.tw/campus-ai-agent-2026/): An introduction to AI agents and Vibe Coding for students, Vista Cheng (鄭緯筌)

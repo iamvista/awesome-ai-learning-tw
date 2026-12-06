@@ -2,3 +2,7 @@ node_modules/
 .DS_Store
 *.log
 .env*
+
+# 草稿作者與預覽頁：作者確認前不公開
+data/drafts/
+preview/

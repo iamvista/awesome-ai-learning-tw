@@ -25,7 +25,7 @@ To be listed as an author, you need all of the following:
 - The author or their team applies and provides the information (GitHub form, contact form or PR; see [JOIN.md](JOIN.md)), and confirms it before it is published.
 - Paid courses and handbooks appear only in [PRODUCTS.md](PRODUCTS.md) and in the "Paid extras" section at the end of each stage. The same rules apply to every author, including the maintainer.
 
-We never list anyone without their knowledge, and inclusion is not based on personal connections: if you meet the criteria and apply yourself, you are in.
+Inclusion is not based on personal connections: if you meet the criteria and apply yourself, you are in. The maintainer may also prepare a page for an author from public information first; such pages are marked "Preview draft", and the author can confirm, change or ask to remove it at any time.
 
 ## Entry format
 

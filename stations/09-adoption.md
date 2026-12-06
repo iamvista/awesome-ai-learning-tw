@@ -39,9 +39,9 @@
 - [導入 AI，從工作痛點下手：中小企業別再坐等奇蹟發生](https://www.vista.tw/blog/ai-adoption-start-from-pain-points/)：中小企業導入 AI，從工作痛點下手
 - [一屋子老闆來學 Vibe Coding：卡住他們的不是預算，是不知道 AI 能拿來做什麼](https://builder.tw/blog/boss-vibe-coding-class/)：經營者學 Vibe Coding 的課堂紀實與提醒
 - [證照貶值、判斷升值：AI 時代四份關鍵報告，給靠專業吃飯的你](https://founders.tw/articles/ai-labor-divide-2026/)：整理四份 2026 年報告，談 AI 對專業工作者的影響
-- [同一份 AI 備忘錄，兩種下場：Shopify 與 Duolingo](https://inno.tw/teardowns/shopify-duolingo-ai-memo/)：比較兩家公司 AI 政策備忘錄的不同下場
-- [買了沒人用怎麼辦：Moderna 先自己做了一個堪用的版本，才去買好用的](https://inno.tw/teardowns/moderna-adoption-first/)：談 AI 專案的採用率與 Moderna 的作法
 - [Klarna 沒有為了 AI 裁掉 700 人：一個被講錯的故事，與它真正的教訓](https://inno.tw/teardowns/klarna-ai-boomerang/)：查證 Klarna 案例，給評估 AI 導入的企業參考
+- [買了沒人用怎麼辦：Moderna 先自己做了一個堪用的版本，才去買好用的](https://inno.tw/teardowns/moderna-adoption-first/)：談 AI 專案的採用率與 Moderna 的作法
+- [同一份 AI 備忘錄，兩種下場：Shopify 與 Duolingo](https://inno.tw/teardowns/shopify-duolingo-ai-memo/)：比較兩家公司 AI 政策備忘錄的不同下場
 - [外銷團隊怎麼用 AI？把工作量減半的 5 個情境](https://www.vista.tw/blog/ai-for-export-teams/)：外銷團隊用 AI 減半工作量的五個情境
 - [四個小時，後龍的鄉親親手做出了自己的官網](https://www.vista.tw/blog/houlong-vibe-coding/)：零基礎學員四小時做出自己官網的課堂紀錄
 - [不要再跟 AI 聊天了：中小企業如何用 AI Agent 提升營運效率](https://www.vista.tw/blog/sme-ai-agent-efficiency/)：中小企業把任務交辦給 AI Agent 的做法
@@ -54,8 +54,8 @@
 
 以下是收錄作者自己的付費課程與手冊，列出來方便想深入的人，不是這一站的必要條件。
 
-- [主管年度計畫包](https://go.vista.tw/product/tnPtQJs8eqnkRpDbKR5B)：拆解上級交辦，寫出部門年度計畫
 - [AI 無人公司](https://www.vista.tw/books/companyofnone)：一個人加一支 AI 團隊如何運作，2027-01-07 上市
+- [主管年度計畫包](https://go.vista.tw/product/tnPtQJs8eqnkRpDbKR5B)：拆解上級交辦，寫出部門年度計畫
 
 ---
 

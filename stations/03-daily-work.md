@@ -41,12 +41,12 @@
 
 以下是收錄作者自己的付費課程與手冊，列出來方便想深入的人，不是這一站的必要條件。
 
-- [主管年度計畫包](https://go.vista.tw/product/tnPtQJs8eqnkRpDbKR5B)：拆解上級交辦，寫出部門年度計畫
 - [年度回顧與明年目標包](https://go.vista.tw/product/tNvcGCcbNrgp7j6N4SBs)：工作與生活一起覆盤，AI 整理紀錄
-- [年終考核自評與面談包](https://go.vista.tw/product/d3UdSPjYh1rXYq3k7jWD)：盤點成果、寫自評，AI 協助整理與檢查
 - [求職面試準備包](https://go.vista.tw/product/xFAdQKt9OI8BWh6ARJUT)：拆解職缺、建立面試故事庫，AI 模擬面試官
+- [主管年度計畫包](https://go.vista.tw/product/tnPtQJs8eqnkRpDbKR5B)：拆解上級交辦，寫出部門年度計畫
 - [履歷與技術面試包](https://go.vista.tw/product/9yfg6tWnl6GbmaDx09NQ)：把真實經歷寫成履歷，AI 協助客製與追問
 - [談薪與 offer 評估包](https://go.vista.tw/product/aqPiaLRcPQXNKkDFvyUA)：用試算表比較 offer，AI 協助整理與練習
+- [年終考核自評與面談包](https://go.vista.tw/product/d3UdSPjYh1rXYq3k7jWD)：盤點成果、寫自評，AI 協助整理與檢查
 
 ---
 

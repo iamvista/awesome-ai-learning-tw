@@ -33,8 +33,8 @@
 - [擁抱 AI Agent 時代：大學生與研究生的 vibe coding 入門](https://slides.vista.tw/campus-ai-agent-2026/)：給學生的 AI Agent 與 Vibe Coding 入門
 - [中小企業如何用 AI Agent 提升營運效率](https://slides.vista.tw/sme-ai-agent-2026/)：中小企業如何用 AI Agent 提升營運效率
 - [從零開發文獻搜尋 Skill：給教授與研究生的實作指南](https://deck.researcher.tw/decks/lit-search-skill/)：六步驟打造呼叫學術資料庫 API 的 Skill
-- [讓 AI Agent 當你的研究副駕駛](https://deck.researcher.tw/decks/research-copilot/)：聊天工具與 Agent 的差別、副駕駛與代寫的界線
 - [PaperBrain 論文腦：把讀過的論文變成第二大腦](https://deck.researcher.tw/decks/paperbrain/)：讓 AI 讀論文的產出帶出處並用程式驗證
+- [讓 AI Agent 當你的研究副駕駛](https://deck.researcher.tw/decks/research-copilot/)：聊天工具與 Agent 的差別、副駕駛與代寫的界線
 
 ## 文章
 
@@ -47,8 +47,8 @@
 - [三個月，一個人，一支名為 Claude Code 的軍隊：我怎麼用 AI 蓋出一整季的事業地基](https://www.vista.tw/blog/claude-code-army-three-months/)：一個人用 Claude Code 三個月建事業地基
 - [每日覆盤如何長成一座會回頭提醒我的儀表板：我一行程式都沒寫的無人公司實錄](https://www.vista.tw/blog/daily-review-pulse-dashboard/)：語音覆盤如何接成會提醒人的儀表板
 - [我用 Claude Code 投出人生第一支 Facebook 廣告：新手踩過的五個雷，與最後找到的那條活路](https://www.vista.tw/blog/claude-code-first-facebook-ad/)：Claude Code 投 Facebook 廣告的五個坑
-- [不要再跟 AI 聊天了：中小企業如何用 AI Agent 提升營運效率](https://www.vista.tw/blog/sme-ai-agent-efficiency/)：中小企業把任務交辦給 AI Agent 的做法
 - [如何把一次 AI 產圖經驗，做成可重複使用的 Codex Skill](https://www.vista.tw/blog/codex-skill-commercial-visuals/)：把 AI 產圖流程做成可重複使用的 Codex skill
+- [不要再跟 AI 聊天了：中小企業如何用 AI Agent 提升營運效率](https://www.vista.tw/blog/sme-ai-agent-efficiency/)：中小企業把任務交辦給 AI Agent 的做法
 - [你會、但每次都得重講的那件事，值得寫成一張卡：把拿手絕活變成 AI 的說明書](https://www.vista.tw/blog/turn-your-skill-into-a-recipe-card/)：把拿手絕活寫成給 AI 的說明書
 - [我把一條內容生產線，寫成了一個 skill：給 AI 一張食譜卡，從此不必每次重打提示](https://www.vista.tw/blog/turn-your-workflow-into-a-skill/)：把內容生產線封裝成可一鍵呼叫的 skill
 - [當筆記開始回話：9 個 Claude × Anytype 妙用，把第二大腦變成會思考的工作夥伴](https://www.vista.tw/blog/claude-anytype-notes-that-talk-back/)：Claude 串接 Anytype 的九個職場用法

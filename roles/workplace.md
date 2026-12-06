@@ -23,8 +23,8 @@
 - [Google Gemini Notebook 新手入門：只讀你給的資料，回答都附原文引註](https://slides.vista.tw/gemini-notebook-beginner-guide/)：Gemini Notebook 新手入門，回答附原文引註　⭐
 - [AI 能力地圖：五個等級的完整定義](https://empower.tw/map/)：定義 AI Beginner 到 Leader 五級能力　⭐
 - [AI 訂閱斷捨離體檢](https://lab.vista.tw/m/sub-detox/)：盤點訂閱，判出該留用、觀察或砍掉
-- [一個人，活成一支團隊：我做了一個「AI 人格產生器」，10 分鐘幫你設定好多重 AI 分身](https://www.vista.tw/blog/ai-persona-generator-guide/)：用工具設定多重 AI 分身人格
 - [AI 人格產生器](https://lab.vista.tw/persona/)：對話式導引，產出多重 AI 分身設定
+- [一個人，活成一支團隊：我做了一個「AI 人格產生器」，10 分鐘幫你設定好多重 AI 分身](https://www.vista.tw/blog/ai-persona-generator-guide/)：用工具設定多重 AI 分身人格
 
 ## [第 02 站｜提問：把需求說清楚](../stations/02-prompting.md)
 

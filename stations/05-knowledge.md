@@ -42,8 +42,8 @@
 - [我把 160 篇文章匯入 Claude Code，多了一個私人實踐教練](https://www.vista.tw/blog/knowledge-coach-system/)：把文章匯入 Claude Code，做成私人實踐教練
 - [我不再「寫」日記了：AI 讓我改用「說」的，把人生存成資料庫](https://www.vista.tw/blog/ai-voice-diary-database/)：用語音與 AI 整理日記，建立可查詢資料庫
 - [AI 不會讓你變笨，但也不會把你變強：談護腦的 AI 學習法](https://www.vista.tw/blog/ai-learning-not-making-you-dumb/)：避免認知卸載的護腦 AI 學習法
-- [講師的數位資產管理術：用 AI 把授課經驗變成可複利的系統](https://www.vista.tw/blog/turn-teaching-into-long-term-assets-with-ai/)：講師用 AI 整理授課經驗成長期資產
 - [Anytype 使用心得：搭配 Claude 打造 AI 驅動的第二大腦，讓筆記活起來](https://www.vista.tw/blog/anytype-claude-second-brain/)：Anytype 搭配 Claude 打造第二大腦
+- [講師的數位資產管理術：用 AI 把授課經驗變成可複利的系統](https://www.vista.tw/blog/turn-teaching-into-long-term-assets-with-ai/)：講師用 AI 整理授課經驗成長期資產
 - [別再「努力讀書」了，AI 正在改寫你的閱讀效率與知識吸收方式](https://www.vista.tw/blog/ai-reading-revolution/)：用 AI 建立適合現在的閱讀與吸收系統
 - [讓 AI 成為思考夥伴，而非只是產製答案的機器](https://www.vista.tw/blog/let-ai-become-a-thinking-partner/)：簡單事自己做，複雜事交框架給 AI
 - [AI 筆記除了快，更是幫你建立長期優勢的祕密武器](https://www.vista.tw/blog/ai-note-taking-is-not-only-fast-but/)：用 AI 筆記累積長期優勢的做法

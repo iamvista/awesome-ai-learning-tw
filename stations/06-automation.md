@@ -41,8 +41,8 @@
 - [我讓 AI 接手剪片：半天長出一套「素材進、成片出」的剪輯工作流](https://www.vista.tw/blog/ai-video-editing-workflow/)：讓 AI 接手剪片的素材進成片出工作流
 - [每日覆盤如何長成一座會回頭提醒我的儀表板：我一行程式都沒寫的無人公司實錄](https://www.vista.tw/blog/daily-review-pulse-dashboard/)：語音覆盤如何接成會提醒人的儀表板
 - [職場自救指南：AI 不會取代你，但擁有 AI 工作流的人會](https://www.vista.tw/blog/ai-marketing-workflow/)：建立 AI 行銷工作流的職場實戰指南
-- [我把一條內容生產線，寫成了一個 skill：給 AI 一張食譜卡，從此不必每次重打提示](https://www.vista.tw/blog/turn-your-workflow-into-a-skill/)：把內容生產線封裝成可一鍵呼叫的 skill
 - [靈感不枯竭，發布不費力：用免費 AI 工具打造你的內容飛輪](https://www.vista.tw/blog/ai-content-flywheel/)：用免費 AI 工具串起九環節內容生產線
+- [我把一條內容生產線，寫成了一個 skill：給 AI 一張食譜卡，從此不必每次重打提示](https://www.vista.tw/blog/turn-your-workflow-into-a-skill/)：把內容生產線封裝成可一鍵呼叫的 skill
 - [活用 AI 的起點不是挑工具，而是拆解工作流程：寫給 AI agent 與 vibe coding 元年的你](https://www.vista.tw/blog/ai-agent-era-decompose-your-workflow/)：用 AI 前先拆解自己的工作流程
 - [靈感不會等你：用 MCP 串接 Voicenotes 與內容產製 Skills，把語音變成文章的完整方法](https://www.vista.tw/blog/voicenotes-mcp-content-production-pipeline/)：用 MCP 把語音筆記變成文章的流程
 - [別再只收藏 AI 工具：四步驟設計工作流，搭上第二波 AI 紅利](https://www.vista.tw/blog/stop-collecting-design-ai-workflow/)：四步驟設計自己的 AI 工作流

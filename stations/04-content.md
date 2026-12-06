@@ -24,24 +24,24 @@
 - [GEO 體檢器](https://lab.vista.tw/m/geo-check/)：實際搜尋自己的名字，檢查是否出現在 AI 答案
 - [定位收斂器](https://lab.vista.tw/m/converge/)：用三環收斂法找出你的定位
 - [故事產生器](https://lab.vista.tw/m/story/)：用故事結構框架，把一段經歷整理成故事
-- [未來新聞稿產生器](https://lab.vista.tw/m/future-press/)：為還沒開始的計畫先寫一篇未來新聞稿
 - [寫作紀律系統設計器](https://lab.vista.tw/m/discipline/)：設計專屬寫作系統，產出寫作紀律契約
+- [未來新聞稿產生器](https://lab.vista.tw/m/future-press/)：為還沒開始的計畫先寫一篇未來新聞稿
 - [觀點先決器](https://lab.vista.tw/m/viewpoint/)：整理靈感、逼出觀點，產生 AI 放大用的 prompt
 - [點子體質自測包](https://lab.vista.tw/idea/)：測出你卡在觀察、捕捉、思辨、淬鍊或行動哪一力
-- [金句萃取器：從長文抓出適合單獨拿出來發的句子](https://writers.tw/tools/quote-harvest/)：依訊號排序長文中適合發社群的候選句
-- [開場白改造器：抓出公式化起手式，換一個具體的改法](https://writers.tw/tools/opening-remix/)：比對套路開場與連接詞，給具體改寫方向
 - [資源庫：36 項中文寫作工具](https://writers.tw/resources/)：依寫作六階段整理三十六項中文寫作工具
-- [寫作 AI 界線卡：八個階段，你交出去多少給 AI](https://writers.tw/tools/writing-boundary/)：標出寫作八階段交給 AI 的程度並產出畫像
+- [開場白改造器：抓出公式化起手式，換一個具體的改法](https://writers.tw/tools/opening-remix/)：比對套路開場與連接詞，給具體改寫方向
+- [金句萃取器：從長文抓出適合單獨拿出來發的句子](https://writers.tw/tools/quote-harvest/)：依訊號排序長文中適合發社群的候選句
 - [稿件節奏圖：看見句子長短的節奏，不是只看長度](https://writers.tw/tools/rhythm-map/)：畫出句子與段落長度分布，看節奏是否太整齊
 - [選題鷹架：把念頭收斂成一個寫得完的題目](https://writers.tw/tools/topic-scaffold/)：填四個欄位，檢查題目是否寫得完
+- [寫作 AI 界線卡：八個階段，你交出去多少給 AI](https://writers.tw/tools/writing-boundary/)：標出寫作八階段交給 AI 的程度並產出畫像
 - [writers.tw 工具區：六個寫作用瀏覽器工具](https://writers.tw/tools/)：依寫作六階段分類的免費工具，本地執行不上傳
 
 ## 模板
 
 - [線上課程錄製檢查清單](https://www.vista.tw/lecture-recording-checklist)：開錄前、錄製中、錄完後各五項檢查
 - [AI 內容產製系統藍圖](https://www.vista.tw/ai-content-system-starter)：一張圖說明五層內容產線與四大敘事框架
-- [中文寫作去 AI 味檢查表](https://writers.tw/#checklist)：完成初稿或 AI 潤飾後逐項檢查的免費清單
 - [AI 個人脈絡庫：兩份免費模板](https://learn.vista.tw/tools/ai-context-library)：個人定位卡與寫作風格檔案兩份 Markdown 模板
+- [中文寫作去 AI 味檢查表](https://writers.tw/#checklist)：完成初稿或 AI 潤飾後逐項檢查的免費清單
 
 ## 開源專案
 

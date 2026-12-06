@@ -18,13 +18,13 @@
 
 ## 免費課程
 
-- [免費教學簡報：零基礎學 Vibe Coding](https://www.vista.tw/books/vibecoding/slides)：書籍配套的線上教學簡報，可直接翻閱　⭐
 - [零基礎學 Vibe Coding（線上迷你課）](https://share.minicoursegenerator.com/category/c/e441a757-2035-4ef2-a513-7c7ec06ed5f6)：五章二十一課，從需求描述、除錯走到部署上線　⭐
+- [免費教學簡報：零基礎學 Vibe Coding](https://www.vista.tw/books/vibecoding/slides)：書籍配套的線上教學簡報，可直接翻閱　⭐
 
 ## 簡報
 
-- [《零基礎學 Vibe Coding》教師授課簡報：逐章逐節對照教材](https://slides.vista.tw/vibe-coding-teaching-kit/)：用書授課的教師簡報，逐章逐節對照教材
 - [你的點子，AI 做得出來嗎？職場人士自學 Vibe Coding 的心法](https://slides.vista.tw/vibe-coding-idea-alignment/)：談為何做出來的東西與腦中不同，附 CLEAR 檢查環節
+- [《零基礎學 Vibe Coding》教師授課簡報：逐章逐節對照教材](https://slides.vista.tw/vibe-coding-teaching-kit/)：用書授課的教師簡報，逐章逐節對照教材
 - [零基礎學 Vibe Coding：新書補充教材](https://slides.vista.tw/vibe-coding-book-companion/)：《零基礎學 Vibe Coding》的補充教材簡報
 - [Google Antigravity 完全攻略](https://slides.vista.tw/google-antigravity-guide/)：介紹 Google Antigravity 的功能與上手方式
 - [擁抱 AI Agent 時代：大學生與研究生的 vibe coding 入門](https://slides.vista.tw/campus-ai-agent-2026/)：給學生的 AI Agent 與 Vibe Coding 入門
@@ -54,8 +54,8 @@
 - [從零開始用 Vibe Coding 打造個人網站：寫作者也能在週末上線自己的數位門面](https://www.vista.tw/blog/vibe-coding-personal-site/)：寫作者用 Vibe Coding 週末上線個人網站
 - [用 Vibe Coding 打造活動報名系統：一個非工程師的真實開發覆盤](https://www.vista.tw/blog/vibe-coding-build-event-registration/)：非工程師用 Vibe Coding 做活動報名系統
 - [Vibe Coding：不會寫程式也沒關係，用自然語言打造你的數位作品](https://www.vista.tw/blog/vibe-coding-natural-language-creation/)：不寫程式，用自然語言做出數位作品
-- [Builder 路徑：從零做出第一個 AI 作品](https://empower.tw/paths/builder/)：Builder 路徑四階段，每階段以作品收尾
 - [Vibe Coding 指南：非工程師從想法到上線](https://builder.tw/guides/)：說明 Vibe Coding 的定義、選題、工具選擇與驗收
+- [Builder 路徑：從零做出第一個 AI 作品](https://empower.tw/paths/builder/)：Builder 路徑四階段，每階段以作品收尾
 
 ## 付費延伸（作者自製）
 

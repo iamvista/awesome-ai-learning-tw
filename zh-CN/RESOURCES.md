@@ -4,7 +4,7 @@
 
 [回到总览](README.md)
 
-共 197 项，依类型排列。⭐ 是各类型里建议先看的项目。付费课程与手册另列在 [PRODUCTS.md](PRODUCTS.md)。
+共 199 项，依类型排列。⭐ 是各类型里建议先看的项目。付费课程与手册另列在 [PRODUCTS.md](PRODUCTS.md)。
 
 ## 免费工具（49）
 
@@ -74,6 +74,13 @@
 | [免费课〈写得住〉](https://share.minicoursegenerator.com/-25215910) | 让 AI 改稿而不是换掉整篇的三个层级 | [03](stations/03-daily-work.md) |
 | [免费课〈做得动〉](https://share.minicoursegenerator.com/-30393949) | AI 结果不对时的诊断纪律与四阶段验证 | [00](stations/00-boundaries.md)、[08](stations/08-agent.md) |
 | [博士的 P 不是 prompt（交互学习单元）](https://researcher.tw/learn/phd-not-prompt/) | 八站交互旅程，谈研究生为何不宜外包思考 | [00](stations/00-boundaries.md) |
+
+## 社区（2）
+
+| 资源 | 说明 | 站别 |
+|---|---|---|
+| [AI好好用（脸书社团）](https://www.facebook.com/groups/aiforselling) ⭐ | 交流 AI 工具与工作应用的社团，会员 11.4 万人（2026 年 12 月） | [01](stations/01-getting-started.md)、[03](stations/03-daily-work.md) |
+| [Vibe Coding 实战社区（脸书社团）](https://www.facebook.com/groups/vibecoding.club) | 交流用 AI 做出网站与小工具的实作社团，会员 6,347 人（2026 年 12 月） | [07](stations/07-vibe-coding.md) |
 
 ## 模板（6）
 

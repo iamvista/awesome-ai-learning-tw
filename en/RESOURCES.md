@@ -6,7 +6,7 @@
 
 > Almost every resource listed here is in Traditional Chinese. Titles and descriptions are translated.
 
-197 resources, grouped by type. ⭐ marks where to start in each group. Paid courses and handbooks are listed in [PRODUCTS.md](PRODUCTS.md).
+199 resources, grouped by type. ⭐ marks where to start in each group. Paid courses and handbooks are listed in [PRODUCTS.md](PRODUCTS.md).
 
 ## Free tools (49)
 
@@ -76,6 +76,13 @@
 | [Free Course 〈寫得住〉: Writing That Holds Up](https://share.minicoursegenerator.com/-25215910) | Three levels that let AI revise a draft instead of replacing it | [03](stations/03-daily-work.md) |
 | [Free Course 〈做得動〉: Making It Work](https://share.minicoursegenerator.com/-30393949) | Diagnostic discipline and four-stage verification when AI results are wrong | [00](stations/00-boundaries.md), [08](stations/08-agent.md) |
 | [The P in PhD Is Not Prompt (Interactive Learning Unit)](https://researcher.tw/learn/phd-not-prompt/) | An eight-stop interactive journey on why graduate students shouldn't outsource thinking | [00](stations/00-boundaries.md) |
+
+## Communities (2)
+
+| Resource | Description | Stage |
+|---|---|---|
+| [AI好好用 (Facebook group)](https://www.facebook.com/groups/aiforselling) ⭐ | A group for sharing AI tools and workplace uses, 114,000 members (December 2026) | [01](stations/01-getting-started.md), [03](stations/03-daily-work.md) |
+| [Vibe Coding 實戰社群 (Facebook group)](https://www.facebook.com/groups/vibecoding.club) | A hands-on group on building websites and small tools with AI, 6,347 members (December 2026) | [07](stations/07-vibe-coding.md) |
 
 ## Templates (6)
 

@@ -7,7 +7,7 @@
 Author and trainer, and maintainer of this map. Teaches office workers, creators, business owners and researchers to bring AI into their own work, from prompting and content creation to vibe coding and AI agents.
 
 - **For**: Office workers, content creators, business owners and founders, teachers, graduate students and researchers
-- **Listed**: 190 free resources, 11 paid extras
+- **Listed**: 192 free resources, 11 paid extras
 
 ## Websites
 
@@ -30,6 +30,8 @@ Author and trainer, and maintainer of this map. Teaches office workers, creators
 
 - [YouTube: Vista Cheng](https://www.youtube.com/@vistacheng)
 - [Newsletter (Substack)](https://iamvista.substack.com/)
+- [Facebook group: AI好好用](https://www.facebook.com/groups/aiforselling)
+- [Facebook group: Vibe Coding 實戰社群](https://www.facebook.com/groups/vibecoding.club)
 - [GitHub: iamvista](https://github.com/iamvista)
 
 ## Free resources by stage
@@ -52,6 +54,7 @@ Author and trainer, and maintainer of this map. Teaches office workers, creators
 ### [Stage 01 · Getting Started: Choosing a Tool and Starting the Conversation](../stations/01-getting-started.md)
 
 - [AI Skills Map: Full Definitions of Five Levels](https://empower.tw/map/): Defines five levels, from AI Beginner to Leader　⭐
+- [AI好好用 (Facebook group)](https://www.facebook.com/groups/aiforselling): A group for sharing AI tools and workplace uses, 114,000 members (December 2026)　⭐
 - [AI Subscription Declutter Check](https://lab.vista.tw/m/sub-detox/): List your subscriptions and decide which to keep, watch or cut
 - [AI Persona Generator](https://lab.vista.tw/persona/): A guided conversation that produces settings for multiple AI personas
 - [Facing the Era of Generative AI: An Action Guide to AI for Professionals](https://www.vista.tw/blog/facing-the-advent-of-the-era/): An action guide for professionals using generative AI
@@ -212,6 +215,7 @@ Author and trainer, and maintainer of this map. Teaches office workers, creators
 - [Vibe Coding Guide: From Idea to Launch for Non-Engineers](https://builder.tw/guides/): Covers what Vibe Coding is, choosing a project, choosing tools and acceptance checks
 - [MVP Picker: What Should Your First AI Project Be?](https://builder.tw/quiz/): Answer six questions to get a build blueprint for your first version
 - [Builder Path: Make Your First AI Project from Zero](https://empower.tw/paths/builder/): Four stages on the Builder path, each ending with a finished piece of work
+- [Vibe Coding 實戰社群 (Facebook group)](https://www.facebook.com/groups/vibecoding.club): A hands-on group on building websites and small tools with AI, 6,347 members (December 2026)
 
 ### [Stage 08 · AI Agents and Claude Code](../stations/08-agent.md)
 

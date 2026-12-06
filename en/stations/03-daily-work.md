@@ -14,41 +14,45 @@
 
 ## Free tools
 
-- [AI Delegation Map](https://lab.vista.tw/m/delegate/): Sort work into four quadrants to see what to give AI and what to keep　⭐, Vista Cheng (鄭緯筌)
-- [Should You Hand This Off?](https://lab.vista.tw/m/handoff/): Use eight signals to decide whether to do it yourself or hand it to people or AI, Vista Cheng (鄭緯筌)
-- [Morning Idea Monetizer](https://lab.vista.tw/m/morning-idea/): Break an idea noted in the morning into a three-tier product ladder, Vista Cheng (鄭緯筌)
-- [Idea Grounding Tool](https://lab.vista.tw/m/grounding/): Turn an idea in your head into an actionable plan in seven steps, Vista Cheng (鄭緯筌)
-- [Thesis Backward Planner](https://researcher.tw/tools/thesis-planner/): From your defense date, work back to chapter deadlines and weekly word counts, Vista Cheng (鄭緯筌)
+- [AI Delegation Map](https://lab.vista.tw/m/delegate/): Sort work into four quadrants to see what to give AI and what to keep　⭐ | Vista Cheng (鄭緯筌)
+- [Should You Hand This Off?](https://lab.vista.tw/m/handoff/): Use eight signals to decide whether to do it yourself or hand it to people or AI | Vista Cheng (鄭緯筌)
+- [Morning Idea Monetizer](https://lab.vista.tw/m/morning-idea/): Break an idea noted in the morning into a three-tier product ladder | Vista Cheng (鄭緯筌)
+- [Idea Grounding Tool](https://lab.vista.tw/m/grounding/): Turn an idea in your head into an actionable plan in seven steps | Vista Cheng (鄭緯筌)
+- [Thesis Backward Planner](https://researcher.tw/tools/thesis-planner/): From your defense date, work back to chapter deadlines and weekly word counts | Vista Cheng (鄭緯筌)
 
 ## Free courses
 
-- [AI Work Skills for the Future (Online Mini Course)](https://share.minicoursegenerator.com/yu-jian-wei-lai-de-aigong-zuo-shu-f61ca7): Seven chapters, 18 lessons on bringing AI into your daily workflow　⭐, Vista Cheng (鄭緯筌)
-- [Free Course 〈寫得住〉: Writing That Holds Up](https://share.minicoursegenerator.com/-25215910): Three levels that let AI revise a draft instead of replacing it, Vista Cheng (鄭緯筌)
+- [AI Work Skills for the Future (Online Mini Course)](https://share.minicoursegenerator.com/yu-jian-wei-lai-de-aigong-zuo-shu-f61ca7): Seven chapters, 18 lessons on bringing AI into your daily workflow　⭐ | Vista Cheng (鄭緯筌)
+- [Free Course 〈寫得住〉: Writing That Holds Up](https://share.minicoursegenerator.com/-25215910): Three levels that let AI revise a draft instead of replacing it | Vista Cheng (鄭緯筌)
+
+## Communities
+
+- [AI好好用 (Facebook group)](https://www.facebook.com/groups/aiforselling): A group for sharing AI tools and workplace uses, 114,000 members (December 2026)　⭐ | Vista Cheng (鄭緯筌)
 
 ## Slide decks
 
-- [Breaking Through in B2B Marketing with AI](https://slides.vista.tw/b2b-ai-marketing/): How B2B marketing teams can turn AI from personal tricks into a system, Vista Cheng (鄭緯筌)
-- [Creativity Has a Method: Run the Five Creative Steps with AI](https://slides.vista.tw/creative-method-talk/): Talk slides on running the five creative steps with AI, Vista Cheng (鄭緯筌)
+- [Breaking Through in B2B Marketing with AI](https://slides.vista.tw/b2b-ai-marketing/): How B2B marketing teams can turn AI from personal tricks into a system | Vista Cheng (鄭緯筌)
+- [Creativity Has a Method: Run the Five Creative Steps with AI](https://slides.vista.tw/creative-method-talk/): Talk slides on running the five creative steps with AI | Vista Cheng (鄭緯筌)
 
 ## Articles
 
-- [How Can Export Teams Use AI? Five Scenarios That Halve the Workload](https://www.vista.tw/blog/ai-for-export-teams/): Five scenarios where export teams can use AI to halve their workload, Vista Cheng (鄭緯筌)
-- [A Workplace Survival Guide: AI Won't Replace You, but People with AI Workflows Will](https://www.vista.tw/blog/ai-marketing-workflow/): A practical guide to building an AI marketing workflow at work, Vista Cheng (鄭緯筌)
-- [Where Should SME Digital Transformation Start? Five High-Frequency Scenarios for Owners to Try AI First](https://www.vista.tw/blog/where-smes-start-ai-transformation/): Five high-frequency scenarios where SME owners can start using AI, Vista Cheng (鄭緯筌)
-- [The AI Board Meeting Method: A Dialogue Technique That Gets Clearer the More You Debate](https://www.vista.tw/blog/ai-board-meeting-method/): Have AI play three roles and debate to clarify your idea, Vista Cheng (鄭緯筌)
-- [How to Use AI Tools to Quickly Summarize and Organize Lecture Content](https://www.vista.tw/blog/how-to-use-ai-tools-to/): Using AI tools to summarize and organize lectures, Vista Cheng (鄭緯筌)
-- [Turn AI into Your Second Brain: You're Not Making Slides, You're Designing Influence!](https://www.vista.tw/blog/turn-ai-into-your-second-brain/): Using AI to help with persuasion and story design in presentations, Vista Cheng (鄭緯筌)
+- [How Can Export Teams Use AI? Five Scenarios That Halve the Workload](https://www.vista.tw/blog/ai-for-export-teams/): Five scenarios where export teams can use AI to halve their workload | Vista Cheng (鄭緯筌)
+- [A Workplace Survival Guide: AI Won't Replace You, but People with AI Workflows Will](https://www.vista.tw/blog/ai-marketing-workflow/): A practical guide to building an AI marketing workflow at work | Vista Cheng (鄭緯筌)
+- [Where Should SME Digital Transformation Start? Five High-Frequency Scenarios for Owners to Try AI First](https://www.vista.tw/blog/where-smes-start-ai-transformation/): Five high-frequency scenarios where SME owners can start using AI | Vista Cheng (鄭緯筌)
+- [The AI Board Meeting Method: A Dialogue Technique That Gets Clearer the More You Debate](https://www.vista.tw/blog/ai-board-meeting-method/): Have AI play three roles and debate to clarify your idea | Vista Cheng (鄭緯筌)
+- [How to Use AI Tools to Quickly Summarize and Organize Lecture Content](https://www.vista.tw/blog/how-to-use-ai-tools-to/): Using AI tools to summarize and organize lectures | Vista Cheng (鄭緯筌)
+- [Turn AI into Your Second Brain: You're Not Making Slides, You're Designing Influence!](https://www.vista.tw/blog/turn-ai-into-your-second-brain/): Using AI to help with persuasion and story design in presentations | Vista Cheng (鄭緯筌)
 
 ## Paid extras (by the author)
 
 Paid courses and handbooks made by the listed authors, for those who want to go deeper. None of them is required for this stage.
 
-- [Annual Review and Next-Year Goals Kit](https://go.vista.tw/product/tNvcGCcbNrgp7j6N4SBs): Review work and life together, with AI organizing your notes, Vista Cheng (鄭緯筌)
-- [Job Interview Preparation Kit](https://go.vista.tw/product/xFAdQKt9OI8BWh6ARJUT): Break down job postings and build a story bank, with AI as mock interviewer, Vista Cheng (鄭緯筌)
-- [Manager's Annual Plan Kit](https://go.vista.tw/product/tnPtQJs8eqnkRpDbKR5B): Break down what upper management assigns and write a department annual plan, Vista Cheng (鄭緯筌)
-- [Resume and Technical Interview Kit](https://go.vista.tw/product/9yfg6tWnl6GbmaDx09NQ): Turn real experience into a resume, with AI tailoring it and asking follow-ups, Vista Cheng (鄭緯筌)
-- [Salary Negotiation and Offer Evaluation Kit](https://go.vista.tw/product/aqPiaLRcPQXNKkDFvyUA): Compare offers in a spreadsheet, with AI helping organize and practice, Vista Cheng (鄭緯筌)
-- [Year-End Performance Self-Review and Interview Kit](https://go.vista.tw/product/d3UdSPjYh1rXYq3k7jWD): Take stock of results and write a self-review, with AI helping organize and check, Vista Cheng (鄭緯筌)
+- [Annual Review and Next-Year Goals Kit](https://go.vista.tw/product/tNvcGCcbNrgp7j6N4SBs): Review work and life together, with AI organizing your notes | Vista Cheng (鄭緯筌)
+- [Job Interview Preparation Kit](https://go.vista.tw/product/xFAdQKt9OI8BWh6ARJUT): Break down job postings and build a story bank, with AI as mock interviewer | Vista Cheng (鄭緯筌)
+- [Manager's Annual Plan Kit](https://go.vista.tw/product/tnPtQJs8eqnkRpDbKR5B): Break down what upper management assigns and write a department annual plan | Vista Cheng (鄭緯筌)
+- [Resume and Technical Interview Kit](https://go.vista.tw/product/9yfg6tWnl6GbmaDx09NQ): Turn real experience into a resume, with AI tailoring it and asking follow-ups | Vista Cheng (鄭緯筌)
+- [Salary Negotiation and Offer Evaluation Kit](https://go.vista.tw/product/aqPiaLRcPQXNKkDFvyUA): Compare offers in a spreadsheet, with AI helping organize and practice | Vista Cheng (鄭緯筌)
+- [Year-End Performance Self-Review and Interview Kit](https://go.vista.tw/product/d3UdSPjYh1rXYq3k7jWD): Take stock of results and write a self-review, with AI helping organize and check | Vista Cheng (鄭緯筌)
 
 ---
 

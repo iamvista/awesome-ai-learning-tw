@@ -4,7 +4,7 @@
 
 [回到總覽](README.md)
 
-共 197 項，依類型排列。⭐ 是各類型裡建議先看的項目。付費課程與手冊另列在 [PRODUCTS.md](PRODUCTS.md)。
+共 199 項，依類型排列。⭐ 是各類型裡建議先看的項目。付費課程與手冊另列在 [PRODUCTS.md](PRODUCTS.md)。
 
 ## 免費工具（49）
 
@@ -74,6 +74,13 @@
 | [免費課〈寫得住〉](https://share.minicoursegenerator.com/-25215910) | 讓 AI 改稿而不是換掉整篇的三個層級 | [03](stations/03-daily-work.md) |
 | [免費課〈做得動〉](https://share.minicoursegenerator.com/-30393949) | AI 結果不對時的診斷紀律與四階段驗證 | [00](stations/00-boundaries.md)、[08](stations/08-agent.md) |
 | [博士的 P 不是 prompt（互動學習單元）](https://researcher.tw/learn/phd-not-prompt/) | 八站互動旅程，談研究生為何不宜外包思考 | [00](stations/00-boundaries.md) |
+
+## 社群（2）
+
+| 資源 | 說明 | 站別 |
+|---|---|---|
+| [AI好好用（臉書社團）](https://www.facebook.com/groups/aiforselling) ⭐ | 交流 AI 工具與工作應用的社團，會員 11.4 萬人（2026 年 12 月） | [01](stations/01-getting-started.md)、[03](stations/03-daily-work.md) |
+| [Vibe Coding 實戰社群（臉書社團）](https://www.facebook.com/groups/vibecoding.club) | 交流用 AI 做出網站與小工具的實作社團，會員 6,347 人（2026 年 12 月） | [07](stations/07-vibe-coding.md) |
 
 ## 模板（6）
 

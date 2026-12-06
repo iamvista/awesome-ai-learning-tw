@@ -44,7 +44,7 @@
 }
 ```
 
-`type` 可用：`site`、`tool`、`free-course`、`article`、`video`、`channel`、`newsletter`、`template`、`open-source`、`deck`、`book`、`handbook`、`paid-course`。`featured: true` 会出现在各类型的最前面，每位作者最多标 10 项。
+`type` 可用：`site`、`tool`、`free-course`、`article`、`video`、`channel`、`community`、`newsletter`、`template`、`open-source`、`deck`、`book`、`handbook`、`paid-course`。`featured: true` 会出现在各类型的最前面，每位作者最多标 10 项。
 
 ## 用字规范
 

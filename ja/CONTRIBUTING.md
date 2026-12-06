@@ -46,7 +46,7 @@
 }
 ```
 
-`type` に使える値：`site`、`tool`、`free-course`、`article`、`video`、`channel`、`newsletter`、`template`、`open-source`、`deck`、`book`、`handbook`、`paid-course`。`featured: true` のエントリーは各グループの先頭に表示されます。作者 1 人につき 10 件までです。
+`type` に使える値：`site`、`tool`、`free-course`、`article`、`video`、`channel`、`community`、`newsletter`、`template`、`open-source`、`deck`、`book`、`handbook`、`paid-course`。`featured: true` のエントリーは各グループの先頭に表示されます。作者 1 人につき 10 件までです。
 
 英語と日本語のタイトル・説明は `i18n/resources.en.json` と `i18n/resources.ja.json` に `id` ごとに書きます。翻訳できない場合は省略してかまいません。ビルド時は中国語で表示され、警告が出ます。
 

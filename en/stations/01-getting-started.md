@@ -14,40 +14,44 @@
 
 ## Free tools
 
-- [AI Subscription Declutter Check](https://lab.vista.tw/m/sub-detox/): List your subscriptions and decide which to keep, watch or cut, Vista Cheng (鄭緯筌)
-- [AI Persona Generator](https://lab.vista.tw/persona/): A guided conversation that produces settings for multiple AI personas, Vista Cheng (鄭緯筌)
+- [AI Subscription Declutter Check](https://lab.vista.tw/m/sub-detox/): List your subscriptions and decide which to keep, watch or cut | Vista Cheng (鄭緯筌)
+- [AI Persona Generator](https://lab.vista.tw/persona/): A guided conversation that produces settings for multiple AI personas | Vista Cheng (鄭緯筌)
+
+## Communities
+
+- [AI好好用 (Facebook group)](https://www.facebook.com/groups/aiforselling): A group for sharing AI tools and workplace uses, 114,000 members (December 2026)　⭐ | Vista Cheng (鄭緯筌)
 
 ## Slide decks
 
-- [Complete Claude Code Installation Guide](https://slides.vista.tw/claude-code-install-guide/): Step-by-step Claude Code installation, no programming background needed　⭐, Vista Cheng (鄭緯筌)
-- [Google Gemini Notebook for Beginners: It Reads Only What You Give It, and Every Answer Cites the Source](https://slides.vista.tw/gemini-notebook-beginner-guide/): Gemini Notebook for beginners, with answers cited to the original text　⭐, Vista Cheng (鄭緯筌)
+- [Complete Claude Code Installation Guide](https://slides.vista.tw/claude-code-install-guide/): Step-by-step Claude Code installation, no programming background needed　⭐ | Vista Cheng (鄭緯筌)
+- [Google Gemini Notebook for Beginners: It Reads Only What You Give It, and Every Answer Cites the Source](https://slides.vista.tw/gemini-notebook-beginner-guide/): Gemini Notebook for beginners, with answers cited to the original text　⭐ | Vista Cheng (鄭緯筌)
 
 ## Articles
 
-- [AI Skills Map: Full Definitions of Five Levels](https://empower.tw/map/): Defines five levels, from AI Beginner to Leader　⭐, Vista Cheng (鄭緯筌)
-- [One Person, Living as a Team: I Built an "AI Persona Generator" That Sets Up Multiple AI Alter Egos in 10 Minutes](https://www.vista.tw/blog/ai-persona-generator-guide/): Using a tool to set up several AI personas, Vista Cheng (鄭緯筌)
-- [Stop Just Collecting AI Tools: Design a Workflow in Four Steps and Catch the Second Wave of AI Gains](https://www.vista.tw/blog/stop-collecting-design-ai-workflow/): Four steps to design your own AI workflow, Vista Cheng (鄭緯筌)
-- [Why Now Is the Best Time to Learn Claude Code](https://www.vista.tw/blog/why-now-best-time-learn-claude-code/): Why now is a good time to start learning Claude Code, Vista Cheng (鄭緯筌)
-- [Coding with Claude Code: A Self-Study Guide for Liberal Arts Beginners (Plans, Setup, Roadmap)](https://www.vista.tw/blog/claude-code-liberal-arts-guide/): A plan and roadmap for liberal arts beginners teaching themselves Claude Code, Vista Cheng (鄭緯筌)
-- [How Can Professionals Use AI Agents? The Key Shift from Asking AI to Having AI Do It](https://www.vista.tw/blog/how-professionals-leverage-ai-agents/): How AI agents differ from chatbots, with three adoption scenarios, Vista Cheng (鄭緯筌)
-- [Let ChatGPT Be Your Writing Coach! Five Steps to Spark Creative Ideas](https://www.vista.tw/blog/chatgpt-writing-coach/): Five steps to make ChatGPT your writing coach, Vista Cheng (鄭緯筌)
-- [Facing the Era of Generative AI: An Action Guide to AI for Professionals](https://www.vista.tw/blog/facing-the-advent-of-the-era/): An action guide for professionals using generative AI, Vista Cheng (鄭緯筌)
-- [An Action Guide to Learning and Applying AI: A Practical Handbook for Professionals](https://www.vista.tw/blog/ai-action-guide-to-learning-and-application/): A guide for professionals to learn and apply AI, Vista Cheng (鄭緯筌)
-- [Learning Paths: Three Routes, All Leading to the Summit](https://empower.tw/paths/): Three paths: Builder, Content and Research, Vista Cheng (鄭緯筌)
+- [AI Skills Map: Full Definitions of Five Levels](https://empower.tw/map/): Defines five levels, from AI Beginner to Leader　⭐ | Vista Cheng (鄭緯筌)
+- [One Person, Living as a Team: I Built an "AI Persona Generator" That Sets Up Multiple AI Alter Egos in 10 Minutes](https://www.vista.tw/blog/ai-persona-generator-guide/): Using a tool to set up several AI personas | Vista Cheng (鄭緯筌)
+- [Stop Just Collecting AI Tools: Design a Workflow in Four Steps and Catch the Second Wave of AI Gains](https://www.vista.tw/blog/stop-collecting-design-ai-workflow/): Four steps to design your own AI workflow | Vista Cheng (鄭緯筌)
+- [Why Now Is the Best Time to Learn Claude Code](https://www.vista.tw/blog/why-now-best-time-learn-claude-code/): Why now is a good time to start learning Claude Code | Vista Cheng (鄭緯筌)
+- [Coding with Claude Code: A Self-Study Guide for Liberal Arts Beginners (Plans, Setup, Roadmap)](https://www.vista.tw/blog/claude-code-liberal-arts-guide/): A plan and roadmap for liberal arts beginners teaching themselves Claude Code | Vista Cheng (鄭緯筌)
+- [How Can Professionals Use AI Agents? The Key Shift from Asking AI to Having AI Do It](https://www.vista.tw/blog/how-professionals-leverage-ai-agents/): How AI agents differ from chatbots, with three adoption scenarios | Vista Cheng (鄭緯筌)
+- [Let ChatGPT Be Your Writing Coach! Five Steps to Spark Creative Ideas](https://www.vista.tw/blog/chatgpt-writing-coach/): Five steps to make ChatGPT your writing coach | Vista Cheng (鄭緯筌)
+- [Facing the Era of Generative AI: An Action Guide to AI for Professionals](https://www.vista.tw/blog/facing-the-advent-of-the-era/): An action guide for professionals using generative AI | Vista Cheng (鄭緯筌)
+- [An Action Guide to Learning and Applying AI: A Practical Handbook for Professionals](https://www.vista.tw/blog/ai-action-guide-to-learning-and-application/): A guide for professionals to learn and apply AI | Vista Cheng (鄭緯筌)
+- [Learning Paths: Three Routes, All Leading to the Summit](https://empower.tw/paths/): Three paths: Builder, Content and Research | Vista Cheng (鄭緯筌)
 
 ## Channels
 
-- [Vista Cheng YouTube Channel](https://www.youtube.com/@vistacheng): Entry point to Vista's YouTube channel, Vista Cheng (鄭緯筌)
-- [AI 好好玩 - AI is Fun! (YouTube channel)](https://www.youtube.com/@AIisFunAI): Mr. Corn’s AI tutorial videos, Mr. Corn (黃昱銘)
+- [Vista Cheng YouTube Channel](https://www.youtube.com/@vistacheng): Entry point to Vista's YouTube channel | Vista Cheng (鄭緯筌)
+- [AI 好好玩 - AI is Fun! (YouTube channel)](https://www.youtube.com/@AIisFunAI): Mr. Corn’s AI tutorial videos | Mr. Corn (黃昱銘)
 
 ## Newsletters
 
-- [Vista Newsletter](https://iamvista.substack.com/): Vista's newsletter: articles and resource updates in your inbox, Vista Cheng (鄭緯筌)
+- [Vista Newsletter](https://iamvista.substack.com/): Vista's newsletter: articles and resource updates in your inbox | Vista Cheng (鄭緯筌)
 
 ## Hub pages
 
-- [Free Resource Library](https://www.vista.tw/resources): Master index of the free downloads Vista has collected, Vista Cheng (鄭緯筌)
-- [Practical AI Application Guide](https://www.vista.tw/topic/ai): A topic-based entry point to Vista's AI articles, Vista Cheng (鄭緯筌)
+- [Free Resource Library](https://www.vista.tw/resources): Master index of the free downloads Vista has collected | Vista Cheng (鄭緯筌)
+- [Practical AI Application Guide](https://www.vista.tw/topic/ai): A topic-based entry point to Vista's AI articles | Vista Cheng (鄭緯筌)
 
 ---
 

@@ -14,63 +14,63 @@
 
 ## Free tools
 
-- [AI Army Commander Console](https://lab.vista.tw/m/commander/): Set a command philosophy and delegation templates, and download four system files, Vista Cheng (鄭緯筌)
-- [Specialty Recipe Card](https://lab.vista.tw/m/recipe/): Answer questions to write your specialty as a recipe card AI can use, Vista Cheng (鄭緯筌)
-- [AI Army Organizer](https://lab.vista.tw/m/army/): Assign daily tasks to yourself, AI, or human-AI collaboration, Vista Cheng (鄭緯筌)
+- [AI Army Commander Console](https://lab.vista.tw/m/commander/): Set a command philosophy and delegation templates, and download four system files | Vista Cheng (鄭緯筌)
+- [Specialty Recipe Card](https://lab.vista.tw/m/recipe/): Answer questions to write your specialty as a recipe card AI can use | Vista Cheng (鄭緯筌)
+- [AI Army Organizer](https://lab.vista.tw/m/army/): Assign daily tasks to yourself, AI, or human-AI collaboration | Vista Cheng (鄭緯筌)
 
 ## Free courses
 
-- [Free Course 〈做得動〉: Making It Work](https://share.minicoursegenerator.com/-30393949): Diagnostic discipline and four-stage verification when AI results are wrong, Vista Cheng (鄭緯筌)
+- [Free Course 〈做得動〉: Making It Work](https://share.minicoursegenerator.com/-30393949): Diagnostic discipline and four-stage verification when AI results are wrong | Vista Cheng (鄭緯筌)
 
 ## Templates
 
-- [Company of None Starter Kit](https://www.vista.tw/company-of-none-kit): Includes a work inventory sheet, AI employee profile cards and a 90-day plan, Vista Cheng (鄭緯筌)
+- [Company of None Starter Kit](https://www.vista.tw/company-of-none-kit): Includes a work inventory sheet, AI employee profile cards and a 90-day plan | Vista Cheng (鄭緯筌)
 
 ## Slide decks
 
-- [Complete Claude Code Installation Guide](https://slides.vista.tw/claude-code-install-guide/): Step-by-step Claude Code installation, no programming background needed　⭐, Vista Cheng (鄭緯筌)
-- [Build Your "Project Progress Copilot": Raise a Work Brain That Keeps Up with You Using Claude Code](https://slides.vista.tw/progress-copilot/): Using Claude Code to build a copilot that remembers project progress, Vista Cheng (鄭緯筌)
-- [Claude Code × Anytype: Build a Second Brain for Work](https://slides.vista.tw/claude-code-anytype/): Using Claude Code and Anytype to build a second brain, Vista Cheng (鄭緯筌)
-- [Complete Guide to Google Antigravity](https://slides.vista.tw/google-antigravity-guide/): Introduces the features of Google Antigravity and how to get started, Vista Cheng (鄭緯筌)
-- [Embracing the Era of AI Agents: Vibe Coding for Undergraduates and Graduate Students](https://slides.vista.tw/campus-ai-agent-2026/): An introduction to AI agents and Vibe Coding for students, Vista Cheng (鄭緯筌)
-- [How SMEs Can Raise Operating Efficiency with AI Agents](https://slides.vista.tw/sme-ai-agent-2026/): How SMEs can raise operating efficiency with AI agents, Vista Cheng (鄭緯筌)
-- [Build a Literature Search Skill from Scratch: A Hands-On Guide for Professors and Graduate Students](https://deck.researcher.tw/decks/lit-search-skill/): Six steps to build a skill that calls academic database APIs, Vista Cheng (鄭緯筌)
-- [PaperBrain: Turn the Papers You Read into a Second Brain](https://deck.researcher.tw/decks/paperbrain/): AI reads papers, output cites sources, and code verifies them, Vista Cheng (鄭緯筌)
-- [Let an AI Agent Be Your Research Copilot](https://deck.researcher.tw/decks/research-copilot/): Chat tools versus agents, and the line between a copilot and ghostwriting, Vista Cheng (鄭緯筌)
+- [Complete Claude Code Installation Guide](https://slides.vista.tw/claude-code-install-guide/): Step-by-step Claude Code installation, no programming background needed　⭐ | Vista Cheng (鄭緯筌)
+- [Build Your "Project Progress Copilot": Raise a Work Brain That Keeps Up with You Using Claude Code](https://slides.vista.tw/progress-copilot/): Using Claude Code to build a copilot that remembers project progress | Vista Cheng (鄭緯筌)
+- [Claude Code × Anytype: Build a Second Brain for Work](https://slides.vista.tw/claude-code-anytype/): Using Claude Code and Anytype to build a second brain | Vista Cheng (鄭緯筌)
+- [Complete Guide to Google Antigravity](https://slides.vista.tw/google-antigravity-guide/): Introduces the features of Google Antigravity and how to get started | Vista Cheng (鄭緯筌)
+- [Embracing the Era of AI Agents: Vibe Coding for Undergraduates and Graduate Students](https://slides.vista.tw/campus-ai-agent-2026/): An introduction to AI agents and Vibe Coding for students | Vista Cheng (鄭緯筌)
+- [How SMEs Can Raise Operating Efficiency with AI Agents](https://slides.vista.tw/sme-ai-agent-2026/): How SMEs can raise operating efficiency with AI agents | Vista Cheng (鄭緯筌)
+- [Build a Literature Search Skill from Scratch: A Hands-On Guide for Professors and Graduate Students](https://deck.researcher.tw/decks/lit-search-skill/): Six steps to build a skill that calls academic database APIs | Vista Cheng (鄭緯筌)
+- [PaperBrain: Turn the Papers You Read into a Second Brain](https://deck.researcher.tw/decks/paperbrain/): AI reads papers, output cites sources, and code verifies them | Vista Cheng (鄭緯筌)
+- [Let an AI Agent Be Your Research Copilot](https://deck.researcher.tw/decks/research-copilot/): Chat tools versus agents, and the line between a copilot and ghostwriting | Vista Cheng (鄭緯筌)
 
 ## Articles
 
-- [Before You Let AI Act, Write It a Brief](https://www.vista.tw/blog/brief-ai-agent-before-it-acts/): How to state the goal, materials and format before handing a task to an AI agent　⭐, Vista Cheng (鄭緯筌)
-- [By the Fifth Time You Do It, Turn It Into a Tool](https://www.vista.tw/blog/turn-repeated-work-into-tools/): Turn a task you repeat for the fifth time into a Claude Code skill, Vista Cheng (鄭緯筌)
-- [The Next Step for One-Person Companies: An AI Company of None That Runs Like a Team](https://www.vista.tw/blog/ai-unmanned-company/): Uses a morning-briefing butler to show how a company of none works, Vista Cheng (鄭緯筌)
-- [From Coding by Feel to Disciplined Agent Engineering: The 2026 Guide to Vibe Coding's Evolution](https://builder.tw/blog/vibe-coding-to-agentic-engineering-2026/): Agentic Engineering adoption data and cases, Vista Cheng (鄭緯筌)
-- [A Japanese Idol's Career Change: She Didn't Know a Line of Code, Yet Built a Full Live-Streaming System in Ten Days](https://builder.tw/blog/karin-live-stream-vibe-coding/): A non-engineer builds a live-streaming system in ten days with Claude Code, Vista Cheng (鄭緯筌)
-- [Stop Doing Everything Yourself: A Six-Step Workflow for Delegating to an AI Army](https://www.vista.tw/blog/ai-army-delegation-pipeline/): A six-step workflow for handing work to a team of AI agents, Vista Cheng (鄭緯筌)
-- [Three Months, One Person, an Army Called Claude Code: How I Built a Season of Business Foundations with AI](https://www.vista.tw/blog/claude-code-army-three-months/): How one person built business foundations in three months with Claude Code, Vista Cheng (鄭緯筌)
-- [How a Daily Review Grew into a Dashboard That Reminds Me: A Company of None Built Without Writing a Line of Code](https://www.vista.tw/blog/daily-review-pulse-dashboard/): How voice reviews became a dashboard that sends reminders, Vista Cheng (鄭緯筌)
-- [I Ran My First Facebook Ad with Claude Code: Five Pitfalls for Beginners and the Path That Finally Worked](https://www.vista.tw/blog/claude-code-first-facebook-ad/): Five pitfalls when running Facebook ads with Claude Code, Vista Cheng (鄭緯筌)
-- [How to Turn One AI Image-Making Experience into a Reusable Codex Skill](https://www.vista.tw/blog/codex-skill-commercial-visuals/): Turning an AI image-making process into a reusable Codex skill, Vista Cheng (鄭緯筌)
-- [Stop Chatting with AI: How SMEs Can Raise Operating Efficiency with AI Agents](https://www.vista.tw/blog/sme-ai-agent-efficiency/): How SMEs can hand tasks over to AI agents, Vista Cheng (鄭緯筌)
-- [The Thing You Know but Must Re-Explain Every Time Deserves a Card: Turn Your Specialty into Instructions for AI](https://www.vista.tw/blog/turn-your-skill-into-a-recipe-card/): Writing your specialty up as instructions for AI, Vista Cheng (鄭緯筌)
-- [I Wrote a Content Production Line into a Skill: Give AI a Recipe Card, and Stop Retyping Prompts](https://www.vista.tw/blog/turn-your-workflow-into-a-skill/): Packaging a content production line into a skill you call in one step, Vista Cheng (鄭緯筌)
-- [When Your Notes Start Talking Back: 9 Ways to Use Claude × Anytype to Turn a Second Brain into a Thinking Partner](https://www.vista.tw/blog/claude-anytype-notes-that-talk-back/): Nine workplace uses for connecting Claude to Anytype, Vista Cheng (鄭緯筌)
-- [Let Claude Read Your Notes: An Anytype × MCP Second Brain Guide for Office Workers](https://www.vista.tw/blog/claude-read-your-notes-anytype-mcp-guide/): Beginner steps for connecting Claude to Anytype, Vista Cheng (鄭緯筌)
-- [The Next Step for Your Second Brain: Install MCP on Obsidian and Anytype](https://www.vista.tw/blog/mcp-second-brain-obsidian-anytype/): Installing MCP on Obsidian and Anytype, Vista Cheng (鄭緯筌)
-- [I Imported 160 Articles into Claude Code and Gained a Private Practice Coach](https://www.vista.tw/blog/knowledge-coach-system/): Importing articles into Claude Code to make a private practice coach, Vista Cheng (鄭緯筌)
-- [I Built Myself an 8-Person Secretary Team with Claude Code](https://www.vista.tw/blog/ai-secretary-team/): Building an eight-person virtual secretary team with Claude Code, Vista Cheng (鄭緯筌)
-- [Why Now Is the Best Time to Learn Claude Code](https://www.vista.tw/blog/why-now-best-time-learn-claude-code/): Why now is a good time to start learning Claude Code, Vista Cheng (鄭緯筌)
-- [Coding with Claude Code: A Self-Study Guide for Liberal Arts Beginners (Plans, Setup, Roadmap)](https://www.vista.tw/blog/claude-code-liberal-arts-guide/): A plan and roadmap for liberal arts beginners teaching themselves Claude Code, Vista Cheng (鄭緯筌)
-- [How Can Professionals Use AI Agents? The Key Shift from Asking AI to Having AI Do It](https://www.vista.tw/blog/how-professionals-leverage-ai-agents/): How AI agents differ from chatbots, with three adoption scenarios, Vista Cheng (鄭緯筌)
-- [When AI Doesn't Just Write but Also Researches, Formats and Publishes: My Content Production Line Built with Claude Code](https://www.vista.tw/blog/claude-code-content-creation-workflow/): A content line that links research to publishing with Claude Code, Vista Cheng (鄭緯筌)
-- [Claude Code Isn't Just for Engineers: Five Impressive Uses for Knowledge Workers](https://www.vista.tw/blog/claude-code-for-knowledge-workers/): Five practical ways knowledge workers use Claude Code, Vista Cheng (鄭緯筌)
-- [Ulysses + Claude + MCP: Build an AI-Driven Writing System That Doubles Output](https://www.vista.tw/blog/ulysses-claude-mcp-writing-workflow/): A writing system that pairs Ulysses with Claude and MCP, Vista Cheng (鄭緯筌)
+- [Before You Let AI Act, Write It a Brief](https://www.vista.tw/blog/brief-ai-agent-before-it-acts/): How to state the goal, materials and format before handing a task to an AI agent　⭐ | Vista Cheng (鄭緯筌)
+- [By the Fifth Time You Do It, Turn It Into a Tool](https://www.vista.tw/blog/turn-repeated-work-into-tools/): Turn a task you repeat for the fifth time into a Claude Code skill | Vista Cheng (鄭緯筌)
+- [The Next Step for One-Person Companies: An AI Company of None That Runs Like a Team](https://www.vista.tw/blog/ai-unmanned-company/): Uses a morning-briefing butler to show how a company of none works | Vista Cheng (鄭緯筌)
+- [From Coding by Feel to Disciplined Agent Engineering: The 2026 Guide to Vibe Coding's Evolution](https://builder.tw/blog/vibe-coding-to-agentic-engineering-2026/): Agentic Engineering adoption data and cases | Vista Cheng (鄭緯筌)
+- [A Japanese Idol's Career Change: She Didn't Know a Line of Code, Yet Built a Full Live-Streaming System in Ten Days](https://builder.tw/blog/karin-live-stream-vibe-coding/): A non-engineer builds a live-streaming system in ten days with Claude Code | Vista Cheng (鄭緯筌)
+- [Stop Doing Everything Yourself: A Six-Step Workflow for Delegating to an AI Army](https://www.vista.tw/blog/ai-army-delegation-pipeline/): A six-step workflow for handing work to a team of AI agents | Vista Cheng (鄭緯筌)
+- [Three Months, One Person, an Army Called Claude Code: How I Built a Season of Business Foundations with AI](https://www.vista.tw/blog/claude-code-army-three-months/): How one person built business foundations in three months with Claude Code | Vista Cheng (鄭緯筌)
+- [How a Daily Review Grew into a Dashboard That Reminds Me: A Company of None Built Without Writing a Line of Code](https://www.vista.tw/blog/daily-review-pulse-dashboard/): How voice reviews became a dashboard that sends reminders | Vista Cheng (鄭緯筌)
+- [I Ran My First Facebook Ad with Claude Code: Five Pitfalls for Beginners and the Path That Finally Worked](https://www.vista.tw/blog/claude-code-first-facebook-ad/): Five pitfalls when running Facebook ads with Claude Code | Vista Cheng (鄭緯筌)
+- [How to Turn One AI Image-Making Experience into a Reusable Codex Skill](https://www.vista.tw/blog/codex-skill-commercial-visuals/): Turning an AI image-making process into a reusable Codex skill | Vista Cheng (鄭緯筌)
+- [Stop Chatting with AI: How SMEs Can Raise Operating Efficiency with AI Agents](https://www.vista.tw/blog/sme-ai-agent-efficiency/): How SMEs can hand tasks over to AI agents | Vista Cheng (鄭緯筌)
+- [The Thing You Know but Must Re-Explain Every Time Deserves a Card: Turn Your Specialty into Instructions for AI](https://www.vista.tw/blog/turn-your-skill-into-a-recipe-card/): Writing your specialty up as instructions for AI | Vista Cheng (鄭緯筌)
+- [I Wrote a Content Production Line into a Skill: Give AI a Recipe Card, and Stop Retyping Prompts](https://www.vista.tw/blog/turn-your-workflow-into-a-skill/): Packaging a content production line into a skill you call in one step | Vista Cheng (鄭緯筌)
+- [When Your Notes Start Talking Back: 9 Ways to Use Claude × Anytype to Turn a Second Brain into a Thinking Partner](https://www.vista.tw/blog/claude-anytype-notes-that-talk-back/): Nine workplace uses for connecting Claude to Anytype | Vista Cheng (鄭緯筌)
+- [Let Claude Read Your Notes: An Anytype × MCP Second Brain Guide for Office Workers](https://www.vista.tw/blog/claude-read-your-notes-anytype-mcp-guide/): Beginner steps for connecting Claude to Anytype | Vista Cheng (鄭緯筌)
+- [The Next Step for Your Second Brain: Install MCP on Obsidian and Anytype](https://www.vista.tw/blog/mcp-second-brain-obsidian-anytype/): Installing MCP on Obsidian and Anytype | Vista Cheng (鄭緯筌)
+- [I Imported 160 Articles into Claude Code and Gained a Private Practice Coach](https://www.vista.tw/blog/knowledge-coach-system/): Importing articles into Claude Code to make a private practice coach | Vista Cheng (鄭緯筌)
+- [I Built Myself an 8-Person Secretary Team with Claude Code](https://www.vista.tw/blog/ai-secretary-team/): Building an eight-person virtual secretary team with Claude Code | Vista Cheng (鄭緯筌)
+- [Why Now Is the Best Time to Learn Claude Code](https://www.vista.tw/blog/why-now-best-time-learn-claude-code/): Why now is a good time to start learning Claude Code | Vista Cheng (鄭緯筌)
+- [Coding with Claude Code: A Self-Study Guide for Liberal Arts Beginners (Plans, Setup, Roadmap)](https://www.vista.tw/blog/claude-code-liberal-arts-guide/): A plan and roadmap for liberal arts beginners teaching themselves Claude Code | Vista Cheng (鄭緯筌)
+- [How Can Professionals Use AI Agents? The Key Shift from Asking AI to Having AI Do It](https://www.vista.tw/blog/how-professionals-leverage-ai-agents/): How AI agents differ from chatbots, with three adoption scenarios | Vista Cheng (鄭緯筌)
+- [When AI Doesn't Just Write but Also Researches, Formats and Publishes: My Content Production Line Built with Claude Code](https://www.vista.tw/blog/claude-code-content-creation-workflow/): A content line that links research to publishing with Claude Code | Vista Cheng (鄭緯筌)
+- [Claude Code Isn't Just for Engineers: Five Impressive Uses for Knowledge Workers](https://www.vista.tw/blog/claude-code-for-knowledge-workers/): Five practical ways knowledge workers use Claude Code | Vista Cheng (鄭緯筌)
+- [Ulysses + Claude + MCP: Build an AI-Driven Writing System That Doubles Output](https://www.vista.tw/blog/ulysses-claude-mcp-writing-workflow/): A writing system that pairs Ulysses with Claude and MCP | Vista Cheng (鄭緯筌)
 
 ## Paid extras (by the author)
 
 Paid courses and handbooks made by the listed authors, for those who want to go deeper. None of them is required for this stage.
 
-- [《AI 無人公司》 (*The AI Company of None*)](https://www.vista.tw/books/companyofnone): How one person and a team of AI agents operate; releases 2027-01-07, Vista Cheng (鄭緯筌)
-- [AI Agent and Skill Handbook for Academic Work](https://go.vista.tw/product/sWNk6K1WX1SOSV73fQjB): Delegating literature checks and writing to Claude Code, with skills included, Vista Cheng (鄭緯筌)
+- [《AI 無人公司》 (*The AI Company of None*)](https://www.vista.tw/books/companyofnone): How one person and a team of AI agents operate; releases 2027-01-07 | Vista Cheng (鄭緯筌)
+- [AI Agent and Skill Handbook for Academic Work](https://go.vista.tw/product/sWNk6K1WX1SOSV73fQjB): Delegating literature checks and writing to Claude Code, with skills included | Vista Cheng (鄭緯筌)
 
 ---
 

@@ -6,7 +6,7 @@
 
 > 掲載リソースのほとんどは繁体字中国語です。タイトルと説明は日本語訳です。
 
-全 197 件を種類別に並べています。⭐ は各種類でまず見てほしいものです。有料の講座とハンドブックは [PRODUCTS.md](PRODUCTS.md) にあります。
+全 199 件を種類別に並べています。⭐ は各種類でまず見てほしいものです。有料の講座とハンドブックは [PRODUCTS.md](PRODUCTS.md) にあります。
 
 ## 無料ツール（49）
 
@@ -76,6 +76,13 @@
 | [無料講座〈寫得住〉（書き切る）](https://share.minicoursegenerator.com/-25215910) | AI に全文を書き換えさせず、推敲させるための3つのレベル | [03](stations/03-daily-work.md) |
 | [無料講座〈做得動〉（動かせる）](https://share.minicoursegenerator.com/-30393949) | AI の結果が合わない時の診断の規律と、4段階の検証 | [00](stations/00-boundaries.md)、[08](stations/08-agent.md) |
 | [博士の P は prompt の P ではない（インタラクティブ学習ユニット）](https://researcher.tw/learn/phd-not-prompt/) | 8つの駅をめぐる対話型の旅で、大学院生が思考を外注すべきでない理由を扱う | [00](stations/00-boundaries.md) |
+
+## コミュニティ（2）
+
+| リソース | 説明 | ステージ |
+|---|---|---|
+| [AI好好用（Facebook グループ）](https://www.facebook.com/groups/aiforselling) ⭐ | AI ツールと仕事での活用を共有するグループ。メンバー 11.4 万人（2026 年 12 月時点） | [01](stations/01-getting-started.md)、[03](stations/03-daily-work.md) |
+| [Vibe Coding 實戰社群（Facebook グループ）](https://www.facebook.com/groups/vibecoding.club) | AI でウェブサイトや小さなツールを作る実践グループ。メンバー 6,347 人（2026 年 12 月時点） | [07](stations/07-vibe-coding.md) |
 
 ## テンプレート（6）
 

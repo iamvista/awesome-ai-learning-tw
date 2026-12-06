@@ -10,7 +10,7 @@ This map is organized around resources; authors are their sources. Each author's
 
 | Author | Brands and communities | For | Free resources | Paid extras | Status |
 |---|---|---|---|---|---|
-| [Vista Cheng (鄭緯筌)](creators/vista.md) | － | Office workers, content creators, business owners and founders, teachers, graduate students and researchers | 190 | 11 | Confirmed |
+| [Vista Cheng (鄭緯筌)](creators/vista.md) | － | Office workers, content creators, business owners and founders, teachers, graduate students and researchers | 192 | 11 | Confirmed |
 | [Chung Ting (鍾婷)](creators/anngus.md) | 鍾婷的AI元宇宙、AILeader Hub | Independent media creators, content creators, business owners and brand teams | 4 | 1 | Preview draft |
 | [Mr. Corn (黃昱銘)](creators/mr-corn.md) | AI好好玩、AI咒術師 | Small and medium businesses, university and community college learners, video creators | 1 | 0 | Preview draft |
 | [Teacher Piaopiao (蔡雅琦)](creators/piaopiao.md) | － | Students and followers learning creative design and AI applications | 2 | 0 | Preview draft |
@@ -22,7 +22,7 @@ This map is organized around resources; authors are their sources. Each author's
 Author and trainer, and maintainer of this map. Teaches office workers, creators, business owners and researchers to bring AI into their own work, from prompting and content creation to vibe coding and AI agents.
 
 - **For**: Office workers, content creators, business owners and founders, teachers, graduate students and researchers
-- **Listed**: 190 free resources, 11 paid extras
+- **Listed**: 192 free resources, 11 paid extras
 - [Full page](creators/vista.md)
 
 ### Chung Ting (鍾婷)

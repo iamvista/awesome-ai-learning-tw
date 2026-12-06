@@ -14,51 +14,51 @@
 
 ## Free tools
 
-- [AI Army Commander Console](https://lab.vista.tw/m/commander/): Set a command philosophy and delegation templates, and download four system files, Vista Cheng (鄭緯筌)
-- [Company of None Diagnosis: Seven Questions to See Your Next Step](https://learn.vista.tw/diagnose): Seven self-assessment questions on positioning, delivery, trust, income and staying power, Vista Cheng (鄭緯筌)
+- [AI Army Commander Console](https://lab.vista.tw/m/commander/): Set a command philosophy and delegation templates, and download four system files | Vista Cheng (鄭緯筌)
+- [Company of None Diagnosis: Seven Questions to See Your Next Step](https://learn.vista.tw/diagnose): Seven self-assessment questions on positioning, delivery, trust, income and staying power | Vista Cheng (鄭緯筌)
 
 ## Free courses
 
-- [Teardown Innovation: Six Methods You Can Take Away (Online Course)](https://share.minicoursegenerator.com/category/c/d9a8dee7-0f12-4cc2-a448-9b78ab2ef47c): Thirteen cases reconstructed into six innovation methods you can apply, Vista Cheng (鄭緯筌)
+- [Teardown Innovation: Six Methods You Can Take Away (Online Course)](https://share.minicoursegenerator.com/category/c/d9a8dee7-0f12-4cc2-a448-9b78ab2ef47c): Thirteen cases reconstructed into six innovation methods you can apply | Vista Cheng (鄭緯筌)
 
 ## Templates
 
-- [Online Course Recording Checklist](https://www.vista.tw/lecture-recording-checklist): Five checks each before, during and after recording, Vista Cheng (鄭緯筌)
-- [Trainer's AI Lesson Prep Self-Check List](https://www.vista.tw/teaching-ai-prep-checklist): 28 self-check items for trainers before class, Vista Cheng (鄭緯筌)
+- [Online Course Recording Checklist](https://www.vista.tw/lecture-recording-checklist): Five checks each before, during and after recording | Vista Cheng (鄭緯筌)
+- [Trainer's AI Lesson Prep Self-Check List](https://www.vista.tw/teaching-ai-prep-checklist): 28 self-check items for trainers before class | Vista Cheng (鄭緯筌)
 
 ## Slide decks
 
-- [《零基礎學 Vibe Coding》 (*Vibe Coding from Zero*) Instructor Slides: Chapter by Chapter](https://slides.vista.tw/vibe-coding-teaching-kit/): Instructor slides for teaching with the book, matched chapter by chapter and section by section, Vista Cheng (鄭緯筌)
-- [Breaking Through in B2B Marketing with AI](https://slides.vista.tw/b2b-ai-marketing/): How B2B marketing teams can turn AI from personal tricks into a system, Vista Cheng (鄭緯筌)
-- [Your Customers Have Already Changed](https://slides.vista.tw/ai-changes-your-customers/): How AI is changing customer behavior and marketing, Vista Cheng (鄭緯筌)
-- [How SMEs Can Raise Operating Efficiency with AI Agents](https://slides.vista.tw/sme-ai-agent-2026/): How SMEs can raise operating efficiency with AI agents, Vista Cheng (鄭緯筌)
+- [《零基礎學 Vibe Coding》 (*Vibe Coding from Zero*) Instructor Slides: Chapter by Chapter](https://slides.vista.tw/vibe-coding-teaching-kit/): Instructor slides for teaching with the book, matched chapter by chapter and section by section | Vista Cheng (鄭緯筌)
+- [Breaking Through in B2B Marketing with AI](https://slides.vista.tw/b2b-ai-marketing/): How B2B marketing teams can turn AI from personal tricks into a system | Vista Cheng (鄭緯筌)
+- [Your Customers Have Already Changed](https://slides.vista.tw/ai-changes-your-customers/): How AI is changing customer behavior and marketing | Vista Cheng (鄭緯筌)
+- [How SMEs Can Raise Operating Efficiency with AI Agents](https://slides.vista.tw/sme-ai-agent-2026/): How SMEs can raise operating efficiency with AI agents | Vista Cheng (鄭緯筌)
 
 ## Articles
 
-- [AI Skills Map: Full Definitions of Five Levels](https://empower.tw/map/): Defines five levels, from AI Beginner to Leader　⭐, Vista Cheng (鄭緯筌)
-- [AI Leaders’ Private Salon: No Pomp, Just Chemistry, from AI Co-Learning to Cross-Border Business](https://vocus.cc/article/6b0e8433fd897800017702b9): A record of AILeader Hub, from online co-learning to in-person meetups, Chung Ting (鍾婷)
-- [Real AI Transformation Isn't Buying Tools, It's Rewriting Who Decides](https://inno.tw/teardowns/ai-transformation-rewrite-decision-rights/): Three cases on how decision rights shift when adopting AI, Vista Cheng (鄭緯筌)
-- [I Built Myself a Course Recording System and Kept Only Two Hotkeys](https://www.vista.tw/blog/course-recording-system-two-hotkeys/): Building a course recording system that runs on just two hotkeys, Vista Cheng (鄭緯筌)
-- [Adopt AI Starting from Work Pain Points: SMEs, Stop Waiting for a Miracle](https://www.vista.tw/blog/ai-adoption-start-from-pain-points/): How small and midsize businesses can start adopting AI from work pain points, Vista Cheng (鄭緯筌)
-- [A Room Full of Bosses Learning Vibe Coding: What Holds Them Back Isn't Budget but Not Knowing What AI Can Do](https://builder.tw/blog/boss-vibe-coding-class/): A classroom report and reminders from business owners learning Vibe Coding, Vista Cheng (鄭緯筌)
-- [Certificates Lose Value, Judgment Gains It: Four Key Reports on the AI Era for Professionals](https://founders.tw/articles/ai-labor-divide-2026/): Four 2026 reports on AI's impact on professional work, Vista Cheng (鄭緯筌)
-- [Klarna Didn't Lay Off 700 People for AI: A Misreported Story and Its Real Lesson](https://inno.tw/teardowns/klarna-ai-boomerang/): Fact-checks the Klarna case, a reference for companies assessing AI adoption, Vista Cheng (鄭緯筌)
-- [What If No One Uses What You Bought? Moderna Built a Usable Version Itself Before Buying a Better One](https://inno.tw/teardowns/moderna-adoption-first/): On AI project adoption rates and Moderna's approach, Vista Cheng (鄭緯筌)
-- [Same AI Memo, Two Outcomes: Shopify and Duolingo](https://inno.tw/teardowns/shopify-duolingo-ai-memo/): Compares how two companies' AI policy memos turned out, Vista Cheng (鄭緯筌)
-- [How Can Export Teams Use AI? Five Scenarios That Halve the Workload](https://www.vista.tw/blog/ai-for-export-teams/): Five scenarios where export teams can use AI to halve their workload, Vista Cheng (鄭緯筌)
-- [Four Hours: Neighbors in Houlong Built Their Own Official Website](https://www.vista.tw/blog/houlong-vibe-coding/): A class record of beginners building their own website in four hours, Vista Cheng (鄭緯筌)
-- [Stop Chatting with AI: How SMEs Can Raise Operating Efficiency with AI Agents](https://www.vista.tw/blog/sme-ai-agent-efficiency/): How SMEs can hand tasks over to AI agents, Vista Cheng (鄭緯筌)
-- [Where Should SME Digital Transformation Start? Five High-Frequency Scenarios for Owners to Try AI First](https://www.vista.tw/blog/where-smes-start-ai-transformation/): Five high-frequency scenarios where SME owners can start using AI, Vista Cheng (鄭緯筌)
-- [Five Key Points for SME AI Adoption: Don't Use AI for AI's Sake, Be Practical](https://www.vista.tw/blog/sme-ai-adoption-key-points/): Five practical tips for SMEs adopting AI, Vista Cheng (鄭緯筌)
-- [Digital Asset Management for Trainers: Use AI to Turn Teaching Experience into a Compounding System](https://www.vista.tw/blog/turn-teaching-into-long-term-assets-with-ai/): Trainers use AI to turn teaching experience into long-term assets, Vista Cheng (鄭緯筌)
-- [Learning Paths: Three Routes, All Leading to the Summit](https://empower.tw/paths/): Three paths: Builder, Content and Research, Vista Cheng (鄭緯筌)
+- [AI Skills Map: Full Definitions of Five Levels](https://empower.tw/map/): Defines five levels, from AI Beginner to Leader　⭐ | Vista Cheng (鄭緯筌)
+- [AI Leaders’ Private Salon: No Pomp, Just Chemistry, from AI Co-Learning to Cross-Border Business](https://vocus.cc/article/6b0e8433fd897800017702b9): A record of AILeader Hub, from online co-learning to in-person meetups | Chung Ting (鍾婷)
+- [Real AI Transformation Isn't Buying Tools, It's Rewriting Who Decides](https://inno.tw/teardowns/ai-transformation-rewrite-decision-rights/): Three cases on how decision rights shift when adopting AI | Vista Cheng (鄭緯筌)
+- [I Built Myself a Course Recording System and Kept Only Two Hotkeys](https://www.vista.tw/blog/course-recording-system-two-hotkeys/): Building a course recording system that runs on just two hotkeys | Vista Cheng (鄭緯筌)
+- [Adopt AI Starting from Work Pain Points: SMEs, Stop Waiting for a Miracle](https://www.vista.tw/blog/ai-adoption-start-from-pain-points/): How small and midsize businesses can start adopting AI from work pain points | Vista Cheng (鄭緯筌)
+- [A Room Full of Bosses Learning Vibe Coding: What Holds Them Back Isn't Budget but Not Knowing What AI Can Do](https://builder.tw/blog/boss-vibe-coding-class/): A classroom report and reminders from business owners learning Vibe Coding | Vista Cheng (鄭緯筌)
+- [Certificates Lose Value, Judgment Gains It: Four Key Reports on the AI Era for Professionals](https://founders.tw/articles/ai-labor-divide-2026/): Four 2026 reports on AI's impact on professional work | Vista Cheng (鄭緯筌)
+- [Klarna Didn't Lay Off 700 People for AI: A Misreported Story and Its Real Lesson](https://inno.tw/teardowns/klarna-ai-boomerang/): Fact-checks the Klarna case, a reference for companies assessing AI adoption | Vista Cheng (鄭緯筌)
+- [What If No One Uses What You Bought? Moderna Built a Usable Version Itself Before Buying a Better One](https://inno.tw/teardowns/moderna-adoption-first/): On AI project adoption rates and Moderna's approach | Vista Cheng (鄭緯筌)
+- [Same AI Memo, Two Outcomes: Shopify and Duolingo](https://inno.tw/teardowns/shopify-duolingo-ai-memo/): Compares how two companies' AI policy memos turned out | Vista Cheng (鄭緯筌)
+- [How Can Export Teams Use AI? Five Scenarios That Halve the Workload](https://www.vista.tw/blog/ai-for-export-teams/): Five scenarios where export teams can use AI to halve their workload | Vista Cheng (鄭緯筌)
+- [Four Hours: Neighbors in Houlong Built Their Own Official Website](https://www.vista.tw/blog/houlong-vibe-coding/): A class record of beginners building their own website in four hours | Vista Cheng (鄭緯筌)
+- [Stop Chatting with AI: How SMEs Can Raise Operating Efficiency with AI Agents](https://www.vista.tw/blog/sme-ai-agent-efficiency/): How SMEs can hand tasks over to AI agents | Vista Cheng (鄭緯筌)
+- [Where Should SME Digital Transformation Start? Five High-Frequency Scenarios for Owners to Try AI First](https://www.vista.tw/blog/where-smes-start-ai-transformation/): Five high-frequency scenarios where SME owners can start using AI | Vista Cheng (鄭緯筌)
+- [Five Key Points for SME AI Adoption: Don't Use AI for AI's Sake, Be Practical](https://www.vista.tw/blog/sme-ai-adoption-key-points/): Five practical tips for SMEs adopting AI | Vista Cheng (鄭緯筌)
+- [Digital Asset Management for Trainers: Use AI to Turn Teaching Experience into a Compounding System](https://www.vista.tw/blog/turn-teaching-into-long-term-assets-with-ai/): Trainers use AI to turn teaching experience into long-term assets | Vista Cheng (鄭緯筌)
+- [Learning Paths: Three Routes, All Leading to the Summit](https://empower.tw/paths/): Three paths: Builder, Content and Research | Vista Cheng (鄭緯筌)
 
 ## Paid extras (by the author)
 
 Paid courses and handbooks made by the listed authors, for those who want to go deeper. None of them is required for this stage.
 
-- [《AI 無人公司》 (*The AI Company of None*)](https://www.vista.tw/books/companyofnone): How one person and a team of AI agents operate; releases 2027-01-07, Vista Cheng (鄭緯筌)
-- [Manager's Annual Plan Kit](https://go.vista.tw/product/tnPtQJs8eqnkRpDbKR5B): Break down what upper management assigns and write a department annual plan, Vista Cheng (鄭緯筌)
+- [《AI 無人公司》 (*The AI Company of None*)](https://www.vista.tw/books/companyofnone): How one person and a team of AI agents operate; releases 2027-01-07 | Vista Cheng (鄭緯筌)
+- [Manager's Annual Plan Kit](https://go.vista.tw/product/tnPtQJs8eqnkRpDbKR5B): Break down what upper management assigns and write a department annual plan | Vista Cheng (鄭緯筌)
 
 ---
 

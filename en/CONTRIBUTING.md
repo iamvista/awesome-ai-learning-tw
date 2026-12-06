@@ -46,7 +46,7 @@ One resource in `data/resources.json`:
 }
 ```
 
-Allowed `type` values: `site`, `tool`, `free-course`, `article`, `video`, `channel`, `newsletter`, `template`, `open-source`, `deck`, `book`, `handbook`, `paid-course`. Entries with `featured: true` appear first in their group; each author may mark up to 10.
+Allowed `type` values: `site`, `tool`, `free-course`, `article`, `video`, `channel`, `community`, `newsletter`, `template`, `open-source`, `deck`, `book`, `handbook`, `paid-course`. Entries with `featured: true` appear first in their group; each author may mark up to 10.
 
 English and Japanese titles and descriptions live in `i18n/resources.en.json` and `i18n/resources.ja.json`, keyed by `id`. If you can't translate, leave them out: the build falls back to Chinese and shows a warning.
 

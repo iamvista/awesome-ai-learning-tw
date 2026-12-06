@@ -7,7 +7,7 @@
 作家、讲师，本地图维护者。教职场工作者、创作者、老板与研究者把 AI 接进自己的工作，从提问、内容创作、Vibe Coding 到 AI Agent。
 
 - **适合**：职场工作者、内容创作者、老板与创业者、教师、研究生与研究者
-- **收录**：190 项免费资源、11 项付费延伸
+- **收录**：192 项免费资源、11 项付费延伸
 
 ## 网站
 
@@ -30,6 +30,8 @@
 
 - [YouTube：Vista Cheng](https://www.youtube.com/@vistacheng)
 - [电子报（Substack）](https://iamvista.substack.com/)
+- [脸书社团：AI好好用](https://www.facebook.com/groups/aiforselling)
+- [脸书社团：Vibe Coding 实战社区](https://www.facebook.com/groups/vibecoding.club)
 - [GitHub：iamvista](https://github.com/iamvista)
 
 ## 免费资源（依站别）
@@ -52,6 +54,7 @@
 ### [第 01 站｜起步：选工具、开始跟 AI 对话](../stations/01-getting-started.md)
 
 - [AI 能力地图：五个等级的完整定义](https://empower.tw/map/)：定义 AI Beginner 到 Leader 五级能力　⭐
+- [AI好好用（脸书社团）](https://www.facebook.com/groups/aiforselling)：交流 AI 工具与工作应用的社团，会员 11.4 万人（2026 年 12 月）　⭐
 - [AI 订阅断舍离体检](https://lab.vista.tw/m/sub-detox/)：盘点订阅，判出该留用、观察或砍掉
 - [AI 人格产生器](https://lab.vista.tw/persona/)：对话式导引，产出多重 AI 分身设置
 - [因应生成式人工智能的时代来临：职场人士的 AI 行动指南](https://www.vista.tw/blog/facing-the-advent-of-the-era/)：职场人士使用生成式 AI 的行动指南
@@ -212,6 +215,7 @@
 - [Vibe Coding 指南：非工程师从想法到上线](https://builder.tw/guides/)：说明 Vibe Coding 的定义、选题、工具选择与验收
 - [MVP 选题器：你的第一个 AI 作品该做什么？](https://builder.tw/quiz/)：回答六个问题，得到第一版该做什么的建造蓝图
 - [Builder 路径：从零做出第一个 AI 作品](https://empower.tw/paths/builder/)：Builder 路径四阶段，每阶段以作品收尾
+- [Vibe Coding 实战社区（脸书社团）](https://www.facebook.com/groups/vibecoding.club)：交流用 AI 做出网站与小工具的实作社团，会员 6,347 人（2026 年 12 月）
 
 ### [第 08 站｜AI Agent 与 Claude Code](../stations/08-agent.md)
 

@@ -7,7 +7,7 @@
 作家・講師で、このマップの管理者。会社員、クリエイター、経営者、研究者が自分の仕事に AI を取り入れる方法を、プロンプト、コンテンツ制作から Vibe Coding、AI エージェントまで教えています。
 
 - **対象**：会社員、コンテンツクリエイター、経営者・起業家、教師、大学院生・研究者
-- **掲載数**：無料リソース 190 件、有料の発展教材 11 件
+- **掲載数**：無料リソース 192 件、有料の発展教材 11 件
 
 ## サイト
 
@@ -30,6 +30,8 @@
 
 - [YouTube：Vista Cheng](https://www.youtube.com/@vistacheng)
 - [ニュースレター（Substack）](https://iamvista.substack.com/)
+- [Facebook グループ：AI好好用](https://www.facebook.com/groups/aiforselling)
+- [Facebook グループ：Vibe Coding 實戰社群](https://www.facebook.com/groups/vibecoding.club)
 - [GitHub：iamvista](https://github.com/iamvista)
 
 ## ステージ別の無料リソース
@@ -52,6 +54,7 @@
 ### [ステージ 01｜はじめの一歩：ツールを選び、AI と対話を始める](../stations/01-getting-started.md)
 
 - [AI 能力マップ：5段階のレベル定義](https://empower.tw/map/)：AI Beginner から Leader までの5段階の能力を定義　⭐
+- [AI好好用（Facebook グループ）](https://www.facebook.com/groups/aiforselling)：AI ツールと仕事での活用を共有するグループ。メンバー 11.4 万人（2026 年 12 月時点）　⭐
 - [AI サブスク断捨離チェック](https://lab.vista.tw/m/sub-detox/)：契約を棚卸しし、継続・様子見・解約を判定
 - [AI ペルソナジェネレーター](https://lab.vista.tw/persona/)：対話形式で、複数の AI 分身の設定を作成
 - [生成 AI の時代に向き合う：会社員のための AI 行動ガイド](https://www.vista.tw/blog/facing-the-advent-of-the-era/)：会社員が生成 AI を使うための行動ガイド
@@ -212,6 +215,7 @@
 - [Vibe Coding ガイド：非エンジニアが、アイデアから公開まで](https://builder.tw/guides/)：Vibe Coding の定義、テーマ選び、ツール選び、検収を解説
 - [MVP 選びツール：最初の AI 作品は何を作るべき？](https://builder.tw/quiz/)：6つの質問に答え、最初に作るものの設計図を入手
 - [Builder パス：ゼロから最初の AI 作品を作る](https://empower.tw/paths/builder/)：Builder パスの4段階。各段階が作品で締めくくられる
+- [Vibe Coding 實戰社群（Facebook グループ）](https://www.facebook.com/groups/vibecoding.club)：AI でウェブサイトや小さなツールを作る実践グループ。メンバー 6,347 人（2026 年 12 月時点）
 
 ### [ステージ 08｜AI エージェントと Claude Code](../stations/08-agent.md)
 

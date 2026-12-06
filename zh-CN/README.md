@@ -11,7 +11,7 @@
 内容以繁体中文与台湾情境为主，每项资源都标明出处；有公开免费教材的 AI 讲师，也欢迎[加入收录](JOIN.md)。
 
 <!-- BEGIN:stats -->
-10 站学习路线｜197 项免费资源｜12 项付费延伸｜4 位作者
+10 站学习路线｜199 项免费资源｜12 项付费延伸｜4 位作者
 <!-- END:stats -->
 
 ---
@@ -56,16 +56,16 @@
 **不知道从哪里下手，先看这几项：**
 
 <!-- BEGIN:featured -->
-- [让 AI 动手之前，先写好交办单](https://www.vista.tw/blog/brief-ai-agent-before-it-acts/)：交办 AI Agent 前，先写目标、材料、格式的做法　⭐、Vista Cheng（郑纬筌）
-- [转传消息查证器](https://lab.vista.tw/factcheck/)：照 SIFT 查证法追查转传消息的来源　⭐、Vista Cheng（郑纬筌）
-- [AI 委派地图](https://lab.vista.tw/m/delegate/)：把工作放进四象限，分出该交给 AI 或自己留　⭐、Vista Cheng（郑纬筌）
-- [Claude Code 完全安装指南](https://slides.vista.tw/claude-code-install-guide/)：一步步教你安装 Claude Code，不需程序基础　⭐、Vista Cheng（郑纬筌）
-- [提示词骨架器](https://lab.vista.tw/prompt-skeleton/)：补齐角色、任务、脉络、格式，对照提示词前后差异　⭐、Vista Cheng（郑纬筌）
-- [Vibe Coding 选案器](https://lab.vista.tw/m/first-build/)：回答三题，挑出适合的第一个 Vibe Coding 项目　⭐、Vista Cheng（郑纬筌）
-- [好问题改造器](https://lab.vista.tw/m/good-question/)：粘贴原本的问题，三步改造成更好的 AI 提问　⭐、Vista Cheng（郑纬筌）
-- [Google Gemini Notebook 新手入门：只读你给的数据，回答都附原文引注](https://slides.vista.tw/gemini-notebook-beginner-guide/)：Gemini Notebook 新手入门，回答附原文引注　⭐、Vista Cheng（郑纬筌）
-- [预见未来的 AI 工作术（在线迷你课）](https://share.minicoursegenerator.com/yu-jian-wei-lai-de-aigong-zuo-shu-f61ca7)：七章十八课，把 AI 接进日常工作流程　⭐、Vista Cheng（郑纬筌）
-- [零基础学 Vibe Coding（在线迷你课）](https://share.minicoursegenerator.com/category/c/e441a757-2035-4ef2-a513-7c7ec06ed5f6)：五章二十一课，从需求描述、调试走到部署上线　⭐、Vista Cheng（郑纬筌）
+- [让 AI 动手之前，先写好交办单](https://www.vista.tw/blog/brief-ai-agent-before-it-acts/)：交办 AI Agent 前，先写目标、材料、格式的做法　⭐｜Vista Cheng（郑纬筌）
+- [转传消息查证器](https://lab.vista.tw/factcheck/)：照 SIFT 查证法追查转传消息的来源　⭐｜Vista Cheng（郑纬筌）
+- [AI 委派地图](https://lab.vista.tw/m/delegate/)：把工作放进四象限，分出该交给 AI 或自己留　⭐｜Vista Cheng（郑纬筌）
+- [Claude Code 完全安装指南](https://slides.vista.tw/claude-code-install-guide/)：一步步教你安装 Claude Code，不需程序基础　⭐｜Vista Cheng（郑纬筌）
+- [提示词骨架器](https://lab.vista.tw/prompt-skeleton/)：补齐角色、任务、脉络、格式，对照提示词前后差异　⭐｜Vista Cheng（郑纬筌）
+- [Vibe Coding 选案器](https://lab.vista.tw/m/first-build/)：回答三题，挑出适合的第一个 Vibe Coding 项目　⭐｜Vista Cheng（郑纬筌）
+- [好问题改造器](https://lab.vista.tw/m/good-question/)：粘贴原本的问题，三步改造成更好的 AI 提问　⭐｜Vista Cheng（郑纬筌）
+- [Google Gemini Notebook 新手入门：只读你给的数据，回答都附原文引注](https://slides.vista.tw/gemini-notebook-beginner-guide/)：Gemini Notebook 新手入门，回答附原文引注　⭐｜Vista Cheng（郑纬筌）
+- [预见未来的 AI 工作术（在线迷你课）](https://share.minicoursegenerator.com/yu-jian-wei-lai-de-aigong-zuo-shu-f61ca7)：七章十八课，把 AI 接进日常工作流程　⭐｜Vista Cheng（郑纬筌）
+- [零基础学 Vibe Coding（在线迷你课）](https://share.minicoursegenerator.com/category/c/e441a757-2035-4ef2-a513-7c7ec06ed5f6)：五章二十一课，从需求描述、调试走到部署上线　⭐｜Vista Cheng（郑纬筌）
 <!-- END:featured -->
 
 ---
@@ -81,7 +81,7 @@
 <!-- BEGIN:creators -->
 | 作者 | 品牌与社区 | 适合 | 免费资源 | 付费延伸 | 状态 |
 |---|---|---|---|---|---|
-| [Vista Cheng（郑纬筌）](creators/vista.md) | － | 职场工作者、内容创作者、老板与创业者、教师、研究生与研究者 | 190 | 11 | 已确认 |
+| [Vista Cheng（郑纬筌）](creators/vista.md) | － | 职场工作者、内容创作者、老板与创业者、教师、研究生与研究者 | 192 | 11 | 已确认 |
 | [钟婷](creators/anngus.md) | 钟婷的AI元宇宙、AILeader Hub | 自媒体人、内容创作者、企业主与品牌人员 | 4 | 1 | 预览稿 |
 | [玉米老师（黄昱铭）](creators/mr-corn.md) | AI好好玩、AI咒术师 | 中小企业、大专院校与社区大学学员、影音内容创作者 | 1 | 0 | 预览稿 |
 | [漂漂老师（蔡雅琦）](creators/piaopiao.md) | － | 想学创意设计与 AI 应用的学生与粉丝 | 2 | 0 | 预览稿 |

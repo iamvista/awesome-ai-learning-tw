@@ -834,5 +834,13 @@
   "piaopiao-line-today": {
     "title": "Teacher Piaopiao on LINE TODAY",
     "desc": "Articles on using AI for education, creativity and everyday life"
+  },
+  "fb-group-aiforselling": {
+    "title": "AI好好用 (Facebook group)",
+    "desc": "A group for sharing AI tools and workplace uses, 114,000 members (December 2026)"
+  },
+  "fb-group-vibecoding-club": {
+    "title": "Vibe Coding 實戰社群 (Facebook group)",
+    "desc": "A hands-on group on building websites and small tools with AI, 6,347 members (December 2026)"
   }
 }

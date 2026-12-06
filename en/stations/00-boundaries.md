@@ -14,34 +14,34 @@
 
 ## Free tools
 
-- [Forwarded Message Fact-Checker](https://lab.vista.tw/factcheck/): Trace the source of a forwarded message using the SIFT method　⭐, Vista Cheng (鄭緯筌)
-- [AI Collaboration Boundary Card](https://researcher.tw/tools/ai-boundary/): Take stock of eight research stages and mark where AI collaboration stops　⭐, Vista Cheng (鄭緯筌)
-- [Pre-Publication Risk Self-Check for Reporting](https://lab.vista.tw/prepublish/): Tick the report's contents to check legal and ethical risks before publishing, Vista Cheng (鄭緯筌)
-- [AI Use Disclosure and Ethics Self-Check](https://researcher.tw/tools/ai-disclosure/): Tick AI use cases to get draft disclosure statements in Chinese and English, Vista Cheng (鄭緯筌)
-- [Writing AI Boundary Card: Eight Stages, How Much You Hand to AI](https://writers.tw/tools/writing-boundary/): Mark how much of eight writing stages you give AI and get a profile, Vista Cheng (鄭緯筌)
+- [Forwarded Message Fact-Checker](https://lab.vista.tw/factcheck/): Trace the source of a forwarded message using the SIFT method　⭐ | Vista Cheng (鄭緯筌)
+- [AI Collaboration Boundary Card](https://researcher.tw/tools/ai-boundary/): Take stock of eight research stages and mark where AI collaboration stops　⭐ | Vista Cheng (鄭緯筌)
+- [Pre-Publication Risk Self-Check for Reporting](https://lab.vista.tw/prepublish/): Tick the report's contents to check legal and ethical risks before publishing | Vista Cheng (鄭緯筌)
+- [AI Use Disclosure and Ethics Self-Check](https://researcher.tw/tools/ai-disclosure/): Tick AI use cases to get draft disclosure statements in Chinese and English | Vista Cheng (鄭緯筌)
+- [Writing AI Boundary Card: Eight Stages, How Much You Hand to AI](https://writers.tw/tools/writing-boundary/): Mark how much of eight writing stages you give AI and get a profile | Vista Cheng (鄭緯筌)
 
 ## Free courses
 
-- [Free Course 〈分得清〉: Drawing the Line](https://share.minicoursegenerator.com/ai-38378725): The line between copilot and ghostwriter, three red lines and how to disclose, Vista Cheng (鄭緯筌)
-- [Free Course 〈做得動〉: Making It Work](https://share.minicoursegenerator.com/-30393949): Diagnostic discipline and four-stage verification when AI results are wrong, Vista Cheng (鄭緯筌)
-- [The P in PhD Is Not Prompt (Interactive Learning Unit)](https://researcher.tw/learn/phd-not-prompt/): An eight-stop interactive journey on why graduate students shouldn't outsource thinking, Vista Cheng (鄭緯筌)
+- [Free Course 〈分得清〉: Drawing the Line](https://share.minicoursegenerator.com/ai-38378725): The line between copilot and ghostwriter, three red lines and how to disclose | Vista Cheng (鄭緯筌)
+- [Free Course 〈做得動〉: Making It Work](https://share.minicoursegenerator.com/-30393949): Diagnostic discipline and four-stage verification when AI results are wrong | Vista Cheng (鄭緯筌)
+- [The P in PhD Is Not Prompt (Interactive Learning Unit)](https://researcher.tw/learn/phd-not-prompt/): An eight-stop interactive journey on why graduate students shouldn't outsource thinking | Vista Cheng (鄭緯筌)
 
 ## Slide decks
 
-- [Why General-Purpose AI Can't Do Academic Research](https://deck.researcher.tw/decks/ai-academic-pitfalls/): Breaks down the structural risks of using chatbots for academic research, Vista Cheng (鄭緯筌)
-- [The P in PhD Is Not Prompt: Defending Graduate Students' Judgment](https://deck.researcher.tw/decks/phd-not-prompt/): A 100-page deck on the risks of outsourcing thinking and three criteria for outsourcing, Vista Cheng (鄭緯筌)
-- [Let an AI Agent Be Your Research Copilot](https://deck.researcher.tw/decks/research-copilot/): Chat tools versus agents, and the line between a copilot and ghostwriting, Vista Cheng (鄭緯筌)
+- [Why General-Purpose AI Can't Do Academic Research](https://deck.researcher.tw/decks/ai-academic-pitfalls/): Breaks down the structural risks of using chatbots for academic research | Vista Cheng (鄭緯筌)
+- [The P in PhD Is Not Prompt: Defending Graduate Students' Judgment](https://deck.researcher.tw/decks/phd-not-prompt/): A 100-page deck on the risks of outsourcing thinking and three criteria for outsourcing | Vista Cheng (鄭緯筌)
+- [Let an AI Agent Be Your Research Copilot](https://deck.researcher.tw/decks/research-copilot/): Chat tools versus agents, and the line between a copilot and ghostwriting | Vista Cheng (鄭緯筌)
 
 ## Articles
 
-- [Real AI Transformation Isn't Buying Tools, It's Rewriting Who Decides](https://inno.tw/teardowns/ai-transformation-rewrite-decision-rights/): Three cases on how decision rights shift when adopting AI, Vista Cheng (鄭緯筌)
-- [How Many of the References AI Gave You Did You Actually Open?](https://www.vista.tw/blog/ai-fake-references-check/): How to check whether the references AI gives you really exist, Vista Cheng (鄭緯筌)
-- [Certificates Lose Value, Judgment Gains It: Four Key Reports on the AI Era for Professionals](https://founders.tw/articles/ai-labor-divide-2026/): Four 2026 reports on AI's impact on professional work, Vista Cheng (鄭緯筌)
-- [Klarna Didn't Lay Off 700 People for AI: A Misreported Story and Its Real Lesson](https://inno.tw/teardowns/klarna-ai-boomerang/): Fact-checks the Klarna case, a reference for companies assessing AI adoption, Vista Cheng (鄭緯筌)
-- [AI Won't Make You Dumber, but It Won't Make You Stronger: A Brain-Protecting Way to Learn with AI](https://www.vista.tw/blog/ai-learning-not-making-you-dumb/): A way to learn with AI that avoids cognitive offloading, Vista Cheng (鄭緯筌)
-- [Write a Content-Rich Article in Collaboration with AI!](https://www.vista.tw/blog/collaborate-with-ai-to-write-an/): Writing an article with AI while avoiding hallucinations, Vista Cheng (鄭緯筌)
-- [AI Is Rising: Have You Been Replaced, or Have You Evolved?](https://vocus.cc/article/67d1141afd89780001b8f89c): Work and skills in the AI era, from a podcast episode, Chung Ting (鍾婷)
-- [Stop Asking Whether AI Will Replace Humans: Six Core Mindsets for Human–AI Collaboration](https://vocus.cc/article/67477087fd89780001a03291): Six core ways of thinking about working alongside AI, Chung Ting (鍾婷)
+- [Real AI Transformation Isn't Buying Tools, It's Rewriting Who Decides](https://inno.tw/teardowns/ai-transformation-rewrite-decision-rights/): Three cases on how decision rights shift when adopting AI | Vista Cheng (鄭緯筌)
+- [How Many of the References AI Gave You Did You Actually Open?](https://www.vista.tw/blog/ai-fake-references-check/): How to check whether the references AI gives you really exist | Vista Cheng (鄭緯筌)
+- [Certificates Lose Value, Judgment Gains It: Four Key Reports on the AI Era for Professionals](https://founders.tw/articles/ai-labor-divide-2026/): Four 2026 reports on AI's impact on professional work | Vista Cheng (鄭緯筌)
+- [Klarna Didn't Lay Off 700 People for AI: A Misreported Story and Its Real Lesson](https://inno.tw/teardowns/klarna-ai-boomerang/): Fact-checks the Klarna case, a reference for companies assessing AI adoption | Vista Cheng (鄭緯筌)
+- [AI Won't Make You Dumber, but It Won't Make You Stronger: A Brain-Protecting Way to Learn with AI](https://www.vista.tw/blog/ai-learning-not-making-you-dumb/): A way to learn with AI that avoids cognitive offloading | Vista Cheng (鄭緯筌)
+- [Write a Content-Rich Article in Collaboration with AI!](https://www.vista.tw/blog/collaborate-with-ai-to-write-an/): Writing an article with AI while avoiding hallucinations | Vista Cheng (鄭緯筌)
+- [AI Is Rising: Have You Been Replaced, or Have You Evolved?](https://vocus.cc/article/67d1141afd89780001b8f89c): Work and skills in the AI era, from a podcast episode | Chung Ting (鍾婷)
+- [Stop Asking Whether AI Will Replace Humans: Six Core Mindsets for Human–AI Collaboration](https://vocus.cc/article/67477087fd89780001a03291): Six core ways of thinking about working alongside AI | Chung Ting (鍾婷)
 
 ---
 

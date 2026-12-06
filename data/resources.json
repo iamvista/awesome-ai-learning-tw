@@ -3397,6 +3397,43 @@
     "desc": "八站互動旅程，談研究生為何不宜外包思考"
   },
   {
+    "id": "fb-group-aiforselling",
+    "title": "AI好好用（臉書社團）",
+    "url": "https://www.facebook.com/groups/aiforselling",
+    "type": "community",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "01",
+      "03"
+    ],
+    "roles": [
+      "workplace",
+      "creator",
+      "owner"
+    ],
+    "desc": "交流 AI 工具與工作應用的社團，會員 11.4 萬人（2026 年 12 月）",
+    "featured": true
+  },
+  {
+    "id": "fb-group-vibecoding-club",
+    "title": "Vibe Coding 實戰社群（臉書社團）",
+    "url": "https://www.facebook.com/groups/vibecoding.club",
+    "type": "community",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "07"
+    ],
+    "roles": [
+      "workplace",
+      "creator",
+      "owner",
+      "teacher"
+    ],
+    "desc": "交流用 AI 做出網站與小工具的實作社團，會員 6,347 人（2026 年 12 月）"
+  },
+  {
     "id": "anngus-ai-human-collab-six",
     "title": "別再問AI會不會取代人類？－人機協作的六大核心思維",
     "url": "https://vocus.cc/article/67477087fd89780001a03291",

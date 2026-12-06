@@ -14,57 +14,61 @@
 
 ## Free tools
 
-- [Vibe Coding Project Picker](https://lab.vista.tw/m/first-build/): Answer three questions to pick a suitable first Vibe Coding project　⭐, Vista Cheng (鄭緯筌)
-- [Web Design "AI Look" Check](https://lab.vista.tw/taste-check/): Enter a URL and check a web design for an AI look with ten rules, Vista Cheng (鄭緯筌)
-- [MVP Picker: What Should Your First AI Project Be?](https://builder.tw/quiz/): Answer six questions to get a build blueprint for your first version, Vista Cheng (鄭緯筌)
+- [Vibe Coding Project Picker](https://lab.vista.tw/m/first-build/): Answer three questions to pick a suitable first Vibe Coding project　⭐ | Vista Cheng (鄭緯筌)
+- [Web Design "AI Look" Check](https://lab.vista.tw/taste-check/): Enter a URL and check a web design for an AI look with ten rules | Vista Cheng (鄭緯筌)
+- [MVP Picker: What Should Your First AI Project Be?](https://builder.tw/quiz/): Answer six questions to get a build blueprint for your first version | Vista Cheng (鄭緯筌)
 
 ## Free courses
 
-- [Vibe Coding from Zero (Online Mini Course)](https://share.minicoursegenerator.com/category/c/e441a757-2035-4ef2-a513-7c7ec06ed5f6): Five chapters, 21 lessons, from describing needs and debugging to deployment　⭐, Vista Cheng (鄭緯筌)
-- [Free Slides: Vibe Coding from Zero](https://www.vista.tw/books/vibecoding/slides): Online companion slides for the book, ready to browse　⭐, Vista Cheng (鄭緯筌)
+- [Vibe Coding from Zero (Online Mini Course)](https://share.minicoursegenerator.com/category/c/e441a757-2035-4ef2-a513-7c7ec06ed5f6): Five chapters, 21 lessons, from describing needs and debugging to deployment　⭐ | Vista Cheng (鄭緯筌)
+- [Free Slides: Vibe Coding from Zero](https://www.vista.tw/books/vibecoding/slides): Online companion slides for the book, ready to browse　⭐ | Vista Cheng (鄭緯筌)
+
+## Communities
+
+- [Vibe Coding 實戰社群 (Facebook group)](https://www.facebook.com/groups/vibecoding.club): A hands-on group on building websites and small tools with AI, 6,347 members (December 2026) | Vista Cheng (鄭緯筌)
 
 ## Slide decks
 
-- [Can AI Build Your Idea? A Mindset for Professionals Teaching Themselves Vibe Coding](https://slides.vista.tw/vibe-coding-idea-alignment/): Why what you build differs from what you imagined, with the CLEAR check, Vista Cheng (鄭緯筌)
-- [《零基礎學 Vibe Coding》 (*Vibe Coding from Zero*) Instructor Slides: Chapter by Chapter](https://slides.vista.tw/vibe-coding-teaching-kit/): Instructor slides for teaching with the book, matched chapter by chapter and section by section, Vista Cheng (鄭緯筌)
-- [Vibe Coding from Zero: Supplementary Slides for the New Book](https://slides.vista.tw/vibe-coding-book-companion/): Supplementary slides for 《零基礎學 Vibe Coding》 (*Vibe Coding from Zero*), Vista Cheng (鄭緯筌)
-- [Complete Guide to Google Antigravity](https://slides.vista.tw/google-antigravity-guide/): Introduces the features of Google Antigravity and how to get started, Vista Cheng (鄭緯筌)
-- [Embracing the Era of AI Agents: Vibe Coding for Undergraduates and Graduate Students](https://slides.vista.tw/campus-ai-agent-2026/): An introduction to AI agents and Vibe Coding for students, Vista Cheng (鄭緯筌)
+- [Can AI Build Your Idea? A Mindset for Professionals Teaching Themselves Vibe Coding](https://slides.vista.tw/vibe-coding-idea-alignment/): Why what you build differs from what you imagined, with the CLEAR check | Vista Cheng (鄭緯筌)
+- [《零基礎學 Vibe Coding》 (*Vibe Coding from Zero*) Instructor Slides: Chapter by Chapter](https://slides.vista.tw/vibe-coding-teaching-kit/): Instructor slides for teaching with the book, matched chapter by chapter and section by section | Vista Cheng (鄭緯筌)
+- [Vibe Coding from Zero: Supplementary Slides for the New Book](https://slides.vista.tw/vibe-coding-book-companion/): Supplementary slides for 《零基礎學 Vibe Coding》 (*Vibe Coding from Zero*) | Vista Cheng (鄭緯筌)
+- [Complete Guide to Google Antigravity](https://slides.vista.tw/google-antigravity-guide/): Introduces the features of Google Antigravity and how to get started | Vista Cheng (鄭緯筌)
+- [Embracing the Era of AI Agents: Vibe Coding for Undergraduates and Graduate Students](https://slides.vista.tw/campus-ai-agent-2026/): An introduction to AI agents and Vibe Coding for students | Vista Cheng (鄭緯筌)
 
 ## Articles
 
-- [Ten Months of Teaching Myself Vibe Coding: 52 Projects](https://www.vista.tw/blog/vibe-coding-ten-months-52-projects/): A review of the projects and timeline from ten months of self-taught Vibe Coding, Vista Cheng (鄭緯筌)
-- [I Built 800+ Resources into an Island You Can Explore](https://www.vista.tw/blog/vibe-coding-knowledge-islands/): Using Vibe Coding to turn 800 resources into a 3D archipelago, Vista Cheng (鄭緯筌)
-- [Vibe Coding in 2027: Where the Gap Appears When Everyone Can Build](https://builder.tw/blog/vibe-coding-2027-trends/): Four Vibe Coding trends and a way to practice, Vista Cheng (鄭緯筌)
-- [When AI Can't Build What You Want, Your Requirements Are Usually Unclear](https://www.vista.tw/blog/ai-tool-requirements-five-part-spec/): A five-part spec to write before asking AI to build a small tool, Vista Cheng (鄭緯筌)
-- [I Built Myself a Course Recording System and Kept Only Two Hotkeys](https://www.vista.tw/blog/course-recording-system-two-hotkeys/): Building a course recording system that runs on just two hotkeys, Vista Cheng (鄭緯筌)
-- [Why Does Your AI-Built Website Look Like Everyone Else's?](https://builder.tw/blog/why-ai-made-websites-look-alike/): What the AI look looks like, with a website checking tool of thirteen rules, Vista Cheng (鄭緯筌)
-- [Why Is What You Built with Vibe Coding Only a Demo?](https://builder.tw/blog/vibe-coding-demo-to-product/): Four questions, practiced over a weekend, to tell a toy from a product, Vista Cheng (鄭緯筌)
-- [The Biggest Barrier to AI Product Development Is Not Technology but Saying Clearly What You Want](https://www.vista.tw/blog/ai-product-development-clarity-over-code/): The barrier in AI product development is stating requirements clearly, Vista Cheng (鄭緯筌)
-- [How to Start Vibe Coding: Non-Engineers Building a First Usable System, and the Hard Part Isn't Technology](https://builder.tw/blog/vibe-coding-first-usable-system/): On stating needs concretely, plus payments, personal data and handover, Vista Cheng (鄭緯筌)
-- [What Is Google Preferred Sources? A Full Guide for Webmasters Adding the Button with AI](https://builder.tw/blog/google-preferred-sources-guide/): Teaches site owners to add a Preferred Sources button using AI, Vista Cheng (鄭緯筌)
-- [From Coding by Feel to Disciplined Agent Engineering: The 2026 Guide to Vibe Coding's Evolution](https://builder.tw/blog/vibe-coding-to-agentic-engineering-2026/): Agentic Engineering adoption data and cases, Vista Cheng (鄭緯筌)
-- [A Room Full of Bosses Learning Vibe Coding: What Holds Them Back Isn't Budget but Not Knowing What AI Can Do](https://builder.tw/blog/boss-vibe-coding-class/): A classroom report and reminders from business owners learning Vibe Coding, Vista Cheng (鄭緯筌)
-- [A Japanese Idol's Career Change: She Didn't Know a Line of Code, Yet Built a Full Live-Streaming System in Ten Days](https://builder.tw/blog/karin-live-stream-vibe-coding/): A non-engineer builds a live-streaming system in ten days with Claude Code, Vista Cheng (鄭緯筌)
-- [This Is How My Vibe Coding Ideas Grow: Four Sources Behind 40 AI Tools](https://www.vista.tw/blog/vibe-coding-idea-sources/): The four sources behind the ideas for my Vibe Coding projects, Vista Cheng (鄭緯筌)
-- [I Distilled 2,000+ Articles into a Quotes Wall: You Can Build a Product with Vibe Coding Without Knowing How to Code](https://www.vista.tw/blog/vibe-coding-quotes-wall/): Using Vibe Coding to turn two thousand articles into a quotes wall, Vista Cheng (鄭緯筌)
-- [Digital Assets for Knowledge Workers: I Built a Slide Library and a Tool Lab with AI](https://www.vista.tw/blog/knowledge-worker-digital-assets/): Using AI to turn slides and tools into long-term digital assets, Vista Cheng (鄭緯筌)
-- [Four Hours: Neighbors in Houlong Built Their Own Official Website](https://www.vista.tw/blog/houlong-vibe-coding/): A class record of beginners building their own website in four hours, Vista Cheng (鄭緯筌)
-- [A Lawyer's 2.5 Hours: From "Coding Has Nothing to Do with Me" to Putting a Website Live Myself](https://www.vista.tw/blog/vibe-coding-lawyer-website/): How a non-engineer put a website live in 2.5 hours, Vista Cheng (鄭緯筌)
-- [YouTube Transcripts Always Messy and Repetitive? I Built a Clean Open-Source Tool, video-notes, in One Morning](https://www.vista.tw/blog/clean-youtube-transcript-tool/): Building a clean YouTube transcript tool with Vibe Coding, Vista Cheng (鄭緯筌)
-- [A Marketer's Mind Can Finally Keep Up with Your Hands: Turn an Idea into a Live Product the Same Day with Vibe Coding](https://www.vista.tw/blog/marketer-vibe-coding/): Marketers use Vibe Coding to put an idea live the same day, Vista Cheng (鄭緯筌)
-- [Build a Personal Website from Scratch with Vibe Coding: Writers Can Launch Their Digital Front Door in a Weekend](https://www.vista.tw/blog/vibe-coding-personal-site/): Writers use Vibe Coding to launch a personal site in a weekend, Vista Cheng (鄭緯筌)
-- [Building an Event Registration System with Vibe Coding: A Non-Engineer's Real Development Review](https://www.vista.tw/blog/vibe-coding-build-event-registration/): A non-engineer builds an event registration system with Vibe Coding, Vista Cheng (鄭緯筌)
-- [Vibe Coding: You Don't Need to Code, Just Use Natural Language to Build Your Digital Work](https://www.vista.tw/blog/vibe-coding-natural-language-creation/): Making digital work in natural language without writing code, Vista Cheng (鄭緯筌)
-- [Vibe Coding Guide: From Idea to Launch for Non-Engineers](https://builder.tw/guides/): Covers what Vibe Coding is, choosing a project, choosing tools and acceptance checks, Vista Cheng (鄭緯筌)
-- [Builder Path: Make Your First AI Project from Zero](https://empower.tw/paths/builder/): Four stages on the Builder path, each ending with a finished piece of work, Vista Cheng (鄭緯筌)
+- [Ten Months of Teaching Myself Vibe Coding: 52 Projects](https://www.vista.tw/blog/vibe-coding-ten-months-52-projects/): A review of the projects and timeline from ten months of self-taught Vibe Coding | Vista Cheng (鄭緯筌)
+- [I Built 800+ Resources into an Island You Can Explore](https://www.vista.tw/blog/vibe-coding-knowledge-islands/): Using Vibe Coding to turn 800 resources into a 3D archipelago | Vista Cheng (鄭緯筌)
+- [Vibe Coding in 2027: Where the Gap Appears When Everyone Can Build](https://builder.tw/blog/vibe-coding-2027-trends/): Four Vibe Coding trends and a way to practice | Vista Cheng (鄭緯筌)
+- [When AI Can't Build What You Want, Your Requirements Are Usually Unclear](https://www.vista.tw/blog/ai-tool-requirements-five-part-spec/): A five-part spec to write before asking AI to build a small tool | Vista Cheng (鄭緯筌)
+- [I Built Myself a Course Recording System and Kept Only Two Hotkeys](https://www.vista.tw/blog/course-recording-system-two-hotkeys/): Building a course recording system that runs on just two hotkeys | Vista Cheng (鄭緯筌)
+- [Why Does Your AI-Built Website Look Like Everyone Else's?](https://builder.tw/blog/why-ai-made-websites-look-alike/): What the AI look looks like, with a website checking tool of thirteen rules | Vista Cheng (鄭緯筌)
+- [Why Is What You Built with Vibe Coding Only a Demo?](https://builder.tw/blog/vibe-coding-demo-to-product/): Four questions, practiced over a weekend, to tell a toy from a product | Vista Cheng (鄭緯筌)
+- [The Biggest Barrier to AI Product Development Is Not Technology but Saying Clearly What You Want](https://www.vista.tw/blog/ai-product-development-clarity-over-code/): The barrier in AI product development is stating requirements clearly | Vista Cheng (鄭緯筌)
+- [How to Start Vibe Coding: Non-Engineers Building a First Usable System, and the Hard Part Isn't Technology](https://builder.tw/blog/vibe-coding-first-usable-system/): On stating needs concretely, plus payments, personal data and handover | Vista Cheng (鄭緯筌)
+- [What Is Google Preferred Sources? A Full Guide for Webmasters Adding the Button with AI](https://builder.tw/blog/google-preferred-sources-guide/): Teaches site owners to add a Preferred Sources button using AI | Vista Cheng (鄭緯筌)
+- [From Coding by Feel to Disciplined Agent Engineering: The 2026 Guide to Vibe Coding's Evolution](https://builder.tw/blog/vibe-coding-to-agentic-engineering-2026/): Agentic Engineering adoption data and cases | Vista Cheng (鄭緯筌)
+- [A Room Full of Bosses Learning Vibe Coding: What Holds Them Back Isn't Budget but Not Knowing What AI Can Do](https://builder.tw/blog/boss-vibe-coding-class/): A classroom report and reminders from business owners learning Vibe Coding | Vista Cheng (鄭緯筌)
+- [A Japanese Idol's Career Change: She Didn't Know a Line of Code, Yet Built a Full Live-Streaming System in Ten Days](https://builder.tw/blog/karin-live-stream-vibe-coding/): A non-engineer builds a live-streaming system in ten days with Claude Code | Vista Cheng (鄭緯筌)
+- [This Is How My Vibe Coding Ideas Grow: Four Sources Behind 40 AI Tools](https://www.vista.tw/blog/vibe-coding-idea-sources/): The four sources behind the ideas for my Vibe Coding projects | Vista Cheng (鄭緯筌)
+- [I Distilled 2,000+ Articles into a Quotes Wall: You Can Build a Product with Vibe Coding Without Knowing How to Code](https://www.vista.tw/blog/vibe-coding-quotes-wall/): Using Vibe Coding to turn two thousand articles into a quotes wall | Vista Cheng (鄭緯筌)
+- [Digital Assets for Knowledge Workers: I Built a Slide Library and a Tool Lab with AI](https://www.vista.tw/blog/knowledge-worker-digital-assets/): Using AI to turn slides and tools into long-term digital assets | Vista Cheng (鄭緯筌)
+- [Four Hours: Neighbors in Houlong Built Their Own Official Website](https://www.vista.tw/blog/houlong-vibe-coding/): A class record of beginners building their own website in four hours | Vista Cheng (鄭緯筌)
+- [A Lawyer's 2.5 Hours: From "Coding Has Nothing to Do with Me" to Putting a Website Live Myself](https://www.vista.tw/blog/vibe-coding-lawyer-website/): How a non-engineer put a website live in 2.5 hours | Vista Cheng (鄭緯筌)
+- [YouTube Transcripts Always Messy and Repetitive? I Built a Clean Open-Source Tool, video-notes, in One Morning](https://www.vista.tw/blog/clean-youtube-transcript-tool/): Building a clean YouTube transcript tool with Vibe Coding | Vista Cheng (鄭緯筌)
+- [A Marketer's Mind Can Finally Keep Up with Your Hands: Turn an Idea into a Live Product the Same Day with Vibe Coding](https://www.vista.tw/blog/marketer-vibe-coding/): Marketers use Vibe Coding to put an idea live the same day | Vista Cheng (鄭緯筌)
+- [Build a Personal Website from Scratch with Vibe Coding: Writers Can Launch Their Digital Front Door in a Weekend](https://www.vista.tw/blog/vibe-coding-personal-site/): Writers use Vibe Coding to launch a personal site in a weekend | Vista Cheng (鄭緯筌)
+- [Building an Event Registration System with Vibe Coding: A Non-Engineer's Real Development Review](https://www.vista.tw/blog/vibe-coding-build-event-registration/): A non-engineer builds an event registration system with Vibe Coding | Vista Cheng (鄭緯筌)
+- [Vibe Coding: You Don't Need to Code, Just Use Natural Language to Build Your Digital Work](https://www.vista.tw/blog/vibe-coding-natural-language-creation/): Making digital work in natural language without writing code | Vista Cheng (鄭緯筌)
+- [Vibe Coding Guide: From Idea to Launch for Non-Engineers](https://builder.tw/guides/): Covers what Vibe Coding is, choosing a project, choosing tools and acceptance checks | Vista Cheng (鄭緯筌)
+- [Builder Path: Make Your First AI Project from Zero](https://empower.tw/paths/builder/): Four stages on the Builder path, each ending with a finished piece of work | Vista Cheng (鄭緯筌)
 
 ## Paid extras (by the author)
 
 Paid courses and handbooks made by the listed authors, for those who want to go deeper. None of them is required for this stage.
 
-- [《零基礎學 Vibe Coding》 (*Vibe Coding from Zero*)](https://www.vista.tw/books/vibecoding): A book on using AI to build websites, apps and automation tools, Vista Cheng (鄭緯筌)
-- [AI Builder Workshop from Zero: Build Your First AI Project in 6 Hours](https://builder.tw/workshops/): A six-hour small-group hands-on workshop; leave with a project that can go live, Vista Cheng (鄭緯筌)
+- [《零基礎學 Vibe Coding》 (*Vibe Coding from Zero*)](https://www.vista.tw/books/vibecoding): A book on using AI to build websites, apps and automation tools | Vista Cheng (鄭緯筌)
+- [AI Builder Workshop from Zero: Build Your First AI Project in 6 Hours](https://builder.tw/workshops/): A six-hour small-group hands-on workshop; leave with a project that can go live | Vista Cheng (鄭緯筌)
 
 ---
 

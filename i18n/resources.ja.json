@@ -834,5 +834,13 @@
   "piaopiao-line-today": {
     "title": "漂漂老師の LINE TODAY チャンネル",
     "desc": "AI を教育・創作・生活に生かす記事"
+  },
+  "fb-group-aiforselling": {
+    "title": "AI好好用（Facebook グループ）",
+    "desc": "AI ツールと仕事での活用を共有するグループ。メンバー 11.4 万人（2026 年 12 月時点）"
+  },
+  "fb-group-vibecoding-club": {
+    "title": "Vibe Coding 實戰社群（Facebook グループ）",
+    "desc": "AI でウェブサイトや小さなツールを作る実践グループ。メンバー 6,347 人（2026 年 12 月時点）"
   }
 }

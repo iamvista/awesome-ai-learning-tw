@@ -14,43 +14,43 @@
 
 ## Free tools
 
-- [AI Delegation Map](https://lab.vista.tw/m/delegate/): Sort work into four quadrants to see what to give AI and what to keep　⭐, Vista Cheng (鄭緯筌)
-- [Should You Hand This Off?](https://lab.vista.tw/m/handoff/): Use eight signals to decide whether to do it yourself or hand it to people or AI, Vista Cheng (鄭緯筌)
-- [The Page You Open Every Morning](https://lab.vista.tw/dashboard/): Fill in seven metrics to see how much time you spend each month assembling reports, Vista Cheng (鄭緯筌)
-- [AI Army Organizer](https://lab.vista.tw/m/army/): Assign daily tasks to yourself, AI, or human-AI collaboration, Vista Cheng (鄭緯筌)
+- [AI Delegation Map](https://lab.vista.tw/m/delegate/): Sort work into four quadrants to see what to give AI and what to keep　⭐ | Vista Cheng (鄭緯筌)
+- [Should You Hand This Off?](https://lab.vista.tw/m/handoff/): Use eight signals to decide whether to do it yourself or hand it to people or AI | Vista Cheng (鄭緯筌)
+- [The Page You Open Every Morning](https://lab.vista.tw/dashboard/): Fill in seven metrics to see how much time you spend each month assembling reports | Vista Cheng (鄭緯筌)
+- [AI Army Organizer](https://lab.vista.tw/m/army/): Assign daily tasks to yourself, AI, or human-AI collaboration | Vista Cheng (鄭緯筌)
 
 ## Free courses
 
-- [AI Work Skills for the Future (Online Mini Course)](https://share.minicoursegenerator.com/yu-jian-wei-lai-de-aigong-zuo-shu-f61ca7): Seven chapters, 18 lessons on bringing AI into your daily workflow　⭐, Vista Cheng (鄭緯筌)
+- [AI Work Skills for the Future (Online Mini Course)](https://share.minicoursegenerator.com/yu-jian-wei-lai-de-aigong-zuo-shu-f61ca7): Seven chapters, 18 lessons on bringing AI into your daily workflow　⭐ | Vista Cheng (鄭緯筌)
 
 ## Templates
 
-- [Company of None Starter Kit](https://www.vista.tw/company-of-none-kit): Includes a work inventory sheet, AI employee profile cards and a 90-day plan, Vista Cheng (鄭緯筌)
-- [AI Content Production System Blueprint](https://www.vista.tw/ai-content-system-starter): One diagram of a five-layer content line and four narrative frameworks, Vista Cheng (鄭緯筌)
+- [Company of None Starter Kit](https://www.vista.tw/company-of-none-kit): Includes a work inventory sheet, AI employee profile cards and a 90-day plan | Vista Cheng (鄭緯筌)
+- [AI Content Production System Blueprint](https://www.vista.tw/ai-content-system-starter): One diagram of a five-layer content line and four narrative frameworks | Vista Cheng (鄭緯筌)
 
 ## Slide decks
 
-- [Build Your "Project Progress Copilot": Raise a Work Brain That Keeps Up with You Using Claude Code](https://slides.vista.tw/progress-copilot/): Using Claude Code to build a copilot that remembers project progress, Vista Cheng (鄭緯筌)
+- [Build Your "Project Progress Copilot": Raise a Work Brain That Keeps Up with You Using Claude Code](https://slides.vista.tw/progress-copilot/): Using Claude Code to build a copilot that remembers project progress | Vista Cheng (鄭緯筌)
 
 ## Articles
 
-- [By the Fifth Time You Do It, Turn It Into a Tool](https://www.vista.tw/blog/turn-repeated-work-into-tools/): Turn a task you repeat for the fifth time into a Claude Code skill, Vista Cheng (鄭緯筌)
-- [The Next Step for One-Person Companies: An AI Company of None That Runs Like a Team](https://www.vista.tw/blog/ai-unmanned-company/): Uses a morning-briefing butler to show how a company of none works, Vista Cheng (鄭緯筌)
-- [Stop Treating AI as a Q&A Machine: A Five-Layer System Keeps One Person Producing on Many Platforms](https://www.vista.tw/blog/ai-content-five-layer-system/): Splits content production into five layers so one person can cover many platforms, Vista Cheng (鄭緯筌)
-- [How to Cover Six Platforms? You Need a Production Line, Not Better Prose](https://www.vista.tw/blog/six-platforms-content-production-line/): Think in production lines: one piece of content published on six platforms, Vista Cheng (鄭緯筌)
-- [From Stranger to Customer: How Creators Build Their Own Lead Magnet and Email Automation with AI](https://builder.tw/blog/lead-magnet-email-sequence/): How to build your own lead magnet and email sequence, Vista Cheng (鄭緯筌)
-- [Stop Doing Everything Yourself: A Six-Step Workflow for Delegating to an AI Army](https://www.vista.tw/blog/ai-army-delegation-pipeline/): A six-step workflow for handing work to a team of AI agents, Vista Cheng (鄭緯筌)
-- [I Let AI Take Over Video Editing: Half a Day to a "Footage In, Final Cut Out" Workflow](https://www.vista.tw/blog/ai-video-editing-workflow/): A footage-in, final-cut-out video editing workflow built with AI in half a day, Vista Cheng (鄭緯筌)
-- [How a Daily Review Grew into a Dashboard That Reminds Me: A Company of None Built Without Writing a Line of Code](https://www.vista.tw/blog/daily-review-pulse-dashboard/): How voice reviews became a dashboard that sends reminders, Vista Cheng (鄭緯筌)
-- [A Workplace Survival Guide: AI Won't Replace You, but People with AI Workflows Will](https://www.vista.tw/blog/ai-marketing-workflow/): A practical guide to building an AI marketing workflow at work, Vista Cheng (鄭緯筌)
-- [Never Run Out of Ideas, Publish Without Strain: Build a Content Flywheel with Free AI Tools](https://www.vista.tw/blog/ai-content-flywheel/): Linking free AI tools into a nine-step content production line, Vista Cheng (鄭緯筌)
-- [I Wrote a Content Production Line into a Skill: Give AI a Recipe Card, and Stop Retyping Prompts](https://www.vista.tw/blog/turn-your-workflow-into-a-skill/): Packaging a content production line into a skill you call in one step, Vista Cheng (鄭緯筌)
-- [The Starting Point for Using AI Is Not Picking Tools but Breaking Down Your Workflow: For the Year of AI Agents and Vibe Coding](https://www.vista.tw/blog/ai-agent-era-decompose-your-workflow/): Break down your own workflow before you use AI, Vista Cheng (鄭緯筌)
-- [Ideas Won't Wait: Connect Voicenotes to Content Production Skills with MCP and Turn Voice into Articles](https://www.vista.tw/blog/voicenotes-mcp-content-production-pipeline/): Using MCP to turn voice notes into articles, Vista Cheng (鄭緯筌)
-- [Stop Just Collecting AI Tools: Design a Workflow in Four Steps and Catch the Second Wave of AI Gains](https://www.vista.tw/blog/stop-collecting-design-ai-workflow/): Four steps to design your own AI workflow, Vista Cheng (鄭緯筌)
-- [How I Designed an AI Publishing Pipeline: 6 Stages That Cut Writing an Article from 4 Hours to 40 Minutes](https://www.vista.tw/blog/how-i-designed-ai-publish-pipeline/): The design thinking behind a six-stage AI publishing pipeline, Vista Cheng (鄭緯筌)
-- [I Built a Whole Content Production Line with AI: One Article Automatically Becomes Six Outputs](https://www.vista.tw/blog/ai-content-factory-system/): A content system that turns one article into six outputs, Vista Cheng (鄭緯筌)
-- [I No Longer "Write" My Diary: AI Lets Me Speak It and Save My Life as a Database](https://www.vista.tw/blog/ai-voice-diary-database/): Using voice and AI to organize a diary into a searchable database, Vista Cheng (鄭緯筌)
+- [By the Fifth Time You Do It, Turn It Into a Tool](https://www.vista.tw/blog/turn-repeated-work-into-tools/): Turn a task you repeat for the fifth time into a Claude Code skill | Vista Cheng (鄭緯筌)
+- [The Next Step for One-Person Companies: An AI Company of None That Runs Like a Team](https://www.vista.tw/blog/ai-unmanned-company/): Uses a morning-briefing butler to show how a company of none works | Vista Cheng (鄭緯筌)
+- [Stop Treating AI as a Q&A Machine: A Five-Layer System Keeps One Person Producing on Many Platforms](https://www.vista.tw/blog/ai-content-five-layer-system/): Splits content production into five layers so one person can cover many platforms | Vista Cheng (鄭緯筌)
+- [How to Cover Six Platforms? You Need a Production Line, Not Better Prose](https://www.vista.tw/blog/six-platforms-content-production-line/): Think in production lines: one piece of content published on six platforms | Vista Cheng (鄭緯筌)
+- [From Stranger to Customer: How Creators Build Their Own Lead Magnet and Email Automation with AI](https://builder.tw/blog/lead-magnet-email-sequence/): How to build your own lead magnet and email sequence | Vista Cheng (鄭緯筌)
+- [Stop Doing Everything Yourself: A Six-Step Workflow for Delegating to an AI Army](https://www.vista.tw/blog/ai-army-delegation-pipeline/): A six-step workflow for handing work to a team of AI agents | Vista Cheng (鄭緯筌)
+- [I Let AI Take Over Video Editing: Half a Day to a "Footage In, Final Cut Out" Workflow](https://www.vista.tw/blog/ai-video-editing-workflow/): A footage-in, final-cut-out video editing workflow built with AI in half a day | Vista Cheng (鄭緯筌)
+- [How a Daily Review Grew into a Dashboard That Reminds Me: A Company of None Built Without Writing a Line of Code](https://www.vista.tw/blog/daily-review-pulse-dashboard/): How voice reviews became a dashboard that sends reminders | Vista Cheng (鄭緯筌)
+- [A Workplace Survival Guide: AI Won't Replace You, but People with AI Workflows Will](https://www.vista.tw/blog/ai-marketing-workflow/): A practical guide to building an AI marketing workflow at work | Vista Cheng (鄭緯筌)
+- [Never Run Out of Ideas, Publish Without Strain: Build a Content Flywheel with Free AI Tools](https://www.vista.tw/blog/ai-content-flywheel/): Linking free AI tools into a nine-step content production line | Vista Cheng (鄭緯筌)
+- [I Wrote a Content Production Line into a Skill: Give AI a Recipe Card, and Stop Retyping Prompts](https://www.vista.tw/blog/turn-your-workflow-into-a-skill/): Packaging a content production line into a skill you call in one step | Vista Cheng (鄭緯筌)
+- [The Starting Point for Using AI Is Not Picking Tools but Breaking Down Your Workflow: For the Year of AI Agents and Vibe Coding](https://www.vista.tw/blog/ai-agent-era-decompose-your-workflow/): Break down your own workflow before you use AI | Vista Cheng (鄭緯筌)
+- [Ideas Won't Wait: Connect Voicenotes to Content Production Skills with MCP and Turn Voice into Articles](https://www.vista.tw/blog/voicenotes-mcp-content-production-pipeline/): Using MCP to turn voice notes into articles | Vista Cheng (鄭緯筌)
+- [Stop Just Collecting AI Tools: Design a Workflow in Four Steps and Catch the Second Wave of AI Gains](https://www.vista.tw/blog/stop-collecting-design-ai-workflow/): Four steps to design your own AI workflow | Vista Cheng (鄭緯筌)
+- [How I Designed an AI Publishing Pipeline: 6 Stages That Cut Writing an Article from 4 Hours to 40 Minutes](https://www.vista.tw/blog/how-i-designed-ai-publish-pipeline/): The design thinking behind a six-stage AI publishing pipeline | Vista Cheng (鄭緯筌)
+- [I Built a Whole Content Production Line with AI: One Article Automatically Becomes Six Outputs](https://www.vista.tw/blog/ai-content-factory-system/): A content system that turns one article into six outputs | Vista Cheng (鄭緯筌)
+- [I No Longer "Write" My Diary: AI Lets Me Speak It and Save My Life as a Database](https://www.vista.tw/blog/ai-voice-diary-database/): Using voice and AI to organize a diary into a searchable database | Vista Cheng (鄭緯筌)
 
 ---
 

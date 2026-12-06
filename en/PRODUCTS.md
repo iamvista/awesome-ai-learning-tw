@@ -10,26 +10,26 @@
 
 ### Paid courses
 
-- [AI Builder Workshop from Zero: Build Your First AI Project in 6 Hours](https://builder.tw/workshops/): A six-hour small-group hands-on workshop; leave with a project that can go live, Vista Cheng (鄭緯筌)
+- [AI Builder Workshop from Zero: Build Your First AI Project in 6 Hours](https://builder.tw/workshops/): A six-hour small-group hands-on workshop; leave with a project that can go live | Vista Cheng (鄭緯筌)
 
 ### Handbooks
 
-- [AI Agent and Skill Handbook for Academic Work](https://go.vista.tw/product/sWNk6K1WX1SOSV73fQjB): Delegating literature checks and writing to Claude Code, with skills included, Vista Cheng (鄭緯筌)
-- [Annual Review and Next-Year Goals Kit](https://go.vista.tw/product/tNvcGCcbNrgp7j6N4SBs): Review work and life together, with AI organizing your notes, Vista Cheng (鄭緯筌)
-- [Job Interview Preparation Kit](https://go.vista.tw/product/xFAdQKt9OI8BWh6ARJUT): Break down job postings and build a story bank, with AI as mock interviewer, Vista Cheng (鄭緯筌)
-- [Manager's Annual Plan Kit](https://go.vista.tw/product/tnPtQJs8eqnkRpDbKR5B): Break down what upper management assigns and write a department annual plan, Vista Cheng (鄭緯筌)
-- [Resume and Technical Interview Kit](https://go.vista.tw/product/9yfg6tWnl6GbmaDx09NQ): Turn real experience into a resume, with AI tailoring it and asking follow-ups, Vista Cheng (鄭緯筌)
-- [Salary Negotiation and Offer Evaluation Kit](https://go.vista.tw/product/aqPiaLRcPQXNKkDFvyUA): Compare offers in a spreadsheet, with AI helping organize and practice, Vista Cheng (鄭緯筌)
-- [Year-End Performance Self-Review and Interview Kit](https://go.vista.tw/product/d3UdSPjYh1rXYq3k7jWD): Take stock of results and write a self-review, with AI helping organize and check, Vista Cheng (鄭緯筌)
+- [AI Agent and Skill Handbook for Academic Work](https://go.vista.tw/product/sWNk6K1WX1SOSV73fQjB): Delegating literature checks and writing to Claude Code, with skills included | Vista Cheng (鄭緯筌)
+- [Annual Review and Next-Year Goals Kit](https://go.vista.tw/product/tNvcGCcbNrgp7j6N4SBs): Review work and life together, with AI organizing your notes | Vista Cheng (鄭緯筌)
+- [Job Interview Preparation Kit](https://go.vista.tw/product/xFAdQKt9OI8BWh6ARJUT): Break down job postings and build a story bank, with AI as mock interviewer | Vista Cheng (鄭緯筌)
+- [Manager's Annual Plan Kit](https://go.vista.tw/product/tnPtQJs8eqnkRpDbKR5B): Break down what upper management assigns and write a department annual plan | Vista Cheng (鄭緯筌)
+- [Resume and Technical Interview Kit](https://go.vista.tw/product/9yfg6tWnl6GbmaDx09NQ): Turn real experience into a resume, with AI tailoring it and asking follow-ups | Vista Cheng (鄭緯筌)
+- [Salary Negotiation and Offer Evaluation Kit](https://go.vista.tw/product/aqPiaLRcPQXNKkDFvyUA): Compare offers in a spreadsheet, with AI helping organize and practice | Vista Cheng (鄭緯筌)
+- [Year-End Performance Self-Review and Interview Kit](https://go.vista.tw/product/d3UdSPjYh1rXYq3k7jWD): Take stock of results and write a self-review, with AI helping organize and check | Vista Cheng (鄭緯筌)
 
 ### Books
 
-- [《慢讀秒懂數位好文案》 (*Read Slowly, Grasp Quickly: Great Digital Copy*)](https://www.vista.tw/books/copywriting): An intro to copywriting; the third edition covers writing in the AI era, Vista Cheng (鄭緯筌)
-- [《零基礎學 Vibe Coding》 (*Vibe Coding from Zero*)](https://www.vista.tw/books/vibecoding): A book on using AI to build websites, apps and automation tools, Vista Cheng (鄭緯筌)
-- [《AI 無人公司》 (*The AI Company of None*)](https://www.vista.tw/books/companyofnone): How one person and a team of AI agents operate; releases 2027-01-07, Vista Cheng (鄭緯筌)
+- [《慢讀秒懂數位好文案》 (*Read Slowly, Grasp Quickly: Great Digital Copy*)](https://www.vista.tw/books/copywriting): An intro to copywriting; the third edition covers writing in the AI era | Vista Cheng (鄭緯筌)
+- [《零基礎學 Vibe Coding》 (*Vibe Coding from Zero*)](https://www.vista.tw/books/vibecoding): A book on using AI to build websites, apps and automation tools | Vista Cheng (鄭緯筌)
+- [《AI 無人公司》 (*The AI Company of None*)](https://www.vista.tw/books/companyofnone): How one person and a team of AI agents operate; releases 2027-01-07 | Vista Cheng (鄭緯筌)
 
 ## Chung Ting (鍾婷)
 
 ### Paid courses
 
-- [鍾婷的AI元宇宙 (vocus salon)](https://vocus.cc/salon/anngus): Membership salon with content on AI and self-media, Chung Ting (鍾婷)
+- [鍾婷的AI元宇宙 (vocus salon)](https://vocus.cc/salon/anngus): Membership salon with content on AI and self-media | Chung Ting (鍾婷)

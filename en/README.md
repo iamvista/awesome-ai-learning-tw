@@ -79,10 +79,12 @@ An open-source AI learning map for office workers, teachers, creators and busine
 ## Authors
 
 <!-- BEGIN:creators -->
-- **Vista Cheng (鄭緯筌)**: Author and trainer, and maintainer of this map. Teaches office workers, creators, business owners and researchers to bring AI into their own work, from prompting and content creation to vibe coding and AI agents.
-- **Chung Ting (鍾婷)**: Media professional, marketer, author and trainer-consultant with nearly 20 years in retail marketing, and president of the 中華自媒體暨部落客協會 (a self-media and blogger association). As an AI empowerment strategy consultant, she writes about AI and human–machine collaboration, self-media and digital transformation.
-- **Mr. Corn (黃昱銘)**: Trainer and cross-disciplinary consultant who helps small businesses and universities solve problems, combining cross-industry experience, a director’s eye and a consultant’s thinking into AI solutions. Founder of the YouTube channel AI is Fun!
-- **Teacher Piaopiao (蔡雅琦)**: The first teacher of creative LINE sticker design and a bestselling author, dedicated to showing the world the best of Taiwan and enriching lives through design and imagination. Lately she shares how she uses AI for education, creativity and everyday life.
+| Author | Brands and communities | For | Free resources | Paid extras | Status |
+|---|---|---|---|---|---|
+| [Vista Cheng (鄭緯筌)](creators/vista.md) | － | Office workers, content creators, business owners and founders, teachers, graduate students and researchers | 190 | 11 | Confirmed |
+| [Chung Ting (鍾婷)](creators/anngus.md) | 鍾婷的AI元宇宙、AILeader Hub | Independent media creators, content creators, business owners and brand teams | 4 | 1 | Preview draft |
+| [Mr. Corn (黃昱銘)](creators/mr-corn.md) | AI好好玩、AI咒術師 | Small and medium businesses, university and community college learners, video creators | 1 | 0 | Preview draft |
+| [Teacher Piaopiao (蔡雅琦)](creators/piaopiao.md) | － | Students and followers learning creative design and AI applications | 2 | 0 | Preview draft |
 <!-- END:creators -->
 
 **Are you an AI trainer or teacher?** If you have at least 5 public, free AI learning resources, you can apply to join, no coding required. See [JOIN.md](JOIN.md) for the criteria and how to apply.

@@ -59,6 +59,12 @@ const UI = {
     crSiteCols: "| 網站 | 內容 | 適合 |",
     crChannels: "頻道",
     crMore: "看完整頁面",
+    idxHead: "作者索引",
+    idxDetail: "作者介紹",
+    idxCols: "| 作者 | 品牌與社群 | 適合 | 免費資源 | 付費延伸 | 狀態 |",
+    idxOk: "已確認",
+    idxDraft: "預覽稿",
+    idxAll: "所有作者的完整介紹",
     crBack: "回到收錄作者",
     crFree: "免費資源（依站別）",
     draft: "> **預覽稿**：本頁資料由維護者整理自公開網頁，尚待作者本人確認。作者如需修改或撤下，請見加入說明（JOIN.md）。\n",
@@ -98,6 +104,12 @@ const UI = {
     crSiteCols: "| Site | What it offers | For |",
     crChannels: "Channels",
     crMore: "Full page",
+    idxHead: "Author index",
+    idxDetail: "About the authors",
+    idxCols: "| Author | Brands and communities | For | Free resources | Paid extras | Status |",
+    idxOk: "Confirmed",
+    idxDraft: "Preview draft",
+    idxAll: "Full introductions of all authors",
     crBack: "Back to authors",
     crFree: "Free resources by stage",
     draft: "> **Preview draft**: compiled by the maintainer from public pages and awaiting the author's confirmation. Authors who want changes or removal: see JOIN.md.\n",
@@ -137,6 +149,12 @@ const UI = {
     crSiteCols: "| サイト | 内容 | 対象 |",
     crChannels: "チャンネル",
     crMore: "詳しいページ",
+    idxHead: "作者一覧",
+    idxDetail: "作者紹介",
+    idxCols: "| 作者 | ブランド・コミュニティ | 対象 | 無料リソース | 有料の発展教材 | 状態 |",
+    idxOk: "確認済み",
+    idxDraft: "プレビュー版",
+    idxAll: "全作者の紹介",
     crBack: "掲載作者に戻る",
     crFree: "ステージ別の無料リソース",
     draft: "> **プレビュー版**：管理者が公開ページから整理した内容で、作者本人の確認待ちです。修正や削除のご希望は JOIN.md をご覧ください。\n",
@@ -232,6 +250,12 @@ function render(lang) {
   const fileOf = (no) => `stations/${no}-${ST[no].slug}.md`;
   const stLink = (no, base = "") => `[${u.stageFull(no, st(no).title)}](${base}${fileOf(no)})`;
   const by = (r) => (cr.length > 1 ? `${u.list}${CRL[r.creator].name}` : "");
+  const indexTable = (cr, rs, base) =>
+    `${u.idxCols}\n|---|---|---|---|---|---|\n` +
+    cr.map((c) => {
+      const n = rs.filter((r) => r.creator === c.slug);
+      return `| [${c.name}](${base}${c.slug}.md) | ${c.brand || "－"} | ${c.audience} | ${n.filter((r) => r.free).length} | ${n.filter((r) => !r.free).length} | ${c.status === "draft" ? u.idxDraft : u.idxOk} |`;
+    }).join("\n");
   const itemPlain = (r) => `- [${r.title}](${r.url})${u.sep}${r.desc}${r.featured ? "　⭐" : ""}`;
   const item = (r) => `${itemPlain(r)}${by(r)}`;
   const groupByType = (list, order) => order.map((t) => [t, list.filter((r) => r.type === t).sort(sortRes)]).filter(([, l]) => l.length);
@@ -288,9 +312,11 @@ function render(lang) {
     };
     const head = (c) => c.name;
     const brand = (c) => (c.brand ? `- ${u.crBrand}${c.brand}\n` : "");
-    let body = `# ${u.crTitle}\n\n[${u.home}](README.md)\n\n${u.crIntro}\n`;
-    for (const c of cr) body += `\n## ${head(c)}\n\n${c.status === "draft" ? `${u.draft}\n` : ""}${c.intro}\n\n${brand(c)}- ${u.crFit}${c.audience}\n- ${counts(c)}\n- [${u.crMore}](creators/${c.slug}.md)\n`;
+    let body = `# ${u.crTitle}\n\n[${u.home}](README.md)\n\n${u.crIntro}\n\n## ${u.idxHead}\n\n${indexTable(cr, rs, "creators/")}\n\n## ${u.idxDetail}\n`;
+    for (const c of cr) body += `\n### ${head(c)}\n\n${c.status === "draft" ? `${u.draft}\n` : ""}${c.intro}\n\n${brand(c)}- ${u.crFit}${c.audience}\n- ${counts(c)}\n- [${u.crMore}](creators/${c.slug}.md)\n`;
     emit("CREATORS.md", body);
+    // creators/ 資料夾的入口頁：在 GitHub 點進資料夾時直接看到索引
+    emit("creators/README.md", `# ${u.crTitle}\n\n[${u.home}](../README.md)\n\n${u.crIntro.replace(/\]\(JOIN\.md\)/, "](../JOIN.md)")}\n\n${indexTable(cr, rs, "")}\n\n[${u.idxAll}](../CREATORS.md)\n`);
 
     for (const c of cr) {
       let page = `# ${head(c)}\n\n[${u.crBack}](../CREATORS.md)${u.navSep}[${u.home}](../README.md)\n\n${c.status === "draft" ? `${u.draft}\n` : ""}${c.intro}\n\n${brand(c)}- ${u.crFit}${c.audience}\n- ${counts(c)}\n`;
@@ -332,7 +358,7 @@ function render(lang) {
         return `- **[${r.title}](roles/${r.slug}.md)**${u.sep}${r.intro}`;
       }).join("\n"),
       featured: free.filter((r) => r.featured).sort(sortRes).slice(0, 10).map(item).join("\n"),
-      creators: cr.map((c) => `- **${c.name}**${u.sep}${c.intro}`).join("\n"),
+      creators: indexTable(cr, rs, "creators/"),
       lang: langBar(lang === "zh" ? "" : lang),
     };
     let readme = readFileSync(new URL(lang === "zh" ? "README.md" : `i18n/README.${lang}.md`, root), "utf8");

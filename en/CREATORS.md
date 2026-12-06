@@ -6,7 +6,18 @@
 
 This map is organized around resources; authors are their sources. Each author's profile is confirmed by the author, and anyone who meets the criteria can apply: see [JOIN.md](JOIN.md).
 
-## Vista Cheng (鄭緯筌)
+## Author index
+
+| Author | Brands and communities | For | Free resources | Paid extras | Status |
+|---|---|---|---|---|---|
+| [Vista Cheng (鄭緯筌)](creators/vista.md) | － | Office workers, content creators, business owners and founders, teachers, graduate students and researchers | 190 | 11 | Confirmed |
+| [Chung Ting (鍾婷)](creators/anngus.md) | 鍾婷的AI元宇宙、AILeader Hub | Independent media creators, content creators, business owners and brand teams | 4 | 1 | Preview draft |
+| [Mr. Corn (黃昱銘)](creators/mr-corn.md) | AI好好玩、AI咒術師 | Small and medium businesses, university and community college learners, video creators | 1 | 0 | Preview draft |
+| [Teacher Piaopiao (蔡雅琦)](creators/piaopiao.md) | － | Students and followers learning creative design and AI applications | 2 | 0 | Preview draft |
+
+## About the authors
+
+### Vista Cheng (鄭緯筌)
 
 Author and trainer, and maintainer of this map. Teaches office workers, creators, business owners and researchers to bring AI into their own work, from prompting and content creation to vibe coding and AI agents.
 
@@ -14,7 +25,7 @@ Author and trainer, and maintainer of this map. Teaches office workers, creators
 - **Listed**: 190 free resources, 11 paid extras
 - [Full page](creators/vista.md)
 
-## Chung Ting (鍾婷)
+### Chung Ting (鍾婷)
 
 > **Preview draft**: compiled by the maintainer from public pages and awaiting the author's confirmation. Authors who want changes or removal: see JOIN.md.
 
@@ -25,7 +36,7 @@ Media professional, marketer, author and trainer-consultant with nearly 20 years
 - **Listed**: 4 free resources, 1 paid extras
 - [Full page](creators/anngus.md)
 
-## Mr. Corn (黃昱銘)
+### Mr. Corn (黃昱銘)
 
 > **Preview draft**: compiled by the maintainer from public pages and awaiting the author's confirmation. Authors who want changes or removal: see JOIN.md.
 
@@ -36,7 +47,7 @@ Trainer and cross-disciplinary consultant who helps small businesses and univers
 - **Listed**: 1 free resources, 0 paid extras
 - [Full page](creators/mr-corn.md)
 
-## Teacher Piaopiao (蔡雅琦)
+### Teacher Piaopiao (蔡雅琦)
 
 > **Preview draft**: compiled by the maintainer from public pages and awaiting the author's confirmation. Authors who want changes or removal: see JOIN.md.
 

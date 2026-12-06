@@ -54,7 +54,7 @@ Every resource credits its source. AI trainers with free public learning resourc
 <!-- BEGIN:creators -->
 <!-- END:creators -->
 
-**Are you an AI trainer or teacher?** If you have at least 5 public, free AI learning resources, you can apply to join, no coding required. See [JOIN.md](JOIN.md) for the criteria and how to apply.
+**Are you an AI trainer or expert?** If you have at least 5 public, free AI learning resources, you can apply to join, no coding required. See [JOIN.md](JOIN.md) for the criteria and how to apply.
 
 To recommend a resource or report a problem, see [CONTRIBUTING.md](CONTRIBUTING.md).
 

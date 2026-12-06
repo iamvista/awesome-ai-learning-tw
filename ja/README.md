@@ -1,0 +1,93 @@
+# 台湾 AI 学習リソースマップ
+
+[![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](../LICENSE)
+
+<!-- BEGIN:lang -->
+[繁體中文](../README.md)｜[简体中文](../zh-CN/README.md)｜[English](../en/README.md)｜**日本語**
+<!-- END:lang -->
+
+台湾の会社員、教師、クリエイター、経営者のための、オープンソースの AI 学習マップです。AI を学ぶときに実際にたどる順番にそって、ステージごとに**何を読むか、何を使うか、何に気をつけるか**をまとめました。
+
+> **日本語版について**：このマップは台湾の読者向けに作られており、掲載しているリソースのほとんどは繁体字中国語です。開くかどうかを判断できるよう、タイトルと説明を日本語に訳しています。リンク先の多くはブラウザの翻訳機能で読めます。
+
+<!-- BEGIN:stats -->
+学習ステージ 10｜無料リソース 190 件｜有料の発展教材 11 件｜作者 1 名
+<!-- END:stats -->
+
+---
+
+## 三つの原則
+
+1. **無料が先。** どのステージも無料のリソースだけで進められます。有料の講座やハンドブックは [PRODUCTS.md](PRODUCTS.md) にまとめ、作者制作であることを明記しています。
+2. **下書きは AI、判断はあなた。** 外に出す文書、教える内容、決定の責任は人にあります。ステージ 00 で最初に境界線を確認します。
+3. **人ではなくリソースが主役。** すべてのリソースに出典を示し、作者情報は作者本人が確認します。掲載基準は [CONTRIBUTING.md](CONTRIBUTING.md) で公開しています。
+
+---
+
+## さっそく始める
+
+**今つまずいていることから：**
+
+<!-- BEGIN:tasks -->
+| 今こんな状態なら | ここから始める |
+|---|---|
+| うっかり社内データや個人情報を AI に貼ってしまわないか心配 | [ステージ 00｜準備：AI の限界・プライバシー・事実確認](stations/00-boundaries.md) |
+| ツールが多すぎて、どれから覚えればいいかわからない | [ステージ 01｜はじめの一歩：ツールを選び、AI と対話を始める](stations/01-getting-started.md) |
+| AI の答えがいつもありきたりで中身がない | [ステージ 02｜質問の仕方：求めることをはっきり伝える](stations/02-prompting.md) |
+| 毎日メール・報告書・スライドに追われている | [ステージ 03｜日常業務：文章・スライド・会議・資料整理](stations/03-daily-work.md) |
+| 自分のメディアを育てたいのに、コンテンツが作れずに止まっている | [ステージ 04｜コンテンツ制作：記事・SNS・動画・画像](stations/04-content.md) |
+| ブックマークとメモが山ほどあるのに、必要なときに見つからない | [ステージ 05｜学習とナレッジ管理](stations/05-knowledge.md) |
+| 同じ作業を毎日手作業でやり直している | [ステージ 06｜自動化とワークフロー](stations/06-automation.md) |
+| 小さなツールを作りたいけれど、プログラミングができない | [ステージ 07｜AI で小さなツールを作る（Vibe Coding）](stations/07-vibe-coding.md) |
+| エージェントはすごいと聞くけれど、ChatGPT と何が違うのかわからない | [ステージ 08｜AI エージェントと Claude Code](stations/08-agent.md) |
+| 上司から全社で AI を導入するよう言われた | [ステージ 09｜チームと教育現場への導入](stations/09-adoption.md) |
+<!-- END:tasks -->
+
+**あなたの立場から：**
+
+<!-- BEGIN:roles -->
+- **[会社員・ビジネスパーソン](roles/workplace.md)**：毎日の文書・スライド・会議・資料整理を速く片づけて、判断が必要な仕事に時間を使いたい人。
+- **[教師・講師](roles/teacher.md)**：AI で授業準備や教材づくりをし、学生には責任ある AI の使い方を教えたい人。
+- **[コンテンツクリエイター](roles/creator.md)**：記事・SNS・ポッドキャスト・動画を発信していて、自分らしさを保ちながら安定して作り続けたい人。
+- **[経営者・起業家](roles/owner.md)**：AI が会社のために何をできるかを知りたい人。自分で使う段階から、チームで使う段階、エージェントに流れごと任せる段階まで。
+- **[学生・研究者](roles/student.md)**：学習、レポート、研究に使いたい人。学術研究と論文執筆には専用のマップがあります。
+<!-- END:roles -->
+
+**どこから始めればいいかわからなければ、まずこちら：**
+
+<!-- BEGIN:featured -->
+- [AI に動いてもらう前に、依頼書を書いておく](https://www.vista.tw/blog/brief-ai-agent-before-it-acts/)：AI エージェントに任せる前に、目的・材料・形式を書き出す方法　⭐
+- [転送情報ファクトチェッカー](https://lab.vista.tw/factcheck/)：SIFT の検証法で、転送された情報の出どころを追う　⭐
+- [AI 委任マップ](https://lab.vista.tw/m/delegate/)：仕事を4象限に置き、AI に任せるものと自分で持つものを分ける　⭐
+- [Claude Code インストール完全ガイド](https://slides.vista.tw/claude-code-install-guide/)：Claude Code のインストールを一歩ずつ解説。プログラミング知識は不要　⭐
+- [プロンプト骨組みビルダー](https://lab.vista.tw/prompt-skeleton/)：役割・タスク・文脈・形式を補い、プロンプトの前後差を比較　⭐
+- [Vibe Coding プロジェクト選びツール](https://lab.vista.tw/m/first-build/)：3つの質問に答え、最初の Vibe Coding プロジェクトを選ぶ　⭐
+- [良い質問への作り直しツール](https://lab.vista.tw/m/good-question/)：元の質問を貼り、3ステップでより良い AI への質問に直す　⭐
+- [Google Gemini Notebook 初心者入門：渡した資料だけを読み、回答には原文の出典が付く](https://slides.vista.tw/gemini-notebook-beginner-guide/)：Gemini Notebook の初心者入門。回答に原文の出典が付く　⭐
+- [未来を見据えた AI 仕事術（オンラインミニ講座）](https://share.minicoursegenerator.com/yu-jian-wei-lai-de-aigong-zuo-shu-f61ca7)：7章18レッスン。AI を日々の仕事の流れに組み込む　⭐
+- [ゼロから学ぶ Vibe Coding（オンラインミニ講座）](https://share.minicoursegenerator.com/category/c/e441a757-2035-4ef2-a513-7c7ec06ed5f6)：5章21レッスン。要件の伝え方、デバッグから公開まで　⭐
+<!-- END:featured -->
+
+---
+
+## 一覧
+
+- [無料リソース一覧](RESOURCES.md)：すべての無料リソースを種類別に
+- [掲載作者](CREATORS.md)：各作者のサイトとチャンネル
+- [有料の発展教材](PRODUCTS.md)：作者制作の講座・ハンドブック・書籍
+
+## 掲載作者
+
+<!-- BEGIN:creators -->
+- **Vista Cheng（鄭緯筌）**：作家・講師で、このマップの管理者。会社員、クリエイター、経営者、研究者が自分の仕事に AI を取り入れる方法を、プロンプト、コンテンツ制作から Vibe Coding、AI エージェントまで教えています。
+<!-- END:creators -->
+
+リソースを推薦したい方、無料の公開リソースを持つ AI 講師で掲載を希望する方は [CONTRIBUTING.md](CONTRIBUTING.md) をご覧ください。
+
+## 関連マップ
+
+- [AI で拓く学術研究と論文執筆：大学院生と研究者のためのリソースマップ](https://github.com/iamvista/awesome-ai-academic-research-zh)：研究と論文執筆はこちら。
+
+## ライセンス
+
+文章は [CC BY 4.0](../LICENSE)、`scripts/` のコードは MIT で公開しています。各リソースの著作権はそれぞれの作者に帰属します。

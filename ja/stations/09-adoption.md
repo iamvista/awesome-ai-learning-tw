@@ -1,0 +1,64 @@
+<!-- このファイルは scripts/build.mjs が data/ と i18n/ から生成しています。直接編集しないでください -->
+
+# ステージ 09｜チームと教育現場への導入
+
+← [ステージ 08｜AI エージェントと Claude Code](../stations/08-agent.md)｜[トップに戻る](../README.md)
+
+> 掲載リソースのほとんどは繁体字中国語です。タイトルと説明は日本語訳です。
+
+**このステージで解決すること**：自分は使えるようになりました。次はチームを率いる、学生に教える、組織の AI 利用ルールを決める番です。
+
+**このステージを終えると**：社内研修や授業を設計し、チームが実際に守れる AI 利用ガイドラインを作れるようになります。
+
+> 導入はツール購入からではなく、一つの現実の課題から始めましょう。ルールには、AI に入れてはいけないデータを明記します。
+
+## 無料ツール
+
+- [AI 軍団司令官コンソール](https://lab.vista.tw/m/commander/)：指揮方針と委任テンプレートを設定し、4つの制度ファイルをダウンロード
+- [無人会社診断：7つの質問で次の一歩が見える](https://learn.vista.tw/diagnose)：7つの質問で、位置づけ・提供・信頼・収益化・継続を自己評価
+
+## 無料コース
+
+- [イノベーションを分解する：持ち帰れる6つの方法（オンライン講座）](https://share.minicoursegenerator.com/category/c/d9a8dee7-0f12-4cc2-a448-9b78ab2ef47c)：13の事例から、実行できる6つのイノベーション手法を再現
+
+## テンプレート
+
+- [オンライン講座の収録チェックリスト](https://www.vista.tw/lecture-recording-checklist)：収録前・収録中・収録後に各5項目を確認
+- [講師向け AI 授業準備セルフチェックリスト](https://www.vista.tw/teaching-ai-prep-checklist)：講師が授業前に自問する28項目のチェックリスト
+
+## スライド
+
+- [『零基礎學 Vibe Coding』教師用授業スライド：章・節ごとに教材と対応](https://slides.vista.tw/vibe-coding-teaching-kit/)：本を使って教える教師用スライド。章・節ごとに教材と対応
+- [B2B マーケティングの AI 突破口](https://slides.vista.tw/b2b-ai-marketing/)：B2B チームが AI を個人技からシステムに変える方法
+- [あなたの顧客は、もう入れ替わっている](https://slides.vista.tw/ai-changes-your-customers/)：AI が顧客の行動とマーケティングをどう変えるかを論じる
+- [中小企業が AI エージェントで業務効率を上げる方法](https://slides.vista.tw/sme-ai-agent-2026/)：中小企業が AI エージェントで業務効率を上げる方法
+
+## 記事
+
+- [AI 能力マップ：5段階のレベル定義](https://empower.tw/map/)：AI Beginner から Leader までの5段階の能力を定義　⭐
+- [本当の AI 変革はツールを買うことではなく、誰が決めるかを書き換えること](https://inno.tw/teardowns/ai-transformation-rewrite-decision-rights/)：3つの事例から、AI 導入での意思決定権の移り変わりを論じる
+- [自分用の講座収録システムを作ったら、最後に残ったのは2つのキーだけだった](https://www.vista.tw/blog/course-recording-system-two-hotkeys/)：2つのキーだけで動く講座収録システムの作り方
+- [AI 導入は仕事の困りごとから：中小企業は奇跡を待たない](https://www.vista.tw/blog/ai-adoption-start-from-pain-points/)：中小企業が仕事の困りごとから AI 導入を始める方法
+- [経営者が集まって Vibe Coding を学ぶ：壁は予算ではなく、AI を何に使えるか分からないこと](https://builder.tw/blog/boss-vibe-coding-class/)：経営者が Vibe Coding を学んだ講座の記録と注意点
+- [資格は値下がりし、判断は値上がりする：AI 時代の4つの重要レポート。専門で食べていく人へ](https://founders.tw/articles/ai-labor-divide-2026/)：2026年の4つのレポートから、AI が専門職に与える影響を整理
+- [Klarna は AI のために700人を解雇したわけではない：誤って伝わった話と、本当の教訓](https://inno.tw/teardowns/klarna-ai-boomerang/)：Klarna の事例を検証し、AI 導入を考える企業の参考にする
+- [買ったのに誰も使わない時は：Moderna はまず自前で使える版を作り、そのうえで良いものを買った](https://inno.tw/teardowns/moderna-adoption-first/)：AI プロジェクトの定着率と、Moderna のやり方を論じる
+- [同じ AI メモ、2つの結末：Shopify と Duolingo](https://inno.tw/teardowns/shopify-duolingo-ai-memo/)：2社の AI 方針メモが、なぜ違う結果になったかを比較
+- [輸出チームはどう AI を使う？ 作業量を半分にする5つの場面](https://www.vista.tw/blog/ai-for-export-teams/)：輸出チームが AI で作業量を半減させる5つの場面
+- [4時間で、後龍の人たちが自分たちの公式サイトを作った](https://www.vista.tw/blog/houlong-vibe-coding/)：未経験の受講者が4時間で自分のサイトを作った講座の記録
+- [AI とおしゃべりするのはやめよう：中小企業が AI エージェントで業務効率を上げる方法](https://www.vista.tw/blog/sme-ai-agent-efficiency/)：中小企業が仕事を AI エージェントに任せるやり方
+- [中小企業のデジタル化はどこから？ 経営者がまず AI を使う、頻度の高い5つの場面](https://www.vista.tw/blog/where-smes-start-ai-transformation/)：中小企業の経営者が最初に AI を使う、よくある5つの場面
+- [中小企業の AI 導入、5つの要点：AI のための AI にせず、現実的な活用を](https://www.vista.tw/blog/sme-ai-adoption-key-points/)：中小企業が AI を導入する際の5つの現実的な提案
+- [講師のデジタル資産管理術：AI で授業の経験を、複利で育つ仕組みにする](https://www.vista.tw/blog/turn-teaching-into-long-term-assets-with-ai/)：講師が AI で授業の経験を整理し、長期の資産にする
+- [学習パス：3つのルート、行き先は同じ山頂](https://empower.tw/paths/)：Builder、Content、Research の3つのパス
+
+## 有料の発展教材（作者制作）
+
+掲載作者自身の有料講座とハンドブックです。さらに学びたい人のための紹介で、このステージに必須ではありません。
+
+- [『AI 無人公司』（AI 無人会社）](https://www.vista.tw/books/companyofnone)：一人と AI チームでの会社運営を解説、2027年1月7日発売
+- [管理職の年間計画パック](https://go.vista.tw/product/tnPtQJs8eqnkRpDbKR5B)：上位からの依頼を分解し、部門の年間計画を書く
+
+---
+
+← [ステージ 08｜AI エージェントと Claude Code](../stations/08-agent.md)｜[トップに戻る](../README.md)

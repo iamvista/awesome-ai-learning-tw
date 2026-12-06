@@ -1,0 +1,77 @@
+<!-- このファイルは scripts/build.mjs が data/ と i18n/ から生成しています。直接編集しないでください -->
+
+# ステージ 08｜AI エージェントと Claude Code
+
+← [ステージ 07｜AI で小さなツールを作る（Vibe Coding）](../stations/07-vibe-coding.md)｜[トップに戻る](../README.md)｜[ステージ 09｜チームと教育現場への導入](../stations/09-adoption.md) →
+
+> 掲載リソースのほとんどは繁体字中国語です。タイトルと説明は日本語訳です。
+
+**このステージで解決すること**：チャットボットは一問一答しかできません。AI にファイルを読ませ、作業させ、一連の流れを最後までやらせたいところです。
+
+**このステージを終えると**：エージェントとチャットの違いを理解し、複数ステップの仕事をエージェントに任せて、その成果を検収できるようになります。
+
+> エージェントはあなたのファイルやアカウントを操作できます。壊れても困らない場所で試し、権限は小さく始めましょう。
+
+## 無料ツール
+
+- [AI 軍団司令官コンソール](https://lab.vista.tw/m/commander/)：指揮方針と委任テンプレートを設定し、4つの制度ファイルをダウンロード
+- [得意技のレシピカード](https://lab.vista.tw/m/recipe/)：質問に答えて、得意技を AI が使えるレシピカードに書き出す
+- [AI 軍団編成ツール](https://lab.vista.tw/m/army/)：日々のタスクを、自分・AI・人と AI の協力に振り分ける
+
+## 無料コース
+
+- [無料講座〈做得動〉（動かせる）](https://share.minicoursegenerator.com/-30393949)：AI の結果が合わない時の診断の規律と、4段階の検証
+
+## テンプレート
+
+- [無人会社スタートキット](https://www.vista.tw/company-of-none-kit)：業務の棚卸し表、AI 社員の設定カード、90日計画を収録
+
+## スライド
+
+- [Claude Code インストール完全ガイド](https://slides.vista.tw/claude-code-install-guide/)：Claude Code のインストールを一歩ずつ解説。プログラミング知識は不要　⭐
+- [「プロジェクト進捗の副操縦士」を作る｜Claude Code で、あなたに付いてくる仕事の頭脳を育てる](https://slides.vista.tw/progress-copilot/)：Claude Code で、プロジェクトの進捗を覚えている副操縦士を作る
+- [Claude Code × Anytype：職場の第二の脳を作る](https://slides.vista.tw/claude-code-anytype/)：Claude Code と Anytype で第二の脳を作る
+- [Google Antigravity 完全攻略](https://slides.vista.tw/google-antigravity-guide/)：Google Antigravity の機能と使い始め方を紹介
+- [AI エージェント時代を迎える：大学生・大学院生のための Vibe Coding 入門](https://slides.vista.tw/campus-ai-agent-2026/)：学生向けの AI エージェントと Vibe Coding の入門
+- [中小企業が AI エージェントで業務効率を上げる方法](https://slides.vista.tw/sme-ai-agent-2026/)：中小企業が AI エージェントで業務効率を上げる方法
+- [文献検索スキルをゼロから開発：教授と大学院生のための実践ガイド](https://deck.researcher.tw/decks/lit-search-skill/)：学術データベースの API を呼ぶスキルを6ステップで作る
+- [PaperBrain 論文脳：読んだ論文を第二の脳にする](https://deck.researcher.tw/decks/paperbrain/)：AI の論文読解に出典を付け、プログラムで検証する
+- [AI エージェントを研究の副操縦士に](https://deck.researcher.tw/decks/research-copilot/)：チャットツールとエージェントの違い、副操縦士と代筆の境界
+
+## 記事
+
+- [AI に動いてもらう前に、依頼書を書いておく](https://www.vista.tw/blog/brief-ai-agent-before-it-acts/)：AI エージェントに任せる前に、目的・材料・形式を書き出す方法　⭐
+- [同じ作業を5回やったら、ツールにする時だ](https://www.vista.tw/blog/turn-repeated-work-into-tools/)：5回目の繰り返し作業を Claude Code のスキルに変える方法
+- [一人会社の次の一歩：社員がいなくてもチームのように回る、AI 無人会社](https://www.vista.tw/blog/ai-unmanned-company/)：朝のレポート担当の執事を例に、無人会社の仕組みを説明
+- [勢い任せのコーディングから、規律あるエージェントエンジニアリングへ：2026年 Vibe Coding 進化ガイド](https://builder.tw/blog/vibe-coding-to-agentic-engineering-2026/)：Agentic Engineering の採用データと事例を整理
+- [日本のアイドルの転身記：コードを1行も知らなかった彼女が、10日で配信システム一式を作った](https://builder.tw/blog/karin-live-stream-vibe-coding/)：非エンジニアが Claude Code で10日間かけて配信システムを作った
+- [何でも自分で抱えない：AI 軍団に仕事を任せる6ステップのワークフロー](https://www.vista.tw/blog/ai-army-delegation-pipeline/)：仕事を AI 軍団に任せるための6ステップのワークフロー
+- [3か月、一人、Claude Code という軍隊：AI で一シーズン分の事業の土台を築いた方法](https://www.vista.tw/blog/claude-code-army-three-months/)：一人が Claude Code で3か月かけて事業の土台を築いた記録
+- [毎日の振り返りが、声をかけてくれるダッシュボードに育つまで：コードを1行も書かない無人会社の記録](https://www.vista.tw/blog/daily-review-pulse-dashboard/)：音声での振り返りを、リマインドするダッシュボードにつなぐ
+- [Claude Code で人生初の Facebook 広告を出した：初心者が踏んだ5つの落とし穴と、見つけた抜け道](https://www.vista.tw/blog/claude-code-first-facebook-ad/)：Claude Code で Facebook 広告を出す時の5つの落とし穴
+- [AI での画像生成の経験を、繰り返し使える Codex スキルにする方法](https://www.vista.tw/blog/codex-skill-commercial-visuals/)：AI 画像生成の流れを、再利用できる Codex スキルにする
+- [AI とおしゃべりするのはやめよう：中小企業が AI エージェントで業務効率を上げる方法](https://www.vista.tw/blog/sme-ai-agent-efficiency/)：中小企業が仕事を AI エージェントに任せるやり方
+- [できるのに毎回説明し直していることは、1枚のカードにする価値がある：得意技を AI の取扱説明書にする](https://www.vista.tw/blog/turn-your-skill-into-a-recipe-card/)：得意技を AI 向けの取扱説明書として書き出す方法
+- [コンテンツ制作ラインを1つのスキルにした：AI にレシピカードを渡せば、毎回プロンプトを打ち直さなくていい](https://www.vista.tw/blog/turn-your-workflow-into-a-skill/)：コンテンツ制作ラインをワンコマンドで呼べるスキルにまとめる
+- [ノートが返事をし始めたら：Claude × Anytype の9つの活用法で、第二の脳を考える仕事仲間に](https://www.vista.tw/blog/claude-anytype-notes-that-talk-back/)：Claude と Anytype をつなぐ、仕事での9つの使い方
+- [Claude にノートを読ませる：会社員のための Anytype × MCP 第二の脳入門](https://www.vista.tw/blog/claude-read-your-notes-anytype-mcp-guide/)：初心者が Claude を Anytype につなぐ入門手順
+- [第二の脳の次の一歩：Obsidian と Anytype に MCP を入れる](https://www.vista.tw/blog/mcp-second-brain-obsidian-anytype/)：Obsidian と Anytype に MCP を入れる方法
+- [160本の記事を Claude Code に取り込んだら、個人の実践コーチができた](https://www.vista.tw/blog/knowledge-coach-system/)：記事を Claude Code に取り込み、個人の実践コーチにする
+- [Claude Code で8人の秘書チームを作った](https://www.vista.tw/blog/ai-secretary-team/)：Claude Code で8人の仮想秘書チームを組む方法
+- [なぜ今が Claude Code を学ぶ最良のタイミングなのか？](https://www.vista.tw/blog/why-now-best-time-learn-claude-code/)：今 Claude Code を学び始めるのがよい理由を説明
+- [Claude Code でプログラミング：文系・ゼロからの完全独学ガイド（プラン、インストール、ロードマップ）](https://www.vista.tw/blog/claude-code-liberal-arts-guide/)：文系の初心者が Claude Code を独学するプランとロードマップ
+- [会社員は AI エージェントをどう使う？ AI に聞くから、AI にやってもらうへの転換](https://www.vista.tw/blog/how-professionals-leverage-ai-agents/)：AI エージェントとチャットボットの違いと、3つの導入場面
+- [AI が書くだけでなく、調査・レイアウト・公開までやってくれたら：Claude Code で作ったコンテンツ制作ライン](https://www.vista.tw/blog/claude-code-content-creation-workflow/)：Claude Code で調査から公開までをつなぐコンテンツライン
+- [Claude Code はエンジニア専用ではない：ナレッジワーカーが驚く5つの実践的な使い方](https://www.vista.tw/blog/claude-code-for-knowledge-workers/)：ナレッジワーカーが Claude Code を使う5つの実践例
+- [Ulysses + Claude + MCP：AI で動くスマートな執筆システムを作り、生産性を倍にする](https://www.vista.tw/blog/ulysses-claude-mcp-writing-workflow/)：Ulysses に Claude と MCP を組み合わせた執筆システム
+
+## 有料の発展教材（作者制作）
+
+掲載作者自身の有料講座とハンドブックです。さらに学びたい人のための紹介で、このステージに必須ではありません。
+
+- [『AI 無人公司』（AI 無人会社）](https://www.vista.tw/books/companyofnone)：一人と AI チームでの会社運営を解説、2027年1月7日発売
+- [AI エージェントとスキルの学術ワークブック](https://go.vista.tw/product/sWNk6K1WX1SOSV73fQjB)：Claude Code に文献確認と執筆を任せる方法。スキル付き
+
+---
+
+← [ステージ 07｜AI で小さなツールを作る（Vibe Coding）](../stations/07-vibe-coding.md)｜[トップに戻る](../README.md)｜[ステージ 09｜チームと教育現場への導入](../stations/09-adoption.md) →

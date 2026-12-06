@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * 中文用字檢查：掃所有 .md 與 .json（package 檔除外）。
+ * 中文用字檢查：掃所有繁中 .md 與 .json（package 檔、zh-CN／en／ja 譯文與 i18n/ 除外）。
  * 失敗訊息用「期望 vs 實際」格式，CI 與本機共用。
  */
 import { readFileSync, readdirSync, statSync } from "node:fs";
@@ -10,7 +10,7 @@ const root = new URL("../", import.meta.url).pathname;
 const files = [];
 (function walk(d) {
   for (const f of readdirSync(d)) {
-    if (f.startsWith(".") && f !== ".github" || ["node_modules"].includes(f)) continue;
+    if (f.startsWith(".") && f !== ".github" || ["node_modules", "zh-CN", "en", "ja", "i18n"].includes(f)) continue;
     const p = join(d, f);
     if (statSync(p).isDirectory()) walk(p);
     else if (/\.(md|json)$/.test(f) && !/package(-lock)?\.json$/.test(f)) files.push(p);

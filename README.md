@@ -3,6 +3,10 @@
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](LICENSE)
 [![語言：繁體中文](https://img.shields.io/badge/語言-繁體中文-blue.svg)](README.md)
 
+<!-- BEGIN:lang -->
+**繁體中文**｜[简体中文](zh-CN/README.md)｜[English](en/README.md)｜[日本語](ja/README.md)
+<!-- END:lang -->
+
 給臺灣上班族、老師、創作者與老闆的開源 AI 學習地圖：照學 AI 實際會經過的順序，一站一站整理**該讀什麼、能用什麼、要注意什麼**。全部以繁體中文、臺灣情境為主。
 
 <!-- BEGIN:stats -->
@@ -59,7 +63,7 @@
 - [Vibe Coding 選案器](https://lab.vista.tw/m/first-build/)：回答三題，挑出適合的第一個 Vibe Coding 專案　⭐
 - [好問題改造器](https://lab.vista.tw/m/good-question/)：貼上原本的問題，三步改造成更好的 AI 提問　⭐
 - [Google Gemini Notebook 新手入門：只讀你給的資料，回答都附原文引註](https://slides.vista.tw/gemini-notebook-beginner-guide/)：Gemini Notebook 新手入門，回答附原文引註　⭐
-- [免費教學簡報：零基礎學 Vibe Coding](https://www.vista.tw/books/vibecoding/slides)：書籍配套的線上教學簡報，可直接翻閱　⭐
+- [預見未來的 AI 工作術（線上迷你課）](https://share.minicoursegenerator.com/yu-jian-wei-lai-de-aigong-zuo-shu-f61ca7)：七章十八課，把 AI 接進日常工作流程　⭐
 - [零基礎學 Vibe Coding（線上迷你課）](https://share.minicoursegenerator.com/category/c/e441a757-2035-4ef2-a513-7c7ec06ed5f6)：五章二十一課，從需求描述、除錯走到部署上線　⭐
 <!-- END:featured -->
 

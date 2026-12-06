@@ -55,12 +55,15 @@
 ## 本機檢查
 
 ```bash
+npm ci
 node scripts/build.mjs        # 由 data/ 產生各頁
 node scripts/build.mjs --check
 node scripts/lint-zh.mjs
 ```
 
-`stations/`、`roles/`、`RESOURCES.md`、`CREATORS.md`、`PRODUCTS.md` 與 README 的標記區塊都是產生檔，請改 `data/` 後重跑，不要直接修改。
+英文與日文的標題、說明寫在 `i18n/resources.en.json` 與 `i18n/resources.ja.json`，以 `id` 對應；不會翻譯可以先不填，產生時會以中文代替並列出警告。
+
+`stations/`、`roles/`、`RESOURCES.md`、`CREATORS.md`、`PRODUCTS.md`、各 README 的標記區塊，以及 `zh-CN/` 底下全部檔案都是產生檔，請改 `data/` 後重跑，不要直接修改。
 
 ## 行為準則
 

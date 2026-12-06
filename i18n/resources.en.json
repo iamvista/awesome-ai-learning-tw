@@ -1,0 +1,806 @@
+{
+  "post-brief-ai-agent-before-it-acts": {
+    "title": "Before You Let AI Act, Write It a Brief",
+    "desc": "How to state the goal, materials and format before handing a task to an AI agent"
+  },
+  "post-turn-repeated-work-into-tools": {
+    "title": "By the Fifth Time You Do It, Turn It Into a Tool",
+    "desc": "Turn a task you repeat for the fifth time into a Claude Code skill"
+  },
+  "post-ai-unmanned-company": {
+    "title": "The Next Step for One-Person Companies: An AI Company of None That Runs Like a Team",
+    "desc": "Uses a morning-briefing butler to show how a company of none works"
+  },
+  "post-vibe-coding-ten-months-52-projects": {
+    "title": "Ten Months of Teaching Myself Vibe Coding: 52 Projects",
+    "desc": "A review of the projects and timeline from ten months of self-taught Vibe Coding"
+  },
+  "post-vibe-coding-knowledge-islands": {
+    "title": "I Built 800+ Resources into an Island You Can Explore",
+    "desc": "Using Vibe Coding to turn 800 resources into a 3D archipelago"
+  },
+  "post-ai-fake-references-check": {
+    "title": "How Many of the References AI Gave You Did You Actually Open?",
+    "desc": "How to check whether the references AI gives you really exist"
+  },
+  "post-ai-content-five-layer-system": {
+    "title": "Stop Treating AI as a Q&A Machine: A Five-Layer System Keeps One Person Producing on Many Platforms",
+    "desc": "Splits content production into five layers so one person can cover many platforms"
+  },
+  "post-ai-tool-requirements-five-part-spec": {
+    "title": "When AI Can't Build What You Want, Your Requirements Are Usually Unclear",
+    "desc": "A five-part spec to write before asking AI to build a small tool"
+  },
+  "post-seo-geo-trends-2026": {
+    "title": "2027 SEO, AEO and GEO Playbook: Seven Things to Do Before Year-End So Google and ChatGPT Can Both Find Your Site",
+    "desc": "Seven things to finish before year-end so search engines and AI can find your site"
+  },
+  "post-course-recording-system-two-hotkeys": {
+    "title": "I Built Myself a Course Recording System and Kept Only Two Hotkeys",
+    "desc": "Building a course recording system that runs on just two hotkeys"
+  },
+  "post-ai-adoption-start-from-pain-points": {
+    "title": "Adopt AI Starting from Work Pain Points: SMEs, Stop Waiting for a Miracle",
+    "desc": "How small and midsize businesses can start adopting AI from work pain points"
+  },
+  "post-ai-product-development-clarity-over-code": {
+    "title": "The Biggest Barrier to AI Product Development Is Not Technology but Saying Clearly What You Want",
+    "desc": "The barrier in AI product development is stating requirements clearly"
+  },
+  "post-ai-copywriting-four-elements": {
+    "title": "Why Does AI Copy Always Sound Like a Social Media Intern? Add Four Elements: Role, Task, Context, Format",
+    "desc": "Adding role, task, context and format makes AI copy hit the mark"
+  },
+  "post-six-platforms-content-production-line": {
+    "title": "How to Cover Six Platforms? You Need a Production Line, Not Better Prose",
+    "desc": "Think in production lines: one piece of content published on six platforms"
+  },
+  "post-ai-video-marketing-fast-cheap": {
+    "title": "AI-Assisted Video Marketing, Fast and Cheap: A Three-Stage Path to Cut Editing from Five Hours to Thirty Minutes",
+    "desc": "A three-stage path for SMEs to edit video with AI"
+  },
+  "post-ai-for-export-teams": {
+    "title": "How Can Export Teams Use AI? Five Scenarios That Halve the Workload",
+    "desc": "Five scenarios where export teams can use AI to halve their workload"
+  },
+  "post-aeo-for-content-creators": {
+    "title": "A Beginner's Guide to AEO for Creators",
+    "desc": "An introduction to AEO, getting your content cited by AI search"
+  },
+  "post-de-ai-writing-checklist": {
+    "title": "When Readers Say Your Writing Sounds Like AI: A Checklist for Removing the \"AI Tone\" from Chinese Writing",
+    "desc": "A checklist for Chinese writers on removing the \"AI tone\""
+  },
+  "post-vibe-coding-idea-sources": {
+    "title": "This Is How My Vibe Coding Ideas Grow: Four Sources Behind 40 AI Tools",
+    "desc": "The four sources behind the ideas for my Vibe Coding projects"
+  },
+  "post-ai-army-delegation-pipeline": {
+    "title": "Stop Doing Everything Yourself: A Six-Step Workflow for Delegating to an AI Army",
+    "desc": "A six-step workflow for handing work to a team of AI agents"
+  },
+  "post-ai-video-editing-workflow": {
+    "title": "I Let AI Take Over Video Editing: Half a Day to a \"Footage In, Final Cut Out\" Workflow",
+    "desc": "A footage-in, final-cut-out video editing workflow built with AI in half a day"
+  },
+  "post-vibe-coding-quotes-wall": {
+    "title": "I Distilled 2,000+ Articles into a Quotes Wall: You Can Build a Product with Vibe Coding Without Knowing How to Code",
+    "desc": "Using Vibe Coding to turn two thousand articles into a quotes wall"
+  },
+  "post-knowledge-worker-digital-assets": {
+    "title": "Digital Assets for Knowledge Workers: I Built a Slide Library and a Tool Lab with AI",
+    "desc": "Using AI to turn slides and tools into long-term digital assets"
+  },
+  "post-claude-code-army-three-months": {
+    "title": "Three Months, One Person, an Army Called Claude Code: How I Built a Season of Business Foundations with AI",
+    "desc": "How one person built business foundations in three months with Claude Code"
+  },
+  "post-daily-review-pulse-dashboard": {
+    "title": "How a Daily Review Grew into a Dashboard That Reminds Me: A Company of None Built Without Writing a Line of Code",
+    "desc": "How voice reviews became a dashboard that sends reminders"
+  },
+  "post-geo-check-tutorial": {
+    "title": "GEO Checker Tutorial: Will Your Name Show Up in AI's Answers?",
+    "desc": "A tutorial for the GEO checker, which tests whether your name appears in AI answers"
+  },
+  "post-claude-code-first-facebook-ad": {
+    "title": "I Ran My First Facebook Ad with Claude Code: Five Pitfalls for Beginners and the Path That Finally Worked",
+    "desc": "Five pitfalls when running Facebook ads with Claude Code"
+  },
+  "post-houlong-vibe-coding": {
+    "title": "Four Hours: Neighbors in Houlong Built Their Own Official Website",
+    "desc": "A class record of beginners building their own website in four hours"
+  },
+  "post-ai-marketing-workflow": {
+    "title": "A Workplace Survival Guide: AI Won't Replace You, but People with AI Workflows Will",
+    "desc": "A practical guide to building an AI marketing workflow at work"
+  },
+  "post-vibe-coding-lawyer-website": {
+    "title": "A Lawyer's 2.5 Hours: From \"Coding Has Nothing to Do with Me\" to Putting a Website Live Myself",
+    "desc": "How a non-engineer put a website live in 2.5 hours"
+  },
+  "post-codex-skill-commercial-visuals": {
+    "title": "How to Turn One AI Image-Making Experience into a Reusable Codex Skill",
+    "desc": "Turning an AI image-making process into a reusable Codex skill"
+  },
+  "post-sme-ai-agent-efficiency": {
+    "title": "Stop Chatting with AI: How SMEs Can Raise Operating Efficiency with AI Agents",
+    "desc": "How SMEs can hand tasks over to AI agents"
+  },
+  "post-clean-youtube-transcript-tool": {
+    "title": "YouTube Transcripts Always Messy and Repetitive? I Built a Clean Open-Source Tool, video-notes, in One Morning",
+    "desc": "Building a clean YouTube transcript tool with Vibe Coding"
+  },
+  "post-ai-content-flywheel": {
+    "title": "Never Run Out of Ideas, Publish Without Strain: Build a Content Flywheel with Free AI Tools",
+    "desc": "Linking free AI tools into a nine-step content production line"
+  },
+  "post-turn-your-skill-into-a-recipe-card": {
+    "title": "The Thing You Know but Must Re-Explain Every Time Deserves a Card: Turn Your Specialty into Instructions for AI",
+    "desc": "Writing your specialty up as instructions for AI"
+  },
+  "post-turn-your-workflow-into-a-skill": {
+    "title": "I Wrote a Content Production Line into a Skill: Give AI a Recipe Card, and Stop Retyping Prompts",
+    "desc": "Packaging a content production line into a skill you call in one step"
+  },
+  "post-marketer-vibe-coding": {
+    "title": "A Marketer's Mind Can Finally Keep Up with Your Hands: Turn an Idea into a Live Product the Same Day with Vibe Coding",
+    "desc": "Marketers use Vibe Coding to put an idea live the same day"
+  },
+  "post-where-smes-start-ai-transformation": {
+    "title": "Where Should SME Digital Transformation Start? Five High-Frequency Scenarios for Owners to Try AI First",
+    "desc": "Five high-frequency scenarios where SME owners can start using AI"
+  },
+  "post-claude-anytype-notes-that-talk-back": {
+    "title": "When Your Notes Start Talking Back: 9 Ways to Use Claude × Anytype to Turn a Second Brain into a Thinking Partner",
+    "desc": "Nine workplace uses for connecting Claude to Anytype"
+  },
+  "post-claude-read-your-notes-anytype-mcp-guide": {
+    "title": "Let Claude Read Your Notes: An Anytype × MCP Second Brain Guide for Office Workers",
+    "desc": "Beginner steps for connecting Claude to Anytype"
+  },
+  "post-ai-persona-generator-guide": {
+    "title": "One Person, Living as a Team: I Built an \"AI Persona Generator\" That Sets Up Multiple AI Alter Egos in 10 Minutes",
+    "desc": "Using a tool to set up several AI personas"
+  },
+  "post-ai-agent-era-decompose-your-workflow": {
+    "title": "The Starting Point for Using AI Is Not Picking Tools but Breaking Down Your Workflow: For the Year of AI Agents and Vibe Coding",
+    "desc": "Break down your own workflow before you use AI"
+  },
+  "post-voicenotes-mcp-content-production-pipeline": {
+    "title": "Ideas Won't Wait: Connect Voicenotes to Content Production Skills with MCP and Turn Voice into Articles",
+    "desc": "Using MCP to turn voice notes into articles"
+  },
+  "post-mcp-second-brain-obsidian-anytype": {
+    "title": "The Next Step for Your Second Brain: Install MCP on Obsidian and Anytype",
+    "desc": "Installing MCP on Obsidian and Anytype"
+  },
+  "post-vibe-coding-personal-site": {
+    "title": "Build a Personal Website from Scratch with Vibe Coding: Writers Can Launch Their Digital Front Door in a Weekend",
+    "desc": "Writers use Vibe Coding to launch a personal site in a weekend"
+  },
+  "post-stop-collecting-design-ai-workflow": {
+    "title": "Stop Just Collecting AI Tools: Design a Workflow in Four Steps and Catch the Second Wave of AI Gains",
+    "desc": "Four steps to design your own AI workflow"
+  },
+  "post-ai-copywriting-method": {
+    "title": "A Four-Step Method for AI Copywriting: From Correct but Cold to Copy People Want to Read Twice",
+    "desc": "A four-step method for writing copy with AI"
+  },
+  "post-knowledge-coach-system": {
+    "title": "I Imported 160 Articles into Claude Code and Gained a Private Practice Coach",
+    "desc": "Importing articles into Claude Code to make a private practice coach"
+  },
+  "post-ai-secretary-team": {
+    "title": "I Built Myself an 8-Person Secretary Team with Claude Code",
+    "desc": "Building an eight-person virtual secretary team with Claude Code"
+  },
+  "post-why-now-best-time-learn-claude-code": {
+    "title": "Why Now Is the Best Time to Learn Claude Code",
+    "desc": "Why now is a good time to start learning Claude Code"
+  },
+  "post-claude-code-liberal-arts-guide": {
+    "title": "Coding with Claude Code: A Self-Study Guide for Liberal Arts Beginners (Plans, Setup, Roadmap)",
+    "desc": "A plan and roadmap for liberal arts beginners teaching themselves Claude Code"
+  },
+  "post-how-i-designed-ai-publish-pipeline": {
+    "title": "How I Designed an AI Publishing Pipeline: 6 Stages That Cut Writing an Article from 4 Hours to 40 Minutes",
+    "desc": "The design thinking behind a six-stage AI publishing pipeline"
+  },
+  "post-how-professionals-leverage-ai-agents": {
+    "title": "How Can Professionals Use AI Agents? The Key Shift from Asking AI to Having AI Do It",
+    "desc": "How AI agents differ from chatbots, with three adoption scenarios"
+  },
+  "post-vibe-coding-build-event-registration": {
+    "title": "Building an Event Registration System with Vibe Coding: A Non-Engineer's Real Development Review",
+    "desc": "A non-engineer builds an event registration system with Vibe Coding"
+  },
+  "post-vibe-coding-natural-language-creation": {
+    "title": "Vibe Coding: You Don't Need to Code, Just Use Natural Language to Build Your Digital Work",
+    "desc": "Making digital work in natural language without writing code"
+  },
+  "post-ai-content-factory-system": {
+    "title": "I Built a Whole Content Production Line with AI: One Article Automatically Becomes Six Outputs",
+    "desc": "A content system that turns one article into six outputs"
+  },
+  "post-claude-code-content-creation-workflow": {
+    "title": "When AI Doesn't Just Write but Also Researches, Formats and Publishes: My Content Production Line Built with Claude Code",
+    "desc": "A content line that links research to publishing with Claude Code"
+  },
+  "post-claude-code-for-knowledge-workers": {
+    "title": "Claude Code Isn't Just for Engineers: Five Impressive Uses for Knowledge Workers",
+    "desc": "Five practical ways knowledge workers use Claude Code"
+  },
+  "post-sme-ai-adoption-key-points": {
+    "title": "Five Key Points for SME AI Adoption: Don't Use AI for AI's Sake, Be Practical",
+    "desc": "Five practical tips for SMEs adopting AI"
+  },
+  "post-ai-voice-diary-database": {
+    "title": "I No Longer \"Write\" My Diary: AI Lets Me Speak It and Save My Life as a Database",
+    "desc": "Using voice and AI to organize a diary into a searchable database"
+  },
+  "post-ai-learning-not-making-you-dumb": {
+    "title": "AI Won't Make You Dumber, but It Won't Make You Stronger: A Brain-Protecting Way to Learn with AI",
+    "desc": "A way to learn with AI that avoids cognitive offloading"
+  },
+  "post-ulysses-claude-mcp-writing-workflow": {
+    "title": "Ulysses + Claude + MCP: Build an AI-Driven Writing System That Doubles Output",
+    "desc": "A writing system that pairs Ulysses with Claude and MCP"
+  },
+  "post-ai-board-meeting-method": {
+    "title": "The AI Board Meeting Method: A Dialogue Technique That Gets Clearer the More You Debate",
+    "desc": "Have AI play three roles and debate to clarify your idea"
+  },
+  "post-anytype-claude-second-brain": {
+    "title": "My Anytype Experience: Build an AI-Driven Second Brain with Claude and Bring Your Notes to Life",
+    "desc": "Pairing Anytype with Claude to build a second brain"
+  },
+  "post-turn-teaching-into-long-term-assets-with-ai": {
+    "title": "Digital Asset Management for Trainers: Use AI to Turn Teaching Experience into a Compounding System",
+    "desc": "Trainers use AI to turn teaching experience into long-term assets"
+  },
+  "post-chatgpt-writing-coach": {
+    "title": "Let ChatGPT Be Your Writing Coach! Five Steps to Spark Creative Ideas",
+    "desc": "Five steps to make ChatGPT your writing coach"
+  },
+  "post-ai-reading-revolution": {
+    "title": "Stop \"Studying Hard\": AI Is Rewriting How You Read and Absorb Knowledge",
+    "desc": "Using AI to build a reading and absorption system that fits today"
+  },
+  "post-let-ai-become-a-thinking-partner": {
+    "title": "Let AI Be a Thinking Partner, Not Just a Machine That Produces Answers",
+    "desc": "Do simple things yourself; give AI a framework for complex ones"
+  },
+  "post-ai-note-taking-is-not-only-fast-but": {
+    "title": "AI Note-Taking Is Not Only Fast, It's a Secret Weapon for Long-Term Advantage",
+    "desc": "How to build long-term advantage with AI note-taking"
+  },
+  "post-how-to-use-ai-tools-to": {
+    "title": "How to Use AI Tools to Quickly Summarize and Organize Lecture Content",
+    "desc": "Using AI tools to summarize and organize lectures"
+  },
+  "post-ask-questions-like-an-expert-and": {
+    "title": "Ask Questions Like an Expert and Get Professional Feedback",
+    "desc": "Asking generative AI questions the way an expert would"
+  },
+  "post-facing-the-advent-of-the-era": {
+    "title": "Facing the Era of Generative AI: An Action Guide to AI for Professionals",
+    "desc": "An action guide for professionals using generative AI"
+  },
+  "post-notebooklm-evolution-guide-from-note-taking-tool-to": {
+    "title": "Gemini Notebook Evolution Guide: From Note-Taking Tool to Voice Learning Coach, Your AI Studio",
+    "desc": "How to use Gemini Notebook from notes to voice-based learning"
+  },
+  "post-ai-action-guide-to-learning-and-application": {
+    "title": "An Action Guide to Learning and Applying AI: A Practical Handbook for Professionals",
+    "desc": "A guide for professionals to learn and apply AI"
+  },
+  "post-turn-ai-into-your-second-brain": {
+    "title": "Turn AI into Your Second Brain: You're Not Making Slides, You're Designing Influence!",
+    "desc": "Using AI to help with persuasion and story design in presentations"
+  },
+  "post-writing-coach-vista-teaches-you-to": {
+    "title": "Writing Coach Vista Shows You How to Write Engaging Sales Copy with ChatGPT",
+    "desc": "How to write sales copy with ChatGPT"
+  },
+  "post-collaborate-with-ai-to-write-an": {
+    "title": "Write a Content-Rich Article in Collaboration with AI!",
+    "desc": "Writing an article with AI while avoiding hallucinations"
+  },
+  "post-ai-asking-power-and-voice": {
+    "title": "Prompts Expire, You Don't: Once AI Makes Execution Cheap, What's Valuable Is Your Questioning and Your Voice",
+    "desc": "Once AI makes execution cheap, questioning skill and personal voice gain value"
+  },
+  "vista-resources-library": {
+    "title": "Free Resource Library",
+    "desc": "Master index of the free downloads Vista has collected"
+  },
+  "vista-topic-ai": {
+    "title": "Practical AI Application Guide",
+    "desc": "A topic-based entry point to Vista's AI articles"
+  },
+  "free-ai-content-system-blueprint": {
+    "title": "AI Content Production System Blueprint",
+    "desc": "One diagram of a five-layer content line and four narrative frameworks"
+  },
+  "free-company-of-none-kit": {
+    "title": "Company of None Starter Kit",
+    "desc": "Includes a work inventory sheet, AI employee profile cards and a 90-day plan"
+  },
+  "free-teaching-ai-prep-checklist": {
+    "title": "Trainer's AI Lesson Prep Self-Check List",
+    "desc": "28 self-check items for trainers before class"
+  },
+  "free-lecture-recording-checklist": {
+    "title": "Online Course Recording Checklist",
+    "desc": "Five checks each before, during and after recording"
+  },
+  "free-ai-brand-guide": {
+    "title": "Building a Personal Brand in the AI Era",
+    "desc": "A handbook of five brand positioning steps and AI tool use"
+  },
+  "free-ai-startup-leadership": {
+    "title": "Startup Leadership in the AI Era (Essentials Edition)",
+    "desc": "Essentials on new organizational shapes and turning ideas into income"
+  },
+  "free-vibecoding-slides": {
+    "title": "Free Slides: Vibe Coding from Zero",
+    "desc": "Online companion slides for the book, ready to browse"
+  },
+  "book-vibecoding": {
+    "title": "《零基礎學 Vibe Coding》 (*Vibe Coding from Zero*)",
+    "desc": "A book on using AI to build websites, apps and automation tools"
+  },
+  "book-company-of-none": {
+    "title": "《AI 無人公司》 (*The AI Company of None*)",
+    "desc": "How one person and a team of AI agents operate; releases 2027-01-07"
+  },
+  "book-copywriting": {
+    "title": "《慢讀秒懂數位好文案》 (*Read Slowly, Grasp Quickly: Great Digital Copy*)",
+    "desc": "An intro to copywriting; the third edition covers writing in the AI era"
+  },
+  "newsletter-vista": {
+    "title": "Vista Newsletter",
+    "desc": "Vista's newsletter: articles and resource updates in your inbox"
+  },
+  "channel-youtube-vistacheng": {
+    "title": "Vista Cheng YouTube Channel",
+    "desc": "Entry point to Vista's YouTube channel"
+  },
+  "handbook-ai-agent-skill": {
+    "title": "AI Agent and Skill Handbook for Academic Work",
+    "desc": "Delegating literature checks and writing to Claude Code, with skills included"
+  },
+  "handbook-career-year-end-review": {
+    "title": "Year-End Performance Self-Review and Interview Kit",
+    "desc": "Take stock of results and write a self-review, with AI helping organize and check"
+  },
+  "handbook-career-resume-tech-interview": {
+    "title": "Resume and Technical Interview Kit",
+    "desc": "Turn real experience into a resume, with AI tailoring it and asking follow-ups"
+  },
+  "handbook-career-interview-prep": {
+    "title": "Job Interview Preparation Kit",
+    "desc": "Break down job postings and build a story bank, with AI as mock interviewer"
+  },
+  "handbook-career-salary-offer": {
+    "title": "Salary Negotiation and Offer Evaluation Kit",
+    "desc": "Compare offers in a spreadsheet, with AI helping organize and practice"
+  },
+  "handbook-career-annual-review": {
+    "title": "Annual Review and Next-Year Goals Kit",
+    "desc": "Review work and life together, with AI organizing your notes"
+  },
+  "handbook-career-manager-annual-plan": {
+    "title": "Manager's Annual Plan Kit",
+    "desc": "Break down what upper management assigns and write a department annual plan"
+  },
+  "lab-idea": {
+    "title": "Idea Aptitude Self-Test",
+    "desc": "Find out whether you are stuck on observing, capturing, thinking, refining or acting"
+  },
+  "lab-persona": {
+    "title": "AI Persona Generator",
+    "desc": "A guided conversation that produces settings for multiple AI personas"
+  },
+  "lab-delegate": {
+    "title": "AI Delegation Map",
+    "desc": "Sort work into four quadrants to see what to give AI and what to keep"
+  },
+  "lab-recipe": {
+    "title": "Specialty Recipe Card",
+    "desc": "Answer questions to write your specialty as a recipe card AI can use"
+  },
+  "lab-viewpoint": {
+    "title": "Viewpoint First",
+    "desc": "Organize ideas, pin down your viewpoint, and generate a prompt for AI to amplify it"
+  },
+  "lab-readertime": {
+    "title": "Reader's Time: Three Gates",
+    "desc": "Paste a draft and pass three gates to check if it is worth the reader's time"
+  },
+  "lab-discipline": {
+    "title": "Writing Discipline System Designer",
+    "desc": "Design your own writing system and produce a writing discipline contract"
+  },
+  "lab-vault": {
+    "title": "Idea Passbook",
+    "desc": "Collect idea fragments, auto-sort them, and withdraw them when you write"
+  },
+  "lab-future-press": {
+    "title": "Future Press Release Generator",
+    "desc": "Write a future press release for a project before it starts"
+  },
+  "lab-story": {
+    "title": "Story Generator",
+    "desc": "Use a story structure framework to shape an experience into a story"
+  },
+  "lab-morning-idea": {
+    "title": "Morning Idea Monetizer",
+    "desc": "Break an idea noted in the morning into a three-tier product ladder"
+  },
+  "lab-handoff": {
+    "title": "Should You Hand This Off?",
+    "desc": "Use eight signals to decide whether to do it yourself or hand it to people or AI"
+  },
+  "lab-grounding": {
+    "title": "Idea Grounding Tool",
+    "desc": "Turn an idea in your head into an actionable plan in seven steps"
+  },
+  "lab-converge": {
+    "title": "Positioning Converger",
+    "desc": "Find your positioning with a three-circle convergence method"
+  },
+  "lab-output-note": {
+    "title": "Output Note Maker",
+    "desc": "Turn books you have read into action with a four-step output note"
+  },
+  "lab-good-question": {
+    "title": "Better Question Maker",
+    "desc": "Paste your original question and improve it into a better AI prompt in three steps"
+  },
+  "lab-geo-check": {
+    "title": "GEO Checker",
+    "desc": "Search your own name to see if it appears in AI answers"
+  },
+  "lab-pillars": {
+    "title": "Content Pillar Planner",
+    "desc": "Take stock with three questions and choose three to four content pillars"
+  },
+  "lab-plan90": {
+    "title": "90-Day Tag Plan Generator",
+    "desc": "Take stock of your starting point and lay out a 90-day tag plan"
+  },
+  "lab-army": {
+    "title": "AI Army Organizer",
+    "desc": "Assign daily tasks to yourself, AI, or human-AI collaboration"
+  },
+  "lab-first-build": {
+    "title": "Vibe Coding Project Picker",
+    "desc": "Answer three questions to pick a suitable first Vibe Coding project"
+  },
+  "lab-sub-detox": {
+    "title": "AI Subscription Declutter Check",
+    "desc": "List your subscriptions and decide which to keep, watch or cut"
+  },
+  "lab-commander": {
+    "title": "AI Army Commander Console",
+    "desc": "Set a command philosophy and delegation templates, and download four system files"
+  },
+  "lab-blindspot": {
+    "title": "Blind Spot Scanner",
+    "desc": "Scan blind spots in four quadrants before starting, to fill in unstated requirements"
+  },
+  "lab-video-starter": {
+    "title": "Four Essentials for Starting Video Creation",
+    "desc": "Answer four questions to get a one-line positioning and a weekly workflow"
+  },
+  "lab-short-hook": {
+    "title": "Short Video Hook Maker",
+    "desc": "Answer four questions to get three 15-second short video hook scripts"
+  },
+  "lab-video-qa": {
+    "title": "Adversarial Video Review",
+    "desc": "Send five adversarial reviewer roles to examine an edited video"
+  },
+  "lab-prompt-skeleton": {
+    "title": "Prompt Skeleton Builder",
+    "desc": "Fill in role, task, context and format, and compare prompts before and after"
+  },
+  "lab-dashboard": {
+    "title": "The Page You Open Every Morning",
+    "desc": "Fill in seven metrics to see how much time you spend each month assembling reports"
+  },
+  "lab-taste-check": {
+    "title": "Web Design \"AI Look\" Check",
+    "desc": "Enter a URL and check a web design for an AI look with ten rules"
+  },
+  "lab-factcheck": {
+    "title": "Forwarded Message Fact-Checker",
+    "desc": "Trace the source of a forwarded message using the SIFT method"
+  },
+  "lab-prepublish": {
+    "title": "Pre-Publication Risk Self-Check for Reporting",
+    "desc": "Tick the report's contents to check legal and ethical risks before publishing"
+  },
+  "lab-line-group-post": {
+    "title": "LINE Group Audience Copy Generator",
+    "desc": "Paste an article URL to generate tailored copy for each LINE group"
+  },
+  "builder-quiz": {
+    "title": "MVP Picker: What Should Your First AI Project Be?",
+    "desc": "Answer six questions to get a build blueprint for your first version"
+  },
+  "builder-guides": {
+    "title": "Vibe Coding Guide: From Idea to Launch for Non-Engineers",
+    "desc": "Covers what Vibe Coding is, choosing a project, choosing tools and acceptance checks"
+  },
+  "builder-mini-course-vibe-coding": {
+    "title": "Vibe Coding from Zero (Online Mini Course)",
+    "desc": "Five chapters, 21 lessons, from describing needs and debugging to deployment"
+  },
+  "builder-mini-course-ai-work": {
+    "title": "AI Work Skills for the Future (Online Mini Course)",
+    "desc": "Seven chapters, 18 lessons on bringing AI into your daily workflow"
+  },
+  "builder-workshops": {
+    "title": "AI Builder Workshop from Zero: Build Your First AI Project in 6 Hours",
+    "desc": "A six-hour small-group hands-on workshop; leave with a project that can go live"
+  },
+  "builder-blog-vibe-coding-2027-trends": {
+    "title": "Vibe Coding in 2027: Where the Gap Appears When Everyone Can Build",
+    "desc": "Four Vibe Coding trends and a way to practice"
+  },
+  "builder-blog-why-ai-made-websites-look-alike": {
+    "title": "Why Does Your AI-Built Website Look Like Everyone Else's?",
+    "desc": "What the AI look looks like, with a website checking tool of thirteen rules"
+  },
+  "builder-blog-vibe-coding-demo-to-product": {
+    "title": "Why Is What You Built with Vibe Coding Only a Demo?",
+    "desc": "Four questions, practiced over a weekend, to tell a toy from a product"
+  },
+  "builder-blog-vibe-coding-first-usable-system": {
+    "title": "How to Start Vibe Coding: Non-Engineers Building a First Usable System, and the Hard Part Isn't Technology",
+    "desc": "On stating needs concretely, plus payments, personal data and handover"
+  },
+  "builder-blog-google-preferred-sources-guide": {
+    "title": "What Is Google Preferred Sources? A Full Guide for Webmasters Adding the Button with AI",
+    "desc": "Teaches site owners to add a Preferred Sources button using AI"
+  },
+  "builder-blog-vibe-coding-to-agentic-engineering-2026": {
+    "title": "From Coding by Feel to Disciplined Agent Engineering: The 2026 Guide to Vibe Coding's Evolution",
+    "desc": "Agentic Engineering adoption data and cases"
+  },
+  "builder-blog-boss-vibe-coding-class": {
+    "title": "A Room Full of Bosses Learning Vibe Coding: What Holds Them Back Isn't Budget but Not Knowing What AI Can Do",
+    "desc": "A classroom report and reminders from business owners learning Vibe Coding"
+  },
+  "builder-blog-karin-live-stream-vibe-coding": {
+    "title": "A Japanese Idol's Career Change: She Didn't Know a Line of Code, Yet Built a Full Live-Streaming System in Ten Days",
+    "desc": "A non-engineer builds a live-streaming system in ten days with Claude Code"
+  },
+  "builder-blog-lead-magnet-email-sequence": {
+    "title": "From Stranger to Customer: How Creators Build Their Own Lead Magnet and Email Automation with AI",
+    "desc": "How to build your own lead magnet and email sequence"
+  },
+  "empower-map": {
+    "title": "AI Skills Map: Full Definitions of Five Levels",
+    "desc": "Defines five levels, from AI Beginner to Leader"
+  },
+  "empower-paths": {
+    "title": "Learning Paths: Three Routes, All Leading to the Summit",
+    "desc": "Three paths: Builder, Content and Research"
+  },
+  "empower-paths-builder": {
+    "title": "Builder Path: Make Your First AI Project from Zero",
+    "desc": "Four stages on the Builder path, each ending with a finished piece of work"
+  },
+  "empower-paths-content": {
+    "title": "Content Path: Build a Content System That Runs on Its Own",
+    "desc": "Four stages on the Content path, from strategy to a content system"
+  },
+  "content-article-time-capsule": {
+    "title": "Let Time Work for Your Content: A Rarely Used Way to Reuse It",
+    "desc": "Using time stamps to turn old content into evidence for reuse"
+  },
+  "founders-article-labor-divide": {
+    "title": "Certificates Lose Value, Judgment Gains It: Four Key Reports on the AI Era for Professionals",
+    "desc": "Four 2026 reports on AI's impact on professional work"
+  },
+  "writers-deai-checklist": {
+    "title": "Checklist for Removing the \"AI Tone\" from Chinese Writing",
+    "desc": "A free checklist to run through after a first draft or AI polish"
+  },
+  "writers-tools": {
+    "title": "writers.tw Tools: Six Browser Tools for Writing",
+    "desc": "Free tools sorted by six writing stages, run locally with no upload"
+  },
+  "writers-tool-ai-taste-check": {
+    "title": "AI Tone Self-Check: Paste Text and Catch the Telltale AI Voice",
+    "desc": "Checks sentence by sentence for Taiwan usage, half-width punctuation and AI patterns"
+  },
+  "writers-tool-opening-remix": {
+    "title": "Opening Remix: Catch Formulaic Openers and Swap in a Specific Rewrite",
+    "desc": "Compares stock openers and connectors, and suggests concrete rewrites"
+  },
+  "writers-tool-rhythm-map": {
+    "title": "Draft Rhythm Map: See the Rhythm of Sentence Length, Not Just the Length",
+    "desc": "Plots sentence and paragraph length to show if the rhythm is too even"
+  },
+  "writers-tool-topic-scaffold": {
+    "title": "Topic Scaffold: Narrow a Hunch into a Topic You Can Finish",
+    "desc": "Fill in four fields to check whether a topic is finishable"
+  },
+  "writers-tool-writing-boundary": {
+    "title": "Writing AI Boundary Card: Eight Stages, How Much You Hand to AI",
+    "desc": "Mark how much of eight writing stages you give AI and get a profile"
+  },
+  "writers-tool-quote-harvest": {
+    "title": "Quote Harvester: Pull Standalone Lines from Long Articles",
+    "desc": "Ranks candidate lines in a long text for social posts by signals"
+  },
+  "writers-resources": {
+    "title": "Resource Library: 36 Chinese Writing Tools",
+    "desc": "Thirty-six Chinese writing tools organized by six writing stages"
+  },
+  "inno-free-course": {
+    "title": "Teardown Innovation: Six Methods You Can Take Away (Online Course)",
+    "desc": "Thirteen cases reconstructed into six innovation methods you can apply"
+  },
+  "inno-teardown-ai-transformation-rewrite-decision-rights": {
+    "title": "Real AI Transformation Isn't Buying Tools, It's Rewriting Who Decides",
+    "desc": "Three cases on how decision rights shift when adopting AI"
+  },
+  "inno-teardown-klarna-ai-boomerang": {
+    "title": "Klarna Didn't Lay Off 700 People for AI: A Misreported Story and Its Real Lesson",
+    "desc": "Fact-checks the Klarna case, a reference for companies assessing AI adoption"
+  },
+  "inno-teardown-moderna-adoption-first": {
+    "title": "What If No One Uses What You Bought? Moderna Built a Usable Version Itself Before Buying a Better One",
+    "desc": "On AI project adoption rates and Moderna's approach"
+  },
+  "inno-teardown-shopify-duolingo-ai-memo": {
+    "title": "Same AI Memo, Two Outcomes: Shopify and Duolingo",
+    "desc": "Compares how two companies' AI policy memos turned out"
+  },
+  "learn-diagnose": {
+    "title": "Company of None Diagnosis: Seven Questions to See Your Next Step",
+    "desc": "Seven self-assessment questions on positioning, delivery, trust, income and staying power"
+  },
+  "learn-ai-context-library": {
+    "title": "AI Personal Context Library: Two Free Templates",
+    "desc": "Two Markdown templates: a personal positioning card and a writing style profile"
+  },
+  "slides-campus-ai-agent-2026": {
+    "title": "Embracing the Era of AI Agents: Vibe Coding for Undergraduates and Graduate Students",
+    "desc": "An introduction to AI agents and Vibe Coding for students"
+  },
+  "slides-claude-code-install-guide": {
+    "title": "Complete Claude Code Installation Guide",
+    "desc": "Step-by-step Claude Code installation, no programming background needed"
+  },
+  "slides-google-antigravity-guide": {
+    "title": "Complete Guide to Google Antigravity",
+    "desc": "Introduces the features of Google Antigravity and how to get started"
+  },
+  "slides-claude-code-anytype": {
+    "title": "Claude Code × Anytype: Build a Second Brain for Work",
+    "desc": "Using Claude Code and Anytype to build a second brain"
+  },
+  "slides-progress-copilot": {
+    "title": "Build Your \"Project Progress Copilot\": Raise a Work Brain That Keeps Up with You Using Claude Code",
+    "desc": "Using Claude Code to build a copilot that remembers project progress"
+  },
+  "slides-gemini-notebook-beginner-guide": {
+    "title": "Google Gemini Notebook for Beginners: It Reads Only What You Give It, and Every Answer Cites the Source",
+    "desc": "Gemini Notebook for beginners, with answers cited to the original text"
+  },
+  "slides-vibe-coding-idea-alignment": {
+    "title": "Can AI Build Your Idea? A Mindset for Professionals Teaching Themselves Vibe Coding",
+    "desc": "Why what you build differs from what you imagined, with the CLEAR check"
+  },
+  "slides-vibe-coding-book-companion": {
+    "title": "Vibe Coding from Zero: Supplementary Slides for the New Book",
+    "desc": "Supplementary slides for 《零基礎學 Vibe Coding》 (*Vibe Coding from Zero*)"
+  },
+  "slides-vibe-coding-teaching-kit": {
+    "title": "《零基礎學 Vibe Coding》 (*Vibe Coding from Zero*) Instructor Slides: Chapter by Chapter",
+    "desc": "Instructor slides for teaching with the book, matched chapter by chapter and section by section"
+  },
+  "slides-sme-ai-agent-2026": {
+    "title": "How SMEs Can Raise Operating Efficiency with AI Agents",
+    "desc": "How SMEs can raise operating efficiency with AI agents"
+  },
+  "slides-b2b-ai-marketing": {
+    "title": "Breaking Through in B2B Marketing with AI",
+    "desc": "How B2B marketing teams can turn AI from personal tricks into a system"
+  },
+  "slides-ai-changes-your-customers": {
+    "title": "Your Customers Have Already Changed",
+    "desc": "How AI is changing customer behavior and marketing"
+  },
+  "slides-creative-method-talk": {
+    "title": "Creativity Has a Method: Run the Five Creative Steps with AI",
+    "desc": "Talk slides on running the five creative steps with AI"
+  },
+  "gh-video-notes": {
+    "title": "video-notes: Turn YouTube Videos into Key-Point Notes and Transcripts",
+    "desc": "A Claude Code skill that turns videos into key points and transcripts"
+  },
+  "gh-line-sticker-maker-skill": {
+    "title": "line-sticker-maker-skill: Design LINE Stickers with AI",
+    "desc": "A Claude Code skill for the sticker workflow, from concept to upload-ready files"
+  },
+  "rdeck-ai-academic-pitfalls": {
+    "title": "Why General-Purpose AI Can't Do Academic Research",
+    "desc": "Breaks down the structural risks of using chatbots for academic research"
+  },
+  "rdeck-phd-not-prompt": {
+    "title": "The P in PhD Is Not Prompt: Defending Graduate Students' Judgment",
+    "desc": "A 100-page deck on the risks of outsourcing thinking and three criteria for outsourcing"
+  },
+  "rdeck-research-copilot": {
+    "title": "Let an AI Agent Be Your Research Copilot",
+    "desc": "Chat tools versus agents, and the line between a copilot and ghostwriting"
+  },
+  "rdeck-gemini-notebook": {
+    "title": "Gemini Notebook for Academic Use: Turn Literature into a Corpus You Can Question",
+    "desc": "How to split notebooks, what not to upload, and five uses"
+  },
+  "rdeck-lit-search-skill": {
+    "title": "Build a Literature Search Skill from Scratch: A Hands-On Guide for Professors and Graduate Students",
+    "desc": "Six steps to build a skill that calls academic database APIs"
+  },
+  "rdeck-paperbrain": {
+    "title": "PaperBrain: Turn the Papers You Read into a Second Brain",
+    "desc": "AI reads papers, output cites sources, and code verifies them"
+  },
+  "rtool-ai-boundary": {
+    "title": "AI Collaboration Boundary Card",
+    "desc": "Take stock of eight research stages and mark where AI collaboration stops"
+  },
+  "rtool-ai-disclosure": {
+    "title": "AI Use Disclosure and Ethics Self-Check",
+    "desc": "Tick AI use cases to get draft disclosure statements in Chinese and English"
+  },
+  "rtool-research-prompt": {
+    "title": "Research Question Scaffold",
+    "desc": "Build research questions with four boxes: role, context, task and format"
+  },
+  "rtool-litmatrix": {
+    "title": "Literature Review Matrix",
+    "desc": "Break down papers one by one and auto-arrange them into a paper-by-dimension matrix"
+  },
+  "rtool-summary-chain": {
+    "title": "Summary Chain Detector",
+    "desc": "Flags sentences in a literature review that only paraphrase a single paper"
+  },
+  "rtool-thesis-planner": {
+    "title": "Thesis Backward Planner",
+    "desc": "From your defense date, work back to chapter deadlines and weekly word counts"
+  },
+  "rcourse-fendeqing": {
+    "title": "Free Course 〈分得清〉: Drawing the Line",
+    "desc": "The line between copilot and ghostwriter, three red lines and how to disclose"
+  },
+  "rcourse-wendezhun": {
+    "title": "Free Course 〈問得準〉: Asking Precisely",
+    "desc": "Use a three-axis scorecard to find the weakest link in your research question"
+  },
+  "rcourse-dudedong": {
+    "title": "Free Course 〈讀得懂〉: Reading to Understand",
+    "desc": "Which research steps suit AI and which go wrong if handed off"
+  },
+  "rcourse-xiedezhu": {
+    "title": "Free Course 〈寫得住〉: Writing That Holds Up",
+    "desc": "Three levels that let AI revise a draft instead of replacing it"
+  },
+  "rcourse-zuodedong": {
+    "title": "Free Course 〈做得動〉: Making It Work",
+    "desc": "Diagnostic discipline and four-stage verification when AI results are wrong"
+  },
+  "rlearn-phd-not-prompt": {
+    "title": "The P in PhD Is Not Prompt (Interactive Learning Unit)",
+    "desc": "An eight-stop interactive journey on why graduate students shouldn't outsource thinking"
+  }
+}

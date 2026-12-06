@@ -1,0 +1,93 @@
+# Taiwan AI Learning Resource Map
+
+[![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](../LICENSE)
+
+<!-- BEGIN:lang -->
+[繁體中文](../README.md)｜[简体中文](../zh-CN/README.md)｜**English**｜[日本語](../ja/README.md)
+<!-- END:lang -->
+
+An open-source AI learning map for office workers, teachers, creators and business owners in Taiwan. It follows the order in which people actually learn AI, and for each stage lists **what to read, what to use, and what to watch out for**.
+
+> **About this English edition**: the map is written for Taiwanese readers, and almost every resource it lists is in Traditional Chinese. Titles and descriptions are translated here so you can decide what to open; browser translation works well on most of the linked pages.
+
+<!-- BEGIN:stats -->
+10 learning stages | 190 free resources | 11 paid extras | 1 author
+<!-- END:stats -->
+
+---
+
+## Three principles
+
+1. **Free first.** Every stage can be completed with free resources alone. Paid courses and handbooks are kept separately in [PRODUCTS.md](PRODUCTS.md) and marked as made by the author.
+2. **AI drafts, you decide.** Whatever you send out, teach or decide is your responsibility. Stage 00 sets out the boundaries first.
+3. **Resources first, not people.** Every resource credits its source; author profiles are confirmed by the authors themselves, and the inclusion criteria are public in [CONTRIBUTING.md](CONTRIBUTING.md).
+
+---
+
+## Start here
+
+**By what you're stuck on:**
+
+<!-- BEGIN:tasks -->
+| If you… | Start at |
+|---|---|
+| I'm worried about pasting company data or personal information into AI by mistake | [Stage 00 · Prerequisites: AI's Limits, Privacy and Fact-Checking](stations/00-boundaries.md) |
+| There are too many tools and I don't know which to learn first | [Stage 01 · Getting Started: Choosing a Tool and Starting the Conversation](stations/01-getting-started.md) |
+| AI's answers always feel generic | [Stage 02 · Prompting: Saying Clearly What You Need](stations/02-prompting.md) |
+| I'm buried in emails, reports and slides every day | [Stage 03 · Everyday Work: Writing, Slides, Meetings and Organizing Information](stations/03-daily-work.md) |
+| I want to grow my own channel but can't keep up with producing content | [Stage 04 · Content Creation: Articles, Social Media, Video and Images](stations/04-content.md) |
+| I have piles of bookmarks and notes but can't find anything when I need it | [Stage 05 · Learning and Knowledge Management](stations/05-knowledge.md) |
+| I redo the same task by hand every single day | [Stage 06 · Automation and Workflows](stations/06-automation.md) |
+| I want to build a small tool but I can't code | [Stage 07 · Building Small Tools with AI (Vibe Coding)](stations/07-vibe-coding.md) |
+| I hear agents are powerful but don't know how they differ from ChatGPT | [Stage 08 · AI Agents and Claude Code](stations/08-agent.md) |
+| My manager wants me to roll out AI across the company | [Stage 09 · Bringing AI to Teams and Classrooms](stations/09-adoption.md) |
+<!-- END:tasks -->
+
+**By who you are:**
+
+<!-- BEGIN:roles -->
+- **[Office Workers](roles/workplace.md)**: You want to get through daily documents, slides, meetings and data work faster, and save your time for work that needs judgment.
+- **[Teachers and Trainers](roles/teacher.md)**: You want to use AI to prepare lessons and materials, and to teach students to use AI responsibly.
+- **[Content Creators](roles/creator.md)**: You publish articles, social posts, podcasts or videos, and want steady output while keeping your own voice.
+- **[Business Owners and Founders](roles/owner.md)**: You want to know what AI can do for your company: from using it yourself, to your team using it, to agents running whole processes.
+- **[Students and Researchers](roles/student.md)**: Studying, writing reports and doing research. Academic research and thesis writing have a dedicated map of their own.
+<!-- END:roles -->
+
+**Not sure where to begin? Try these first:**
+
+<!-- BEGIN:featured -->
+- [Before You Let AI Act, Write It a Brief](https://www.vista.tw/blog/brief-ai-agent-before-it-acts/): How to state the goal, materials and format before handing a task to an AI agent　⭐
+- [Forwarded Message Fact-Checker](https://lab.vista.tw/factcheck/): Trace the source of a forwarded message using the SIFT method　⭐
+- [AI Delegation Map](https://lab.vista.tw/m/delegate/): Sort work into four quadrants to see what to give AI and what to keep　⭐
+- [Complete Claude Code Installation Guide](https://slides.vista.tw/claude-code-install-guide/): Step-by-step Claude Code installation, no programming background needed　⭐
+- [Prompt Skeleton Builder](https://lab.vista.tw/prompt-skeleton/): Fill in role, task, context and format, and compare prompts before and after　⭐
+- [Vibe Coding Project Picker](https://lab.vista.tw/m/first-build/): Answer three questions to pick a suitable first Vibe Coding project　⭐
+- [Better Question Maker](https://lab.vista.tw/m/good-question/): Paste your original question and improve it into a better AI prompt in three steps　⭐
+- [Google Gemini Notebook for Beginners: It Reads Only What You Give It, and Every Answer Cites the Source](https://slides.vista.tw/gemini-notebook-beginner-guide/): Gemini Notebook for beginners, with answers cited to the original text　⭐
+- [AI Work Skills for the Future (Online Mini Course)](https://share.minicoursegenerator.com/yu-jian-wei-lai-de-aigong-zuo-shu-f61ca7): Seven chapters, 18 lessons on bringing AI into your daily workflow　⭐
+- [Vibe Coding from Zero (Online Mini Course)](https://share.minicoursegenerator.com/category/c/e441a757-2035-4ef2-a513-7c7ec06ed5f6): Five chapters, 21 lessons, from describing needs and debugging to deployment　⭐
+<!-- END:featured -->
+
+---
+
+## Full lists
+
+- [All free resources](RESOURCES.md): every free resource, grouped by type
+- [Authors](CREATORS.md): each author's websites and channels
+- [Paid extras](PRODUCTS.md): courses, handbooks and books made by the authors
+
+## Authors
+
+<!-- BEGIN:creators -->
+- **Vista Cheng (鄭緯筌)**: Author and trainer, and maintainer of this map. Teaches office workers, creators, business owners and researchers to bring AI into their own work, from prompting and content creation to vibe coding and AI agents.
+<!-- END:creators -->
+
+To recommend a resource, or if you are an AI trainer with public free resources and would like to be included, see [CONTRIBUTING.md](CONTRIBUTING.md).
+
+## Related map
+
+- [AI for Academic Research and Writing: A Resource Map for Graduate Students and Researchers](https://github.com/iamvista/awesome-ai-academic-research-zh): for research and thesis writing.
+
+## License
+
+Text is released under [CC BY 4.0](../LICENSE); code in `scripts/` is under MIT. Each resource remains the copyright of its author.

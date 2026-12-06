@@ -1,0 +1,63 @@
+# Taiwan AI Learning Resource Map
+
+[![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](../LICENSE)
+
+<!-- BEGIN:lang -->
+<!-- END:lang -->
+
+An open-source AI learning map for office workers, teachers, creators and business owners in Taiwan. It follows the order in which people actually learn AI, and for each stage lists **what to read, what to use, and what to watch out for**.
+
+> **About this English edition**: the map is written for Taiwanese readers, and almost every resource it lists is in Traditional Chinese. Titles and descriptions are translated here so you can decide what to open; browser translation works well on most of the linked pages.
+
+<!-- BEGIN:stats -->
+<!-- END:stats -->
+
+---
+
+## Three principles
+
+1. **Free first.** Every stage can be completed with free resources alone. Paid courses and handbooks are kept separately in [PRODUCTS.md](PRODUCTS.md) and marked as made by the author.
+2. **AI drafts, you decide.** Whatever you send out, teach or decide is your responsibility. Stage 00 sets out the boundaries first.
+3. **Resources first, not people.** Every resource credits its source; author profiles are confirmed by the authors themselves, and the inclusion criteria are public in [CONTRIBUTING.md](CONTRIBUTING.md).
+
+---
+
+## Start here
+
+**By what you're stuck on:**
+
+<!-- BEGIN:tasks -->
+<!-- END:tasks -->
+
+**By who you are:**
+
+<!-- BEGIN:roles -->
+<!-- END:roles -->
+
+**Not sure where to begin? Try these first:**
+
+<!-- BEGIN:featured -->
+<!-- END:featured -->
+
+---
+
+## Full lists
+
+- [All free resources](RESOURCES.md): every free resource, grouped by type
+- [Authors](CREATORS.md): each author's websites and channels
+- [Paid extras](PRODUCTS.md): courses, handbooks and books made by the authors
+
+## Authors
+
+<!-- BEGIN:creators -->
+<!-- END:creators -->
+
+To recommend a resource, or if you are an AI trainer with public free resources and would like to be included, see [CONTRIBUTING.md](CONTRIBUTING.md).
+
+## Related map
+
+- [AI for Academic Research and Writing: A Resource Map for Graduate Students and Researchers](https://github.com/iamvista/awesome-ai-academic-research-zh): for research and thesis writing.
+
+## License
+
+Text is released under [CC BY 4.0](../LICENSE); code in `scripts/` is under MIT. Each resource remains the copyright of its author.

@@ -1,0 +1,119 @@
+{
+  "stations": {
+    "00": {
+      "title": "Prerequisites: AI's Limits, Privacy and Fact-Checking",
+      "solves": "Before you start, know what data must never go into an AI, which answers always need checking, and which work is still yours to do.",
+      "outcome": "You can explain three things: what you won't paste into AI, how to check what it tells you, and that whoever signs the work is responsible for it.",
+      "symptom": "I'm worried about pasting company data or personal information into AI by mistake",
+      "reminder": "AI sounds confident but is not guaranteed to be right. Check numbers, citations, regulations and names against the original source."
+    },
+    "01": {
+      "title": "Getting Started: Choosing a Tool and Starting the Conversation",
+      "solves": "ChatGPT, Claude, Gemini: there are so many, and it's hard to know where to start or whether the free tier is enough.",
+      "outcome": "You settle on one or two main tools and use them to handle one small task that comes up every week.",
+      "symptom": "There are too many tools and I don't know which to learn first",
+      "reminder": "Getting good at one tool beats signing up for all of them. Tools keep changing; the way you use them is what lasts."
+    },
+    "02": {
+      "title": "Prompting: Saying Clearly What You Need",
+      "solves": "Vague questions get vague answers, and several rounds of edits still don't produce what you wanted.",
+      "outcome": "You can spell out role, context, task, format and constraints, and use follow-up questions to improve the result.",
+      "symptom": "AI's answers always feel generic",
+      "reminder": "There is no universal prompt formula. Telling the AI the background in your head usually works better than any template."
+    },
+    "03": {
+      "title": "Everyday Work: Writing, Slides, Meetings and Organizing Information",
+      "solves": "Emails, reports, slide decks, meeting notes and spreadsheets eat up most of the day.",
+      "outcome": "You hand two or three repetitive tasks to AI for a first draft, and spend your own time on judgment and the final version.",
+      "symptom": "I'm buried in emails, reports and slides every day",
+      "reminder": "You sign off on anything that leaves your desk. AI drafts; the responsibility is yours."
+    },
+    "04": {
+      "title": "Content Creation: Articles, Social Media, Video and Images",
+      "solves": "You want to publish articles, social posts or videos but keep getting stuck on topics, finishing drafts or producing visuals.",
+      "outcome": "You build your own content workflow: finding topics, drafting, adapting for each platform, and adding images or video.",
+      "symptom": "I want to grow my own channel but can't keep up with producing content",
+      "reminder": "AI can make you faster, but the viewpoint and experience have to be yours. Check the license on any image, music or footage."
+    },
+    "05": {
+      "title": "Learning and Knowledge Management",
+      "solves": "You read and save a lot, but can't find or recall it when you need it.",
+      "outcome": "You use AI to read, take notes and organize a knowledge base, so what you've read can be found and used again.",
+      "symptom": "I have piles of bookmarks and notes but can't find anything when I need it",
+      "reminder": "AI summaries miss details. For anything important, read the original."
+    },
+    "06": {
+      "title": "Automation and Workflows",
+      "solves": "The same steps every day: moving data, sending notifications, tidying up forms.",
+      "outcome": "You map out one of your workflows and connect one part of it to AI or an automation tool.",
+      "symptom": "I redo the same task by hand every single day",
+      "reminder": "Map the process before you automate it. If the process is flawed, automation only makes the mistakes happen faster."
+    },
+    "07": {
+      "title": "Building Small Tools with AI (Vibe Coding)",
+      "solves": "You have ideas and can describe what you need, but can't code, and want to build a web page or small tool yourself.",
+      "outcome": "You describe what you need in plain language, build a web page or tool you will actually use, and put it online.",
+      "symptom": "I want to build a small tool but I can't code",
+      "reminder": "Working is not the same as safe. Anything involving payments, accounts or personal data should be reviewed by someone who knows before it goes live."
+    },
+    "08": {
+      "title": "AI Agents and Claude Code",
+      "solves": "A chatbot only answers one question at a time. You want AI to read files, take actions and carry a whole process through.",
+      "outcome": "You understand how an agent differs from a chatbot, can delegate a multi-step task to one, and can check its work.",
+      "symptom": "I hear agents are powerful but don't know how they differ from ChatGPT",
+      "reminder": "An agent can touch your files and accounts. Try it somewhere you can afford to break things, and start with minimal permissions."
+    },
+    "09": {
+      "title": "Bringing AI to Teams and Classrooms",
+      "solves": "You can use AI yourself. Now you need to lead a team, teach students, or set AI usage rules for an organization.",
+      "outcome": "You plan an internal training or a class, and write AI usage guidelines your team can actually follow.",
+      "symptom": "My manager wants me to roll out AI across the company",
+      "reminder": "Start adoption from one real pain point, not from buying tools. The rules must say clearly which data may not go into AI."
+    }
+  },
+  "roles": {
+    "workplace": {
+      "title": "Office Workers",
+      "intro": "You want to get through daily documents, slides, meetings and data work faster, and save your time for work that needs judgment."
+    },
+    "teacher": {
+      "title": "Teachers and Trainers",
+      "intro": "You want to use AI to prepare lessons and materials, and to teach students to use AI responsibly."
+    },
+    "creator": {
+      "title": "Content Creators",
+      "intro": "You publish articles, social posts, podcasts or videos, and want steady output while keeping your own voice."
+    },
+    "owner": {
+      "title": "Business Owners and Founders",
+      "intro": "You want to know what AI can do for your company: from using it yourself, to your team using it, to agents running whole processes."
+    },
+    "student": {
+      "title": "Students and Researchers",
+      "intro": "Studying, writing reports and doing research. Academic research and thesis writing have a dedicated map of their own.",
+      "seeAlso": "AI for Academic Research and Writing: A Resource Map for Graduate Students and Researchers"
+    }
+  },
+  "creators": {
+    "vista": {
+      "name": "Vista Cheng (鄭緯筌)",
+      "intro": "Author and trainer, and maintainer of this map. Teaches office workers, creators, business owners and researchers to bring AI into their own work, from prompting and content creation to vibe coding and AI agents.",
+      "audience": "Office workers, content creators, business owners and founders, teachers, graduate students and researchers",
+      "sites": {
+        "vista.tw": ["Personal site: practical AI articles, a free resource library and handbooks", "Everyone"],
+        "lab.vista.tw": ["Free in-browser tools, from prompting and delegation to content creation", "Office workers, creators"],
+        "builder.tw": ["AI Builder Academy for non-engineers: use AI to actually build things", "Office workers, creators, business owners"],
+        "writers.tw": ["Chinese writing in the AI era: use AI for speed while keeping your own voice", "Writers, creators"],
+        "inno.tw": ["Teardowns of how companies and individuals use AI to redesign business models and work", "Business owners, office workers"],
+        "researcher.tw": ["Researcher Base: AI resources for academic research and writing", "Graduate students, researchers, university faculty"],
+        "slides.vista.tw": ["Public slide decks on AI topics", "Office workers, teachers, trainers"],
+        "deck.researcher.tw": ["Researcher Base teaching slide library", "Graduate students, university faculty"],
+        "empower.tw": ["Empower Academy: an AI skills map and learning paths", "Office workers, professionals"],
+        "content.tw": ["An AI content operating system for companies and teams", "Companies, teams"],
+        "founders.tw": ["Founders: a membership-based online salon", "Professionals turning their expertise into a business"],
+        "learn.vista.tw": ["Vista Academy: course registration and the student area", "Course participants"]
+      },
+      "channels": ["YouTube: Vista Cheng", "Newsletter (Substack)", "GitHub: iamvista"]
+    }
+  }
+}

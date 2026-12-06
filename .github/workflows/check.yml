@@ -15,7 +15,8 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - name: 資料格式與產生檔一致
+      - run: npm ci
+      - name: 資料格式與四語產生檔一致
         run: node scripts/build.mjs --check
       - name: 中文用字
         run: node scripts/lint-zh.mjs

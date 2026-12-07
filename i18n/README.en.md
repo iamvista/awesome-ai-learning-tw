@@ -69,8 +69,9 @@ This map is maintained by Vista Cheng (鄭緯筌). To suggest content, invite a 
 
 ## Sister Maps
 
-Two more open-source maps from the same maintainer:
+Four more open-source maps from the same maintainer:
 
 - [AI for Academic Research and Writing: A Resource Map for Graduate Students and Researchers](https://github.com/iamvista/awesome-ai-academic-research-zh): a ten-stage research route for graduate students, postdocs and faculty, from framing a question and finding literature to writing, submission and AI disclosure.
 - [Taiwan Reading Map](https://github.com/iamvista/awesome-reading-map-tw): book reviews and forewords arranged on ten topic shelves, so you can find your next book by the problem you are facing.
 - [Taiwan Writing Resource Map](https://github.com/iamvista/awesome-writing-map-tw): writing lessons, books, courses and interview videos arranged into a ten-station route, from getting started and copywriting to publishing a book and writing for a living.
+- [Taiwan Startup Resource Map](https://github.com/iamvista/awesome-startup-map-tw/blob/main/en/README.md): a ten-station route for one-person companies, freelancers, expertise businesses and small firms.

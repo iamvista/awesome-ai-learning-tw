@@ -14,14 +14,14 @@
 
 ## 無料ツール
 
-- [Vibe Coding プロジェクト選びツール](https://lab.vista.tw/m/first-build/)：3つの質問に答え、最初の Vibe Coding プロジェクトを選ぶ　⭐｜Vista Cheng（鄭緯筌）
 - [Web デザインの「AI っぽさ」チェッカー](https://lab.vista.tw/taste-check/)：URL を入力し、10のルールで Web デザインの AI っぽさを点検｜Vista Cheng（鄭緯筌）
+- [Vibe Coding プロジェクト選びツール](https://lab.vista.tw/m/first-build/)：3つの質問に答え、最初の Vibe Coding プロジェクトを選ぶ｜Vista Cheng（鄭緯筌）
 - [MVP 選びツール：最初の AI 作品は何を作るべき？](https://builder.tw/quiz/)：6つの質問に答え、最初に作るものの設計図を入手｜Vista Cheng（鄭緯筌）
 
 ## 無料コース
 
 - [ゼロから学ぶ Vibe Coding（オンラインミニ講座）](https://share.minicoursegenerator.com/category/c/e441a757-2035-4ef2-a513-7c7ec06ed5f6)：5章21レッスン。要件の伝え方、デバッグから公開まで　⭐｜Vista Cheng（鄭緯筌）
-- [無料の解説スライド：ゼロから学ぶ Vibe Coding](https://www.vista.tw/books/vibecoding/slides)：書籍に対応したオンライン解説スライドで、そのまま閲覧可能　⭐｜Vista Cheng（鄭緯筌）
+- [無料の解説スライド：ゼロから学ぶ Vibe Coding](https://www.vista.tw/books/vibecoding/slides)：書籍に対応したオンライン解説スライドで、そのまま閲覧可能｜Vista Cheng（鄭緯筌）
 
 ## コミュニティ
 

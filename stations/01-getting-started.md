@@ -17,7 +17,7 @@
 
 ## 社群
 
-- [AI好好用（臉書社團）](https://www.facebook.com/groups/aiforselling)：交流 AI 工具與工作應用的社團，會員 11.4 萬人（2026 年 12 月）　⭐｜Vista Cheng（鄭緯筌）
+- [AI好好用（臉書社團）](https://www.facebook.com/groups/aiforselling)：交流 AI 工具與工作應用的社團，會員 11.4 萬人（2026 年 12 月）｜Vista Cheng（鄭緯筌）
 
 ## 簡報
 

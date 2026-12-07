@@ -10,25 +10,28 @@ AI で授業準備や教材づくりをし、学生には責任ある AI の使�
 
 ## [ステージ 00｜準備：AI の限界・プライバシー・事実確認](../stations/00-boundaries.md)
 
-- [AI 協働の境界カード](https://researcher.tw/tools/ai-boundary/)：8つの研究工程を棚卸しし、AI と協働する境界を示す　⭐｜Vista Cheng（鄭緯筌）
 - [AI はあなたを愚かにしないが、強くもしない：脳を守る AI 学習法](https://www.vista.tw/blog/ai-learning-not-making-you-dumb/)：認知の丸投げを避ける、脳を守る AI 学習法｜Vista Cheng（鄭緯筌）
 - [汎用 AI では学術研究ができない理由](https://deck.researcher.tw/decks/ai-academic-pitfalls/)：チャットボットを学術研究に使う際の構造的なリスクを分解｜Vista Cheng（鄭緯筌）
 - [博士の P は prompt の P ではない：大学院生の判断力を守る戦い](https://deck.researcher.tw/decks/phd-not-prompt/)：思考の外注のリスクと、3つの外注基準を扱う百枚のスライド｜Vista Cheng（鄭緯筌）
 - [博士の P は prompt の P ではない（インタラクティブ学習ユニット）](https://researcher.tw/learn/phd-not-prompt/)：8つの駅をめぐる対話型の旅で、大学院生が思考を外注すべきでない理由を扱う｜Vista Cheng（鄭緯筌）
+- [AI 協働の境界カード](https://researcher.tw/tools/ai-boundary/)：8つの研究工程を棚卸しし、AI と協働する境界を示す｜Vista Cheng（鄭緯筌）
 
 ## [ステージ 02｜質問の仕方：求めることをはっきり伝える](../stations/02-prompting.md)
 
-このステージには教師・講師向けに選んだリソースがまだありません。[ステージ全体の一覧](../stations/02-prompting.md)をご覧ください。
+- [プロンプト骨組みビルダー](https://lab.vista.tw/prompt-skeleton/)：役割・タスク・文脈・形式を補い、プロンプトの前後差を比較　⭐｜Vista Cheng（鄭緯筌）
+- [良い質問への作り直しツール](https://lab.vista.tw/m/good-question/)：元の質問を貼り、3ステップでより良い AI への質問に直す　⭐｜Vista Cheng（鄭緯筌）
 
 ## [ステージ 03｜日常業務：文章・スライド・会議・資料整理](../stations/03-daily-work.md)
 
-このステージには教師・講師向けに選んだリソースがまだありません。[ステージ全体の一覧](../stations/03-daily-work.md)をご覧ください。
+- [AI ツールで講演内容を素早く要約・整理する方法](https://www.vista.tw/blog/how-to-use-ai-tools-to/)：AI ツールで講演の内容を要約し、整理する方法｜Vista Cheng（鄭緯筌）
+- [AI を第二の脳に：スライドを作っているのではなく、影響力を設計している！](https://www.vista.tw/blog/turn-ai-into-your-second-brain/)：AI で説得力とストーリーを設計し、プレゼンを作る｜Vista Cheng（鄭緯筌）
 
 ## [ステージ 05｜学習とナレッジ管理](../stations/05-knowledge.md)
 
 - [ナレッジワーカーのデジタル資産：AI でスライド庫とツール実験室を作った](https://www.vista.tw/blog/knowledge-worker-digital-assets/)：AI でスライドとツールを長期のデジタル資産に育てる｜Vista Cheng（鄭緯筌）
 - [AI はあなたを愚かにしないが、強くもしない：脳を守る AI 学習法](https://www.vista.tw/blog/ai-learning-not-making-you-dumb/)：認知の丸投げを避ける、脳を守る AI 学習法｜Vista Cheng（鄭緯筌）
 - [講師のデジタル資産管理術：AI で授業の経験を、複利で育つ仕組みにする](https://www.vista.tw/blog/turn-teaching-into-long-term-assets-with-ai/)：講師が AI で授業の経験を整理し、長期の資産にする｜Vista Cheng（鄭緯筌）
+- [AI ツールで講演内容を素早く要約・整理する方法](https://www.vista.tw/blog/how-to-use-ai-tools-to/)：AI ツールで講演の内容を要約し、整理する方法｜Vista Cheng（鄭緯筌）
 - [Gemini Notebook 学術活用ガイド：文献を、追加で質問できる資料集にする](https://deck.researcher.tw/decks/gemini-notebook-research-guide/)：ノートの分け方、アップロードしてはいけない資料、5つの使い方｜Vista Cheng（鄭緯筌）
 
 ## [ステージ 09｜チームと教育現場への導入](../stations/09-adoption.md)
@@ -39,3 +42,19 @@ AI で授業準備や教材づくりをし、学生には責任ある AI の使�
 - [『零基礎學 Vibe Coding』教師用授業スライド：章・節ごとに教材と対応](https://slides.vista.tw/vibe-coding-teaching-kit/)：本を使って教える教師用スライド。章・節ごとに教材と対応｜Vista Cheng（鄭緯筌）
 - [経営者が集まって Vibe Coding を学ぶ：壁は予算ではなく、AI を何に使えるか分からないこと](https://builder.tw/blog/boss-vibe-coding-class/)：経営者が Vibe Coding を学んだ講座の記録と注意点｜Vista Cheng（鄭緯筌）
 - [講師向け AI 授業準備セルフチェックリスト](https://www.vista.tw/teaching-ai-prep-checklist)：講師が授業前に自問する28項目のチェックリスト｜Vista Cheng（鄭緯筌）
+
+## ほかのステージの関連リソース
+
+このロールのタグが付いていますが、上のおすすめルートに含まれないステージにあるリソースです。必要なときにご覧ください。
+
+### [ステージ 01｜はじめの一歩：ツールを選び、AI と対話を始める](../stations/01-getting-started.md)
+
+- [無料リソースライブラリ](https://www.vista.tw/resources)：Vista がまとめた無料ダウンロード資料の総合インデックス｜Vista Cheng（鄭緯筌）
+
+### [ステージ 07｜AI で小さなツールを作る（Vibe Coding）](../stations/07-vibe-coding.md)
+
+- [Vibe Coding 實戰社群（Facebook グループ）](https://www.facebook.com/groups/vibecoding.club)：AI でウェブサイトや小さなツールを作る実践グループ。メンバー 6,347 人（2026 年 12 月時点）｜Vista Cheng（鄭緯筌）
+
+### [ステージ 08｜AI エージェントと Claude Code](../stations/08-agent.md)
+
+- [文献検索スキルをゼロから開発：教授と大学院生のための実践ガイド](https://deck.researcher.tw/decks/lit-search-skill/)：学術データベースの API を呼ぶスキルを6ステップで作る｜Vista Cheng（鄭緯筌）

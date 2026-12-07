@@ -56,16 +56,16 @@
 **不知道从哪里下手，先看这几项：**
 
 <!-- BEGIN:featured -->
-- [让 AI 动手之前，先写好交办单](https://www.vista.tw/blog/brief-ai-agent-before-it-acts/)：交办 AI Agent 前，先写目标、材料、格式的做法　⭐｜Vista Cheng（郑纬筌）
 - [转传消息查证器](https://lab.vista.tw/factcheck/)：照 SIFT 查证法追查转传消息的来源　⭐｜Vista Cheng（郑纬筌）
 - [AI 委派地图](https://lab.vista.tw/m/delegate/)：把工作放进四象限，分出该交给 AI 或自己留　⭐｜Vista Cheng（郑纬筌）
 - [Claude Code 完全安装指南](https://slides.vista.tw/claude-code-install-guide/)：一步步教你安装 Claude Code，不需程序基础　⭐｜Vista Cheng（郑纬筌）
 - [提示词骨架器](https://lab.vista.tw/prompt-skeleton/)：补齐角色、任务、脉络、格式，对照提示词前后差异　⭐｜Vista Cheng（郑纬筌）
-- [Vibe Coding 选案器](https://lab.vista.tw/m/first-build/)：回答三题，挑出适合的第一个 Vibe Coding 项目　⭐｜Vista Cheng（郑纬筌）
 - [好问题改造器](https://lab.vista.tw/m/good-question/)：粘贴原本的问题，三步改造成更好的 AI 提问　⭐｜Vista Cheng（郑纬筌）
 - [Google Gemini Notebook 新手入门：只读你给的数据，回答都附原文引注](https://slides.vista.tw/gemini-notebook-beginner-guide/)：Gemini Notebook 新手入门，回答附原文引注　⭐｜Vista Cheng（郑纬筌）
 - [预见未来的 AI 工作术（在线迷你课）](https://share.minicoursegenerator.com/yu-jian-wei-lai-de-aigong-zuo-shu-f61ca7)：七章十八课，把 AI 接进日常工作流程　⭐｜Vista Cheng（郑纬筌）
 - [零基础学 Vibe Coding（在线迷你课）](https://share.minicoursegenerator.com/category/c/e441a757-2035-4ef2-a513-7c7ec06ed5f6)：五章二十一课，从需求描述、调试走到部署上线　⭐｜Vista Cheng（郑纬筌）
+- [AI 能力地图：五个等级的完整定义](https://empower.tw/map/)：定义 AI Beginner 到 Leader 五级能力　⭐｜Vista Cheng（郑纬筌）
+- [AI 味自检器：粘贴文字，抓出读得出来的 AI 腔](https://writers.tw/tools/ai-taste-check/)：逐句检查台湾用字、半角标点与 AI 腔套路　⭐｜Vista Cheng（郑纬筌）
 <!-- END:featured -->
 
 ---

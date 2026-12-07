@@ -19,7 +19,7 @@
 
 ## コミュニティ
 
-- [AI好好用（Facebook グループ）](https://www.facebook.com/groups/aiforselling)：AI ツールと仕事での活用を共有するグループ。メンバー 11.4 万人（2026 年 12 月時点）　⭐｜Vista Cheng（鄭緯筌）
+- [AI好好用（Facebook グループ）](https://www.facebook.com/groups/aiforselling)：AI ツールと仕事での活用を共有するグループ。メンバー 11.4 万人（2026 年 12 月時点）｜Vista Cheng（鄭緯筌）
 
 ## スライド
 

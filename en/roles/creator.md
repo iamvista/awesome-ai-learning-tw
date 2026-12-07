@@ -49,3 +49,48 @@ Suggested route: Stage 00 → Stage 02 → Stage 04 → Stage 05 → Stage 06
 - [From Stranger to Customer: How Creators Build Their Own Lead Magnet and Email Automation with AI](https://builder.tw/blog/lead-magnet-email-sequence/): How to build your own lead magnet and email sequence | Vista Cheng (鄭緯筌)
 - [I Let AI Take Over Video Editing: Half a Day to a "Footage In, Final Cut Out" Workflow](https://www.vista.tw/blog/ai-video-editing-workflow/): A footage-in, final-cut-out video editing workflow built with AI in half a day | Vista Cheng (鄭緯筌)
 - [AI Content Production System Blueprint](https://www.vista.tw/ai-content-system-starter): One diagram of a five-layer content line and four narrative frameworks | Vista Cheng (鄭緯筌)
+
+## Related resources from other stages
+
+These resources are tagged for this role but sit at stages outside the suggested route above. Browse them when you need them.
+
+### [Stage 01 · Getting Started: Choosing a Tool and Starting the Conversation](../stations/01-getting-started.md)
+
+- [Complete Claude Code Installation Guide](https://slides.vista.tw/claude-code-install-guide/): Step-by-step Claude Code installation, no programming background needed　⭐ | Vista Cheng (鄭緯筌)
+- [Why Now Is the Best Time to Learn Claude Code](https://www.vista.tw/blog/why-now-best-time-learn-claude-code/): Why now is a good time to start learning Claude Code | Vista Cheng (鄭緯筌)
+- [Vista Cheng YouTube Channel](https://www.youtube.com/@vistacheng): Entry point to Vista's YouTube channel | Vista Cheng (鄭緯筌)
+- [Learning Paths: Three Routes, All Leading to the Summit](https://empower.tw/paths/): Three paths: Builder, Content and Research | Vista Cheng (鄭緯筌)
+- [AI好好用 (Facebook group)](https://www.facebook.com/groups/aiforselling): A group for sharing AI tools and workplace uses, 114,000 members (December 2026) | Vista Cheng (鄭緯筌)
+- [AI 好好玩 - AI is Fun! (YouTube channel)](https://www.youtube.com/@AIisFunAI): Mr. Corn’s AI tutorial videos | Mr. Corn (黃昱銘)
+- [Vista Newsletter](https://iamvista.substack.com/): Vista's newsletter: articles and resource updates in your inbox | Vista Cheng (鄭緯筌)
+- [Free Resource Library](https://www.vista.tw/resources): Master index of the free downloads Vista has collected | Vista Cheng (鄭緯筌)
+- [Practical AI Application Guide](https://www.vista.tw/topic/ai): A topic-based entry point to Vista's AI articles | Vista Cheng (鄭緯筌)
+
+### [Stage 07 · Building Small Tools with AI (Vibe Coding)](../stations/07-vibe-coding.md)
+
+- [Vibe Coding from Zero (Online Mini Course)](https://share.minicoursegenerator.com/category/c/e441a757-2035-4ef2-a513-7c7ec06ed5f6): Five chapters, 21 lessons, from describing needs and debugging to deployment　⭐ | Vista Cheng (鄭緯筌)
+- [Ten Months of Teaching Myself Vibe Coding: 52 Projects](https://www.vista.tw/blog/vibe-coding-ten-months-52-projects/): A review of the projects and timeline from ten months of self-taught Vibe Coding | Vista Cheng (鄭緯筌)
+- [I Built 800+ Resources into an Island You Can Explore](https://www.vista.tw/blog/vibe-coding-knowledge-islands/): Using Vibe Coding to turn 800 resources into a 3D archipelago | Vista Cheng (鄭緯筌)
+- [Vibe Coding in 2027: Where the Gap Appears When Everyone Can Build](https://builder.tw/blog/vibe-coding-2027-trends/): Four Vibe Coding trends and a way to practice | Vista Cheng (鄭緯筌)
+- [Web Design "AI Look" Check](https://lab.vista.tw/taste-check/): Enter a URL and check a web design for an AI look with ten rules | Vista Cheng (鄭緯筌)
+- [Vibe Coding from Zero: Supplementary Slides for the New Book](https://slides.vista.tw/vibe-coding-book-companion/): Supplementary slides for 《零基礎學 Vibe Coding》 (*Vibe Coding from Zero*) | Vista Cheng (鄭緯筌)
+- [A Japanese Idol's Career Change: She Didn't Know a Line of Code, Yet Built a Full Live-Streaming System in Ten Days](https://builder.tw/blog/karin-live-stream-vibe-coding/): A non-engineer builds a live-streaming system in ten days with Claude Code | Vista Cheng (鄭緯筌)
+- [This Is How My Vibe Coding Ideas Grow: Four Sources Behind 40 AI Tools](https://www.vista.tw/blog/vibe-coding-idea-sources/): The four sources behind the ideas for my Vibe Coding projects | Vista Cheng (鄭緯筌)
+- [I Distilled 2,000+ Articles into a Quotes Wall: You Can Build a Product with Vibe Coding Without Knowing How to Code](https://www.vista.tw/blog/vibe-coding-quotes-wall/): Using Vibe Coding to turn two thousand articles into a quotes wall | Vista Cheng (鄭緯筌)
+- [Vibe Coding Project Picker](https://lab.vista.tw/m/first-build/): Answer three questions to pick a suitable first Vibe Coding project | Vista Cheng (鄭緯筌)
+- [A Marketer's Mind Can Finally Keep Up with Your Hands: Turn an Idea into a Live Product the Same Day with Vibe Coding](https://www.vista.tw/blog/marketer-vibe-coding/): Marketers use Vibe Coding to put an idea live the same day | Vista Cheng (鄭緯筌)
+- [Complete Guide to Google Antigravity](https://slides.vista.tw/google-antigravity-guide/): Introduces the features of Google Antigravity and how to get started | Vista Cheng (鄭緯筌)
+- [Build a Personal Website from Scratch with Vibe Coding: Writers Can Launch Their Digital Front Door in a Weekend](https://www.vista.tw/blog/vibe-coding-personal-site/): Writers use Vibe Coding to launch a personal site in a weekend | Vista Cheng (鄭緯筌)
+- [Vibe Coding: You Don't Need to Code, Just Use Natural Language to Build Your Digital Work](https://www.vista.tw/blog/vibe-coding-natural-language-creation/): Making digital work in natural language without writing code | Vista Cheng (鄭緯筌)
+- [Vibe Coding Guide: From Idea to Launch for Non-Engineers](https://builder.tw/guides/): Covers what Vibe Coding is, choosing a project, choosing tools and acceptance checks | Vista Cheng (鄭緯筌)
+- [MVP Picker: What Should Your First AI Project Be?](https://builder.tw/quiz/): Answer six questions to get a build blueprint for your first version | Vista Cheng (鄭緯筌)
+- [Vibe Coding 實戰社群 (Facebook group)](https://www.facebook.com/groups/vibecoding.club): A hands-on group on building websites and small tools with AI, 6,347 members (December 2026) | Vista Cheng (鄭緯筌)
+- [Free Slides: Vibe Coding from Zero](https://www.vista.tw/books/vibecoding/slides): Online companion slides for the book, ready to browse | Vista Cheng (鄭緯筌)
+
+### [Stage 08 · AI Agents and Claude Code](../stations/08-agent.md)
+
+- [Three Months, One Person, an Army Called Claude Code: How I Built a Season of Business Foundations with AI](https://www.vista.tw/blog/claude-code-army-three-months/): How one person built business foundations in three months with Claude Code | Vista Cheng (鄭緯筌)
+
+### [Stage 09 · Bringing AI to Teams and Classrooms](../stations/09-adoption.md)
+
+- [Company of None Diagnosis: Seven Questions to See Your Next Step](https://learn.vista.tw/diagnose): Seven self-assessment questions on positioning, delivery, trust, income and staying power | Vista Cheng (鄭緯筌)

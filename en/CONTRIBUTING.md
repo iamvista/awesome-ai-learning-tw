@@ -4,7 +4,7 @@
 
 Thank you for helping make this map better.
 
-1. **Report a broken link or outdated information**: [open an issue](https://github.com/iamvista/awesome-ai-learning-tw/issues/new).
+1. **Report a broken link or outdated information**: [fill in the recommend-a-resource form](https://github.com/iamvista/awesome-ai-learning-tw/issues/new?template=recommend-resource.yml).
 2. **Recommend a resource**: open an issue explaining which stage it belongs to, what problem it solves, and who it suits.
 3. **Fix a typo or wording**: open a PR directly.
 4. **Apply to be a listed author**: see [JOIN.md](JOIN.md). You can apply through a GitHub form or a contact form, no coding required.
@@ -20,7 +20,7 @@ Thank you for helping make this map better.
 
 To be listed as an author, you need all of the following:
 
-- At least 5 public, free, AI-related learning resources (articles, videos, free courses, templates or tools).
+- At least 5 public, free, AI-related learning resources (articles, videos, free courses, templates or tools). The first invited authors of December 2026 (Chung Ting, Mr. Corn, Teacher Piaopiao) are exempt; later applicants follow the standard (see [JOIN.md](JOIN.md)).
 - Updates within the past year.
 - The author or their team applies and provides the information (GitHub form, contact form or PR; see [JOIN.md](JOIN.md)), and confirms it before it is published.
 - Paid courses and handbooks appear only in [PRODUCTS.md](PRODUCTS.md) and in the "Paid extras" section at the end of each stage. The same rules apply to every author, including the maintainer.

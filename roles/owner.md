@@ -19,11 +19,11 @@
 ## [第 03 站｜日常工作：寫作、簡報、會議與資料整理](../stations/03-daily-work.md)
 
 - [AI 委派地圖](https://lab.vista.tw/m/delegate/)：把工作放進四象限，分出該交給 AI 或自己留　⭐｜Vista Cheng（鄭緯筌）
-- [AI好好用（臉書社團）](https://www.facebook.com/groups/aiforselling)：交流 AI 工具與工作應用的社團，會員 11.4 萬人（2026 年 12 月）　⭐｜Vista Cheng（鄭緯筌）
 - [這事該不該交出去](https://lab.vista.tw/m/handoff/)：用八個訊號判斷事情該自己做或交給人與 AI｜Vista Cheng（鄭緯筌）
 - [早晨點子變現器](https://lab.vista.tw/m/morning-idea/)：把早晨記下的點子拆成三階產品階梯｜Vista Cheng（鄭緯筌）
 - [B2B 行銷的 AI 突圍](https://slides.vista.tw/b2b-ai-marketing/)：B2B 行銷團隊如何把 AI 從個人技巧變成系統｜Vista Cheng（鄭緯筌）
 - [外銷團隊怎麼用 AI？把工作量減半的 5 個情境](https://www.vista.tw/blog/ai-for-export-teams/)：外銷團隊用 AI 減半工作量的五個情境｜Vista Cheng（鄭緯筌）
+- [想法落地器](https://lab.vista.tw/m/grounding/)：用七個步驟把腦中點子整理成可執行企畫｜Vista Cheng（鄭緯筌）
 
 ## [第 06 站｜自動化與工作流程](../stations/06-automation.md)
 
@@ -51,3 +51,49 @@
 - [真正的 AI 轉型不是買工具，是改寫誰做決策](https://inno.tw/teardowns/ai-transformation-rewrite-decision-rights/)：從三個案例談導入 AI 時決策權的換手｜Vista Cheng（鄭緯筌）
 - [導入 AI，從工作痛點下手：中小企業別再坐等奇蹟發生](https://www.vista.tw/blog/ai-adoption-start-from-pain-points/)：中小企業導入 AI，從工作痛點下手｜Vista Cheng（鄭緯筌）
 - [AI 軍團指揮官控制檯](https://lab.vista.tw/m/commander/)：設定指揮哲學與委派範本，下載四份制度檔｜Vista Cheng（鄭緯筌）
+
+## 其他站的相關資源
+
+以下資源帶有這個身分標籤，但所在的站不在上面的建議路線上，需要時再翻。
+
+### [第 01 站｜起步：選工具、開始跟 AI 對話](../stations/01-getting-started.md)
+
+- [AI 訂閱斷捨離體檢](https://lab.vista.tw/m/sub-detox/)：盤點訂閱，判出該留用、觀察或砍掉｜Vista Cheng（鄭緯筌）
+- [AI 好好玩 - AI is Fun!（YouTube 頻道）](https://www.youtube.com/@AIisFunAI)：玉米老師的 AI 教學影片頻道｜玉米老師（黃昱銘）
+- [Vista 電子報](https://iamvista.substack.com/)：Vista 的電子報，在信箱收文章與資源更新｜Vista Cheng（鄭緯筌）
+- [免費資源庫](https://www.vista.tw/resources)：Vista 整理的免費下載資源總索引｜Vista Cheng（鄭緯筌）
+- [AI 實戰應用指南](https://www.vista.tw/topic/ai)：依主題整理 Vista 的 AI 文章入口｜Vista Cheng（鄭緯筌）
+
+### [第 02 站｜提問：把需求說清楚](../stations/02-prompting.md)
+
+- [寫作教練Vista教你用ChatGPT寫出引人入勝的銷售文案](https://www.vista.tw/blog/writing-coach-vista-teaches-you-to/)：用 ChatGPT 寫銷售文案的方法｜Vista Cheng（鄭緯筌）
+
+### [第 04 站｜內容創作：文章、社群、影音與圖像](../stations/04-content.md)
+
+- [2027 年 SEO、AEO、GEO 攻略：趁年底前做好七件事，讓 Google 和 ChatGPT 都找得到你的網站](https://www.vista.tw/blog/seo-geo-trends-2026/)：年底前做好七件事，讓搜尋與 AI 都找得到網站｜Vista Cheng（鄭緯筌）
+- [你用 AI 做的網站，為什麼看起來跟別人一樣？](https://builder.tw/blog/why-ai-made-websites-look-alike/)：拆解 AI 味的長相，附十三條規則的網站檢查工具｜Vista Cheng（鄭緯筌）
+- [讓時間替你的內容工作：一種很少人用的再利用方式](https://content.tw/articles/content-time-capsule/)：談用時間標記讓舊內容成為證據的再利用做法｜Vista Cheng（鄭緯筌）
+- [Google 偏好來源是什麼？網站站長用 AI 加上按鈕的完整實作指南](https://builder.tw/blog/google-preferred-sources-guide/)：教站長用 AI 為網站加上偏好來源按鈕｜Vista Cheng（鄭緯筌）
+- [AI 助攻，影音行銷快狠省：中小企業把剪輯從五小時壓到三十分鐘的三階段路徑](https://www.vista.tw/blog/ai-video-marketing-fast-cheap/)：中小企業用 AI 剪輯的三階段路徑｜Vista Cheng（鄭緯筌）
+- [GEO 體檢器使用教學：測測你的名字，會不會出現在 AI 的答案裡](https://www.vista.tw/blog/geo-check-tutorial/)：GEO 體檢器使用教學，檢查名字是否出現在 AI 答案｜Vista Cheng（鄭緯筌）
+- [GEO 體檢器](https://lab.vista.tw/m/geo-check/)：實際搜尋自己的名字，檢查是否出現在 AI 答案｜Vista Cheng（鄭緯筌）
+- [定位收斂器](https://lab.vista.tw/m/converge/)：用三環收斂法找出你的定位｜Vista Cheng（鄭緯筌）
+- [未來新聞稿產生器](https://lab.vista.tw/m/future-press/)：為還沒開始的計畫先寫一篇未來新聞稿｜Vista Cheng（鄭緯筌）
+- [點子體質自測包](https://lab.vista.tw/idea/)：測出你卡在觀察、捕捉、思辨、淬鍊或行動哪一力｜Vista Cheng（鄭緯筌）
+- [Content 路徑：建立會自己運轉的內容系統](https://empower.tw/paths/content/)：Content 路徑四階段，從策略到內容系統｜Vista Cheng（鄭緯筌）
+- [AI 時代的個人品牌打造指南](https://www.vista.tw/ai-brand)：品牌定位五步驟與 AI 工具應用的精華手冊｜Vista Cheng（鄭緯筌）
+
+### [第 07 站｜用 AI 做出小工具（Vibe Coding）](../stations/07-vibe-coding.md)
+
+- [零基礎學 Vibe Coding（線上迷你課）](https://share.minicoursegenerator.com/category/c/e441a757-2035-4ef2-a513-7c7ec06ed5f6)：五章二十一課，從需求描述、除錯走到部署上線　⭐｜Vista Cheng（鄭緯筌）
+- [自學 Vibe Coding 十個月，我做了 52 個專案](https://www.vista.tw/blog/vibe-coding-ten-months-52-projects/)：十個月自學 Vibe Coding 的專案與時間軸覆盤｜Vista Cheng（鄭緯筌）
+- [2027 年的 Vibe Coding：當人人都做得出東西之後，差距會出現在哪裡](https://builder.tw/blog/vibe-coding-2027-trends/)：整理四個 Vibe Coding 趨勢與一套練習方法｜Vista Cheng（鄭緯筌）
+- [你用 Vibe Coding 做的東西，為什麼只能當 Demo？](https://builder.tw/blog/vibe-coding-demo-to-product/)：用一個週末練習，分辨玩具與產品的四個問題｜Vista Cheng（鄭緯筌）
+- [Vibe Coding 怎麼開始：非工程師做出第一個能用的系統，難的不是技術](https://builder.tw/blog/vibe-coding-first-usable-system/)：談把需求講具體，以及金流、個資與交接問題｜Vista Cheng（鄭緯筌）
+- [零基礎學 Vibe Coding：新書補充教材](https://slides.vista.tw/vibe-coding-book-companion/)：《零基礎學 Vibe Coding》的補充教材簡報｜Vista Cheng（鄭緯筌）
+- [一位律師的 2.5 小時：從「寫程式跟我無關」到親手讓網站正式上線](https://www.vista.tw/blog/vibe-coding-lawyer-website/)：非工程師用 2.5 小時讓網站上線的過程｜Vista Cheng（鄭緯筌）
+- [用 Vibe Coding 打造活動報名系統：一個非工程師的真實開發覆盤](https://www.vista.tw/blog/vibe-coding-build-event-registration/)：非工程師用 Vibe Coding 做活動報名系統｜Vista Cheng（鄭緯筌）
+- [Vibe Coding 指南：非工程師從想法到上線](https://builder.tw/guides/)：說明 Vibe Coding 的定義、選題、工具選擇與驗收｜Vista Cheng（鄭緯筌）
+- [MVP 選題器：你的第一個 AI 作品該做什麼？](https://builder.tw/quiz/)：回答六個問題，得到第一版該做什麼的建造藍圖｜Vista Cheng（鄭緯筌）
+- [Builder 路徑：從零做出第一個 AI 作品](https://empower.tw/paths/builder/)：Builder 路徑四階段，每階段以作品收尾｜Vista Cheng（鄭緯筌）
+- [Vibe Coding 實戰社群（臉書社團）](https://www.facebook.com/groups/vibecoding.club)：交流用 AI 做出網站與小工具的實作社團，會員 6,347 人（2026 年 12 月）｜Vista Cheng（鄭緯筌）

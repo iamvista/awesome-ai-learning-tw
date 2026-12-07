@@ -12,12 +12,12 @@ Suggested route: Stage 00 → Stage 02 → Stage 05 → Stage 07
 
 ## [Stage 00 · Prerequisites: AI's Limits, Privacy and Fact-Checking](../stations/00-boundaries.md)
 
-- [AI Collaboration Boundary Card](https://researcher.tw/tools/ai-boundary/): Take stock of eight research stages and mark where AI collaboration stops　⭐ | Vista Cheng (鄭緯筌)
 - [How Many of the References AI Gave You Did You Actually Open?](https://www.vista.tw/blog/ai-fake-references-check/): How to check whether the references AI gives you really exist | Vista Cheng (鄭緯筌)
 - [AI Won't Make You Dumber, but It Won't Make You Stronger: A Brain-Protecting Way to Learn with AI](https://www.vista.tw/blog/ai-learning-not-making-you-dumb/): A way to learn with AI that avoids cognitive offloading | Vista Cheng (鄭緯筌)
 - [Free Course 〈分得清〉: Drawing the Line](https://share.minicoursegenerator.com/ai-38378725): The line between copilot and ghostwriter, three red lines and how to disclose | Vista Cheng (鄭緯筌)
 - [Free Course 〈做得動〉: Making It Work](https://share.minicoursegenerator.com/-30393949): Diagnostic discipline and four-stage verification when AI results are wrong | Vista Cheng (鄭緯筌)
 - [Why General-Purpose AI Can't Do Academic Research](https://deck.researcher.tw/decks/ai-academic-pitfalls/): Breaks down the structural risks of using chatbots for academic research | Vista Cheng (鄭緯筌)
+- [The P in PhD Is Not Prompt: Defending Graduate Students' Judgment](https://deck.researcher.tw/decks/phd-not-prompt/): A 100-page deck on the risks of outsourcing thinking and three criteria for outsourcing | Vista Cheng (鄭緯筌)
 
 ## [Stage 02 · Prompting: Saying Clearly What You Need](../stations/02-prompting.md)
 
@@ -38,3 +38,26 @@ Suggested route: Stage 00 → Stage 02 → Stage 05 → Stage 07
 
 - [YouTube Transcripts Always Messy and Repetitive? I Built a Clean Open-Source Tool, video-notes, in One Morning](https://www.vista.tw/blog/clean-youtube-transcript-tool/): Building a clean YouTube transcript tool with Vibe Coding | Vista Cheng (鄭緯筌)
 - [Embracing the Era of AI Agents: Vibe Coding for Undergraduates and Graduate Students](https://slides.vista.tw/campus-ai-agent-2026/): An introduction to AI agents and Vibe Coding for students | Vista Cheng (鄭緯筌)
+
+## Related resources from other stages
+
+These resources are tagged for this role but sit at stages outside the suggested route above. Browse them when you need them.
+
+### [Stage 01 · Getting Started: Choosing a Tool and Starting the Conversation](../stations/01-getting-started.md)
+
+- [Coding with Claude Code: A Self-Study Guide for Liberal Arts Beginners (Plans, Setup, Roadmap)](https://www.vista.tw/blog/claude-code-liberal-arts-guide/): A plan and roadmap for liberal arts beginners teaching themselves Claude Code | Vista Cheng (鄭緯筌)
+- [Learning Paths: Three Routes, All Leading to the Summit](https://empower.tw/paths/): Three paths: Builder, Content and Research | Vista Cheng (鄭緯筌)
+
+### [Stage 03 · Everyday Work: Writing, Slides, Meetings and Organizing Information](../stations/03-daily-work.md)
+
+- [Free Course 〈寫得住〉: Writing That Holds Up](https://share.minicoursegenerator.com/-25215910): Three levels that let AI revise a draft instead of replacing it | Vista Cheng (鄭緯筌)
+- [Thesis Backward Planner](https://researcher.tw/tools/thesis-planner/): From your defense date, work back to chapter deadlines and weekly word counts | Vista Cheng (鄭緯筌)
+
+### [Stage 04 · Content Creation: Articles, Social Media, Video and Images](../stations/04-content.md)
+
+- [Teacher Piaopiao on YouTube](https://www.youtube.com/@piaopiao): Videos on creative design and AI applications | Teacher Piaopiao (蔡雅琦)
+
+### [Stage 08 · AI Agents and Claude Code](../stations/08-agent.md)
+
+- [Before You Let AI Act, Write It a Brief](https://www.vista.tw/blog/brief-ai-agent-before-it-acts/): How to state the goal, materials and format before handing a task to an AI agent | Vista Cheng (鄭緯筌)
+- [Build a Literature Search Skill from Scratch: A Hands-On Guide for Professors and Graduate Students](https://deck.researcher.tw/decks/lit-search-skill/): Six steps to build a skill that calls academic database APIs | Vista Cheng (鄭緯筌)

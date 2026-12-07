@@ -13,9 +13,7 @@
 | [转传消息查证器](https://lab.vista.tw/factcheck/) ⭐ | 照 SIFT 查证法追查转传消息的来源 | [00](stations/00-boundaries.md) |
 | [AI 委派地图](https://lab.vista.tw/m/delegate/) ⭐ | 把工作放进四象限，分出该交给 AI 或自己留 | [03](stations/03-daily-work.md)、[06](stations/06-automation.md) |
 | [提示词骨架器](https://lab.vista.tw/prompt-skeleton/) ⭐ | 补齐角色、任务、脉络、格式，对照提示词前后差异 | [02](stations/02-prompting.md) |
-| [Vibe Coding 选案器](https://lab.vista.tw/m/first-build/) ⭐ | 回答三题，挑出适合的第一个 Vibe Coding 项目 | [07](stations/07-vibe-coding.md) |
 | [好问题改造器](https://lab.vista.tw/m/good-question/) ⭐ | 粘贴原本的问题，三步改造成更好的 AI 提问 | [02](stations/02-prompting.md) |
-| [AI 协作界线卡](https://researcher.tw/tools/ai-boundary/) ⭐ | 盘点八个研究环节，标出 AI 协作的界线 | [00](stations/00-boundaries.md) |
 | [AI 味自检器：粘贴文字，抓出读得出来的 AI 腔](https://writers.tw/tools/ai-taste-check/) ⭐ | 逐句检查台湾用字、半角标点与 AI 腔套路 | [04](stations/04-content.md) |
 | [LINE 群组分众文案产生器](https://lab.vista.tw/line-group-post/) | 粘贴文章网址，产生各 LINE 群组的分众文案 | [04](stations/04-content.md) |
 | [灵感存折](https://lab.vista.tw/m/vault/) | 收集灵感碎片并自动分类，写作时再提领 | [05](stations/05-knowledge.md)、[04](stations/04-content.md) |
@@ -34,6 +32,7 @@
 | [拿手绝活食谱卡](https://lab.vista.tw/m/recipe/) | 回答问题，把拿手绝活写成 AI 可用的食谱卡 | [02](stations/02-prompting.md)、[08](stations/08-agent.md) |
 | [盲点巡查器](https://lab.vista.tw/blindspot/) | 动工前做四象限盲点巡查，补齐没讲的需求 | [02](stations/02-prompting.md) |
 | [AI 军团编制器](https://lab.vista.tw/m/army/) | 把日常任务分给自己、AI 或人机协作 | [06](stations/06-automation.md)、[08](stations/08-agent.md) |
+| [Vibe Coding 选案器](https://lab.vista.tw/m/first-build/) | 回答三题，挑出适合的第一个 Vibe Coding 项目 | [07](stations/07-vibe-coding.md) |
 | [AI 订阅断舍离体检](https://lab.vista.tw/m/sub-detox/) | 盘点订阅，判出该留用、观察或砍掉 | [01](stations/01-getting-started.md) |
 | [GEO 体检器](https://lab.vista.tw/m/geo-check/) | 实际搜索自己的名字，检查是否出现在 AI 答案 | [04](stations/04-content.md) |
 | [定位收敛器](https://lab.vista.tw/m/converge/) | 用三环收敛法找出你的定位 | [04](stations/04-content.md) |
@@ -47,6 +46,7 @@
 | [点子体质自测包](https://lab.vista.tw/idea/) | 测出你卡在观察、捕捉、思辨、淬炼或行动哪一力 | [04](stations/04-content.md) |
 | [MVP 选题器：你的第一个 AI 作品该做什么？](https://builder.tw/quiz/) | 回答六个问题，得到第一版该做什么的建造蓝图 | [07](stations/07-vibe-coding.md) |
 | [无人公司诊断：七题看出你的下一步](https://learn.vista.tw/diagnose) | 七题自评定位、交付、信任、变现与续航 | [09](stations/09-adoption.md) |
+| [AI 协作界线卡](https://researcher.tw/tools/ai-boundary/) | 盘点八个研究环节，标出 AI 协作的界线 | [00](stations/00-boundaries.md) |
 | [AI 使用揭露＋伦理自检](https://researcher.tw/tools/ai-disclosure/) | 勾选 AI 使用情境，产出中英文揭露声明草稿 | [00](stations/00-boundaries.md) |
 | [文献回顾矩阵](https://researcher.tw/tools/litmatrix/) | 逐篇拆解文献，自动排成论文与维度矩阵 | [05](stations/05-knowledge.md) |
 | [研究提问鹰架](https://researcher.tw/tools/research-prompt/) | 用角色、脉络、任务、格式四格搭研究提问 | [02](stations/02-prompting.md) |
@@ -66,7 +66,7 @@
 |---|---|---|
 | [预见未来的 AI 工作术（在线迷你课）](https://share.minicoursegenerator.com/yu-jian-wei-lai-de-aigong-zuo-shu-f61ca7) ⭐ | 七章十八课，把 AI 接进日常工作流程 | [03](stations/03-daily-work.md)、[06](stations/06-automation.md) |
 | [零基础学 Vibe Coding（在线迷你课）](https://share.minicoursegenerator.com/category/c/e441a757-2035-4ef2-a513-7c7ec06ed5f6) ⭐ | 五章二十一课，从需求描述、调试走到部署上线 | [07](stations/07-vibe-coding.md) |
-| [免费教学演示文稿：零基础学 Vibe Coding](https://www.vista.tw/books/vibecoding/slides) ⭐ | 书籍配套的在线教学演示文稿，可直接翻阅 | [07](stations/07-vibe-coding.md) |
+| [免费教学演示文稿：零基础学 Vibe Coding](https://www.vista.tw/books/vibecoding/slides) | 书籍配套的在线教学演示文稿，可直接翻阅 | [07](stations/07-vibe-coding.md) |
 | [拆解创新：六个可以带走的方法（在线课）](https://share.minicoursegenerator.com/category/c/d9a8dee7-0f12-4cc2-a448-9b78ab2ef47c) | 用十三个案例还原成六个可运行的创新方法 | [09](stations/09-adoption.md) |
 | [免费课〈读得懂〉](https://share.minicoursegenerator.com/-29231973) | 哪些研究环节适合交给 AI，哪些交出去会出事 | [05](stations/05-knowledge.md) |
 | [免费课〈分得清〉](https://share.minicoursegenerator.com/ai-38378725) | 副驾驶与代写的分界、三条红线与揭露写法 | [00](stations/00-boundaries.md) |
@@ -79,7 +79,7 @@
 
 | 资源 | 说明 | 站别 |
 |---|---|---|
-| [AI好好用（脸书社团）](https://www.facebook.com/groups/aiforselling) ⭐ | 交流 AI 工具与工作应用的社团，会员 11.4 万人（2026 年 12 月） | [01](stations/01-getting-started.md)、[03](stations/03-daily-work.md) |
+| [AI好好用（脸书社团）](https://www.facebook.com/groups/aiforselling) | 交流 AI 工具与工作应用的社团，会员 11.4 万人（2026 年 12 月） | [01](stations/01-getting-started.md)、[03](stations/03-daily-work.md) |
 | [Vibe Coding 实战社区（脸书社团）](https://www.facebook.com/groups/vibecoding.club) | 交流用 AI 做出网站与小工具的实作社团，会员 6,347 人（2026 年 12 月） | [07](stations/07-vibe-coding.md) |
 
 ## 模板（6）
@@ -128,9 +128,9 @@
 
 | 资源 | 说明 | 站别 |
 |---|---|---|
-| [让 AI 动手之前，先写好交办单](https://www.vista.tw/blog/brief-ai-agent-before-it-acts/) ⭐ | 交办 AI Agent 前，先写目标、材料、格式的做法 | [08](stations/08-agent.md) |
 | [AI 能力地图：五个等级的完整定义](https://empower.tw/map/) ⭐ | 定义 AI Beginner 到 Leader 五级能力 | [01](stations/01-getting-started.md)、[09](stations/09-adoption.md) |
 | [聊天机器人不是另一个法人：加拿大航空聊天机器人判决](https://inno.tw/teardowns/air-canada-chatbot-is-not-a-separate-entity/) | 从判决原文看 AI 客服说错话时，责任由谁承担 | [00](stations/00-boundaries.md)、[09](stations/09-adoption.md) |
+| [让 AI 动手之前，先写好交办单](https://www.vista.tw/blog/brief-ai-agent-before-it-acts/) | 交办 AI Agent 前，先写目标、材料、格式的做法 | [08](stations/08-agent.md) |
 | [【AI领袖私享汇】没有排场，只有磁场！从AI共学到跨境商业共荣](https://vocus.cc/article/6b0e8433fd897800017702b9) | AILeader Hub 从在线共学到实体交流的纪录 | [09](stations/09-adoption.md) |
 | [同一件事做到第五次，就该把它变成工具](https://www.vista.tw/blog/turn-repeated-work-into-tools/) | 第五次重复做的事，改成 Claude Code skill | [08](stations/08-agent.md)、[06](stations/06-automation.md) |
 | [一人公司的下一步：没有员工，也能运作得像一个团队的 AI 无人公司](https://www.vista.tw/blog/ai-unmanned-company/) | 以晨报管家为例，说明无人公司怎么运作 | [08](stations/08-agent.md)、[06](stations/06-automation.md) |

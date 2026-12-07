@@ -40,7 +40,7 @@
 
 ## Articles
 
-- [Before You Let AI Act, Write It a Brief](https://www.vista.tw/blog/brief-ai-agent-before-it-acts/): How to state the goal, materials and format before handing a task to an AI agent　⭐ | Vista Cheng (鄭緯筌)
+- [Before You Let AI Act, Write It a Brief](https://www.vista.tw/blog/brief-ai-agent-before-it-acts/): How to state the goal, materials and format before handing a task to an AI agent | Vista Cheng (鄭緯筌)
 - [By the Fifth Time You Do It, Turn It Into a Tool](https://www.vista.tw/blog/turn-repeated-work-into-tools/): Turn a task you repeat for the fifth time into a Claude Code skill | Vista Cheng (鄭緯筌)
 - [The Next Step for One-Person Companies: An AI Company of None That Runs Like a Team](https://www.vista.tw/blog/ai-unmanned-company/): Uses a morning-briefing butler to show how a company of none works | Vista Cheng (鄭緯筌)
 - [From Coding by Feel to Disciplined Agent Engineering: The 2026 Guide to Vibe Coding's Evolution](https://builder.tw/blog/vibe-coding-to-agentic-engineering-2026/): Agentic Engineering adoption data and cases | Vista Cheng (鄭緯筌)

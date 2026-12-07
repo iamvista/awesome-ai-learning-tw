@@ -10,7 +10,7 @@ If you are an AI trainer, teacher or creator who has published free AI learning 
 
 Anyone who meets all four is included, regardless of fame or personal connections:
 
-1. At least **5 public, free, AI-related** learning resources: articles, videos, free courses, templates or tools.
+1. At least **5 public, free, AI-related** learning resources: articles, videos, free courses, templates or tools. Exception: the first invited authors, compiled together when the map went public in December 2026 (Chung Ting, Mr. Corn, Teacher Piaopiao), are not bound by the 5-resource minimum, and their resources will be added over time. Authors who apply later are held to the standard.
 2. Updates within the past year.
 3. Mainly in Traditional Chinese, or especially useful to readers in Taiwan.
 4. Not sold on promises of guaranteed income, bypassing AI detection, or ghostwriting homework or theses.

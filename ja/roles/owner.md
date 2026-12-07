@@ -19,11 +19,11 @@ AI が会社のために何をできるかを知りたい人。自分で使う�
 ## [ステージ 03｜日常業務：文章・スライド・会議・資料整理](../stations/03-daily-work.md)
 
 - [AI 委任マップ](https://lab.vista.tw/m/delegate/)：仕事を4象限に置き、AI に任せるものと自分で持つものを分ける　⭐｜Vista Cheng（鄭緯筌）
-- [AI好好用（Facebook グループ）](https://www.facebook.com/groups/aiforselling)：AI ツールと仕事での活用を共有するグループ。メンバー 11.4 万人（2026 年 12 月時点）　⭐｜Vista Cheng（鄭緯筌）
 - [これは任せるべき？ 判定ツール](https://lab.vista.tw/m/handoff/)：8つのサインで、自分でやるか人と AI に任せるかを判断｜Vista Cheng（鄭緯筌）
 - [朝のアイデア収益化ツール](https://lab.vista.tw/m/morning-idea/)：朝に書き留めたアイデアを3段階の商品ラダーに分解｜Vista Cheng（鄭緯筌）
 - [B2B マーケティングの AI 突破口](https://slides.vista.tw/b2b-ai-marketing/)：B2B チームが AI を個人技からシステムに変える方法｜Vista Cheng（鄭緯筌）
 - [輸出チームはどう AI を使う？ 作業量を半分にする5つの場面](https://www.vista.tw/blog/ai-for-export-teams/)：輸出チームが AI で作業量を半減させる5つの場面｜Vista Cheng（鄭緯筌）
+- [アイデア具体化ツール](https://lab.vista.tw/m/grounding/)：7ステップで頭の中のアイデアを実行可能な企画に整理｜Vista Cheng（鄭緯筌）
 
 ## [ステージ 06｜自動化とワークフロー](../stations/06-automation.md)
 
@@ -51,3 +51,49 @@ AI が会社のために何をできるかを知りたい人。自分で使う�
 - [本当の AI 変革はツールを買うことではなく、誰が決めるかを書き換えること](https://inno.tw/teardowns/ai-transformation-rewrite-decision-rights/)：3つの事例から、AI 導入での意思決定権の移り変わりを論じる｜Vista Cheng（鄭緯筌）
 - [AI 導入は仕事の困りごとから：中小企業は奇跡を待たない](https://www.vista.tw/blog/ai-adoption-start-from-pain-points/)：中小企業が仕事の困りごとから AI 導入を始める方法｜Vista Cheng（鄭緯筌）
 - [AI 軍団司令官コンソール](https://lab.vista.tw/m/commander/)：指揮方針と委任テンプレートを設定し、4つの制度ファイルをダウンロード｜Vista Cheng（鄭緯筌）
+
+## ほかのステージの関連リソース
+
+このロールのタグが付いていますが、上のおすすめルートに含まれないステージにあるリソースです。必要なときにご覧ください。
+
+### [ステージ 01｜はじめの一歩：ツールを選び、AI と対話を始める](../stations/01-getting-started.md)
+
+- [AI サブスク断捨離チェック](https://lab.vista.tw/m/sub-detox/)：契約を棚卸しし、継続・様子見・解約を判定｜Vista Cheng（鄭緯筌）
+- [AI 好好玩 - AI is Fun!（YouTube チャンネル）](https://www.youtube.com/@AIisFunAI)：玉米老師の AI 解説動画チャンネル｜玉米老師（黃昱銘）
+- [Vista ニュースレター](https://iamvista.substack.com/)：Vista のニュースレター。記事と資源の更新をメールで受信｜Vista Cheng（鄭緯筌）
+- [無料リソースライブラリ](https://www.vista.tw/resources)：Vista がまとめた無料ダウンロード資料の総合インデックス｜Vista Cheng（鄭緯筌）
+- [AI 実践活用ガイド](https://www.vista.tw/topic/ai)：テーマ別に Vista の AI 記事を集めた入口｜Vista Cheng（鄭緯筌）
+
+### [ステージ 02｜質問の仕方：求めることをはっきり伝える](../stations/02-prompting.md)
+
+- [執筆コーチ Vista が教える、ChatGPT で引き込まれるセールスコピーを書く方法](https://www.vista.tw/blog/writing-coach-vista-teaches-you-to/)：ChatGPT でセールスコピーを書く方法｜Vista Cheng（鄭緯筌）
+
+### [ステージ 04｜コンテンツ制作：記事・SNS・動画・画像](../stations/04-content.md)
+
+- [2027年の SEO・AEO・GEO 攻略：年内に済ませたい7つのこと。Google にも ChatGPT にも見つけてもらうために](https://www.vista.tw/blog/seo-geo-trends-2026/)：年内に7つの対策を済ませ、検索にも AI にも見つかるサイトにする｜Vista Cheng（鄭緯筌）
+- [AI で作ったサイトが、なぜ他の人と同じに見えるのか？](https://builder.tw/blog/why-ai-made-websites-look-alike/)：AI っぽさの見た目を分解。13のルールのサイト点検ツール付き｜Vista Cheng（鄭緯筌）
+- [時間にコンテンツを働かせる：あまり使われていない再利用の方法](https://content.tw/articles/content-time-capsule/)：時間の記録を付け、古いコンテンツを証拠として再利用する方法｜Vista Cheng（鄭緯筌）
+- [Google の優先ソースとは？ サイト運営者が AI でボタンを追加する実践ガイド](https://builder.tw/blog/google-preferred-sources-guide/)：AI でサイトに優先ソースのボタンを追加する方法｜Vista Cheng（鄭緯筌）
+- [AI で動画マーケティングを速く安く：編集を5時間から30分に縮める中小企業の3段階](https://www.vista.tw/blog/ai-video-marketing-fast-cheap/)：中小企業が AI で動画編集を短縮する3段階の道筋｜Vista Cheng（鄭緯筌）
+- [GEO チェッカーの使い方：あなたの名前は AI の答えに出てくる？](https://www.vista.tw/blog/geo-check-tutorial/)：GEO チェッカーの使い方。名前が AI の答えに出るかを確認｜Vista Cheng（鄭緯筌）
+- [GEO チェッカー](https://lab.vista.tw/m/geo-check/)：自分の名前を実際に検索し、AI の答えに出るかを確認｜Vista Cheng（鄭緯筌）
+- [ポジショニング絞り込みツール](https://lab.vista.tw/m/converge/)：3つの輪を使う絞り込み法で、自分の位置づけを見つける｜Vista Cheng（鄭緯筌）
+- [未来のプレスリリース・ジェネレーター](https://lab.vista.tw/m/future-press/)：まだ始まっていない計画のために、未来のプレスリリースを先に書く｜Vista Cheng（鄭緯筌）
+- [アイデア体質セルフチェック](https://lab.vista.tw/idea/)：観察・記録・思考・精錬・実行のどの力で詰まっているかを診断｜Vista Cheng（鄭緯筌）
+- [Content パス：自走するコンテンツシステムを作る](https://empower.tw/paths/content/)：Content パスの4段階。戦略からコンテンツシステムまで｜Vista Cheng（鄭緯筌）
+- [AI 時代のパーソナルブランド構築ガイド](https://www.vista.tw/ai-brand)：ブランドの位置づけ5ステップと AI ツール活用のエッセンス｜Vista Cheng（鄭緯筌）
+
+### [ステージ 07｜AI で小さなツールを作る（Vibe Coding）](../stations/07-vibe-coding.md)
+
+- [ゼロから学ぶ Vibe Coding（オンラインミニ講座）](https://share.minicoursegenerator.com/category/c/e441a757-2035-4ef2-a513-7c7ec06ed5f6)：5章21レッスン。要件の伝え方、デバッグから公開まで　⭐｜Vista Cheng（鄭緯筌）
+- [Vibe Coding を独学して10か月、52のプロジェクトを作った](https://www.vista.tw/blog/vibe-coding-ten-months-52-projects/)：10か月の Vibe Coding 独学で作ったプロジェクトと時系列の振り返り｜Vista Cheng（鄭緯筌）
+- [2027年の Vibe Coding：誰もが作れるようになった後、差はどこに出るのか](https://builder.tw/blog/vibe-coding-2027-trends/)：Vibe Coding の4つのトレンドと、1つの練習法を整理｜Vista Cheng（鄭緯筌）
+- [Vibe Coding で作ったものが、なぜデモ止まりなのか？](https://builder.tw/blog/vibe-coding-demo-to-product/)：週末の練習で、おもちゃとプロダクトを分ける4つの問い｜Vista Cheng（鄭緯筌）
+- [Vibe Coding の始め方：非エンジニアが最初の使えるシステムを作る。難しいのは技術ではない](https://builder.tw/blog/vibe-coding-first-usable-system/)：要件を具体化する方法と、決済・個人情報・引き継ぎの問題｜Vista Cheng（鄭緯筌）
+- [ゼロから学ぶ Vibe Coding：新刊の補足教材](https://slides.vista.tw/vibe-coding-book-companion/)：『零基礎學 Vibe Coding』の補足教材スライド｜Vista Cheng（鄭緯筌）
+- [ある弁護士の2.5時間：「プログラムは自分に関係ない」から、自分の手でサイトを公開するまで](https://www.vista.tw/blog/vibe-coding-lawyer-website/)：非エンジニアが2.5時間でサイトを公開するまでの過程｜Vista Cheng（鄭緯筌）
+- [Vibe Coding でイベント申込システムを作る：非エンジニアの実開発レビュー](https://www.vista.tw/blog/vibe-coding-build-event-registration/)：非エンジニアが Vibe Coding でイベント申込システムを作った｜Vista Cheng（鄭緯筌）
+- [Vibe Coding ガイド：非エンジニアが、アイデアから公開まで](https://builder.tw/guides/)：Vibe Coding の定義、テーマ選び、ツール選び、検収を解説｜Vista Cheng（鄭緯筌）
+- [MVP 選びツール：最初の AI 作品は何を作るべき？](https://builder.tw/quiz/)：6つの質問に答え、最初に作るものの設計図を入手｜Vista Cheng（鄭緯筌）
+- [Builder パス：ゼロから最初の AI 作品を作る](https://empower.tw/paths/builder/)：Builder パスの4段階。各段階が作品で締めくくられる｜Vista Cheng（鄭緯筌）
+- [Vibe Coding 實戰社群（Facebook グループ）](https://www.facebook.com/groups/vibecoding.club)：AI でウェブサイトや小さなツールを作る実践グループ。メンバー 6,347 人（2026 年 12 月時点）｜Vista Cheng（鄭緯筌）

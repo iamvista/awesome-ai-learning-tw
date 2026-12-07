@@ -40,7 +40,6 @@
 ### [ステージ 00｜準備：AI の限界・プライバシー・事実確認](../stations/00-boundaries.md)
 
 - [転送情報ファクトチェッカー](https://lab.vista.tw/factcheck/)：SIFT の検証法で、転送された情報の出どころを追う　⭐
-- [AI 協働の境界カード](https://researcher.tw/tools/ai-boundary/)：8つの研究工程を棚卸しし、AI と協働する境界を示す　⭐
 - [チャットボットは別の法人ではない：エア・カナダのチャットボット判決](https://inno.tw/teardowns/air-canada-chatbot-is-not-a-separate-entity/)：判決原文から、AI カスタマーサービスが誤った案内をしたときの責任の所在を読み解く
 - [AI が挙げた参考文献、何本開いて確かめましたか？](https://www.vista.tw/blog/ai-fake-references-check/)：AI が示した参考文献が実在するかを確かめる方法
 - [報道の公開前リスクセルフチェック](https://lab.vista.tw/prepublish/)：報道内容にチェックを入れ、公開前の法的・倫理的リスクを点検
@@ -50,19 +49,20 @@
 - [汎用 AI では学術研究ができない理由](https://deck.researcher.tw/decks/ai-academic-pitfalls/)：チャットボットを学術研究に使う際の構造的なリスクを分解
 - [博士の P は prompt の P ではない：大学院生の判断力を守る戦い](https://deck.researcher.tw/decks/phd-not-prompt/)：思考の外注のリスクと、3つの外注基準を扱う百枚のスライド
 - [博士の P は prompt の P ではない（インタラクティブ学習ユニット）](https://researcher.tw/learn/phd-not-prompt/)：8つの駅をめぐる対話型の旅で、大学院生が思考を外注すべきでない理由を扱う
+- [AI 協働の境界カード](https://researcher.tw/tools/ai-boundary/)：8つの研究工程を棚卸しし、AI と協働する境界を示す
 - [AI 使用の開示と倫理セルフチェック](https://researcher.tw/tools/ai-disclosure/)：AI の使用場面にチェックを入れ、中英の開示声明の草稿を作成
 - [執筆の AI 境界カード：8つの段階で、どこまで AI に任せるか](https://writers.tw/tools/writing-boundary/)：執筆の8段階で AI に任せる度合いを示し、プロフィールを作成
 
 ### [ステージ 01｜はじめの一歩：ツールを選び、AI と対話を始める](../stations/01-getting-started.md)
 
 - [AI 能力マップ：5段階のレベル定義](https://empower.tw/map/)：AI Beginner から Leader までの5段階の能力を定義　⭐
-- [AI好好用（Facebook グループ）](https://www.facebook.com/groups/aiforselling)：AI ツールと仕事での活用を共有するグループ。メンバー 11.4 万人（2026 年 12 月時点）　⭐
 - [AI サブスク断捨離チェック](https://lab.vista.tw/m/sub-detox/)：契約を棚卸しし、継続・様子見・解約を判定
 - [AI ペルソナジェネレーター](https://lab.vista.tw/persona/)：対話形式で、複数の AI 分身の設定を作成
 - [生成 AI の時代に向き合う：会社員のための AI 行動ガイド](https://www.vista.tw/blog/facing-the-advent-of-the-era/)：会社員が生成 AI を使うための行動ガイド
 - [AI 学習と活用の行動ガイド：会社員のための実践ハンドブック](https://www.vista.tw/blog/ai-action-guide-to-learning-and-application/)：会社員が AI を学び、活用するための行動ガイド
 - [Vista Cheng YouTube チャンネル](https://www.youtube.com/@vistacheng)：Vista の YouTube チャンネルの入口
 - [学習パス：3つのルート、行き先は同じ山頂](https://empower.tw/paths/)：Builder、Content、Research の3つのパス
+- [AI好好用（Facebook グループ）](https://www.facebook.com/groups/aiforselling)：AI ツールと仕事での活用を共有するグループ。メンバー 11.4 万人（2026 年 12 月時点）
 - [Vista ニュースレター](https://iamvista.substack.com/)：Vista のニュースレター。記事と資源の更新をメールで受信
 - [無料リソースライブラリ](https://www.vista.tw/resources)：Vista がまとめた無料ダウンロード資料の総合インデックス
 - [AI 実践活用ガイド](https://www.vista.tw/topic/ai)：テーマ別に Vista の AI 記事を集めた入口
@@ -186,9 +186,7 @@
 
 ### [ステージ 07｜AI で小さなツールを作る（Vibe Coding）](../stations/07-vibe-coding.md)
 
-- [Vibe Coding プロジェクト選びツール](https://lab.vista.tw/m/first-build/)：3つの質問に答え、最初の Vibe Coding プロジェクトを選ぶ　⭐
 - [ゼロから学ぶ Vibe Coding（オンラインミニ講座）](https://share.minicoursegenerator.com/category/c/e441a757-2035-4ef2-a513-7c7ec06ed5f6)：5章21レッスン。要件の伝え方、デバッグから公開まで　⭐
-- [無料の解説スライド：ゼロから学ぶ Vibe Coding](https://www.vista.tw/books/vibecoding/slides)：書籍に対応したオンライン解説スライドで、そのまま閲覧可能　⭐
 - [Vibe Coding を独学して10か月、52のプロジェクトを作った](https://www.vista.tw/blog/vibe-coding-ten-months-52-projects/)：10か月の Vibe Coding 独学で作ったプロジェクトと時系列の振り返り
 - [800本超の資源を、歩いて回れる島に作り上げた](https://www.vista.tw/blog/vibe-coding-knowledge-islands/)：Vibe Coding で800本の資源を3Dの群島にした記録
 - [2027年の Vibe Coding：誰もが作れるようになった後、差はどこに出るのか](https://builder.tw/blog/vibe-coding-2027-trends/)：Vibe Coding の4つのトレンドと、1つの練習法を整理
@@ -206,6 +204,7 @@
 - [私の Vibe Coding のアイデアはこうして生まれた：40の AI ツールの裏にある4つの源](https://www.vista.tw/blog/vibe-coding-idea-sources/)：Vibe Coding のアイデアが生まれる4つの源を整理
 - [2000本超の記事から、名言の壁を作った：プログラムが書けなくても Vibe Coding でプロダクトは作れる](https://www.vista.tw/blog/vibe-coding-quotes-wall/)：Vibe Coding で2000本の記事を名言の壁にした事例
 - [ナレッジワーカーのデジタル資産：AI でスライド庫とツール実験室を作った](https://www.vista.tw/blog/knowledge-worker-digital-assets/)：AI でスライドとツールを長期のデジタル資産に育てる
+- [Vibe Coding プロジェクト選びツール](https://lab.vista.tw/m/first-build/)：3つの質問に答え、最初の Vibe Coding プロジェクトを選ぶ
 - [4時間で、後龍の人たちが自分たちの公式サイトを作った](https://www.vista.tw/blog/houlong-vibe-coding/)：未経験の受講者が4時間で自分のサイトを作った講座の記録
 - [ある弁護士の2.5時間：「プログラムは自分に関係ない」から、自分の手でサイトを公開するまで](https://www.vista.tw/blog/vibe-coding-lawyer-website/)：非エンジニアが2.5時間でサイトを公開するまでの過程
 - [YouTube の文字起こしが汚くて重複だらけ？ 午前中でクリーンなオープンソースツール video-notes を作った](https://www.vista.tw/blog/clean-youtube-transcript-tool/)：Vibe Coding で作った、きれいな YouTube 文字起こしツール
@@ -218,11 +217,12 @@
 - [MVP 選びツール：最初の AI 作品は何を作るべき？](https://builder.tw/quiz/)：6つの質問に答え、最初に作るものの設計図を入手
 - [Builder パス：ゼロから最初の AI 作品を作る](https://empower.tw/paths/builder/)：Builder パスの4段階。各段階が作品で締めくくられる
 - [Vibe Coding 實戰社群（Facebook グループ）](https://www.facebook.com/groups/vibecoding.club)：AI でウェブサイトや小さなツールを作る実践グループ。メンバー 6,347 人（2026 年 12 月時点）
+- [無料の解説スライド：ゼロから学ぶ Vibe Coding](https://www.vista.tw/books/vibecoding/slides)：書籍に対応したオンライン解説スライドで、そのまま閲覧可能
 
 ### [ステージ 08｜AI エージェントと Claude Code](../stations/08-agent.md)
 
-- [AI に動いてもらう前に、依頼書を書いておく](https://www.vista.tw/blog/brief-ai-agent-before-it-acts/)：AI エージェントに任せる前に、目的・材料・形式を書き出す方法　⭐
 - [Claude Code インストール完全ガイド](https://slides.vista.tw/claude-code-install-guide/)：Claude Code のインストールを一歩ずつ解説。プログラミング知識は不要　⭐
+- [AI に動いてもらう前に、依頼書を書いておく](https://www.vista.tw/blog/brief-ai-agent-before-it-acts/)：AI エージェントに任せる前に、目的・材料・形式を書き出す方法
 - [同じ作業を5回やったら、ツールにする時だ](https://www.vista.tw/blog/turn-repeated-work-into-tools/)：5回目の繰り返し作業を Claude Code のスキルに変える方法
 - [一人会社の次の一歩：社員がいなくてもチームのように回る、AI 無人会社](https://www.vista.tw/blog/ai-unmanned-company/)：朝のレポート担当の執事を例に、無人会社の仕組みを説明
 - [AI 軍団司令官コンソール](https://lab.vista.tw/m/commander/)：指揮方針と委任テンプレートを設定し、4つの制度ファイルをダウンロード

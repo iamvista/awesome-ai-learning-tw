@@ -15,8 +15,8 @@
 ## Free tools
 
 - [Forwarded Message Fact-Checker](https://lab.vista.tw/factcheck/): Trace the source of a forwarded message using the SIFT method　⭐ | Vista Cheng (鄭緯筌)
-- [AI Collaboration Boundary Card](https://researcher.tw/tools/ai-boundary/): Take stock of eight research stages and mark where AI collaboration stops　⭐ | Vista Cheng (鄭緯筌)
 - [Pre-Publication Risk Self-Check for Reporting](https://lab.vista.tw/prepublish/): Tick the report's contents to check legal and ethical risks before publishing | Vista Cheng (鄭緯筌)
+- [AI Collaboration Boundary Card](https://researcher.tw/tools/ai-boundary/): Take stock of eight research stages and mark where AI collaboration stops | Vista Cheng (鄭緯筌)
 - [AI Use Disclosure and Ethics Self-Check](https://researcher.tw/tools/ai-disclosure/): Tick AI use cases to get draft disclosure statements in Chinese and English | Vista Cheng (鄭緯筌)
 - [Writing AI Boundary Card: Eight Stages, How Much You Hand to AI](https://writers.tw/tools/writing-boundary/): Mark how much of eight writing stages you give AI and get a profile | Vista Cheng (鄭緯筌)
 

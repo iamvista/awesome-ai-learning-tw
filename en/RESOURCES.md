@@ -15,9 +15,7 @@
 | [Forwarded Message Fact-Checker](https://lab.vista.tw/factcheck/) ⭐ | Trace the source of a forwarded message using the SIFT method | [00](stations/00-boundaries.md) |
 | [AI Delegation Map](https://lab.vista.tw/m/delegate/) ⭐ | Sort work into four quadrants to see what to give AI and what to keep | [03](stations/03-daily-work.md), [06](stations/06-automation.md) |
 | [Prompt Skeleton Builder](https://lab.vista.tw/prompt-skeleton/) ⭐ | Fill in role, task, context and format, and compare prompts before and after | [02](stations/02-prompting.md) |
-| [Vibe Coding Project Picker](https://lab.vista.tw/m/first-build/) ⭐ | Answer three questions to pick a suitable first Vibe Coding project | [07](stations/07-vibe-coding.md) |
 | [Better Question Maker](https://lab.vista.tw/m/good-question/) ⭐ | Paste your original question and improve it into a better AI prompt in three steps | [02](stations/02-prompting.md) |
-| [AI Collaboration Boundary Card](https://researcher.tw/tools/ai-boundary/) ⭐ | Take stock of eight research stages and mark where AI collaboration stops | [00](stations/00-boundaries.md) |
 | [AI Tone Self-Check: Paste Text and Catch the Telltale AI Voice](https://writers.tw/tools/ai-taste-check/) ⭐ | Checks sentence by sentence for Taiwan usage, half-width punctuation and AI patterns | [04](stations/04-content.md) |
 | [LINE Group Audience Copy Generator](https://lab.vista.tw/line-group-post/) | Paste an article URL to generate tailored copy for each LINE group | [04](stations/04-content.md) |
 | [Idea Passbook](https://lab.vista.tw/m/vault/) | Collect idea fragments, auto-sort them, and withdraw them when you write | [05](stations/05-knowledge.md), [04](stations/04-content.md) |
@@ -36,6 +34,7 @@
 | [Specialty Recipe Card](https://lab.vista.tw/m/recipe/) | Answer questions to write your specialty as a recipe card AI can use | [02](stations/02-prompting.md), [08](stations/08-agent.md) |
 | [Blind Spot Scanner](https://lab.vista.tw/blindspot/) | Scan blind spots in four quadrants before starting, to fill in unstated requirements | [02](stations/02-prompting.md) |
 | [AI Army Organizer](https://lab.vista.tw/m/army/) | Assign daily tasks to yourself, AI, or human-AI collaboration | [06](stations/06-automation.md), [08](stations/08-agent.md) |
+| [Vibe Coding Project Picker](https://lab.vista.tw/m/first-build/) | Answer three questions to pick a suitable first Vibe Coding project | [07](stations/07-vibe-coding.md) |
 | [AI Subscription Declutter Check](https://lab.vista.tw/m/sub-detox/) | List your subscriptions and decide which to keep, watch or cut | [01](stations/01-getting-started.md) |
 | [GEO Checker](https://lab.vista.tw/m/geo-check/) | Search your own name to see if it appears in AI answers | [04](stations/04-content.md) |
 | [Positioning Converger](https://lab.vista.tw/m/converge/) | Find your positioning with a three-circle convergence method | [04](stations/04-content.md) |
@@ -49,6 +48,7 @@
 | [Idea Aptitude Self-Test](https://lab.vista.tw/idea/) | Find out whether you are stuck on observing, capturing, thinking, refining or acting | [04](stations/04-content.md) |
 | [MVP Picker: What Should Your First AI Project Be?](https://builder.tw/quiz/) | Answer six questions to get a build blueprint for your first version | [07](stations/07-vibe-coding.md) |
 | [Company of None Diagnosis: Seven Questions to See Your Next Step](https://learn.vista.tw/diagnose) | Seven self-assessment questions on positioning, delivery, trust, income and staying power | [09](stations/09-adoption.md) |
+| [AI Collaboration Boundary Card](https://researcher.tw/tools/ai-boundary/) | Take stock of eight research stages and mark where AI collaboration stops | [00](stations/00-boundaries.md) |
 | [AI Use Disclosure and Ethics Self-Check](https://researcher.tw/tools/ai-disclosure/) | Tick AI use cases to get draft disclosure statements in Chinese and English | [00](stations/00-boundaries.md) |
 | [Literature Review Matrix](https://researcher.tw/tools/litmatrix/) | Break down papers one by one and auto-arrange them into a paper-by-dimension matrix | [05](stations/05-knowledge.md) |
 | [Research Question Scaffold](https://researcher.tw/tools/research-prompt/) | Build research questions with four boxes: role, context, task and format | [02](stations/02-prompting.md) |
@@ -68,7 +68,7 @@
 |---|---|---|
 | [AI Work Skills for the Future (Online Mini Course)](https://share.minicoursegenerator.com/yu-jian-wei-lai-de-aigong-zuo-shu-f61ca7) ⭐ | Seven chapters, 18 lessons on bringing AI into your daily workflow | [03](stations/03-daily-work.md), [06](stations/06-automation.md) |
 | [Vibe Coding from Zero (Online Mini Course)](https://share.minicoursegenerator.com/category/c/e441a757-2035-4ef2-a513-7c7ec06ed5f6) ⭐ | Five chapters, 21 lessons, from describing needs and debugging to deployment | [07](stations/07-vibe-coding.md) |
-| [Free Slides: Vibe Coding from Zero](https://www.vista.tw/books/vibecoding/slides) ⭐ | Online companion slides for the book, ready to browse | [07](stations/07-vibe-coding.md) |
+| [Free Slides: Vibe Coding from Zero](https://www.vista.tw/books/vibecoding/slides) | Online companion slides for the book, ready to browse | [07](stations/07-vibe-coding.md) |
 | [Teardown Innovation: Six Methods You Can Take Away (Online Course)](https://share.minicoursegenerator.com/category/c/d9a8dee7-0f12-4cc2-a448-9b78ab2ef47c) | Thirteen cases reconstructed into six innovation methods you can apply | [09](stations/09-adoption.md) |
 | [Free Course 〈讀得懂〉: Reading to Understand](https://share.minicoursegenerator.com/-29231973) | Which research steps suit AI and which go wrong if handed off | [05](stations/05-knowledge.md) |
 | [Free Course 〈分得清〉: Drawing the Line](https://share.minicoursegenerator.com/ai-38378725) | The line between copilot and ghostwriter, three red lines and how to disclose | [00](stations/00-boundaries.md) |
@@ -81,7 +81,7 @@
 
 | Resource | Description | Stage |
 |---|---|---|
-| [AI好好用 (Facebook group)](https://www.facebook.com/groups/aiforselling) ⭐ | A group for sharing AI tools and workplace uses, 114,000 members (December 2026) | [01](stations/01-getting-started.md), [03](stations/03-daily-work.md) |
+| [AI好好用 (Facebook group)](https://www.facebook.com/groups/aiforselling) | A group for sharing AI tools and workplace uses, 114,000 members (December 2026) | [01](stations/01-getting-started.md), [03](stations/03-daily-work.md) |
 | [Vibe Coding 實戰社群 (Facebook group)](https://www.facebook.com/groups/vibecoding.club) | A hands-on group on building websites and small tools with AI, 6,347 members (December 2026) | [07](stations/07-vibe-coding.md) |
 
 ## Templates (6)
@@ -130,9 +130,9 @@
 
 | Resource | Description | Stage |
 |---|---|---|
-| [Before You Let AI Act, Write It a Brief](https://www.vista.tw/blog/brief-ai-agent-before-it-acts/) ⭐ | How to state the goal, materials and format before handing a task to an AI agent | [08](stations/08-agent.md) |
 | [AI Skills Map: Full Definitions of Five Levels](https://empower.tw/map/) ⭐ | Defines five levels, from AI Beginner to Leader | [01](stations/01-getting-started.md), [09](stations/09-adoption.md) |
 | [A Chatbot Is Not a Separate Legal Entity: The Air Canada Chatbot Ruling](https://inno.tw/teardowns/air-canada-chatbot-is-not-a-separate-entity/) | Reading the tribunal decision on who is liable when an AI customer service bot gets it wrong | [00](stations/00-boundaries.md), [09](stations/09-adoption.md) |
+| [Before You Let AI Act, Write It a Brief](https://www.vista.tw/blog/brief-ai-agent-before-it-acts/) | How to state the goal, materials and format before handing a task to an AI agent | [08](stations/08-agent.md) |
 | [AI Leaders’ Private Salon: No Pomp, Just Chemistry, from AI Co-Learning to Cross-Border Business](https://vocus.cc/article/6b0e8433fd897800017702b9) | A record of AILeader Hub, from online co-learning to in-person meetups | [09](stations/09-adoption.md) |
 | [By the Fifth Time You Do It, Turn It Into a Tool](https://www.vista.tw/blog/turn-repeated-work-into-tools/) | Turn a task you repeat for the fifth time into a Claude Code skill | [08](stations/08-agent.md), [06](stations/06-automation.md) |
 | [The Next Step for One-Person Companies: An AI Company of None That Runs Like a Team](https://www.vista.tw/blog/ai-unmanned-company/) | Uses a morning-briefing butler to show how a company of none works | [08](stations/08-agent.md), [06](stations/06-automation.md) |

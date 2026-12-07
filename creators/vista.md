@@ -40,7 +40,6 @@
 ### [第 00 站｜先修：AI 的界線、隱私與查證](../stations/00-boundaries.md)
 
 - [轉傳消息查證器](https://lab.vista.tw/factcheck/)：照 SIFT 查證法追查轉傳消息的來源　⭐
-- [AI 協作界線卡](https://researcher.tw/tools/ai-boundary/)：盤點八個研究環節，標出 AI 協作的界線　⭐
 - [聊天機器人不是另一個法人：加拿大航空聊天機器人判決](https://inno.tw/teardowns/air-canada-chatbot-is-not-a-separate-entity/)：從判決原文看 AI 客服說錯話時，責任由誰承擔
 - [AI 給的參考文獻，你點開過幾篇？](https://www.vista.tw/blog/ai-fake-references-check/)：檢查 AI 給的參考文獻是否真實存在
 - [報導發布前風險自檢](https://lab.vista.tw/prepublish/)：勾選報導內容，檢查發布前的法律與倫理風險
@@ -50,19 +49,20 @@
 - [為什麼通用型 AI 做不了學術研究](https://deck.researcher.tw/decks/ai-academic-pitfalls/)：拆解聊天機器人用於學術研究的結構性風險
 - [博士的 P 不是 prompt：研究生的判斷力保衛戰](https://deck.researcher.tw/decks/phd-not-prompt/)：談思考外包的風險與三個外包判準的百頁簡報
 - [博士的 P 不是 prompt（互動學習單元）](https://researcher.tw/learn/phd-not-prompt/)：八站互動旅程，談研究生為何不宜外包思考
+- [AI 協作界線卡](https://researcher.tw/tools/ai-boundary/)：盤點八個研究環節，標出 AI 協作的界線
 - [AI 使用揭露＋倫理自檢](https://researcher.tw/tools/ai-disclosure/)：勾選 AI 使用情境，產出中英文揭露聲明草稿
 - [寫作 AI 界線卡：八個階段，你交出去多少給 AI](https://writers.tw/tools/writing-boundary/)：標出寫作八階段交給 AI 的程度並產出畫像
 
 ### [第 01 站｜起步：選工具、開始跟 AI 對話](../stations/01-getting-started.md)
 
 - [AI 能力地圖：五個等級的完整定義](https://empower.tw/map/)：定義 AI Beginner 到 Leader 五級能力　⭐
-- [AI好好用（臉書社團）](https://www.facebook.com/groups/aiforselling)：交流 AI 工具與工作應用的社團，會員 11.4 萬人（2026 年 12 月）　⭐
 - [AI 訂閱斷捨離體檢](https://lab.vista.tw/m/sub-detox/)：盤點訂閱，判出該留用、觀察或砍掉
 - [AI 人格產生器](https://lab.vista.tw/persona/)：對話式導引，產出多重 AI 分身設定
 - [因應生成式人工智慧的時代來臨：職場人士的 AI 行動指南](https://www.vista.tw/blog/facing-the-advent-of-the-era/)：職場人士使用生成式 AI 的行動指南
 - [AI 學習與應用的行動指南：獻給職場人士的實戰手冊](https://www.vista.tw/blog/ai-action-guide-to-learning-and-application/)：職場人士學習與應用 AI 的行動指南
 - [Vista Cheng YouTube 頻道](https://www.youtube.com/@vistacheng)：Vista 的 YouTube 頻道入口
 - [學習路徑：三條路線，都通往山頂](https://empower.tw/paths/)：Builder、Content、Research 三條路徑
+- [AI好好用（臉書社團）](https://www.facebook.com/groups/aiforselling)：交流 AI 工具與工作應用的社團，會員 11.4 萬人（2026 年 12 月）
 - [Vista 電子報](https://iamvista.substack.com/)：Vista 的電子報，在信箱收文章與資源更新
 - [免費資源庫](https://www.vista.tw/resources)：Vista 整理的免費下載資源總索引
 - [AI 實戰應用指南](https://www.vista.tw/topic/ai)：依主題整理 Vista 的 AI 文章入口
@@ -186,9 +186,7 @@
 
 ### [第 07 站｜用 AI 做出小工具（Vibe Coding）](../stations/07-vibe-coding.md)
 
-- [Vibe Coding 選案器](https://lab.vista.tw/m/first-build/)：回答三題，挑出適合的第一個 Vibe Coding 專案　⭐
 - [零基礎學 Vibe Coding（線上迷你課）](https://share.minicoursegenerator.com/category/c/e441a757-2035-4ef2-a513-7c7ec06ed5f6)：五章二十一課，從需求描述、除錯走到部署上線　⭐
-- [免費教學簡報：零基礎學 Vibe Coding](https://www.vista.tw/books/vibecoding/slides)：書籍配套的線上教學簡報，可直接翻閱　⭐
 - [自學 Vibe Coding 十個月，我做了 52 個專案](https://www.vista.tw/blog/vibe-coding-ten-months-52-projects/)：十個月自學 Vibe Coding 的專案與時間軸覆盤
 - [我把 800 多份資源，蓋成一座可以逛的島嶼](https://www.vista.tw/blog/vibe-coding-knowledge-islands/)：用 Vibe Coding 把八百份資源做成 3D 群島
 - [2027 年的 Vibe Coding：當人人都做得出東西之後，差距會出現在哪裡](https://builder.tw/blog/vibe-coding-2027-trends/)：整理四個 Vibe Coding 趨勢與一套練習方法
@@ -206,6 +204,7 @@
 - [我的 Vibe Coding 點子都是這樣長出來的：40 個 AI 工具背後的四個來源](https://www.vista.tw/blog/vibe-coding-idea-sources/)：整理 Vibe Coding 點子的四個來源
 - [我把兩千多篇文章，煉成一面金句牆：不會寫程式，也能用 Vibe Coding 打造產品](https://www.vista.tw/blog/vibe-coding-quotes-wall/)：用 Vibe Coding 把兩千篇文章做成金句牆
 - [知識工作者的數位資產：我用 AI 蓋了一座簡報庫與一間工具實驗室](https://www.vista.tw/blog/knowledge-worker-digital-assets/)：用 AI 把簡報與工具累積成長期數位資產
+- [Vibe Coding 選案器](https://lab.vista.tw/m/first-build/)：回答三題，挑出適合的第一個 Vibe Coding 專案
 - [四個小時，後龍的鄉親親手做出了自己的官網](https://www.vista.tw/blog/houlong-vibe-coding/)：零基礎學員四小時做出自己官網的課堂紀錄
 - [一位律師的 2.5 小時：從「寫程式跟我無關」到親手讓網站正式上線](https://www.vista.tw/blog/vibe-coding-lawyer-website/)：非工程師用 2.5 小時讓網站上線的過程
 - [YouTube 逐字稿總是又髒又重複？我用一個早上做了一個乾淨的開源小工具 video-notes](https://www.vista.tw/blog/clean-youtube-transcript-tool/)：Vibe Coding 做乾淨的 YouTube 逐字稿工具
@@ -218,11 +217,12 @@
 - [MVP 選題器：你的第一個 AI 作品該做什麼？](https://builder.tw/quiz/)：回答六個問題，得到第一版該做什麼的建造藍圖
 - [Builder 路徑：從零做出第一個 AI 作品](https://empower.tw/paths/builder/)：Builder 路徑四階段，每階段以作品收尾
 - [Vibe Coding 實戰社群（臉書社團）](https://www.facebook.com/groups/vibecoding.club)：交流用 AI 做出網站與小工具的實作社團，會員 6,347 人（2026 年 12 月）
+- [免費教學簡報：零基礎學 Vibe Coding](https://www.vista.tw/books/vibecoding/slides)：書籍配套的線上教學簡報，可直接翻閱
 
 ### [第 08 站｜AI Agent 與 Claude Code](../stations/08-agent.md)
 
-- [讓 AI 動手之前，先寫好交辦單](https://www.vista.tw/blog/brief-ai-agent-before-it-acts/)：交辦 AI Agent 前，先寫目標、材料、格式的做法　⭐
 - [Claude Code 完全安裝指南](https://slides.vista.tw/claude-code-install-guide/)：一步步教你安裝 Claude Code，不需程式基礎　⭐
+- [讓 AI 動手之前，先寫好交辦單](https://www.vista.tw/blog/brief-ai-agent-before-it-acts/)：交辦 AI Agent 前，先寫目標、材料、格式的做法
 - [同一件事做到第五次，就該把它變成工具](https://www.vista.tw/blog/turn-repeated-work-into-tools/)：第五次重複做的事，改成 Claude Code skill
 - [一人公司的下一步：沒有員工，也能運作得像一個團隊的 AI 無人公司](https://www.vista.tw/blog/ai-unmanned-company/)：以晨報管家為例，說明無人公司怎麼運作
 - [AI 軍團指揮官控制檯](https://lab.vista.tw/m/commander/)：設定指揮哲學與委派範本，下載四份制度檔

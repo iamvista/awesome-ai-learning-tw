@@ -19,7 +19,7 @@
 
 ## Communities
 
-- [AI好好用 (Facebook group)](https://www.facebook.com/groups/aiforselling): A group for sharing AI tools and workplace uses, 114,000 members (December 2026)　⭐ | Vista Cheng (鄭緯筌)
+- [AI好好用 (Facebook group)](https://www.facebook.com/groups/aiforselling): A group for sharing AI tools and workplace uses, 114,000 members (December 2026) | Vista Cheng (鄭緯筌)
 
 ## Slide decks
 

@@ -40,7 +40,6 @@ Author and trainer, and maintainer of this map. Teaches office workers, creators
 ### [Stage 00 · Prerequisites: AI's Limits, Privacy and Fact-Checking](../stations/00-boundaries.md)
 
 - [Forwarded Message Fact-Checker](https://lab.vista.tw/factcheck/): Trace the source of a forwarded message using the SIFT method　⭐
-- [AI Collaboration Boundary Card](https://researcher.tw/tools/ai-boundary/): Take stock of eight research stages and mark where AI collaboration stops　⭐
 - [A Chatbot Is Not a Separate Legal Entity: The Air Canada Chatbot Ruling](https://inno.tw/teardowns/air-canada-chatbot-is-not-a-separate-entity/): Reading the tribunal decision on who is liable when an AI customer service bot gets it wrong
 - [How Many of the References AI Gave You Did You Actually Open?](https://www.vista.tw/blog/ai-fake-references-check/): How to check whether the references AI gives you really exist
 - [Pre-Publication Risk Self-Check for Reporting](https://lab.vista.tw/prepublish/): Tick the report's contents to check legal and ethical risks before publishing
@@ -50,19 +49,20 @@ Author and trainer, and maintainer of this map. Teaches office workers, creators
 - [Why General-Purpose AI Can't Do Academic Research](https://deck.researcher.tw/decks/ai-academic-pitfalls/): Breaks down the structural risks of using chatbots for academic research
 - [The P in PhD Is Not Prompt: Defending Graduate Students' Judgment](https://deck.researcher.tw/decks/phd-not-prompt/): A 100-page deck on the risks of outsourcing thinking and three criteria for outsourcing
 - [The P in PhD Is Not Prompt (Interactive Learning Unit)](https://researcher.tw/learn/phd-not-prompt/): An eight-stop interactive journey on why graduate students shouldn't outsource thinking
+- [AI Collaboration Boundary Card](https://researcher.tw/tools/ai-boundary/): Take stock of eight research stages and mark where AI collaboration stops
 - [AI Use Disclosure and Ethics Self-Check](https://researcher.tw/tools/ai-disclosure/): Tick AI use cases to get draft disclosure statements in Chinese and English
 - [Writing AI Boundary Card: Eight Stages, How Much You Hand to AI](https://writers.tw/tools/writing-boundary/): Mark how much of eight writing stages you give AI and get a profile
 
 ### [Stage 01 · Getting Started: Choosing a Tool and Starting the Conversation](../stations/01-getting-started.md)
 
 - [AI Skills Map: Full Definitions of Five Levels](https://empower.tw/map/): Defines five levels, from AI Beginner to Leader　⭐
-- [AI好好用 (Facebook group)](https://www.facebook.com/groups/aiforselling): A group for sharing AI tools and workplace uses, 114,000 members (December 2026)　⭐
 - [AI Subscription Declutter Check](https://lab.vista.tw/m/sub-detox/): List your subscriptions and decide which to keep, watch or cut
 - [AI Persona Generator](https://lab.vista.tw/persona/): A guided conversation that produces settings for multiple AI personas
 - [Facing the Era of Generative AI: An Action Guide to AI for Professionals](https://www.vista.tw/blog/facing-the-advent-of-the-era/): An action guide for professionals using generative AI
 - [An Action Guide to Learning and Applying AI: A Practical Handbook for Professionals](https://www.vista.tw/blog/ai-action-guide-to-learning-and-application/): A guide for professionals to learn and apply AI
 - [Vista Cheng YouTube Channel](https://www.youtube.com/@vistacheng): Entry point to Vista's YouTube channel
 - [Learning Paths: Three Routes, All Leading to the Summit](https://empower.tw/paths/): Three paths: Builder, Content and Research
+- [AI好好用 (Facebook group)](https://www.facebook.com/groups/aiforselling): A group for sharing AI tools and workplace uses, 114,000 members (December 2026)
 - [Vista Newsletter](https://iamvista.substack.com/): Vista's newsletter: articles and resource updates in your inbox
 - [Free Resource Library](https://www.vista.tw/resources): Master index of the free downloads Vista has collected
 - [Practical AI Application Guide](https://www.vista.tw/topic/ai): A topic-based entry point to Vista's AI articles
@@ -186,9 +186,7 @@ Author and trainer, and maintainer of this map. Teaches office workers, creators
 
 ### [Stage 07 · Building Small Tools with AI (Vibe Coding)](../stations/07-vibe-coding.md)
 
-- [Vibe Coding Project Picker](https://lab.vista.tw/m/first-build/): Answer three questions to pick a suitable first Vibe Coding project　⭐
 - [Vibe Coding from Zero (Online Mini Course)](https://share.minicoursegenerator.com/category/c/e441a757-2035-4ef2-a513-7c7ec06ed5f6): Five chapters, 21 lessons, from describing needs and debugging to deployment　⭐
-- [Free Slides: Vibe Coding from Zero](https://www.vista.tw/books/vibecoding/slides): Online companion slides for the book, ready to browse　⭐
 - [Ten Months of Teaching Myself Vibe Coding: 52 Projects](https://www.vista.tw/blog/vibe-coding-ten-months-52-projects/): A review of the projects and timeline from ten months of self-taught Vibe Coding
 - [I Built 800+ Resources into an Island You Can Explore](https://www.vista.tw/blog/vibe-coding-knowledge-islands/): Using Vibe Coding to turn 800 resources into a 3D archipelago
 - [Vibe Coding in 2027: Where the Gap Appears When Everyone Can Build](https://builder.tw/blog/vibe-coding-2027-trends/): Four Vibe Coding trends and a way to practice
@@ -206,6 +204,7 @@ Author and trainer, and maintainer of this map. Teaches office workers, creators
 - [This Is How My Vibe Coding Ideas Grow: Four Sources Behind 40 AI Tools](https://www.vista.tw/blog/vibe-coding-idea-sources/): The four sources behind the ideas for my Vibe Coding projects
 - [I Distilled 2,000+ Articles into a Quotes Wall: You Can Build a Product with Vibe Coding Without Knowing How to Code](https://www.vista.tw/blog/vibe-coding-quotes-wall/): Using Vibe Coding to turn two thousand articles into a quotes wall
 - [Digital Assets for Knowledge Workers: I Built a Slide Library and a Tool Lab with AI](https://www.vista.tw/blog/knowledge-worker-digital-assets/): Using AI to turn slides and tools into long-term digital assets
+- [Vibe Coding Project Picker](https://lab.vista.tw/m/first-build/): Answer three questions to pick a suitable first Vibe Coding project
 - [Four Hours: Neighbors in Houlong Built Their Own Official Website](https://www.vista.tw/blog/houlong-vibe-coding/): A class record of beginners building their own website in four hours
 - [A Lawyer's 2.5 Hours: From "Coding Has Nothing to Do with Me" to Putting a Website Live Myself](https://www.vista.tw/blog/vibe-coding-lawyer-website/): How a non-engineer put a website live in 2.5 hours
 - [YouTube Transcripts Always Messy and Repetitive? I Built a Clean Open-Source Tool, video-notes, in One Morning](https://www.vista.tw/blog/clean-youtube-transcript-tool/): Building a clean YouTube transcript tool with Vibe Coding
@@ -218,11 +217,12 @@ Author and trainer, and maintainer of this map. Teaches office workers, creators
 - [MVP Picker: What Should Your First AI Project Be?](https://builder.tw/quiz/): Answer six questions to get a build blueprint for your first version
 - [Builder Path: Make Your First AI Project from Zero](https://empower.tw/paths/builder/): Four stages on the Builder path, each ending with a finished piece of work
 - [Vibe Coding 實戰社群 (Facebook group)](https://www.facebook.com/groups/vibecoding.club): A hands-on group on building websites and small tools with AI, 6,347 members (December 2026)
+- [Free Slides: Vibe Coding from Zero](https://www.vista.tw/books/vibecoding/slides): Online companion slides for the book, ready to browse
 
 ### [Stage 08 · AI Agents and Claude Code](../stations/08-agent.md)
 
-- [Before You Let AI Act, Write It a Brief](https://www.vista.tw/blog/brief-ai-agent-before-it-acts/): How to state the goal, materials and format before handing a task to an AI agent　⭐
 - [Complete Claude Code Installation Guide](https://slides.vista.tw/claude-code-install-guide/): Step-by-step Claude Code installation, no programming background needed　⭐
+- [Before You Let AI Act, Write It a Brief](https://www.vista.tw/blog/brief-ai-agent-before-it-acts/): How to state the goal, materials and format before handing a task to an AI agent
 - [By the Fifth Time You Do It, Turn It Into a Tool](https://www.vista.tw/blog/turn-repeated-work-into-tools/): Turn a task you repeat for the fifth time into a Claude Code skill
 - [The Next Step for One-Person Companies: An AI Company of None That Runs Like a Team](https://www.vista.tw/blog/ai-unmanned-company/): Uses a morning-briefing butler to show how a company of none works
 - [AI Army Commander Console](https://lab.vista.tw/m/commander/): Set a command philosophy and delegation templates, and download four system files

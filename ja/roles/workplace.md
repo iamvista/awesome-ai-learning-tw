@@ -22,9 +22,9 @@
 - [Claude Code インストール完全ガイド](https://slides.vista.tw/claude-code-install-guide/)：Claude Code のインストールを一歩ずつ解説。プログラミング知識は不要　⭐｜Vista Cheng（鄭緯筌）
 - [Google Gemini Notebook 初心者入門：渡した資料だけを読み、回答には原文の出典が付く](https://slides.vista.tw/gemini-notebook-beginner-guide/)：Gemini Notebook の初心者入門。回答に原文の出典が付く　⭐｜Vista Cheng（鄭緯筌）
 - [AI 能力マップ：5段階のレベル定義](https://empower.tw/map/)：AI Beginner から Leader までの5段階の能力を定義　⭐｜Vista Cheng（鄭緯筌）
-- [AI好好用（Facebook グループ）](https://www.facebook.com/groups/aiforselling)：AI ツールと仕事での活用を共有するグループ。メンバー 11.4 万人（2026 年 12 月時点）　⭐｜Vista Cheng（鄭緯筌）
 - [AI サブスク断捨離チェック](https://lab.vista.tw/m/sub-detox/)：契約を棚卸しし、継続・様子見・解約を判定｜Vista Cheng（鄭緯筌）
 - [AI ペルソナジェネレーター](https://lab.vista.tw/persona/)：対話形式で、複数の AI 分身の設定を作成｜Vista Cheng（鄭緯筌）
+- [一人で、チームとして生きる：10分で複数の AI 分身を設定できる「AI ペルソナジェネレーター」を作った](https://www.vista.tw/blog/ai-persona-generator-guide/)：ツールで複数の AI 分身のペルソナを設定する方法｜Vista Cheng（鄭緯筌）
 
 ## [ステージ 02｜質問の仕方：求めることをはっきり伝える](../stations/02-prompting.md)
 
@@ -39,10 +39,10 @@
 
 - [AI 委任マップ](https://lab.vista.tw/m/delegate/)：仕事を4象限に置き、AI に任せるものと自分で持つものを分ける　⭐｜Vista Cheng（鄭緯筌）
 - [未来を見据えた AI 仕事術（オンラインミニ講座）](https://share.minicoursegenerator.com/yu-jian-wei-lai-de-aigong-zuo-shu-f61ca7)：7章18レッスン。AI を日々の仕事の流れに組み込む　⭐｜Vista Cheng（鄭緯筌）
-- [AI好好用（Facebook グループ）](https://www.facebook.com/groups/aiforselling)：AI ツールと仕事での活用を共有するグループ。メンバー 11.4 万人（2026 年 12 月時点）　⭐｜Vista Cheng（鄭緯筌）
 - [これは任せるべき？ 判定ツール](https://lab.vista.tw/m/handoff/)：8つのサインで、自分でやるか人と AI に任せるかを判断｜Vista Cheng（鄭緯筌）
 - [B2B マーケティングの AI 突破口](https://slides.vista.tw/b2b-ai-marketing/)：B2B チームが AI を個人技からシステムに変える方法｜Vista Cheng（鄭緯筌）
 - [輸出チームはどう AI を使う？ 作業量を半分にする5つの場面](https://www.vista.tw/blog/ai-for-export-teams/)：輸出チームが AI で作業量を半減させる5つの場面｜Vista Cheng（鄭緯筌）
+- [職場サバイバルガイド：AI はあなたを奪わないが、AI ワークフローを持つ人は奪う](https://www.vista.tw/blog/ai-marketing-workflow/)：AI マーケティングのワークフローを作る、職場向け実践ガイド｜Vista Cheng（鄭緯筌）
 
 ## [ステージ 06｜自動化とワークフロー](../stations/06-automation.md)
 
@@ -52,3 +52,66 @@
 - [これは任せるべき？ 判定ツール](https://lab.vista.tw/m/handoff/)：8つのサインで、自分でやるか人と AI に任せるかを判断｜Vista Cheng（鄭緯筌）
 - [何でも自分で抱えない：AI 軍団に仕事を任せる6ステップのワークフロー](https://www.vista.tw/blog/ai-army-delegation-pipeline/)：仕事を AI 軍団に任せるための6ステップのワークフロー｜Vista Cheng（鄭緯筌）
 - [毎日の振り返りが、声をかけてくれるダッシュボードに育つまで：コードを1行も書かない無人会社の記録](https://www.vista.tw/blog/daily-review-pulse-dashboard/)：音声での振り返りを、リマインドするダッシュボードにつなぐ｜Vista Cheng（鄭緯筌）
+
+## ほかのステージの関連リソース
+
+このロールのタグが付いていますが、上のおすすめルートに含まれないステージにあるリソースです。必要なときにご覧ください。
+
+### [ステージ 04｜コンテンツ制作：記事・SNS・動画・画像](../stations/04-content.md)
+
+- [AI っぽさセルフチェッカー：文章を貼って、読み取れる AI 調を見つける](https://writers.tw/tools/ai-taste-check/)：台湾の用字、半角句読点、AI 調の型を一文ずつ点検　⭐｜Vista Cheng（鄭緯筌）
+- [video-notes：YouTube 動画を要点ノートと文字起こしに](https://github.com/iamvista/video-notes)：動画を要点と文字起こしにする Claude Code スキル｜Vista Cheng（鄭緯筌）
+- [中国語執筆の「AI っぽさ」消しチェックリスト](https://writers.tw/#checklist)：初稿や AI での推敲の後に、項目ごとに確認できる無料のリスト｜Vista Cheng（鄭緯筌）
+- [リソースライブラリ：36の中国語執筆ツール](https://writers.tw/resources/)：執筆の6段階別に、中国語執筆ツール36点を整理｜Vista Cheng（鄭緯筌）
+- [書き出しリメイク・ツール：型どおりの出だしを見つけて、具体的に書き直す](https://writers.tw/tools/opening-remix/)：型どおりの書き出しと接続詞を照合し、具体的な書き直しの方向を示す｜Vista Cheng（鄭緯筌）
+- [名言抽出ツール：長文から、単独で発信できる一文を拾う](https://writers.tw/tools/quote-harvest/)：長文から SNS 向きの候補の一文を、サイン順に並べる｜Vista Cheng（鄭緯筌）
+- [原稿のリズムマップ：長さだけでなく、文のリズムを見る](https://writers.tw/tools/rhythm-map/)：文と段落の長さの分布を描き、リズムが揃いすぎていないか確認｜Vista Cheng（鄭緯筌）
+- [writers.tw ツールコーナー：執筆のための6つのブラウザツール](https://writers.tw/tools/)：執筆の6段階別に分けた無料ツール。ローカルで動作しアップロードなし｜Vista Cheng（鄭緯筌）
+
+### [ステージ 05｜学習とナレッジ管理](../stations/05-knowledge.md)
+
+- [アウトプットノート・ツール](https://lab.vista.tw/m/output-note/)：アウトプットノートの4ステップで、読んだ本を行動に変える｜Vista Cheng（鄭緯筌）
+- [Claude Code × Anytype：職場の第二の脳を作る](https://slides.vista.tw/claude-code-anytype/)：Claude Code と Anytype で第二の脳を作る｜Vista Cheng（鄭緯筌）
+- [ノートが返事をし始めたら：Claude × Anytype の9つの活用法で、第二の脳を考える仕事仲間に](https://www.vista.tw/blog/claude-anytype-notes-that-talk-back/)：Claude と Anytype をつなぐ、仕事での9つの使い方｜Vista Cheng（鄭緯筌）
+- [Claude にノートを読ませる：会社員のための Anytype × MCP 第二の脳入門](https://www.vista.tw/blog/claude-read-your-notes-anytype-mcp-guide/)：初心者が Claude を Anytype につなぐ入門手順｜Vista Cheng（鄭緯筌）
+- [第二の脳の次の一歩：Obsidian と Anytype に MCP を入れる](https://www.vista.tw/blog/mcp-second-brain-obsidian-anytype/)：Obsidian と Anytype に MCP を入れる方法｜Vista Cheng（鄭緯筌）
+- [Anytype を使ってみて：Claude と組み合わせ、AI で動く第二の脳を作ってノートを生きたものに](https://www.vista.tw/blog/anytype-claude-second-brain/)：Anytype と Claude で第二の脳を作る｜Vista Cheng（鄭緯筌）
+- [「頑張って読む」のはもうやめよう。AI が読書効率と知識の吸収を書き換えている](https://www.vista.tw/blog/ai-reading-revolution/)：AI で今の時代に合う読書と吸収の仕組みを作る｜Vista Cheng（鄭緯筌）
+- [AI ノートは速いだけではない。長期的な強みを作る秘密兵器](https://www.vista.tw/blog/ai-note-taking-is-not-only-fast-but/)：AI ノートで長期的な強みを積み上げる方法｜Vista Cheng（鄭緯筌）
+- [Gemini Notebook 進化ガイド：ノートツールから音声学習コーチへ、自分だけの AI スタジオを作る](https://www.vista.tw/blog/notebooklm-evolution-guide-from-note-taking-tool-to/)：Gemini Notebook をノートから音声学習まで使う方法｜Vista Cheng（鄭緯筌）
+
+### [ステージ 07｜AI で小さなツールを作る（Vibe Coding）](../stations/07-vibe-coding.md)
+
+- [ゼロから学ぶ Vibe Coding（オンラインミニ講座）](https://share.minicoursegenerator.com/category/c/e441a757-2035-4ef2-a513-7c7ec06ed5f6)：5章21レッスン。要件の伝え方、デバッグから公開まで　⭐｜Vista Cheng（鄭緯筌）
+- [2027年の Vibe Coding：誰もが作れるようになった後、差はどこに出るのか](https://builder.tw/blog/vibe-coding-2027-trends/)：Vibe Coding の4つのトレンドと、1つの練習法を整理｜Vista Cheng（鄭緯筌）
+- [Web デザインの「AI っぽさ」チェッカー](https://lab.vista.tw/taste-check/)：URL を入力し、10のルールで Web デザインの AI っぽさを点検｜Vista Cheng（鄭緯筌）
+- [Vibe Coding で作ったものが、なぜデモ止まりなのか？](https://builder.tw/blog/vibe-coding-demo-to-product/)：週末の練習で、おもちゃとプロダクトを分ける4つの問い｜Vista Cheng（鄭緯筌）
+- [あなたのアイデア、AI は作れる？ 会社員が Vibe Coding を独学する心得](https://slides.vista.tw/vibe-coding-idea-alignment/)：作ったものが頭の中と違う理由と、CLEAR の点検項目｜Vista Cheng（鄭緯筌）
+- [Vibe Coding の始め方：非エンジニアが最初の使えるシステムを作る。難しいのは技術ではない](https://builder.tw/blog/vibe-coding-first-usable-system/)：要件を具体化する方法と、決済・個人情報・引き継ぎの問題｜Vista Cheng（鄭緯筌）
+- [ゼロから学ぶ Vibe Coding：新刊の補足教材](https://slides.vista.tw/vibe-coding-book-companion/)：『零基礎學 Vibe Coding』の補足教材スライド｜Vista Cheng（鄭緯筌）
+- [勢い任せのコーディングから、規律あるエージェントエンジニアリングへ：2026年 Vibe Coding 進化ガイド](https://builder.tw/blog/vibe-coding-to-agentic-engineering-2026/)：Agentic Engineering の採用データと事例を整理｜Vista Cheng（鄭緯筌）
+- [Vibe Coding プロジェクト選びツール](https://lab.vista.tw/m/first-build/)：3つの質問に答え、最初の Vibe Coding プロジェクトを選ぶ｜Vista Cheng（鄭緯筌）
+- [4時間で、後龍の人たちが自分たちの公式サイトを作った](https://www.vista.tw/blog/houlong-vibe-coding/)：未経験の受講者が4時間で自分のサイトを作った講座の記録｜Vista Cheng（鄭緯筌）
+- [ある弁護士の2.5時間：「プログラムは自分に関係ない」から、自分の手でサイトを公開するまで](https://www.vista.tw/blog/vibe-coding-lawyer-website/)：非エンジニアが2.5時間でサイトを公開するまでの過程｜Vista Cheng（鄭緯筌）
+- [マーケターの頭に、ようやく手が追いついた：Vibe Coding でアイデアを当日に公開作品へ](https://www.vista.tw/blog/marketer-vibe-coding/)：マーケターが Vibe Coding でアイデアを当日に公開する｜Vista Cheng（鄭緯筌）
+- [Google Antigravity 完全攻略](https://slides.vista.tw/google-antigravity-guide/)：Google Antigravity の機能と使い始め方を紹介｜Vista Cheng（鄭緯筌）
+- [AI エージェント時代を迎える：大学生・大学院生のための Vibe Coding 入門](https://slides.vista.tw/campus-ai-agent-2026/)：学生向けの AI エージェントと Vibe Coding の入門｜Vista Cheng（鄭緯筌）
+- [Vibe Coding でイベント申込システムを作る：非エンジニアの実開発レビュー](https://www.vista.tw/blog/vibe-coding-build-event-registration/)：非エンジニアが Vibe Coding でイベント申込システムを作った｜Vista Cheng（鄭緯筌）
+- [Vibe Coding：プログラムが書けなくても、自然言語でデジタル作品を作れる](https://www.vista.tw/blog/vibe-coding-natural-language-creation/)：コードを書かず、自然言語でデジタル作品を作る｜Vista Cheng（鄭緯筌）
+- [Vibe Coding ガイド：非エンジニアが、アイデアから公開まで](https://builder.tw/guides/)：Vibe Coding の定義、テーマ選び、ツール選び、検収を解説｜Vista Cheng（鄭緯筌）
+- [MVP 選びツール：最初の AI 作品は何を作るべき？](https://builder.tw/quiz/)：6つの質問に答え、最初に作るものの設計図を入手｜Vista Cheng（鄭緯筌）
+- [Builder パス：ゼロから最初の AI 作品を作る](https://empower.tw/paths/builder/)：Builder パスの4段階。各段階が作品で締めくくられる｜Vista Cheng（鄭緯筌）
+- [Vibe Coding 實戰社群（Facebook グループ）](https://www.facebook.com/groups/vibecoding.club)：AI でウェブサイトや小さなツールを作る実践グループ。メンバー 6,347 人（2026 年 12 月時点）｜Vista Cheng（鄭緯筌）
+- [無料の解説スライド：ゼロから学ぶ Vibe Coding](https://www.vista.tw/books/vibecoding/slides)：書籍に対応したオンライン解説スライドで、そのまま閲覧可能｜Vista Cheng（鄭緯筌）
+
+### [ステージ 08｜AI エージェントと Claude Code](../stations/08-agent.md)
+
+- [AI に動いてもらう前に、依頼書を書いておく](https://www.vista.tw/blog/brief-ai-agent-before-it-acts/)：AI エージェントに任せる前に、目的・材料・形式を書き出す方法｜Vista Cheng（鄭緯筌）
+- [Claude Code で8人の秘書チームを作った](https://www.vista.tw/blog/ai-secretary-team/)：Claude Code で8人の仮想秘書チームを組む方法｜Vista Cheng（鄭緯筌）
+- [Claude Code はエンジニア専用ではない：ナレッジワーカーが驚く5つの実践的な使い方](https://www.vista.tw/blog/claude-code-for-knowledge-workers/)：ナレッジワーカーが Claude Code を使う5つの実践例｜Vista Cheng（鄭緯筌）
+
+### [ステージ 09｜チームと教育現場への導入](../stations/09-adoption.md)
+
+- [買ったのに誰も使わない時は：Moderna はまず自前で使える版を作り、そのうえで良いものを買った](https://inno.tw/teardowns/moderna-adoption-first/)：AI プロジェクトの定着率と、Moderna のやり方を論じる｜Vista Cheng（鄭緯筌）
+- [同じ AI メモ、2つの結末：Shopify と Duolingo](https://inno.tw/teardowns/shopify-duolingo-ai-memo/)：2社の AI 方針メモが、なぜ違う結果になったかを比較｜Vista Cheng（鄭緯筌）
+- [イノベーションを分解する：持ち帰れる6つの方法（オンライン講座）](https://share.minicoursegenerator.com/category/c/d9a8dee7-0f12-4cc2-a448-9b78ab2ef47c)：13の事例から、実行できる6つのイノベーション手法を再現｜Vista Cheng（鄭緯筌）

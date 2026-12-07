@@ -58,16 +58,16 @@ Every resource credits its source. AI trainers with free public learning resourc
 **Not sure where to begin? Try these first:**
 
 <!-- BEGIN:featured -->
-- [Before You Let AI Act, Write It a Brief](https://www.vista.tw/blog/brief-ai-agent-before-it-acts/): How to state the goal, materials and format before handing a task to an AI agent　⭐ | Vista Cheng (鄭緯筌)
 - [Forwarded Message Fact-Checker](https://lab.vista.tw/factcheck/): Trace the source of a forwarded message using the SIFT method　⭐ | Vista Cheng (鄭緯筌)
 - [AI Delegation Map](https://lab.vista.tw/m/delegate/): Sort work into four quadrants to see what to give AI and what to keep　⭐ | Vista Cheng (鄭緯筌)
 - [Complete Claude Code Installation Guide](https://slides.vista.tw/claude-code-install-guide/): Step-by-step Claude Code installation, no programming background needed　⭐ | Vista Cheng (鄭緯筌)
 - [Prompt Skeleton Builder](https://lab.vista.tw/prompt-skeleton/): Fill in role, task, context and format, and compare prompts before and after　⭐ | Vista Cheng (鄭緯筌)
-- [Vibe Coding Project Picker](https://lab.vista.tw/m/first-build/): Answer three questions to pick a suitable first Vibe Coding project　⭐ | Vista Cheng (鄭緯筌)
 - [Better Question Maker](https://lab.vista.tw/m/good-question/): Paste your original question and improve it into a better AI prompt in three steps　⭐ | Vista Cheng (鄭緯筌)
 - [Google Gemini Notebook for Beginners: It Reads Only What You Give It, and Every Answer Cites the Source](https://slides.vista.tw/gemini-notebook-beginner-guide/): Gemini Notebook for beginners, with answers cited to the original text　⭐ | Vista Cheng (鄭緯筌)
 - [AI Work Skills for the Future (Online Mini Course)](https://share.minicoursegenerator.com/yu-jian-wei-lai-de-aigong-zuo-shu-f61ca7): Seven chapters, 18 lessons on bringing AI into your daily workflow　⭐ | Vista Cheng (鄭緯筌)
 - [Vibe Coding from Zero (Online Mini Course)](https://share.minicoursegenerator.com/category/c/e441a757-2035-4ef2-a513-7c7ec06ed5f6): Five chapters, 21 lessons, from describing needs and debugging to deployment　⭐ | Vista Cheng (鄭緯筌)
+- [AI Skills Map: Full Definitions of Five Levels](https://empower.tw/map/): Defines five levels, from AI Beginner to Leader　⭐ | Vista Cheng (鄭緯筌)
+- [AI Tone Self-Check: Paste Text and Catch the Telltale AI Voice](https://writers.tw/tools/ai-taste-check/): Checks sentence by sentence for Taiwan usage, half-width punctuation and AI patterns　⭐ | Vista Cheng (鄭緯筌)
 <!-- END:featured -->
 
 ---

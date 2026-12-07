@@ -25,7 +25,7 @@
 
 ## 社区
 
-- [AI好好用（脸书社团）](https://www.facebook.com/groups/aiforselling)：交流 AI 工具与工作应用的社团，会员 11.4 万人（2026 年 12 月）　⭐｜Vista Cheng（郑纬筌）
+- [AI好好用（脸书社团）](https://www.facebook.com/groups/aiforselling)：交流 AI 工具与工作应用的社团，会员 11.4 万人（2026 年 12 月）｜Vista Cheng（郑纬筌）
 
 ## 演示文稿
 

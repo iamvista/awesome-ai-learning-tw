@@ -22,9 +22,9 @@
 - [Claude Code 完全安装指南](https://slides.vista.tw/claude-code-install-guide/)：一步步教你安装 Claude Code，不需程序基础　⭐｜Vista Cheng（郑纬筌）
 - [Google Gemini Notebook 新手入门：只读你给的数据，回答都附原文引注](https://slides.vista.tw/gemini-notebook-beginner-guide/)：Gemini Notebook 新手入门，回答附原文引注　⭐｜Vista Cheng（郑纬筌）
 - [AI 能力地图：五个等级的完整定义](https://empower.tw/map/)：定义 AI Beginner 到 Leader 五级能力　⭐｜Vista Cheng（郑纬筌）
-- [AI好好用（脸书社团）](https://www.facebook.com/groups/aiforselling)：交流 AI 工具与工作应用的社团，会员 11.4 万人（2026 年 12 月）　⭐｜Vista Cheng（郑纬筌）
 - [AI 订阅断舍离体检](https://lab.vista.tw/m/sub-detox/)：盘点订阅，判出该留用、观察或砍掉｜Vista Cheng（郑纬筌）
 - [AI 人格产生器](https://lab.vista.tw/persona/)：对话式导引，产出多重 AI 分身设置｜Vista Cheng（郑纬筌）
+- [一个人，活成一支团队：我做了一个「AI 人格产生器」，10 分钟帮你设置好多重 AI 分身](https://www.vista.tw/blog/ai-persona-generator-guide/)：用工具设置多重 AI 分身人格｜Vista Cheng（郑纬筌）
 
 ## [第 02 站｜提问：把需求说清楚](../stations/02-prompting.md)
 
@@ -39,10 +39,10 @@
 
 - [AI 委派地图](https://lab.vista.tw/m/delegate/)：把工作放进四象限，分出该交给 AI 或自己留　⭐｜Vista Cheng（郑纬筌）
 - [预见未来的 AI 工作术（在线迷你课）](https://share.minicoursegenerator.com/yu-jian-wei-lai-de-aigong-zuo-shu-f61ca7)：七章十八课，把 AI 接进日常工作流程　⭐｜Vista Cheng（郑纬筌）
-- [AI好好用（脸书社团）](https://www.facebook.com/groups/aiforselling)：交流 AI 工具与工作应用的社团，会员 11.4 万人（2026 年 12 月）　⭐｜Vista Cheng（郑纬筌）
 - [这事该不该交出去](https://lab.vista.tw/m/handoff/)：用八个信号判断事情该自己做或交给人与 AI｜Vista Cheng（郑纬筌）
 - [B2B 行销的 AI 突围](https://slides.vista.tw/b2b-ai-marketing/)：B2B 行销团队如何把 AI 从个人技巧变成系统｜Vista Cheng（郑纬筌）
 - [外销团队怎么用 AI？把工作量减半的 5 个情境](https://www.vista.tw/blog/ai-for-export-teams/)：外销团队用 AI 减半工作量的五个情境｜Vista Cheng（郑纬筌）
+- [职场自救指南：AI 不会取代你，但拥有 AI 工作流的人会](https://www.vista.tw/blog/ai-marketing-workflow/)：创建 AI 行销工作流的职场实战指南｜Vista Cheng（郑纬筌）
 
 ## [第 06 站｜自动化与工作流程](../stations/06-automation.md)
 
@@ -52,3 +52,66 @@
 - [这事该不该交出去](https://lab.vista.tw/m/handoff/)：用八个信号判断事情该自己做或交给人与 AI｜Vista Cheng（郑纬筌）
 - [别再什么都自己扛：把工作交给 AI 军团的六步工作流](https://www.vista.tw/blog/ai-army-delegation-pipeline/)：把工作交给 AI 军团的六步工作流｜Vista Cheng（郑纬筌）
 - [每日覆盘如何长成一座会回头提醒我的仪表板：我一进程式都没写的无人公司实录](https://www.vista.tw/blog/daily-review-pulse-dashboard/)：语音覆盘如何接成会提醒人的仪表板｜Vista Cheng（郑纬筌）
+
+## 其他站的相关资源
+
+以下资源带有这个身分标签，但所在的站不在上面的建议路在线，需要时再翻。
+
+### [第 04 站｜内容创作：文章、社区、影音与图像](../stations/04-content.md)
+
+- [AI 味自检器：粘贴文字，抓出读得出来的 AI 腔](https://writers.tw/tools/ai-taste-check/)：逐句检查台湾用字、半角标点与 AI 腔套路　⭐｜Vista Cheng（郑纬筌）
+- [video-notes：YouTube 视频转重点笔记与逐字稿](https://github.com/iamvista/video-notes)：Claude Code skill，视频转重点与逐字稿｜Vista Cheng（郑纬筌）
+- [中文写作去 AI 味检查表](https://writers.tw/#checklist)：完成初稿或 AI 润饰后逐项检查的免费清单｜Vista Cheng（郑纬筌）
+- [资源库：36 项中文写作工具](https://writers.tw/resources/)：依写作六阶段整理三十六项中文写作工具｜Vista Cheng（郑纬筌）
+- [开场白改造器：抓出公式化起手式，换一个具体的改法](https://writers.tw/tools/opening-remix/)：比对套路开场与连接词，给具体改写方向｜Vista Cheng（郑纬筌）
+- [金句萃取器：从长文抓出适合单独拿出来发的句子](https://writers.tw/tools/quote-harvest/)：依信号排序长文中适合发社区的候选句｜Vista Cheng（郑纬筌）
+- [稿件节奏图：看见句子长短的节奏，不是只看长度](https://writers.tw/tools/rhythm-map/)：画出句子与段落长度分布，看节奏是否太整齐｜Vista Cheng（郑纬筌）
+- [writers.tw 工具区：六个写作用浏览器工具](https://writers.tw/tools/)：依写作六阶段分类的免费工具，本地运行不上传｜Vista Cheng（郑纬筌）
+
+### [第 05 站｜学习与知识管理](../stations/05-knowledge.md)
+
+- [输出笔记器](https://lab.vista.tw/m/output-note/)：用输出笔记四步，把读过的书转成行动｜Vista Cheng（郑纬筌）
+- [Claude Code × Anytype：打造职场第二大脑](https://slides.vista.tw/claude-code-anytype/)：用 Claude Code 与 Anytype 建第二大脑｜Vista Cheng（郑纬筌）
+- [当笔记开始回话：9 个 Claude × Anytype 妙用，把第二大脑变成会思考的工作伙伴](https://www.vista.tw/blog/claude-anytype-notes-that-talk-back/)：Claude 串接 Anytype 的九个职场用法｜Vista Cheng（郑纬筌）
+- [让 Claude 读懂你的笔记：写给上班族的 Anytype × MCP 第二大脑入门指南](https://www.vista.tw/blog/claude-read-your-notes-anytype-mcp-guide/)：新手把 Claude 串上 Anytype 的入门步骤｜Vista Cheng（郑纬筌）
+- [第二大脑的下一步：替 Obsidian 与 Anytype 装上 MCP](https://www.vista.tw/blog/mcp-second-brain-obsidian-anytype/)：替 Obsidian 与 Anytype 装上 MCP｜Vista Cheng（郑纬筌）
+- [Anytype 使用心得：搭配 Claude 打造 AI 驱动的第二大脑，让笔记活起来](https://www.vista.tw/blog/anytype-claude-second-brain/)：Anytype 搭配 Claude 打造第二大脑｜Vista Cheng（郑纬筌）
+- [别再「努力读书」了，AI 正在改写你的阅读效率与知识吸收方式](https://www.vista.tw/blog/ai-reading-revolution/)：用 AI 创建适合现在的阅读与吸收系统｜Vista Cheng（郑纬筌）
+- [AI 笔记除了快，更是帮你创建长期优势的秘密武器](https://www.vista.tw/blog/ai-note-taking-is-not-only-fast-but/)：用 AI 笔记累积长期优势的做法｜Vista Cheng（郑纬筌）
+- [Gemini Notebook 进化指南：从笔记工具到语音学习教练，打造你的 AI 智能工作室](https://www.vista.tw/blog/notebooklm-evolution-guide-from-note-taking-tool-to/)：Gemini Notebook 从笔记到语音学习的用法｜Vista Cheng（郑纬筌）
+
+### [第 07 站｜用 AI 做出小工具（Vibe Coding）](../stations/07-vibe-coding.md)
+
+- [零基础学 Vibe Coding（在线迷你课）](https://share.minicoursegenerator.com/category/c/e441a757-2035-4ef2-a513-7c7ec06ed5f6)：五章二十一课，从需求描述、调试走到部署上线　⭐｜Vista Cheng（郑纬筌）
+- [2027 年的 Vibe Coding：当人人都做得出东西之后，差距会出现在哪里](https://builder.tw/blog/vibe-coding-2027-trends/)：整理四个 Vibe Coding 趋势与一套练习方法｜Vista Cheng（郑纬筌）
+- [网页设计 AI 味健检器](https://lab.vista.tw/taste-check/)：输入网址，用十条规则检查网页设计的 AI 味｜Vista Cheng（郑纬筌）
+- [你用 Vibe Coding 做的东西，为什么只能当 Demo？](https://builder.tw/blog/vibe-coding-demo-to-product/)：用一个周末练习，分辨玩具与产品的四个问题｜Vista Cheng（郑纬筌）
+- [你的点子，AI 做得出来吗？职场人士自学 Vibe Coding 的心法](https://slides.vista.tw/vibe-coding-idea-alignment/)：谈为何做出来的东西与脑中不同，附 CLEAR 检查环节｜Vista Cheng（郑纬筌）
+- [Vibe Coding 怎么开始：非工程师做出第一个能用的系统，难的不是技术](https://builder.tw/blog/vibe-coding-first-usable-system/)：谈把需求讲具体，以及金流、个资与交接问题｜Vista Cheng（郑纬筌）
+- [零基础学 Vibe Coding：新书补充教材](https://slides.vista.tw/vibe-coding-book-companion/)：《零基础学 Vibe Coding》的补充教材演示文稿｜Vista Cheng（郑纬筌）
+- [从凭感觉写程序，到有纪律的 Agent 工程：2026 年 Vibe Coding 全面进化指南](https://builder.tw/blog/vibe-coding-to-agentic-engineering-2026/)：整理 Agentic Engineering 采用数据与案例｜Vista Cheng（郑纬筌）
+- [Vibe Coding 选案器](https://lab.vista.tw/m/first-build/)：回答三题，挑出适合的第一个 Vibe Coding 项目｜Vista Cheng（郑纬筌）
+- [四个小时，后龙的乡亲亲手做出了自己的官网](https://www.vista.tw/blog/houlong-vibe-coding/)：零基础学员四小时做出自己官网的课堂纪录｜Vista Cheng（郑纬筌）
+- [一位律师的 2.5 小时：从「写程序跟我无关」到亲手让网站正式上线](https://www.vista.tw/blog/vibe-coding-lawyer-website/)：非工程师用 2.5 小时让网站上线的过程｜Vista Cheng（郑纬筌）
+- [行销人的脑袋，终于追得上你的手：用 Vibe Coding 把点子当天变成上线作品](https://www.vista.tw/blog/marketer-vibe-coding/)：行销人用 Vibe Coding 把点子当天上线｜Vista Cheng（郑纬筌）
+- [Google Antigravity 完全攻略](https://slides.vista.tw/google-antigravity-guide/)：介绍 Google Antigravity 的功能与上手方式｜Vista Cheng（郑纬筌）
+- [拥抱 AI Agent 时代：大学生与研究生的 vibe coding 入门](https://slides.vista.tw/campus-ai-agent-2026/)：给学生的 AI Agent 与 Vibe Coding 入门｜Vista Cheng（郑纬筌）
+- [用 Vibe Coding 打造活动报名系统：一个非工程师的真实开发覆盘](https://www.vista.tw/blog/vibe-coding-build-event-registration/)：非工程师用 Vibe Coding 做活动报名系统｜Vista Cheng（郑纬筌）
+- [Vibe Coding：不会写程序也没关系，用自然语言打造你的数字作品](https://www.vista.tw/blog/vibe-coding-natural-language-creation/)：不写程序，用自然语言做出数字作品｜Vista Cheng（郑纬筌）
+- [Vibe Coding 指南：非工程师从想法到上线](https://builder.tw/guides/)：说明 Vibe Coding 的定义、选题、工具选择与验收｜Vista Cheng（郑纬筌）
+- [MVP 选题器：你的第一个 AI 作品该做什么？](https://builder.tw/quiz/)：回答六个问题，得到第一版该做什么的建造蓝图｜Vista Cheng（郑纬筌）
+- [Builder 路径：从零做出第一个 AI 作品](https://empower.tw/paths/builder/)：Builder 路径四阶段，每阶段以作品收尾｜Vista Cheng（郑纬筌）
+- [Vibe Coding 实战社区（脸书社团）](https://www.facebook.com/groups/vibecoding.club)：交流用 AI 做出网站与小工具的实作社团，会员 6,347 人（2026 年 12 月）｜Vista Cheng（郑纬筌）
+- [免费教学演示文稿：零基础学 Vibe Coding](https://www.vista.tw/books/vibecoding/slides)：书籍配套的在线教学演示文稿，可直接翻阅｜Vista Cheng（郑纬筌）
+
+### [第 08 站｜AI Agent 与 Claude Code](../stations/08-agent.md)
+
+- [让 AI 动手之前，先写好交办单](https://www.vista.tw/blog/brief-ai-agent-before-it-acts/)：交办 AI Agent 前，先写目标、材料、格式的做法｜Vista Cheng（郑纬筌）
+- [我用 Claude Code 帮自己组了一个 8 人秘书团队](https://www.vista.tw/blog/ai-secretary-team/)：用 Claude Code 组八人虚拟秘书团队｜Vista Cheng（郑纬筌）
+- [Claude Code 不只是工程师的工具：五个让知识工作者惊艳的实战用法](https://www.vista.tw/blog/claude-code-for-knowledge-workers/)：知识工作者用 Claude Code 的五个实战用法｜Vista Cheng（郑纬筌）
+
+### [第 09 站｜导入团队与教学现场](../stations/09-adoption.md)
+
+- [买了没人用怎么办：Moderna 先自己做了一个堪用的版本，才去买好用的](https://inno.tw/teardowns/moderna-adoption-first/)：谈 AI 项目的采用率与 Moderna 的作法｜Vista Cheng（郑纬筌）
+- [同一份 AI 备忘录，两种下场：Shopify 与 Duolingo](https://inno.tw/teardowns/shopify-duolingo-ai-memo/)：比较两家公司 AI 政策备忘录的不同下场｜Vista Cheng（郑纬筌）
+- [拆解创新：六个可以带走的方法（在线课）](https://share.minicoursegenerator.com/category/c/d9a8dee7-0f12-4cc2-a448-9b78ab2ef47c)：用十三个案例还原成六个可运行的创新方法｜Vista Cheng（郑纬筌）

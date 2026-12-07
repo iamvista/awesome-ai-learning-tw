@@ -15,8 +15,8 @@
 ## 無料ツール
 
 - [転送情報ファクトチェッカー](https://lab.vista.tw/factcheck/)：SIFT の検証法で、転送された情報の出どころを追う　⭐｜Vista Cheng（鄭緯筌）
-- [AI 協働の境界カード](https://researcher.tw/tools/ai-boundary/)：8つの研究工程を棚卸しし、AI と協働する境界を示す　⭐｜Vista Cheng（鄭緯筌）
 - [報道の公開前リスクセルフチェック](https://lab.vista.tw/prepublish/)：報道内容にチェックを入れ、公開前の法的・倫理的リスクを点検｜Vista Cheng（鄭緯筌）
+- [AI 協働の境界カード](https://researcher.tw/tools/ai-boundary/)：8つの研究工程を棚卸しし、AI と協働する境界を示す｜Vista Cheng（鄭緯筌）
 - [AI 使用の開示と倫理セルフチェック](https://researcher.tw/tools/ai-disclosure/)：AI の使用場面にチェックを入れ、中英の開示声明の草稿を作成｜Vista Cheng（鄭緯筌）
 - [執筆の AI 境界カード：8つの段階で、どこまで AI に任せるか](https://writers.tw/tools/writing-boundary/)：執筆の8段階で AI に任せる度合いを示し、プロフィールを作成｜Vista Cheng（鄭緯筌）
 

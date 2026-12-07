@@ -14,8 +14,7 @@
       "student"
     ],
     "desc": "交辦 AI Agent 前，先寫目標、材料、格式的做法",
-    "date": "2026-12-03",
-    "featured": true
+    "date": "2026-12-03"
   },
   {
     "id": "post-turn-repeated-work-into-tools",
@@ -1196,7 +1195,8 @@
     ],
     "roles": [
       "workplace",
-      "student"
+      "student",
+      "teacher"
     ],
     "desc": "用 AI 工具摘要與整理講座內容",
     "date": "2025-10-26"
@@ -1277,7 +1277,8 @@
       "03"
     ],
     "roles": [
-      "workplace"
+      "workplace",
+      "teacher"
     ],
     "desc": "用 AI 協助簡報的說服與故事設計",
     "date": "2025-03-31"
@@ -1484,8 +1485,7 @@
       "workplace",
       "creator"
     ],
-    "desc": "書籍配套的線上教學簡報，可直接翻閱",
-    "featured": true
+    "desc": "書籍配套的線上教學簡報，可直接翻閱"
   },
   {
     "id": "book-vibecoding",
@@ -1947,7 +1947,8 @@
     "roles": [
       "workplace",
       "student",
-      "creator"
+      "creator",
+      "teacher"
     ],
     "desc": "貼上原本的問題，三步改造成更好的 AI 提問",
     "date": "2026-07-02",
@@ -2034,8 +2035,7 @@
       "creator"
     ],
     "desc": "回答三題，挑出適合的第一個 Vibe Coding 專案",
-    "date": "2026-07-11",
-    "featured": true
+    "date": "2026-07-11"
   },
   {
     "id": "lab-sub-detox",
@@ -2147,7 +2147,8 @@
       "02"
     ],
     "roles": [
-      "workplace"
+      "workplace",
+      "teacher"
     ],
     "desc": "補齊角色、任務、脈絡、格式，對照提示詞前後差異",
     "date": "2026-07-23",
@@ -3244,8 +3245,7 @@
       "student",
       "teacher"
     ],
-    "desc": "盤點八個研究環節，標出 AI 協作的界線",
-    "featured": true
+    "desc": "盤點八個研究環節，標出 AI 協作的界線"
   },
   {
     "id": "rtool-ai-disclosure",
@@ -3430,8 +3430,7 @@
       "creator",
       "owner"
     ],
-    "desc": "交流 AI 工具與工作應用的社團，會員 11.4 萬人（2026 年 12 月）",
-    "featured": true
+    "desc": "交流 AI 工具與工作應用的社團，會員 11.4 萬人（2026 年 12 月）"
   },
   {
     "id": "fb-group-vibecoding-club",

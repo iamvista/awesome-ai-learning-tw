@@ -13,8 +13,8 @@
 ## 免費工具
 
 - [轉傳消息查證器](https://lab.vista.tw/factcheck/)：照 SIFT 查證法追查轉傳消息的來源　⭐｜Vista Cheng（鄭緯筌）
-- [AI 協作界線卡](https://researcher.tw/tools/ai-boundary/)：盤點八個研究環節，標出 AI 協作的界線　⭐｜Vista Cheng（鄭緯筌）
 - [報導發布前風險自檢](https://lab.vista.tw/prepublish/)：勾選報導內容，檢查發布前的法律與倫理風險｜Vista Cheng（鄭緯筌）
+- [AI 協作界線卡](https://researcher.tw/tools/ai-boundary/)：盤點八個研究環節，標出 AI 協作的界線｜Vista Cheng（鄭緯筌）
 - [AI 使用揭露＋倫理自檢](https://researcher.tw/tools/ai-disclosure/)：勾選 AI 使用情境，產出中英文揭露聲明草稿｜Vista Cheng（鄭緯筌）
 - [寫作 AI 界線卡：八個階段，你交出去多少給 AI](https://writers.tw/tools/writing-boundary/)：標出寫作八階段交給 AI 的程度並產出畫像｜Vista Cheng（鄭緯筌）
 

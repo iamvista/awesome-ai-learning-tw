@@ -12,12 +12,12 @@
 
 ## [第 00 站｜先修：AI 的界線、隱私與查證](../stations/00-boundaries.md)
 
-- [AI 協作界線卡](https://researcher.tw/tools/ai-boundary/)：盤點八個研究環節，標出 AI 協作的界線　⭐｜Vista Cheng（鄭緯筌）
 - [AI 給的參考文獻，你點開過幾篇？](https://www.vista.tw/blog/ai-fake-references-check/)：檢查 AI 給的參考文獻是否真實存在｜Vista Cheng（鄭緯筌）
 - [AI 不會讓你變笨，但也不會把你變強：談護腦的 AI 學習法](https://www.vista.tw/blog/ai-learning-not-making-you-dumb/)：避免認知卸載的護腦 AI 學習法｜Vista Cheng（鄭緯筌）
 - [免費課〈分得清〉](https://share.minicoursegenerator.com/ai-38378725)：副駕駛與代寫的分界、三條紅線與揭露寫法｜Vista Cheng（鄭緯筌）
 - [免費課〈做得動〉](https://share.minicoursegenerator.com/-30393949)：AI 結果不對時的診斷紀律與四階段驗證｜Vista Cheng（鄭緯筌）
 - [為什麼通用型 AI 做不了學術研究](https://deck.researcher.tw/decks/ai-academic-pitfalls/)：拆解聊天機器人用於學術研究的結構性風險｜Vista Cheng（鄭緯筌）
+- [博士的 P 不是 prompt：研究生的判斷力保衛戰](https://deck.researcher.tw/decks/phd-not-prompt/)：談思考外包的風險與三個外包判準的百頁簡報｜Vista Cheng（鄭緯筌）
 
 ## [第 02 站｜提問：把需求說清楚](../stations/02-prompting.md)
 
@@ -38,3 +38,26 @@
 
 - [YouTube 逐字稿總是又髒又重複？我用一個早上做了一個乾淨的開源小工具 video-notes](https://www.vista.tw/blog/clean-youtube-transcript-tool/)：Vibe Coding 做乾淨的 YouTube 逐字稿工具｜Vista Cheng（鄭緯筌）
 - [擁抱 AI Agent 時代：大學生與研究生的 vibe coding 入門](https://slides.vista.tw/campus-ai-agent-2026/)：給學生的 AI Agent 與 Vibe Coding 入門｜Vista Cheng（鄭緯筌）
+
+## 其他站的相關資源
+
+以下資源帶有這個身分標籤，但所在的站不在上面的建議路線上，需要時再翻。
+
+### [第 01 站｜起步：選工具、開始跟 AI 對話](../stations/01-getting-started.md)
+
+- [用 Claude Code 寫程式：文組人零基礎完全自學指南（方案、安裝、路線圖）](https://www.vista.tw/blog/claude-code-liberal-arts-guide/)：文組零基礎自學 Claude Code 的方案與路線圖｜Vista Cheng（鄭緯筌）
+- [學習路徑：三條路線，都通往山頂](https://empower.tw/paths/)：Builder、Content、Research 三條路徑｜Vista Cheng（鄭緯筌）
+
+### [第 03 站｜日常工作：寫作、簡報、會議與資料整理](../stations/03-daily-work.md)
+
+- [免費課〈寫得住〉](https://share.minicoursegenerator.com/-25215910)：讓 AI 改稿而不是換掉整篇的三個層級｜Vista Cheng（鄭緯筌）
+- [論文倒推排程](https://researcher.tw/tools/thesis-planner/)：從口試日期倒推各章完成日與每週字數｜Vista Cheng（鄭緯筌）
+
+### [第 04 站｜內容創作：文章、社群、影音與圖像](../stations/04-content.md)
+
+- [漂漂老師 YouTube 頻道](https://www.youtube.com/@piaopiao)：創意設計與 AI 應用教學影片｜漂漂老師（蔡雅琦）
+
+### [第 08 站｜AI Agent 與 Claude Code](../stations/08-agent.md)
+
+- [讓 AI 動手之前，先寫好交辦單](https://www.vista.tw/blog/brief-ai-agent-before-it-acts/)：交辦 AI Agent 前，先寫目標、材料、格式的做法｜Vista Cheng（鄭緯筌）
+- [從零開發文獻搜尋 Skill：給教授與研究生的實作指南](https://deck.researcher.tw/decks/lit-search-skill/)：六步驟打造呼叫學術資料庫 API 的 Skill｜Vista Cheng（鄭緯筌）

@@ -12,12 +12,12 @@
 
 ## [ステージ 00｜準備：AI の限界・プライバシー・事実確認](../stations/00-boundaries.md)
 
-- [AI 協働の境界カード](https://researcher.tw/tools/ai-boundary/)：8つの研究工程を棚卸しし、AI と協働する境界を示す　⭐｜Vista Cheng（鄭緯筌）
 - [AI が挙げた参考文献、何本開いて確かめましたか？](https://www.vista.tw/blog/ai-fake-references-check/)：AI が示した参考文献が実在するかを確かめる方法｜Vista Cheng（鄭緯筌）
 - [AI はあなたを愚かにしないが、強くもしない：脳を守る AI 学習法](https://www.vista.tw/blog/ai-learning-not-making-you-dumb/)：認知の丸投げを避ける、脳を守る AI 学習法｜Vista Cheng（鄭緯筌）
 - [無料講座〈分得清〉（見分ける）](https://share.minicoursegenerator.com/ai-38378725)：副操縦士と代筆の境界、3つのレッドライン、開示の書き方｜Vista Cheng（鄭緯筌）
 - [無料講座〈做得動〉（動かせる）](https://share.minicoursegenerator.com/-30393949)：AI の結果が合わない時の診断の規律と、4段階の検証｜Vista Cheng（鄭緯筌）
 - [汎用 AI では学術研究ができない理由](https://deck.researcher.tw/decks/ai-academic-pitfalls/)：チャットボットを学術研究に使う際の構造的なリスクを分解｜Vista Cheng（鄭緯筌）
+- [博士の P は prompt の P ではない：大学院生の判断力を守る戦い](https://deck.researcher.tw/decks/phd-not-prompt/)：思考の外注のリスクと、3つの外注基準を扱う百枚のスライド｜Vista Cheng（鄭緯筌）
 
 ## [ステージ 02｜質問の仕方：求めることをはっきり伝える](../stations/02-prompting.md)
 
@@ -38,3 +38,26 @@
 
 - [YouTube の文字起こしが汚くて重複だらけ？ 午前中でクリーンなオープンソースツール video-notes を作った](https://www.vista.tw/blog/clean-youtube-transcript-tool/)：Vibe Coding で作った、きれいな YouTube 文字起こしツール｜Vista Cheng（鄭緯筌）
 - [AI エージェント時代を迎える：大学生・大学院生のための Vibe Coding 入門](https://slides.vista.tw/campus-ai-agent-2026/)：学生向けの AI エージェントと Vibe Coding の入門｜Vista Cheng（鄭緯筌）
+
+## ほかのステージの関連リソース
+
+このロールのタグが付いていますが、上のおすすめルートに含まれないステージにあるリソースです。必要なときにご覧ください。
+
+### [ステージ 01｜はじめの一歩：ツールを選び、AI と対話を始める](../stations/01-getting-started.md)
+
+- [Claude Code でプログラミング：文系・ゼロからの完全独学ガイド（プラン、インストール、ロードマップ）](https://www.vista.tw/blog/claude-code-liberal-arts-guide/)：文系の初心者が Claude Code を独学するプランとロードマップ｜Vista Cheng（鄭緯筌）
+- [学習パス：3つのルート、行き先は同じ山頂](https://empower.tw/paths/)：Builder、Content、Research の3つのパス｜Vista Cheng（鄭緯筌）
+
+### [ステージ 03｜日常業務：文章・スライド・会議・資料整理](../stations/03-daily-work.md)
+
+- [無料講座〈寫得住〉（書き切る）](https://share.minicoursegenerator.com/-25215910)：AI に全文を書き換えさせず、推敲させるための3つのレベル｜Vista Cheng（鄭緯筌）
+- [論文の逆算スケジュール](https://researcher.tw/tools/thesis-planner/)：口頭試問の日から、各章の完成日と週ごとの文字数を逆算｜Vista Cheng（鄭緯筌）
+
+### [ステージ 04｜コンテンツ制作：記事・SNS・動画・画像](../stations/04-content.md)
+
+- [漂漂老師の YouTube チャンネル](https://www.youtube.com/@piaopiao)：クリエイティブデザインと AI 活用の解説動画｜漂漂老師（蔡雅琦）
+
+### [ステージ 08｜AI エージェントと Claude Code](../stations/08-agent.md)
+
+- [AI に動いてもらう前に、依頼書を書いておく](https://www.vista.tw/blog/brief-ai-agent-before-it-acts/)：AI エージェントに任せる前に、目的・材料・形式を書き出す方法｜Vista Cheng（鄭緯筌）
+- [文献検索スキルをゼロから開発：教授と大学院生のための実践ガイド](https://deck.researcher.tw/decks/lit-search-skill/)：学術データベースの API を呼ぶスキルを6ステップで作る｜Vista Cheng（鄭緯筌）

@@ -14,14 +14,14 @@
 
 ## Free tools
 
-- [Vibe Coding Project Picker](https://lab.vista.tw/m/first-build/): Answer three questions to pick a suitable first Vibe Coding project　⭐ | Vista Cheng (鄭緯筌)
 - [Web Design "AI Look" Check](https://lab.vista.tw/taste-check/): Enter a URL and check a web design for an AI look with ten rules | Vista Cheng (鄭緯筌)
+- [Vibe Coding Project Picker](https://lab.vista.tw/m/first-build/): Answer three questions to pick a suitable first Vibe Coding project | Vista Cheng (鄭緯筌)
 - [MVP Picker: What Should Your First AI Project Be?](https://builder.tw/quiz/): Answer six questions to get a build blueprint for your first version | Vista Cheng (鄭緯筌)
 
 ## Free courses
 
 - [Vibe Coding from Zero (Online Mini Course)](https://share.minicoursegenerator.com/category/c/e441a757-2035-4ef2-a513-7c7ec06ed5f6): Five chapters, 21 lessons, from describing needs and debugging to deployment　⭐ | Vista Cheng (鄭緯筌)
-- [Free Slides: Vibe Coding from Zero](https://www.vista.tw/books/vibecoding/slides): Online companion slides for the book, ready to browse　⭐ | Vista Cheng (鄭緯筌)
+- [Free Slides: Vibe Coding from Zero](https://www.vista.tw/books/vibecoding/slides): Online companion slides for the book, ready to browse | Vista Cheng (鄭緯筌)
 
 ## Communities
 

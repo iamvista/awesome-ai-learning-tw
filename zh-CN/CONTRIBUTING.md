@@ -2,7 +2,7 @@
 
 谢谢你愿意帮这份地图变得更好。
 
-1. **回报失效链接或过期信息**：[开 issue](https://github.com/iamvista/awesome-ai-learning-tw/issues/new) 告诉我们。
+1. **回报失效链接或过期信息**：[填推荐资源表单](https://github.com/iamvista/awesome-ai-learning-tw/issues/new?template=recommend-resource.yml) 告诉我们。
 2. **推荐一项资源**：开 issue 说明它解决哪一站的什么问题、适合哪种身分。
 3. **更正错字或用语**：直接开 PR。
 4. **申请成为收录作者**：见 [JOIN.md](JOIN.md)，可以用 GitHub 表单或联系表单报名，不需要会写程序。
@@ -18,7 +18,7 @@
 
 想以作者身分被收录，需要同时符合：
 
-- 至少 5 项公开、免费、AI 主题的教学资源（文章、视频、免费课、模板或工具）。
+- 至少 5 项公开、免费、AI 主题的教学资源（文章、视频、免费课、模板或工具）。2026 年 12 月首批受邀作者（钟婷、玉米老师、漂漂老师）不受此门槛限制，之后申请者照标准，见 [JOIN.md](JOIN.md)。
 - 近一年内仍有更新。
 - 由作者本人或其团队报名并提供数据（GitHub 表单、联系表单或 PR 皆可，见 [JOIN.md](JOIN.md)），公开前由作者确认。
 - 付费课程与手册一律只列在 [PRODUCTS.md](PRODUCTS.md) 与各站末尾的「付费延伸」，所有作者（包括维护者）适用同一套规则。

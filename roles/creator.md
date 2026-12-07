@@ -49,3 +49,48 @@
 - [從陌生人到客戶：創作者如何用 AI 自建名單磁鐵與 Email 自動化序列](https://builder.tw/blog/lead-magnet-email-sequence/)：說明名單磁鐵與 Email 序列的自建做法｜Vista Cheng（鄭緯筌）
 - [我讓 AI 接手剪片：半天長出一套「素材進、成片出」的剪輯工作流](https://www.vista.tw/blog/ai-video-editing-workflow/)：讓 AI 接手剪片的素材進成片出工作流｜Vista Cheng（鄭緯筌）
 - [AI 內容產製系統藍圖](https://www.vista.tw/ai-content-system-starter)：一張圖說明五層內容產線與四大敘事框架｜Vista Cheng（鄭緯筌）
+
+## 其他站的相關資源
+
+以下資源帶有這個身分標籤，但所在的站不在上面的建議路線上，需要時再翻。
+
+### [第 01 站｜起步：選工具、開始跟 AI 對話](../stations/01-getting-started.md)
+
+- [Claude Code 完全安裝指南](https://slides.vista.tw/claude-code-install-guide/)：一步步教你安裝 Claude Code，不需程式基礎　⭐｜Vista Cheng（鄭緯筌）
+- [為什麼現在是學習 Claude Code 的最佳時機？](https://www.vista.tw/blog/why-now-best-time-learn-claude-code/)：說明為何現在適合開始學 Claude Code｜Vista Cheng（鄭緯筌）
+- [Vista Cheng YouTube 頻道](https://www.youtube.com/@vistacheng)：Vista 的 YouTube 頻道入口｜Vista Cheng（鄭緯筌）
+- [學習路徑：三條路線，都通往山頂](https://empower.tw/paths/)：Builder、Content、Research 三條路徑｜Vista Cheng（鄭緯筌）
+- [AI好好用（臉書社團）](https://www.facebook.com/groups/aiforselling)：交流 AI 工具與工作應用的社團，會員 11.4 萬人（2026 年 12 月）｜Vista Cheng（鄭緯筌）
+- [AI 好好玩 - AI is Fun!（YouTube 頻道）](https://www.youtube.com/@AIisFunAI)：玉米老師的 AI 教學影片頻道｜玉米老師（黃昱銘）
+- [Vista 電子報](https://iamvista.substack.com/)：Vista 的電子報，在信箱收文章與資源更新｜Vista Cheng（鄭緯筌）
+- [免費資源庫](https://www.vista.tw/resources)：Vista 整理的免費下載資源總索引｜Vista Cheng（鄭緯筌）
+- [AI 實戰應用指南](https://www.vista.tw/topic/ai)：依主題整理 Vista 的 AI 文章入口｜Vista Cheng（鄭緯筌）
+
+### [第 07 站｜用 AI 做出小工具（Vibe Coding）](../stations/07-vibe-coding.md)
+
+- [零基礎學 Vibe Coding（線上迷你課）](https://share.minicoursegenerator.com/category/c/e441a757-2035-4ef2-a513-7c7ec06ed5f6)：五章二十一課，從需求描述、除錯走到部署上線　⭐｜Vista Cheng（鄭緯筌）
+- [自學 Vibe Coding 十個月，我做了 52 個專案](https://www.vista.tw/blog/vibe-coding-ten-months-52-projects/)：十個月自學 Vibe Coding 的專案與時間軸覆盤｜Vista Cheng（鄭緯筌）
+- [我把 800 多份資源，蓋成一座可以逛的島嶼](https://www.vista.tw/blog/vibe-coding-knowledge-islands/)：用 Vibe Coding 把八百份資源做成 3D 群島｜Vista Cheng（鄭緯筌）
+- [2027 年的 Vibe Coding：當人人都做得出東西之後，差距會出現在哪裡](https://builder.tw/blog/vibe-coding-2027-trends/)：整理四個 Vibe Coding 趨勢與一套練習方法｜Vista Cheng（鄭緯筌）
+- [網頁設計 AI 味健檢器](https://lab.vista.tw/taste-check/)：輸入網址，用十條規則檢查網頁設計的 AI 味｜Vista Cheng（鄭緯筌）
+- [零基礎學 Vibe Coding：新書補充教材](https://slides.vista.tw/vibe-coding-book-companion/)：《零基礎學 Vibe Coding》的補充教材簡報｜Vista Cheng（鄭緯筌）
+- [日本偶像轉型記：她連一行程式碼都不懂，卻在十天內做出了整套直播系統](https://builder.tw/blog/karin-live-stream-vibe-coding/)：一位非工程師用 Claude Code 十天做出直播系統｜Vista Cheng（鄭緯筌）
+- [我的 Vibe Coding 點子都是這樣長出來的：40 個 AI 工具背後的四個來源](https://www.vista.tw/blog/vibe-coding-idea-sources/)：整理 Vibe Coding 點子的四個來源｜Vista Cheng（鄭緯筌）
+- [我把兩千多篇文章，煉成一面金句牆：不會寫程式，也能用 Vibe Coding 打造產品](https://www.vista.tw/blog/vibe-coding-quotes-wall/)：用 Vibe Coding 把兩千篇文章做成金句牆｜Vista Cheng（鄭緯筌）
+- [Vibe Coding 選案器](https://lab.vista.tw/m/first-build/)：回答三題，挑出適合的第一個 Vibe Coding 專案｜Vista Cheng（鄭緯筌）
+- [行銷人的腦袋，終於追得上你的手：用 Vibe Coding 把點子當天變成上線作品](https://www.vista.tw/blog/marketer-vibe-coding/)：行銷人用 Vibe Coding 把點子當天上線｜Vista Cheng（鄭緯筌）
+- [Google Antigravity 完全攻略](https://slides.vista.tw/google-antigravity-guide/)：介紹 Google Antigravity 的功能與上手方式｜Vista Cheng（鄭緯筌）
+- [從零開始用 Vibe Coding 打造個人網站：寫作者也能在週末上線自己的數位門面](https://www.vista.tw/blog/vibe-coding-personal-site/)：寫作者用 Vibe Coding 週末上線個人網站｜Vista Cheng（鄭緯筌）
+- [Vibe Coding：不會寫程式也沒關係，用自然語言打造你的數位作品](https://www.vista.tw/blog/vibe-coding-natural-language-creation/)：不寫程式，用自然語言做出數位作品｜Vista Cheng（鄭緯筌）
+- [Vibe Coding 指南：非工程師從想法到上線](https://builder.tw/guides/)：說明 Vibe Coding 的定義、選題、工具選擇與驗收｜Vista Cheng（鄭緯筌）
+- [MVP 選題器：你的第一個 AI 作品該做什麼？](https://builder.tw/quiz/)：回答六個問題，得到第一版該做什麼的建造藍圖｜Vista Cheng（鄭緯筌）
+- [Vibe Coding 實戰社群（臉書社團）](https://www.facebook.com/groups/vibecoding.club)：交流用 AI 做出網站與小工具的實作社團，會員 6,347 人（2026 年 12 月）｜Vista Cheng（鄭緯筌）
+- [免費教學簡報：零基礎學 Vibe Coding](https://www.vista.tw/books/vibecoding/slides)：書籍配套的線上教學簡報，可直接翻閱｜Vista Cheng（鄭緯筌）
+
+### [第 08 站｜AI Agent 與 Claude Code](../stations/08-agent.md)
+
+- [三個月，一個人，一支名為 Claude Code 的軍隊：我怎麼用 AI 蓋出一整季的事業地基](https://www.vista.tw/blog/claude-code-army-three-months/)：一個人用 Claude Code 三個月建事業地基｜Vista Cheng（鄭緯筌）
+
+### [第 09 站｜導入團隊與教學現場](../stations/09-adoption.md)
+
+- [無人公司診斷：七題看出你的下一步](https://learn.vista.tw/diagnose)：七題自評定位、交付、信任、變現與續航｜Vista Cheng（鄭緯筌）

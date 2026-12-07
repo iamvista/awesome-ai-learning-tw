@@ -19,11 +19,11 @@ Suggested route: Stage 00 → Stage 03 → Stage 06 → Stage 08 → Stage 09
 ## [Stage 03 · Everyday Work: Writing, Slides, Meetings and Organizing Information](../stations/03-daily-work.md)
 
 - [AI Delegation Map](https://lab.vista.tw/m/delegate/): Sort work into four quadrants to see what to give AI and what to keep　⭐ | Vista Cheng (鄭緯筌)
-- [AI好好用 (Facebook group)](https://www.facebook.com/groups/aiforselling): A group for sharing AI tools and workplace uses, 114,000 members (December 2026)　⭐ | Vista Cheng (鄭緯筌)
 - [Should You Hand This Off?](https://lab.vista.tw/m/handoff/): Use eight signals to decide whether to do it yourself or hand it to people or AI | Vista Cheng (鄭緯筌)
 - [Morning Idea Monetizer](https://lab.vista.tw/m/morning-idea/): Break an idea noted in the morning into a three-tier product ladder | Vista Cheng (鄭緯筌)
 - [Breaking Through in B2B Marketing with AI](https://slides.vista.tw/b2b-ai-marketing/): How B2B marketing teams can turn AI from personal tricks into a system | Vista Cheng (鄭緯筌)
 - [How Can Export Teams Use AI? Five Scenarios That Halve the Workload](https://www.vista.tw/blog/ai-for-export-teams/): Five scenarios where export teams can use AI to halve their workload | Vista Cheng (鄭緯筌)
+- [Idea Grounding Tool](https://lab.vista.tw/m/grounding/): Turn an idea in your head into an actionable plan in seven steps | Vista Cheng (鄭緯筌)
 
 ## [Stage 06 · Automation and Workflows](../stations/06-automation.md)
 
@@ -51,3 +51,49 @@ Suggested route: Stage 00 → Stage 03 → Stage 06 → Stage 08 → Stage 09
 - [Real AI Transformation Isn't Buying Tools, It's Rewriting Who Decides](https://inno.tw/teardowns/ai-transformation-rewrite-decision-rights/): Three cases on how decision rights shift when adopting AI | Vista Cheng (鄭緯筌)
 - [Adopt AI Starting from Work Pain Points: SMEs, Stop Waiting for a Miracle](https://www.vista.tw/blog/ai-adoption-start-from-pain-points/): How small and midsize businesses can start adopting AI from work pain points | Vista Cheng (鄭緯筌)
 - [AI Army Commander Console](https://lab.vista.tw/m/commander/): Set a command philosophy and delegation templates, and download four system files | Vista Cheng (鄭緯筌)
+
+## Related resources from other stages
+
+These resources are tagged for this role but sit at stages outside the suggested route above. Browse them when you need them.
+
+### [Stage 01 · Getting Started: Choosing a Tool and Starting the Conversation](../stations/01-getting-started.md)
+
+- [AI Subscription Declutter Check](https://lab.vista.tw/m/sub-detox/): List your subscriptions and decide which to keep, watch or cut | Vista Cheng (鄭緯筌)
+- [AI 好好玩 - AI is Fun! (YouTube channel)](https://www.youtube.com/@AIisFunAI): Mr. Corn’s AI tutorial videos | Mr. Corn (黃昱銘)
+- [Vista Newsletter](https://iamvista.substack.com/): Vista's newsletter: articles and resource updates in your inbox | Vista Cheng (鄭緯筌)
+- [Free Resource Library](https://www.vista.tw/resources): Master index of the free downloads Vista has collected | Vista Cheng (鄭緯筌)
+- [Practical AI Application Guide](https://www.vista.tw/topic/ai): A topic-based entry point to Vista's AI articles | Vista Cheng (鄭緯筌)
+
+### [Stage 02 · Prompting: Saying Clearly What You Need](../stations/02-prompting.md)
+
+- [Writing Coach Vista Shows You How to Write Engaging Sales Copy with ChatGPT](https://www.vista.tw/blog/writing-coach-vista-teaches-you-to/): How to write sales copy with ChatGPT | Vista Cheng (鄭緯筌)
+
+### [Stage 04 · Content Creation: Articles, Social Media, Video and Images](../stations/04-content.md)
+
+- [2027 SEO, AEO and GEO Playbook: Seven Things to Do Before Year-End So Google and ChatGPT Can Both Find Your Site](https://www.vista.tw/blog/seo-geo-trends-2026/): Seven things to finish before year-end so search engines and AI can find your site | Vista Cheng (鄭緯筌)
+- [Why Does Your AI-Built Website Look Like Everyone Else's?](https://builder.tw/blog/why-ai-made-websites-look-alike/): What the AI look looks like, with a website checking tool of thirteen rules | Vista Cheng (鄭緯筌)
+- [Let Time Work for Your Content: A Rarely Used Way to Reuse It](https://content.tw/articles/content-time-capsule/): Using time stamps to turn old content into evidence for reuse | Vista Cheng (鄭緯筌)
+- [What Is Google Preferred Sources? A Full Guide for Webmasters Adding the Button with AI](https://builder.tw/blog/google-preferred-sources-guide/): Teaches site owners to add a Preferred Sources button using AI | Vista Cheng (鄭緯筌)
+- [AI-Assisted Video Marketing, Fast and Cheap: A Three-Stage Path to Cut Editing from Five Hours to Thirty Minutes](https://www.vista.tw/blog/ai-video-marketing-fast-cheap/): A three-stage path for SMEs to edit video with AI | Vista Cheng (鄭緯筌)
+- [GEO Checker Tutorial: Will Your Name Show Up in AI's Answers?](https://www.vista.tw/blog/geo-check-tutorial/): A tutorial for the GEO checker, which tests whether your name appears in AI answers | Vista Cheng (鄭緯筌)
+- [GEO Checker](https://lab.vista.tw/m/geo-check/): Search your own name to see if it appears in AI answers | Vista Cheng (鄭緯筌)
+- [Positioning Converger](https://lab.vista.tw/m/converge/): Find your positioning with a three-circle convergence method | Vista Cheng (鄭緯筌)
+- [Future Press Release Generator](https://lab.vista.tw/m/future-press/): Write a future press release for a project before it starts | Vista Cheng (鄭緯筌)
+- [Idea Aptitude Self-Test](https://lab.vista.tw/idea/): Find out whether you are stuck on observing, capturing, thinking, refining or acting | Vista Cheng (鄭緯筌)
+- [Content Path: Build a Content System That Runs on Its Own](https://empower.tw/paths/content/): Four stages on the Content path, from strategy to a content system | Vista Cheng (鄭緯筌)
+- [Building a Personal Brand in the AI Era](https://www.vista.tw/ai-brand): A handbook of five brand positioning steps and AI tool use | Vista Cheng (鄭緯筌)
+
+### [Stage 07 · Building Small Tools with AI (Vibe Coding)](../stations/07-vibe-coding.md)
+
+- [Vibe Coding from Zero (Online Mini Course)](https://share.minicoursegenerator.com/category/c/e441a757-2035-4ef2-a513-7c7ec06ed5f6): Five chapters, 21 lessons, from describing needs and debugging to deployment　⭐ | Vista Cheng (鄭緯筌)
+- [Ten Months of Teaching Myself Vibe Coding: 52 Projects](https://www.vista.tw/blog/vibe-coding-ten-months-52-projects/): A review of the projects and timeline from ten months of self-taught Vibe Coding | Vista Cheng (鄭緯筌)
+- [Vibe Coding in 2027: Where the Gap Appears When Everyone Can Build](https://builder.tw/blog/vibe-coding-2027-trends/): Four Vibe Coding trends and a way to practice | Vista Cheng (鄭緯筌)
+- [Why Is What You Built with Vibe Coding Only a Demo?](https://builder.tw/blog/vibe-coding-demo-to-product/): Four questions, practiced over a weekend, to tell a toy from a product | Vista Cheng (鄭緯筌)
+- [How to Start Vibe Coding: Non-Engineers Building a First Usable System, and the Hard Part Isn't Technology](https://builder.tw/blog/vibe-coding-first-usable-system/): On stating needs concretely, plus payments, personal data and handover | Vista Cheng (鄭緯筌)
+- [Vibe Coding from Zero: Supplementary Slides for the New Book](https://slides.vista.tw/vibe-coding-book-companion/): Supplementary slides for 《零基礎學 Vibe Coding》 (*Vibe Coding from Zero*) | Vista Cheng (鄭緯筌)
+- [A Lawyer's 2.5 Hours: From "Coding Has Nothing to Do with Me" to Putting a Website Live Myself](https://www.vista.tw/blog/vibe-coding-lawyer-website/): How a non-engineer put a website live in 2.5 hours | Vista Cheng (鄭緯筌)
+- [Building an Event Registration System with Vibe Coding: A Non-Engineer's Real Development Review](https://www.vista.tw/blog/vibe-coding-build-event-registration/): A non-engineer builds an event registration system with Vibe Coding | Vista Cheng (鄭緯筌)
+- [Vibe Coding Guide: From Idea to Launch for Non-Engineers](https://builder.tw/guides/): Covers what Vibe Coding is, choosing a project, choosing tools and acceptance checks | Vista Cheng (鄭緯筌)
+- [MVP Picker: What Should Your First AI Project Be?](https://builder.tw/quiz/): Answer six questions to get a build blueprint for your first version | Vista Cheng (鄭緯筌)
+- [Builder Path: Make Your First AI Project from Zero](https://empower.tw/paths/builder/): Four stages on the Builder path, each ending with a finished piece of work | Vista Cheng (鄭緯筌)
+- [Vibe Coding 實戰社群 (Facebook group)](https://www.facebook.com/groups/vibecoding.club): A hands-on group on building websites and small tools with AI, 6,347 members (December 2026) | Vista Cheng (鄭緯筌)

@@ -10,25 +10,28 @@ Suggested route: Stage 00 → Stage 02 → Stage 03 → Stage 05 → Stage 09
 
 ## [Stage 00 · Prerequisites: AI's Limits, Privacy and Fact-Checking](../stations/00-boundaries.md)
 
-- [AI Collaboration Boundary Card](https://researcher.tw/tools/ai-boundary/): Take stock of eight research stages and mark where AI collaboration stops　⭐ | Vista Cheng (鄭緯筌)
 - [AI Won't Make You Dumber, but It Won't Make You Stronger: A Brain-Protecting Way to Learn with AI](https://www.vista.tw/blog/ai-learning-not-making-you-dumb/): A way to learn with AI that avoids cognitive offloading | Vista Cheng (鄭緯筌)
 - [Why General-Purpose AI Can't Do Academic Research](https://deck.researcher.tw/decks/ai-academic-pitfalls/): Breaks down the structural risks of using chatbots for academic research | Vista Cheng (鄭緯筌)
 - [The P in PhD Is Not Prompt: Defending Graduate Students' Judgment](https://deck.researcher.tw/decks/phd-not-prompt/): A 100-page deck on the risks of outsourcing thinking and three criteria for outsourcing | Vista Cheng (鄭緯筌)
 - [The P in PhD Is Not Prompt (Interactive Learning Unit)](https://researcher.tw/learn/phd-not-prompt/): An eight-stop interactive journey on why graduate students shouldn't outsource thinking | Vista Cheng (鄭緯筌)
+- [AI Collaboration Boundary Card](https://researcher.tw/tools/ai-boundary/): Take stock of eight research stages and mark where AI collaboration stops | Vista Cheng (鄭緯筌)
 
 ## [Stage 02 · Prompting: Saying Clearly What You Need](../stations/02-prompting.md)
 
-Nothing has been picked for teachers and trainers at this stage yet; see the [full stage list](../stations/02-prompting.md).
+- [Prompt Skeleton Builder](https://lab.vista.tw/prompt-skeleton/): Fill in role, task, context and format, and compare prompts before and after　⭐ | Vista Cheng (鄭緯筌)
+- [Better Question Maker](https://lab.vista.tw/m/good-question/): Paste your original question and improve it into a better AI prompt in three steps　⭐ | Vista Cheng (鄭緯筌)
 
 ## [Stage 03 · Everyday Work: Writing, Slides, Meetings and Organizing Information](../stations/03-daily-work.md)
 
-Nothing has been picked for teachers and trainers at this stage yet; see the [full stage list](../stations/03-daily-work.md).
+- [How to Use AI Tools to Quickly Summarize and Organize Lecture Content](https://www.vista.tw/blog/how-to-use-ai-tools-to/): Using AI tools to summarize and organize lectures | Vista Cheng (鄭緯筌)
+- [Turn AI into Your Second Brain: You're Not Making Slides, You're Designing Influence!](https://www.vista.tw/blog/turn-ai-into-your-second-brain/): Using AI to help with persuasion and story design in presentations | Vista Cheng (鄭緯筌)
 
 ## [Stage 05 · Learning and Knowledge Management](../stations/05-knowledge.md)
 
 - [Digital Assets for Knowledge Workers: I Built a Slide Library and a Tool Lab with AI](https://www.vista.tw/blog/knowledge-worker-digital-assets/): Using AI to turn slides and tools into long-term digital assets | Vista Cheng (鄭緯筌)
 - [AI Won't Make You Dumber, but It Won't Make You Stronger: A Brain-Protecting Way to Learn with AI](https://www.vista.tw/blog/ai-learning-not-making-you-dumb/): A way to learn with AI that avoids cognitive offloading | Vista Cheng (鄭緯筌)
 - [Digital Asset Management for Trainers: Use AI to Turn Teaching Experience into a Compounding System](https://www.vista.tw/blog/turn-teaching-into-long-term-assets-with-ai/): Trainers use AI to turn teaching experience into long-term assets | Vista Cheng (鄭緯筌)
+- [How to Use AI Tools to Quickly Summarize and Organize Lecture Content](https://www.vista.tw/blog/how-to-use-ai-tools-to/): Using AI tools to summarize and organize lectures | Vista Cheng (鄭緯筌)
 - [Gemini Notebook for Academic Use: Turn Literature into a Corpus You Can Question](https://deck.researcher.tw/decks/gemini-notebook-research-guide/): How to split notebooks, what not to upload, and five uses | Vista Cheng (鄭緯筌)
 
 ## [Stage 09 · Bringing AI to Teams and Classrooms](../stations/09-adoption.md)
@@ -39,3 +42,19 @@ Nothing has been picked for teachers and trainers at this stage yet; see the [fu
 - [《零基礎學 Vibe Coding》 (*Vibe Coding from Zero*) Instructor Slides: Chapter by Chapter](https://slides.vista.tw/vibe-coding-teaching-kit/): Instructor slides for teaching with the book, matched chapter by chapter and section by section | Vista Cheng (鄭緯筌)
 - [A Room Full of Bosses Learning Vibe Coding: What Holds Them Back Isn't Budget but Not Knowing What AI Can Do](https://builder.tw/blog/boss-vibe-coding-class/): A classroom report and reminders from business owners learning Vibe Coding | Vista Cheng (鄭緯筌)
 - [Trainer's AI Lesson Prep Self-Check List](https://www.vista.tw/teaching-ai-prep-checklist): 28 self-check items for trainers before class | Vista Cheng (鄭緯筌)
+
+## Related resources from other stages
+
+These resources are tagged for this role but sit at stages outside the suggested route above. Browse them when you need them.
+
+### [Stage 01 · Getting Started: Choosing a Tool and Starting the Conversation](../stations/01-getting-started.md)
+
+- [Free Resource Library](https://www.vista.tw/resources): Master index of the free downloads Vista has collected | Vista Cheng (鄭緯筌)
+
+### [Stage 07 · Building Small Tools with AI (Vibe Coding)](../stations/07-vibe-coding.md)
+
+- [Vibe Coding 實戰社群 (Facebook group)](https://www.facebook.com/groups/vibecoding.club): A hands-on group on building websites and small tools with AI, 6,347 members (December 2026) | Vista Cheng (鄭緯筌)
+
+### [Stage 08 · AI Agents and Claude Code](../stations/08-agent.md)
+
+- [Build a Literature Search Skill from Scratch: A Hands-On Guide for Professors and Graduate Students](https://deck.researcher.tw/decks/lit-search-skill/): Six steps to build a skill that calls academic database APIs | Vista Cheng (鄭緯筌)

@@ -10,25 +10,28 @@
 
 ## [第 00 站｜先修：AI 的界線、隱私與查證](../stations/00-boundaries.md)
 
-- [AI 協作界線卡](https://researcher.tw/tools/ai-boundary/)：盤點八個研究環節，標出 AI 協作的界線　⭐｜Vista Cheng（鄭緯筌）
 - [AI 不會讓你變笨，但也不會把你變強：談護腦的 AI 學習法](https://www.vista.tw/blog/ai-learning-not-making-you-dumb/)：避免認知卸載的護腦 AI 學習法｜Vista Cheng（鄭緯筌）
 - [為什麼通用型 AI 做不了學術研究](https://deck.researcher.tw/decks/ai-academic-pitfalls/)：拆解聊天機器人用於學術研究的結構性風險｜Vista Cheng（鄭緯筌）
 - [博士的 P 不是 prompt：研究生的判斷力保衛戰](https://deck.researcher.tw/decks/phd-not-prompt/)：談思考外包的風險與三個外包判準的百頁簡報｜Vista Cheng（鄭緯筌）
 - [博士的 P 不是 prompt（互動學習單元）](https://researcher.tw/learn/phd-not-prompt/)：八站互動旅程，談研究生為何不宜外包思考｜Vista Cheng（鄭緯筌）
+- [AI 協作界線卡](https://researcher.tw/tools/ai-boundary/)：盤點八個研究環節，標出 AI 協作的界線｜Vista Cheng（鄭緯筌）
 
 ## [第 02 站｜提問：把需求說清楚](../stations/02-prompting.md)
 
-這一站還沒有專為教師與講師挑選的資源，先看[整站清單](../stations/02-prompting.md)。
+- [提示詞骨架器](https://lab.vista.tw/prompt-skeleton/)：補齊角色、任務、脈絡、格式，對照提示詞前後差異　⭐｜Vista Cheng（鄭緯筌）
+- [好問題改造器](https://lab.vista.tw/m/good-question/)：貼上原本的問題，三步改造成更好的 AI 提問　⭐｜Vista Cheng（鄭緯筌）
 
 ## [第 03 站｜日常工作：寫作、簡報、會議與資料整理](../stations/03-daily-work.md)
 
-這一站還沒有專為教師與講師挑選的資源，先看[整站清單](../stations/03-daily-work.md)。
+- [如何運用 AI 工具快速摘要、整理講座內容](https://www.vista.tw/blog/how-to-use-ai-tools-to/)：用 AI 工具摘要與整理講座內容｜Vista Cheng（鄭緯筌）
+- [把 AI 變成你的第二大腦：你不是在做簡報，你在設計影響力！](https://www.vista.tw/blog/turn-ai-into-your-second-brain/)：用 AI 協助簡報的說服與故事設計｜Vista Cheng（鄭緯筌）
 
 ## [第 05 站｜學習與知識管理](../stations/05-knowledge.md)
 
 - [知識工作者的數位資產：我用 AI 蓋了一座簡報庫與一間工具實驗室](https://www.vista.tw/blog/knowledge-worker-digital-assets/)：用 AI 把簡報與工具累積成長期數位資產｜Vista Cheng（鄭緯筌）
 - [AI 不會讓你變笨，但也不會把你變強：談護腦的 AI 學習法](https://www.vista.tw/blog/ai-learning-not-making-you-dumb/)：避免認知卸載的護腦 AI 學習法｜Vista Cheng（鄭緯筌）
 - [講師的數位資產管理術：用 AI 把授課經驗變成可複利的系統](https://www.vista.tw/blog/turn-teaching-into-long-term-assets-with-ai/)：講師用 AI 整理授課經驗成長期資產｜Vista Cheng（鄭緯筌）
+- [如何運用 AI 工具快速摘要、整理講座內容](https://www.vista.tw/blog/how-to-use-ai-tools-to/)：用 AI 工具摘要與整理講座內容｜Vista Cheng（鄭緯筌）
 - [Gemini Notebook 學術用法指南：把文獻變成能追問的語料庫](https://deck.researcher.tw/decks/gemini-notebook-research-guide/)：筆記本怎麼切、哪些資料不能上傳與五種用法｜Vista Cheng（鄭緯筌）
 
 ## [第 09 站｜導入團隊與教學現場](../stations/09-adoption.md)
@@ -39,3 +42,19 @@
 - [《零基礎學 Vibe Coding》教師授課簡報：逐章逐節對照教材](https://slides.vista.tw/vibe-coding-teaching-kit/)：用書授課的教師簡報，逐章逐節對照教材｜Vista Cheng（鄭緯筌）
 - [一屋子老闆來學 Vibe Coding：卡住他們的不是預算，是不知道 AI 能拿來做什麼](https://builder.tw/blog/boss-vibe-coding-class/)：經營者學 Vibe Coding 的課堂紀實與提醒｜Vista Cheng（鄭緯筌）
 - [講師 AI 備課自我檢核清單](https://www.vista.tw/teaching-ai-prep-checklist)：講師課前自問的 28 條檢核項｜Vista Cheng（鄭緯筌）
+
+## 其他站的相關資源
+
+以下資源帶有這個身分標籤，但所在的站不在上面的建議路線上，需要時再翻。
+
+### [第 01 站｜起步：選工具、開始跟 AI 對話](../stations/01-getting-started.md)
+
+- [免費資源庫](https://www.vista.tw/resources)：Vista 整理的免費下載資源總索引｜Vista Cheng（鄭緯筌）
+
+### [第 07 站｜用 AI 做出小工具（Vibe Coding）](../stations/07-vibe-coding.md)
+
+- [Vibe Coding 實戰社群（臉書社團）](https://www.facebook.com/groups/vibecoding.club)：交流用 AI 做出網站與小工具的實作社團，會員 6,347 人（2026 年 12 月）｜Vista Cheng（鄭緯筌）
+
+### [第 08 站｜AI Agent 與 Claude Code](../stations/08-agent.md)
+
+- [從零開發文獻搜尋 Skill：給教授與研究生的實作指南](https://deck.researcher.tw/decks/lit-search-skill/)：六步驟打造呼叫學術資料庫 API 的 Skill｜Vista Cheng（鄭緯筌）

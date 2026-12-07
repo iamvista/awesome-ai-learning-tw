@@ -15,9 +15,7 @@
 | [転送情報ファクトチェッカー](https://lab.vista.tw/factcheck/) ⭐ | SIFT の検証法で、転送された情報の出どころを追う | [00](stations/00-boundaries.md) |
 | [AI 委任マップ](https://lab.vista.tw/m/delegate/) ⭐ | 仕事を4象限に置き、AI に任せるものと自分で持つものを分ける | [03](stations/03-daily-work.md)、[06](stations/06-automation.md) |
 | [プロンプト骨組みビルダー](https://lab.vista.tw/prompt-skeleton/) ⭐ | 役割・タスク・文脈・形式を補い、プロンプトの前後差を比較 | [02](stations/02-prompting.md) |
-| [Vibe Coding プロジェクト選びツール](https://lab.vista.tw/m/first-build/) ⭐ | 3つの質問に答え、最初の Vibe Coding プロジェクトを選ぶ | [07](stations/07-vibe-coding.md) |
 | [良い質問への作り直しツール](https://lab.vista.tw/m/good-question/) ⭐ | 元の質問を貼り、3ステップでより良い AI への質問に直す | [02](stations/02-prompting.md) |
-| [AI 協働の境界カード](https://researcher.tw/tools/ai-boundary/) ⭐ | 8つの研究工程を棚卸しし、AI と協働する境界を示す | [00](stations/00-boundaries.md) |
 | [AI っぽさセルフチェッカー：文章を貼って、読み取れる AI 調を見つける](https://writers.tw/tools/ai-taste-check/) ⭐ | 台湾の用字、半角句読点、AI 調の型を一文ずつ点検 | [04](stations/04-content.md) |
 | [LINE グループ向けセグメント文案ジェネレーター](https://lab.vista.tw/line-group-post/) | 記事の URL を貼り、LINE グループごとの文案を作成 | [04](stations/04-content.md) |
 | [ひらめき貯金帳](https://lab.vista.tw/m/vault/) | ひらめきの断片を集めて自動で分類し、執筆時に引き出す | [05](stations/05-knowledge.md)、[04](stations/04-content.md) |
@@ -36,6 +34,7 @@
 | [得意技のレシピカード](https://lab.vista.tw/m/recipe/) | 質問に答えて、得意技を AI が使えるレシピカードに書き出す | [02](stations/02-prompting.md)、[08](stations/08-agent.md) |
 | [死角パトロール・ツール](https://lab.vista.tw/blindspot/) | 着手前に4象限で死角を点検し、言い漏らした要件を補う | [02](stations/02-prompting.md) |
 | [AI 軍団編成ツール](https://lab.vista.tw/m/army/) | 日々のタスクを、自分・AI・人と AI の協力に振り分ける | [06](stations/06-automation.md)、[08](stations/08-agent.md) |
+| [Vibe Coding プロジェクト選びツール](https://lab.vista.tw/m/first-build/) | 3つの質問に答え、最初の Vibe Coding プロジェクトを選ぶ | [07](stations/07-vibe-coding.md) |
 | [AI サブスク断捨離チェック](https://lab.vista.tw/m/sub-detox/) | 契約を棚卸しし、継続・様子見・解約を判定 | [01](stations/01-getting-started.md) |
 | [GEO チェッカー](https://lab.vista.tw/m/geo-check/) | 自分の名前を実際に検索し、AI の答えに出るかを確認 | [04](stations/04-content.md) |
 | [ポジショニング絞り込みツール](https://lab.vista.tw/m/converge/) | 3つの輪を使う絞り込み法で、自分の位置づけを見つける | [04](stations/04-content.md) |
@@ -49,6 +48,7 @@
 | [アイデア体質セルフチェック](https://lab.vista.tw/idea/) | 観察・記録・思考・精錬・実行のどの力で詰まっているかを診断 | [04](stations/04-content.md) |
 | [MVP 選びツール：最初の AI 作品は何を作るべき？](https://builder.tw/quiz/) | 6つの質問に答え、最初に作るものの設計図を入手 | [07](stations/07-vibe-coding.md) |
 | [無人会社診断：7つの質問で次の一歩が見える](https://learn.vista.tw/diagnose) | 7つの質問で、位置づけ・提供・信頼・収益化・継続を自己評価 | [09](stations/09-adoption.md) |
+| [AI 協働の境界カード](https://researcher.tw/tools/ai-boundary/) | 8つの研究工程を棚卸しし、AI と協働する境界を示す | [00](stations/00-boundaries.md) |
 | [AI 使用の開示と倫理セルフチェック](https://researcher.tw/tools/ai-disclosure/) | AI の使用場面にチェックを入れ、中英の開示声明の草稿を作成 | [00](stations/00-boundaries.md) |
 | [文献レビュー・マトリクス](https://researcher.tw/tools/litmatrix/) | 文献を1本ずつ分解し、論文と観点のマトリクスに自動で並べる | [05](stations/05-knowledge.md) |
 | [研究の問いの足場](https://researcher.tw/tools/research-prompt/) | 役割・文脈・タスク・形式の4つの欄で研究の問いを組み立てる | [02](stations/02-prompting.md) |
@@ -68,7 +68,7 @@
 |---|---|---|
 | [未来を見据えた AI 仕事術（オンラインミニ講座）](https://share.minicoursegenerator.com/yu-jian-wei-lai-de-aigong-zuo-shu-f61ca7) ⭐ | 7章18レッスン。AI を日々の仕事の流れに組み込む | [03](stations/03-daily-work.md)、[06](stations/06-automation.md) |
 | [ゼロから学ぶ Vibe Coding（オンラインミニ講座）](https://share.minicoursegenerator.com/category/c/e441a757-2035-4ef2-a513-7c7ec06ed5f6) ⭐ | 5章21レッスン。要件の伝え方、デバッグから公開まで | [07](stations/07-vibe-coding.md) |
-| [無料の解説スライド：ゼロから学ぶ Vibe Coding](https://www.vista.tw/books/vibecoding/slides) ⭐ | 書籍に対応したオンライン解説スライドで、そのまま閲覧可能 | [07](stations/07-vibe-coding.md) |
+| [無料の解説スライド：ゼロから学ぶ Vibe Coding](https://www.vista.tw/books/vibecoding/slides) | 書籍に対応したオンライン解説スライドで、そのまま閲覧可能 | [07](stations/07-vibe-coding.md) |
 | [イノベーションを分解する：持ち帰れる6つの方法（オンライン講座）](https://share.minicoursegenerator.com/category/c/d9a8dee7-0f12-4cc2-a448-9b78ab2ef47c) | 13の事例から、実行できる6つのイノベーション手法を再現 | [09](stations/09-adoption.md) |
 | [無料講座〈讀得懂〉（読んで分かる）](https://share.minicoursegenerator.com/-29231973) | AI に任せてよい研究工程と、任せると問題になる工程 | [05](stations/05-knowledge.md) |
 | [無料講座〈分得清〉（見分ける）](https://share.minicoursegenerator.com/ai-38378725) | 副操縦士と代筆の境界、3つのレッドライン、開示の書き方 | [00](stations/00-boundaries.md) |
@@ -81,7 +81,7 @@
 
 | リソース | 説明 | ステージ |
 |---|---|---|
-| [AI好好用（Facebook グループ）](https://www.facebook.com/groups/aiforselling) ⭐ | AI ツールと仕事での活用を共有するグループ。メンバー 11.4 万人（2026 年 12 月時点） | [01](stations/01-getting-started.md)、[03](stations/03-daily-work.md) |
+| [AI好好用（Facebook グループ）](https://www.facebook.com/groups/aiforselling) | AI ツールと仕事での活用を共有するグループ。メンバー 11.4 万人（2026 年 12 月時点） | [01](stations/01-getting-started.md)、[03](stations/03-daily-work.md) |
 | [Vibe Coding 實戰社群（Facebook グループ）](https://www.facebook.com/groups/vibecoding.club) | AI でウェブサイトや小さなツールを作る実践グループ。メンバー 6,347 人（2026 年 12 月時点） | [07](stations/07-vibe-coding.md) |
 
 ## テンプレート（6）
@@ -130,9 +130,9 @@
 
 | リソース | 説明 | ステージ |
 |---|---|---|
-| [AI に動いてもらう前に、依頼書を書いておく](https://www.vista.tw/blog/brief-ai-agent-before-it-acts/) ⭐ | AI エージェントに任せる前に、目的・材料・形式を書き出す方法 | [08](stations/08-agent.md) |
 | [AI 能力マップ：5段階のレベル定義](https://empower.tw/map/) ⭐ | AI Beginner から Leader までの5段階の能力を定義 | [01](stations/01-getting-started.md)、[09](stations/09-adoption.md) |
 | [チャットボットは別の法人ではない：エア・カナダのチャットボット判決](https://inno.tw/teardowns/air-canada-chatbot-is-not-a-separate-entity/) | 判決原文から、AI カスタマーサービスが誤った案内をしたときの責任の所在を読み解く | [00](stations/00-boundaries.md)、[09](stations/09-adoption.md) |
+| [AI に動いてもらう前に、依頼書を書いておく](https://www.vista.tw/blog/brief-ai-agent-before-it-acts/) | AI エージェントに任せる前に、目的・材料・形式を書き出す方法 | [08](stations/08-agent.md) |
 | [【AI リーダー私的サロン】派手さはなくても引き合う力：AI の共学から越境ビジネスの共栄へ](https://vocus.cc/article/6b0e8433fd897800017702b9) | AILeader Hub のオンライン共学からリアル交流までの記録 | [09](stations/09-adoption.md) |
 | [同じ作業を5回やったら、ツールにする時だ](https://www.vista.tw/blog/turn-repeated-work-into-tools/) | 5回目の繰り返し作業を Claude Code のスキルに変える方法 | [08](stations/08-agent.md)、[06](stations/06-automation.md) |
 | [一人会社の次の一歩：社員がいなくてもチームのように回る、AI 無人会社](https://www.vista.tw/blog/ai-unmanned-company/) | 朝のレポート担当の執事を例に、無人会社の仕組みを説明 | [08](stations/08-agent.md)、[06](stations/06-automation.md) |

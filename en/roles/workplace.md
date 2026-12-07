@@ -22,9 +22,9 @@ Suggested route: Stage 00 → Stage 01 → Stage 02 → Stage 03 → Stage 06
 - [Complete Claude Code Installation Guide](https://slides.vista.tw/claude-code-install-guide/): Step-by-step Claude Code installation, no programming background needed　⭐ | Vista Cheng (鄭緯筌)
 - [Google Gemini Notebook for Beginners: It Reads Only What You Give It, and Every Answer Cites the Source](https://slides.vista.tw/gemini-notebook-beginner-guide/): Gemini Notebook for beginners, with answers cited to the original text　⭐ | Vista Cheng (鄭緯筌)
 - [AI Skills Map: Full Definitions of Five Levels](https://empower.tw/map/): Defines five levels, from AI Beginner to Leader　⭐ | Vista Cheng (鄭緯筌)
-- [AI好好用 (Facebook group)](https://www.facebook.com/groups/aiforselling): A group for sharing AI tools and workplace uses, 114,000 members (December 2026)　⭐ | Vista Cheng (鄭緯筌)
 - [AI Subscription Declutter Check](https://lab.vista.tw/m/sub-detox/): List your subscriptions and decide which to keep, watch or cut | Vista Cheng (鄭緯筌)
 - [AI Persona Generator](https://lab.vista.tw/persona/): A guided conversation that produces settings for multiple AI personas | Vista Cheng (鄭緯筌)
+- [One Person, Living as a Team: I Built an "AI Persona Generator" That Sets Up Multiple AI Alter Egos in 10 Minutes](https://www.vista.tw/blog/ai-persona-generator-guide/): Using a tool to set up several AI personas | Vista Cheng (鄭緯筌)
 
 ## [Stage 02 · Prompting: Saying Clearly What You Need](../stations/02-prompting.md)
 
@@ -39,10 +39,10 @@ Suggested route: Stage 00 → Stage 01 → Stage 02 → Stage 03 → Stage 06
 
 - [AI Delegation Map](https://lab.vista.tw/m/delegate/): Sort work into four quadrants to see what to give AI and what to keep　⭐ | Vista Cheng (鄭緯筌)
 - [AI Work Skills for the Future (Online Mini Course)](https://share.minicoursegenerator.com/yu-jian-wei-lai-de-aigong-zuo-shu-f61ca7): Seven chapters, 18 lessons on bringing AI into your daily workflow　⭐ | Vista Cheng (鄭緯筌)
-- [AI好好用 (Facebook group)](https://www.facebook.com/groups/aiforselling): A group for sharing AI tools and workplace uses, 114,000 members (December 2026)　⭐ | Vista Cheng (鄭緯筌)
 - [Should You Hand This Off?](https://lab.vista.tw/m/handoff/): Use eight signals to decide whether to do it yourself or hand it to people or AI | Vista Cheng (鄭緯筌)
 - [Breaking Through in B2B Marketing with AI](https://slides.vista.tw/b2b-ai-marketing/): How B2B marketing teams can turn AI from personal tricks into a system | Vista Cheng (鄭緯筌)
 - [How Can Export Teams Use AI? Five Scenarios That Halve the Workload](https://www.vista.tw/blog/ai-for-export-teams/): Five scenarios where export teams can use AI to halve their workload | Vista Cheng (鄭緯筌)
+- [A Workplace Survival Guide: AI Won't Replace You, but People with AI Workflows Will](https://www.vista.tw/blog/ai-marketing-workflow/): A practical guide to building an AI marketing workflow at work | Vista Cheng (鄭緯筌)
 
 ## [Stage 06 · Automation and Workflows](../stations/06-automation.md)
 
@@ -52,3 +52,66 @@ Suggested route: Stage 00 → Stage 01 → Stage 02 → Stage 03 → Stage 06
 - [Should You Hand This Off?](https://lab.vista.tw/m/handoff/): Use eight signals to decide whether to do it yourself or hand it to people or AI | Vista Cheng (鄭緯筌)
 - [Stop Doing Everything Yourself: A Six-Step Workflow for Delegating to an AI Army](https://www.vista.tw/blog/ai-army-delegation-pipeline/): A six-step workflow for handing work to a team of AI agents | Vista Cheng (鄭緯筌)
 - [How a Daily Review Grew into a Dashboard That Reminds Me: A Company of None Built Without Writing a Line of Code](https://www.vista.tw/blog/daily-review-pulse-dashboard/): How voice reviews became a dashboard that sends reminders | Vista Cheng (鄭緯筌)
+
+## Related resources from other stages
+
+These resources are tagged for this role but sit at stages outside the suggested route above. Browse them when you need them.
+
+### [Stage 04 · Content Creation: Articles, Social Media, Video and Images](../stations/04-content.md)
+
+- [AI Tone Self-Check: Paste Text and Catch the Telltale AI Voice](https://writers.tw/tools/ai-taste-check/): Checks sentence by sentence for Taiwan usage, half-width punctuation and AI patterns　⭐ | Vista Cheng (鄭緯筌)
+- [video-notes: Turn YouTube Videos into Key-Point Notes and Transcripts](https://github.com/iamvista/video-notes): A Claude Code skill that turns videos into key points and transcripts | Vista Cheng (鄭緯筌)
+- [Checklist for Removing the "AI Tone" from Chinese Writing](https://writers.tw/#checklist): A free checklist to run through after a first draft or AI polish | Vista Cheng (鄭緯筌)
+- [Resource Library: 36 Chinese Writing Tools](https://writers.tw/resources/): Thirty-six Chinese writing tools organized by six writing stages | Vista Cheng (鄭緯筌)
+- [Opening Remix: Catch Formulaic Openers and Swap in a Specific Rewrite](https://writers.tw/tools/opening-remix/): Compares stock openers and connectors, and suggests concrete rewrites | Vista Cheng (鄭緯筌)
+- [Quote Harvester: Pull Standalone Lines from Long Articles](https://writers.tw/tools/quote-harvest/): Ranks candidate lines in a long text for social posts by signals | Vista Cheng (鄭緯筌)
+- [Draft Rhythm Map: See the Rhythm of Sentence Length, Not Just the Length](https://writers.tw/tools/rhythm-map/): Plots sentence and paragraph length to show if the rhythm is too even | Vista Cheng (鄭緯筌)
+- [writers.tw Tools: Six Browser Tools for Writing](https://writers.tw/tools/): Free tools sorted by six writing stages, run locally with no upload | Vista Cheng (鄭緯筌)
+
+### [Stage 05 · Learning and Knowledge Management](../stations/05-knowledge.md)
+
+- [Output Note Maker](https://lab.vista.tw/m/output-note/): Turn books you have read into action with a four-step output note | Vista Cheng (鄭緯筌)
+- [Claude Code × Anytype: Build a Second Brain for Work](https://slides.vista.tw/claude-code-anytype/): Using Claude Code and Anytype to build a second brain | Vista Cheng (鄭緯筌)
+- [When Your Notes Start Talking Back: 9 Ways to Use Claude × Anytype to Turn a Second Brain into a Thinking Partner](https://www.vista.tw/blog/claude-anytype-notes-that-talk-back/): Nine workplace uses for connecting Claude to Anytype | Vista Cheng (鄭緯筌)
+- [Let Claude Read Your Notes: An Anytype × MCP Second Brain Guide for Office Workers](https://www.vista.tw/blog/claude-read-your-notes-anytype-mcp-guide/): Beginner steps for connecting Claude to Anytype | Vista Cheng (鄭緯筌)
+- [The Next Step for Your Second Brain: Install MCP on Obsidian and Anytype](https://www.vista.tw/blog/mcp-second-brain-obsidian-anytype/): Installing MCP on Obsidian and Anytype | Vista Cheng (鄭緯筌)
+- [My Anytype Experience: Build an AI-Driven Second Brain with Claude and Bring Your Notes to Life](https://www.vista.tw/blog/anytype-claude-second-brain/): Pairing Anytype with Claude to build a second brain | Vista Cheng (鄭緯筌)
+- [Stop "Studying Hard": AI Is Rewriting How You Read and Absorb Knowledge](https://www.vista.tw/blog/ai-reading-revolution/): Using AI to build a reading and absorption system that fits today | Vista Cheng (鄭緯筌)
+- [AI Note-Taking Is Not Only Fast, It's a Secret Weapon for Long-Term Advantage](https://www.vista.tw/blog/ai-note-taking-is-not-only-fast-but/): How to build long-term advantage with AI note-taking | Vista Cheng (鄭緯筌)
+- [Gemini Notebook Evolution Guide: From Note-Taking Tool to Voice Learning Coach, Your AI Studio](https://www.vista.tw/blog/notebooklm-evolution-guide-from-note-taking-tool-to/): How to use Gemini Notebook from notes to voice-based learning | Vista Cheng (鄭緯筌)
+
+### [Stage 07 · Building Small Tools with AI (Vibe Coding)](../stations/07-vibe-coding.md)
+
+- [Vibe Coding from Zero (Online Mini Course)](https://share.minicoursegenerator.com/category/c/e441a757-2035-4ef2-a513-7c7ec06ed5f6): Five chapters, 21 lessons, from describing needs and debugging to deployment　⭐ | Vista Cheng (鄭緯筌)
+- [Vibe Coding in 2027: Where the Gap Appears When Everyone Can Build](https://builder.tw/blog/vibe-coding-2027-trends/): Four Vibe Coding trends and a way to practice | Vista Cheng (鄭緯筌)
+- [Web Design "AI Look" Check](https://lab.vista.tw/taste-check/): Enter a URL and check a web design for an AI look with ten rules | Vista Cheng (鄭緯筌)
+- [Why Is What You Built with Vibe Coding Only a Demo?](https://builder.tw/blog/vibe-coding-demo-to-product/): Four questions, practiced over a weekend, to tell a toy from a product | Vista Cheng (鄭緯筌)
+- [Can AI Build Your Idea? A Mindset for Professionals Teaching Themselves Vibe Coding](https://slides.vista.tw/vibe-coding-idea-alignment/): Why what you build differs from what you imagined, with the CLEAR check | Vista Cheng (鄭緯筌)
+- [How to Start Vibe Coding: Non-Engineers Building a First Usable System, and the Hard Part Isn't Technology](https://builder.tw/blog/vibe-coding-first-usable-system/): On stating needs concretely, plus payments, personal data and handover | Vista Cheng (鄭緯筌)
+- [Vibe Coding from Zero: Supplementary Slides for the New Book](https://slides.vista.tw/vibe-coding-book-companion/): Supplementary slides for 《零基礎學 Vibe Coding》 (*Vibe Coding from Zero*) | Vista Cheng (鄭緯筌)
+- [From Coding by Feel to Disciplined Agent Engineering: The 2026 Guide to Vibe Coding's Evolution](https://builder.tw/blog/vibe-coding-to-agentic-engineering-2026/): Agentic Engineering adoption data and cases | Vista Cheng (鄭緯筌)
+- [Vibe Coding Project Picker](https://lab.vista.tw/m/first-build/): Answer three questions to pick a suitable first Vibe Coding project | Vista Cheng (鄭緯筌)
+- [Four Hours: Neighbors in Houlong Built Their Own Official Website](https://www.vista.tw/blog/houlong-vibe-coding/): A class record of beginners building their own website in four hours | Vista Cheng (鄭緯筌)
+- [A Lawyer's 2.5 Hours: From "Coding Has Nothing to Do with Me" to Putting a Website Live Myself](https://www.vista.tw/blog/vibe-coding-lawyer-website/): How a non-engineer put a website live in 2.5 hours | Vista Cheng (鄭緯筌)
+- [A Marketer's Mind Can Finally Keep Up with Your Hands: Turn an Idea into a Live Product the Same Day with Vibe Coding](https://www.vista.tw/blog/marketer-vibe-coding/): Marketers use Vibe Coding to put an idea live the same day | Vista Cheng (鄭緯筌)
+- [Complete Guide to Google Antigravity](https://slides.vista.tw/google-antigravity-guide/): Introduces the features of Google Antigravity and how to get started | Vista Cheng (鄭緯筌)
+- [Embracing the Era of AI Agents: Vibe Coding for Undergraduates and Graduate Students](https://slides.vista.tw/campus-ai-agent-2026/): An introduction to AI agents and Vibe Coding for students | Vista Cheng (鄭緯筌)
+- [Building an Event Registration System with Vibe Coding: A Non-Engineer's Real Development Review](https://www.vista.tw/blog/vibe-coding-build-event-registration/): A non-engineer builds an event registration system with Vibe Coding | Vista Cheng (鄭緯筌)
+- [Vibe Coding: You Don't Need to Code, Just Use Natural Language to Build Your Digital Work](https://www.vista.tw/blog/vibe-coding-natural-language-creation/): Making digital work in natural language without writing code | Vista Cheng (鄭緯筌)
+- [Vibe Coding Guide: From Idea to Launch for Non-Engineers](https://builder.tw/guides/): Covers what Vibe Coding is, choosing a project, choosing tools and acceptance checks | Vista Cheng (鄭緯筌)
+- [MVP Picker: What Should Your First AI Project Be?](https://builder.tw/quiz/): Answer six questions to get a build blueprint for your first version | Vista Cheng (鄭緯筌)
+- [Builder Path: Make Your First AI Project from Zero](https://empower.tw/paths/builder/): Four stages on the Builder path, each ending with a finished piece of work | Vista Cheng (鄭緯筌)
+- [Vibe Coding 實戰社群 (Facebook group)](https://www.facebook.com/groups/vibecoding.club): A hands-on group on building websites and small tools with AI, 6,347 members (December 2026) | Vista Cheng (鄭緯筌)
+- [Free Slides: Vibe Coding from Zero](https://www.vista.tw/books/vibecoding/slides): Online companion slides for the book, ready to browse | Vista Cheng (鄭緯筌)
+
+### [Stage 08 · AI Agents and Claude Code](../stations/08-agent.md)
+
+- [Before You Let AI Act, Write It a Brief](https://www.vista.tw/blog/brief-ai-agent-before-it-acts/): How to state the goal, materials and format before handing a task to an AI agent | Vista Cheng (鄭緯筌)
+- [I Built Myself an 8-Person Secretary Team with Claude Code](https://www.vista.tw/blog/ai-secretary-team/): Building an eight-person virtual secretary team with Claude Code | Vista Cheng (鄭緯筌)
+- [Claude Code Isn't Just for Engineers: Five Impressive Uses for Knowledge Workers](https://www.vista.tw/blog/claude-code-for-knowledge-workers/): Five practical ways knowledge workers use Claude Code | Vista Cheng (鄭緯筌)
+
+### [Stage 09 · Bringing AI to Teams and Classrooms](../stations/09-adoption.md)
+
+- [What If No One Uses What You Bought? Moderna Built a Usable Version Itself Before Buying a Better One](https://inno.tw/teardowns/moderna-adoption-first/): On AI project adoption rates and Moderna's approach | Vista Cheng (鄭緯筌)
+- [Same AI Memo, Two Outcomes: Shopify and Duolingo](https://inno.tw/teardowns/shopify-duolingo-ai-memo/): Compares how two companies' AI policy memos turned out | Vista Cheng (鄭緯筌)
+- [Teardown Innovation: Six Methods You Can Take Away (Online Course)](https://share.minicoursegenerator.com/category/c/d9a8dee7-0f12-4cc2-a448-9b78ab2ef47c): Thirteen cases reconstructed into six innovation methods you can apply | Vista Cheng (鄭緯筌)

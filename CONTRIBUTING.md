@@ -2,7 +2,7 @@
 
 謝謝你願意幫這份地圖變得更好。
 
-1. **回報失效連結或過期資訊**：[開 issue](https://github.com/iamvista/awesome-ai-learning-tw/issues/new) 告訴我們。
+1. **回報失效連結或過期資訊**：[填推薦資源表單](https://github.com/iamvista/awesome-ai-learning-tw/issues/new?template=recommend-resource.yml) 告訴我們。
 2. **推薦一項資源**：開 issue 說明它解決哪一站的什麼問題、適合哪種身分。
 3. **更正錯字或用語**：直接開 PR。
 4. **申請成為收錄作者**：見 [JOIN.md](JOIN.md)，可以用 GitHub 表單或聯絡表單報名，不需要會寫程式。
@@ -18,7 +18,7 @@
 
 想以作者身分被收錄，需要同時符合：
 
-- 至少 5 項公開、免費、AI 主題的教學資源（文章、影片、免費課、模板或工具）。
+- 至少 5 項公開、免費、AI 主題的教學資源（文章、影片、免費課、模板或工具）。2026 年 12 月首批受邀作者（鍾婷、玉米老師、漂漂老師）不受此門檻限制，之後申請者照標準，見 [JOIN.md](JOIN.md)。
 - 近一年內仍有更新。
 - 由作者本人或其團隊報名並提供資料（GitHub 表單、聯絡表單或 PR 皆可，見 [JOIN.md](JOIN.md)），公開前由作者確認。
 - 付費課程與手冊一律只列在 [PRODUCTS.md](PRODUCTS.md) 與各站末尾的「付費延伸」，所有作者（包括維護者）適用同一套規則。

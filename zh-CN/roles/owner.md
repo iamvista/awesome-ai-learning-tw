@@ -19,11 +19,11 @@
 ## [第 03 站｜日常工作：写作、演示文稿、会议与数据整理](../stations/03-daily-work.md)
 
 - [AI 委派地图](https://lab.vista.tw/m/delegate/)：把工作放进四象限，分出该交给 AI 或自己留　⭐｜Vista Cheng（郑纬筌）
-- [AI好好用（脸书社团）](https://www.facebook.com/groups/aiforselling)：交流 AI 工具与工作应用的社团，会员 11.4 万人（2026 年 12 月）　⭐｜Vista Cheng（郑纬筌）
 - [这事该不该交出去](https://lab.vista.tw/m/handoff/)：用八个信号判断事情该自己做或交给人与 AI｜Vista Cheng（郑纬筌）
 - [早晨点子变现器](https://lab.vista.tw/m/morning-idea/)：把早晨记下的点子拆成三阶产品阶梯｜Vista Cheng（郑纬筌）
 - [B2B 行销的 AI 突围](https://slides.vista.tw/b2b-ai-marketing/)：B2B 行销团队如何把 AI 从个人技巧变成系统｜Vista Cheng（郑纬筌）
 - [外销团队怎么用 AI？把工作量减半的 5 个情境](https://www.vista.tw/blog/ai-for-export-teams/)：外销团队用 AI 减半工作量的五个情境｜Vista Cheng（郑纬筌）
+- [想法落地器](https://lab.vista.tw/m/grounding/)：用七个步骤把脑中点子整理成可运行企画｜Vista Cheng（郑纬筌）
 
 ## [第 06 站｜自动化与工作流程](../stations/06-automation.md)
 
@@ -51,3 +51,49 @@
 - [真正的 AI 转型不是买工具，是改写谁做决策](https://inno.tw/teardowns/ai-transformation-rewrite-decision-rights/)：从三个案例谈导入 AI 时决策权的换手｜Vista Cheng（郑纬筌）
 - [导入 AI，从工作痛点下手：中小企业别再坐等奇迹发生](https://www.vista.tw/blog/ai-adoption-start-from-pain-points/)：中小企业导入 AI，从工作痛点下手｜Vista Cheng（郑纬筌）
 - [AI 军团指挥官控制台](https://lab.vista.tw/m/commander/)：设置指挥哲学与委派范本，下载四份制度档｜Vista Cheng（郑纬筌）
+
+## 其他站的相关资源
+
+以下资源带有这个身分标签，但所在的站不在上面的建议路在线，需要时再翻。
+
+### [第 01 站｜起步：选工具、开始跟 AI 对话](../stations/01-getting-started.md)
+
+- [AI 订阅断舍离体检](https://lab.vista.tw/m/sub-detox/)：盘点订阅，判出该留用、观察或砍掉｜Vista Cheng（郑纬筌）
+- [AI 好好玩 - AI is Fun!（YouTube 频道）](https://www.youtube.com/@AIisFunAI)：玉米老师的 AI 教学视频频道｜玉米老师（黄昱铭）
+- [Vista 电子报](https://iamvista.substack.com/)：Vista 的电子报，在信箱收文章与资源更新｜Vista Cheng（郑纬筌）
+- [免费资源库](https://www.vista.tw/resources)：Vista 整理的免费下载资源总索引｜Vista Cheng（郑纬筌）
+- [AI 实战应用指南](https://www.vista.tw/topic/ai)：依主题整理 Vista 的 AI 文章入口｜Vista Cheng（郑纬筌）
+
+### [第 02 站｜提问：把需求说清楚](../stations/02-prompting.md)
+
+- [写作教练Vista教你用ChatGPT写出引人入胜的销售文案](https://www.vista.tw/blog/writing-coach-vista-teaches-you-to/)：用 ChatGPT 写销售文案的方法｜Vista Cheng（郑纬筌）
+
+### [第 04 站｜内容创作：文章、社区、影音与图像](../stations/04-content.md)
+
+- [2027 年 SEO、AEO、GEO 攻略：趁年底前做好七件事，让 Google 和 ChatGPT 都找得到你的网站](https://www.vista.tw/blog/seo-geo-trends-2026/)：年底前做好七件事，让搜索与 AI 都找得到网站｜Vista Cheng（郑纬筌）
+- [你用 AI 做的网站，为什么看起来跟别人一样？](https://builder.tw/blog/why-ai-made-websites-look-alike/)：拆解 AI 味的长相，附十三条规则的网站检查工具｜Vista Cheng（郑纬筌）
+- [让时间替你的内容工作：一种很少人用的再利用方式](https://content.tw/articles/content-time-capsule/)：谈用时间标记让旧内容成为证据的再利用做法｜Vista Cheng（郑纬筌）
+- [Google 偏好来源是什么？网站站长用 AI 加上按钮的完整实作指南](https://builder.tw/blog/google-preferred-sources-guide/)：教站长用 AI 为网站加上偏好来源按钮｜Vista Cheng（郑纬筌）
+- [AI 助攻，影音行销快狠省：中小企业把剪辑从五小时压到三十分钟的三阶段路径](https://www.vista.tw/blog/ai-video-marketing-fast-cheap/)：中小企业用 AI 剪辑的三阶段路径｜Vista Cheng（郑纬筌）
+- [GEO 体检器使用教学：测测你的名字，会不会出现在 AI 的答案里](https://www.vista.tw/blog/geo-check-tutorial/)：GEO 体检器使用教学，检查名字是否出现在 AI 答案｜Vista Cheng（郑纬筌）
+- [GEO 体检器](https://lab.vista.tw/m/geo-check/)：实际搜索自己的名字，检查是否出现在 AI 答案｜Vista Cheng（郑纬筌）
+- [定位收敛器](https://lab.vista.tw/m/converge/)：用三环收敛法找出你的定位｜Vista Cheng（郑纬筌）
+- [未来新闻稿产生器](https://lab.vista.tw/m/future-press/)：为还没开始的计划先写一篇未来新闻稿｜Vista Cheng（郑纬筌）
+- [点子体质自测包](https://lab.vista.tw/idea/)：测出你卡在观察、捕捉、思辨、淬炼或行动哪一力｜Vista Cheng（郑纬筌）
+- [Content 路径：创建会自己运转的内容系统](https://empower.tw/paths/content/)：Content 路径四阶段，从策略到内容系统｜Vista Cheng（郑纬筌）
+- [AI 时代的个人品牌打造指南](https://www.vista.tw/ai-brand)：品牌定位五步骤与 AI 工具应用的精华手册｜Vista Cheng（郑纬筌）
+
+### [第 07 站｜用 AI 做出小工具（Vibe Coding）](../stations/07-vibe-coding.md)
+
+- [零基础学 Vibe Coding（在线迷你课）](https://share.minicoursegenerator.com/category/c/e441a757-2035-4ef2-a513-7c7ec06ed5f6)：五章二十一课，从需求描述、调试走到部署上线　⭐｜Vista Cheng（郑纬筌）
+- [自学 Vibe Coding 十个月，我做了 52 个项目](https://www.vista.tw/blog/vibe-coding-ten-months-52-projects/)：十个月自学 Vibe Coding 的项目与时间轴覆盘｜Vista Cheng（郑纬筌）
+- [2027 年的 Vibe Coding：当人人都做得出东西之后，差距会出现在哪里](https://builder.tw/blog/vibe-coding-2027-trends/)：整理四个 Vibe Coding 趋势与一套练习方法｜Vista Cheng（郑纬筌）
+- [你用 Vibe Coding 做的东西，为什么只能当 Demo？](https://builder.tw/blog/vibe-coding-demo-to-product/)：用一个周末练习，分辨玩具与产品的四个问题｜Vista Cheng（郑纬筌）
+- [Vibe Coding 怎么开始：非工程师做出第一个能用的系统，难的不是技术](https://builder.tw/blog/vibe-coding-first-usable-system/)：谈把需求讲具体，以及金流、个资与交接问题｜Vista Cheng（郑纬筌）
+- [零基础学 Vibe Coding：新书补充教材](https://slides.vista.tw/vibe-coding-book-companion/)：《零基础学 Vibe Coding》的补充教材演示文稿｜Vista Cheng（郑纬筌）
+- [一位律师的 2.5 小时：从「写程序跟我无关」到亲手让网站正式上线](https://www.vista.tw/blog/vibe-coding-lawyer-website/)：非工程师用 2.5 小时让网站上线的过程｜Vista Cheng（郑纬筌）
+- [用 Vibe Coding 打造活动报名系统：一个非工程师的真实开发覆盘](https://www.vista.tw/blog/vibe-coding-build-event-registration/)：非工程师用 Vibe Coding 做活动报名系统｜Vista Cheng（郑纬筌）
+- [Vibe Coding 指南：非工程师从想法到上线](https://builder.tw/guides/)：说明 Vibe Coding 的定义、选题、工具选择与验收｜Vista Cheng（郑纬筌）
+- [MVP 选题器：你的第一个 AI 作品该做什么？](https://builder.tw/quiz/)：回答六个问题，得到第一版该做什么的建造蓝图｜Vista Cheng（郑纬筌）
+- [Builder 路径：从零做出第一个 AI 作品](https://empower.tw/paths/builder/)：Builder 路径四阶段，每阶段以作品收尾｜Vista Cheng（郑纬筌）
+- [Vibe Coding 实战社区（脸书社团）](https://www.facebook.com/groups/vibecoding.club)：交流用 AI 做出网站与小工具的实作社团，会员 6,347 人（2026 年 12 月）｜Vista Cheng（郑纬筌）

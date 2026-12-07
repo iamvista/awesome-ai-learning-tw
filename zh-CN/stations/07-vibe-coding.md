@@ -12,14 +12,14 @@
 
 ## 免费工具
 
-- [Vibe Coding 选案器](https://lab.vista.tw/m/first-build/)：回答三题，挑出适合的第一个 Vibe Coding 项目　⭐｜Vista Cheng（郑纬筌）
 - [网页设计 AI 味健检器](https://lab.vista.tw/taste-check/)：输入网址，用十条规则检查网页设计的 AI 味｜Vista Cheng（郑纬筌）
+- [Vibe Coding 选案器](https://lab.vista.tw/m/first-build/)：回答三题，挑出适合的第一个 Vibe Coding 项目｜Vista Cheng（郑纬筌）
 - [MVP 选题器：你的第一个 AI 作品该做什么？](https://builder.tw/quiz/)：回答六个问题，得到第一版该做什么的建造蓝图｜Vista Cheng（郑纬筌）
 
 ## 免费课程
 
 - [零基础学 Vibe Coding（在线迷你课）](https://share.minicoursegenerator.com/category/c/e441a757-2035-4ef2-a513-7c7ec06ed5f6)：五章二十一课，从需求描述、调试走到部署上线　⭐｜Vista Cheng（郑纬筌）
-- [免费教学演示文稿：零基础学 Vibe Coding](https://www.vista.tw/books/vibecoding/slides)：书籍配套的在线教学演示文稿，可直接翻阅　⭐｜Vista Cheng（郑纬筌）
+- [免费教学演示文稿：零基础学 Vibe Coding](https://www.vista.tw/books/vibecoding/slides)：书籍配套的在线教学演示文稿，可直接翻阅｜Vista Cheng（郑纬筌）
 
 ## 社区
 

@@ -47,6 +47,8 @@ const UI = {
     path: "建議路線：",
     seeAlso: "延伸閱讀：",
     rolesEmpty: (t, link) => `這一站還沒有專為${t}挑選的資源，先看[整站清單](${link})。`,
+    otherHead: "其他站的相關資源",
+    otherNote: "以下資源帶有這個身分標籤，但所在的站不在上面的建議路線上，需要時再翻。",
     resTitle: "免費資源總表",
     resIntro: (n) => `共 ${n} 項，依類型排列。⭐ 是各類型裡建議先看的項目。付費課程與手冊另列在 [PRODUCTS.md](PRODUCTS.md)。`,
     resCols: "| 資源 | 說明 | 站別 |",
@@ -92,6 +94,8 @@ const UI = {
     path: "Suggested route: ",
     seeAlso: "See also: ",
     rolesEmpty: (t, link) => `Nothing has been picked for ${t.toLowerCase()} at this stage yet; see the [full stage list](${link}).`,
+    otherHead: "Related resources from other stages",
+    otherNote: "These resources are tagged for this role but sit at stages outside the suggested route above. Browse them when you need them.",
     resTitle: "All Free Resources",
     resIntro: (n) => `${n} resources, grouped by type. ⭐ marks where to start in each group. Paid courses and handbooks are listed in [PRODUCTS.md](PRODUCTS.md).`,
     resCols: "| Resource | Description | Stage |",
@@ -137,6 +141,8 @@ const UI = {
     path: "おすすめのルート：",
     seeAlso: "関連：",
     rolesEmpty: (t, link) => `このステージには${t}向けに選んだリソースがまだありません。[ステージ全体の一覧](${link})をご覧ください。`,
+    otherHead: "ほかのステージの関連リソース",
+    otherNote: "このロールのタグが付いていますが、上のおすすめルートに含まれないステージにあるリソースです。必要なときにご覧ください。",
     resTitle: "無料リソース一覧",
     resIntro: (n) => `全 ${n} 件を種類別に並べています。⭐ は各種類でまず見てほしいものです。有料の講座とハンドブックは [PRODUCTS.md](PRODUCTS.md) にあります。`,
     resCols: "| リソース | 説明 | ステージ |",
@@ -188,6 +194,8 @@ for (const r of resources) {
   if (!/^https:\/\//.test(r.url)) errors.push(`${at}：期望 https 完整網址，實際「${r.url}」`);
   if (!r.stations?.length || r.stations.some((s) => !ST[s])) errors.push(`${at}：期望 stations 為 00 到 09，實際 ${JSON.stringify(r.stations)}`);
   if (r.roles?.some((s) => !RO[s])) errors.push(`${at}：期望 roles 為 ${Object.keys(RO).join("/")}，實際 ${JSON.stringify(r.roles)}`);
+  if (r.featured && resources.filter((x) => x.creator === r.creator && x.featured).length > 10 && !errors.some((e) => e.includes(`作者「${r.creator}」`)))
+    errors.push(`作者「${r.creator}」：期望 featured 最多 10 項，實際 ${resources.filter((x) => x.creator === r.creator && x.featured).length} 項`);
   if (typeof r.free !== "boolean") errors.push(`${at}：期望 free 為 true 或 false`);
 }
 const bail = () => {
@@ -290,6 +298,14 @@ function render(lang) {
       const picks = free.filter((x) => x.stations.includes(no) && (x.roles ?? []).includes(r.slug)).sort(sortRes).slice(0, 6);
       body += `\n## ${stLink(no, "../")}\n\n`;
       body += picks.length ? `${picks.map(item).join("\n")}\n` : `${u.rolesEmpty(r.title, `../${fileOf(no)}`)}\n`;
+    }
+    const others = free.filter((x) => (x.roles ?? []).includes(r.slug) && !x.stations.some((no) => r.path.includes(no)));
+    if (others.length) {
+      body += `\n## ${u.otherHead}\n\n${u.otherNote}\n`;
+      for (const s0 of STATIONS) {
+        const l = others.filter((x) => [...x.stations].sort()[0] === s0.no).sort(sortRes);
+        if (l.length) body += `\n### ${stLink(s0.no, "../")}\n\n${l.map(item).join("\n")}\n`;
+      }
     }
     emit(`roles/${r.slug}.md`, body);
   }

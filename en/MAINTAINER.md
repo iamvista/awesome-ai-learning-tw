@@ -20,7 +20,7 @@ Since 2023 I have focused my teaching, talks and consulting on generative AI, wo
 | Invite a talk or corporate training | https://www.vista.tw/speaking |
 | Invitations from universities and research institutes | https://researcher.tw/services/ |
 | Media interviews, book licensing and other collaboration | Email iamvista@gmail.com |
-| Follow along | Newsletter (in Chinese) https://www.vista.tw/newsletter |
+| Follow along | Newsletter (in Chinese) https://iamvista.substack.com/ |
 
 I reply personally. Chinese or English are both fine.
 

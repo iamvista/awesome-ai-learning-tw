@@ -8,7 +8,7 @@
 
 おすすめのルート：ステージ 00 → ステージ 02 → ステージ 05 → ステージ 07
 
-> 関連：[AI で拓く学術研究と論文執筆：大学院生と研究者のためのリソースマップ](https://github.com/iamvista/awesome-ai-academic-research-zh)
+> 関連：[台湾学術研究リソースマップ](https://github.com/iamvista/awesome-academic-map-tw)
 
 ## [ステージ 00｜準備：AI の限界・プライバシー・事実確認](../stations/00-boundaries.md)
 

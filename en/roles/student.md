@@ -8,7 +8,7 @@ Studying, writing reports and doing research. Academic research and thesis writi
 
 Suggested route: Stage 00 → Stage 02 → Stage 05 → Stage 07
 
-> See also: [AI for Academic Research and Writing: A Resource Map for Graduate Students and Researchers](https://github.com/iamvista/awesome-ai-academic-research-zh)
+> See also: [Taiwan Academic Research Resource Map](https://github.com/iamvista/awesome-academic-map-tw)
 
 ## [Stage 00 · Prerequisites: AI's Limits, Privacy and Fact-Checking](../stations/00-boundaries.md)
 

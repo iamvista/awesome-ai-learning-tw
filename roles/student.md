@@ -8,7 +8,7 @@
 
 建議路線：第 00 站 → 第 02 站 → 第 05 站 → 第 07 站
 
-> 延伸閱讀：[AI 賦能學術研究與寫作：研究生與研究者的資源地圖](https://github.com/iamvista/awesome-ai-academic-research-zh)
+> 延伸閱讀：[臺灣學術研究資源地圖](https://github.com/iamvista/awesome-academic-map-tw)
 
 ## [第 00 站｜先修：AI 的界線、隱私與查證](../stations/00-boundaries.md)
 

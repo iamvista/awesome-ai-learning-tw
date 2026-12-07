@@ -8,7 +8,7 @@
 
 - **品牌與社群**：AI好好用、Vibe Coding 實戰社群
 - **適合**：職場工作者、內容創作者、老闆與創業者、教師、研究生與研究者
-- **收錄**：193 項免費資源、11 項付費延伸
+- **收錄**：194 項免費資源、11 項付費延伸
 
 ## 網站
 
@@ -150,6 +150,7 @@
 ### [第 05 站｜學習與知識管理](../stations/05-knowledge.md)
 
 - [Google Gemini Notebook 新手入門：只讀你給的資料，回答都附原文引註](https://slides.vista.tw/gemini-notebook-beginner-guide/)：Gemini Notebook 新手入門，回答附原文引註　⭐
+- [好的 AI 老師，不急著給答案](https://www.vista.tw/blog/good-ai-teacher-no-rush-answers/)：讓 AI 引導而非直接給答案，用它拆關鍵字找文獻
 - [靈感存摺](https://lab.vista.tw/m/vault/)：收集靈感碎片並自動分類，寫作時再提領
 - [輸出筆記器](https://lab.vista.tw/m/output-note/)：用輸出筆記四步，把讀過的書轉成行動
 - [Claude Code × Anytype：打造職場第二大腦](https://slides.vista.tw/claude-code-anytype/)：用 Claude Code 與 Anytype 建第二大腦

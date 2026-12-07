@@ -846,5 +846,9 @@
   "inno-teardown-air-canada-chatbot-is-not-a-separate-entity": {
     "title": "チャットボットは別の法人ではない：エア・カナダのチャットボット判決",
     "desc": "判決原文から、AI カスタマーサービスが誤った案内をしたときの責任の所在を読み解く"
+  },
+  "post-good-ai-teacher-no-rush-answers": {
+    "title": "よい AI 教師は、答えを急がない",
+    "desc": "答えを出させるのではなく導いてもらい、キーワード分解で文献を探す"
   }
 }

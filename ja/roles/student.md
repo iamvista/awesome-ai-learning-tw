@@ -28,11 +28,11 @@
 ## [ステージ 05｜学習とナレッジ管理](../stations/05-knowledge.md)
 
 - [Google Gemini Notebook 初心者入門：渡した資料だけを読み、回答には原文の出典が付く](https://slides.vista.tw/gemini-notebook-beginner-guide/)：Gemini Notebook の初心者入門。回答に原文の出典が付く　⭐｜Vista Cheng（鄭緯筌）
+- [よい AI 教師は、答えを急がない](https://www.vista.tw/blog/good-ai-teacher-no-rush-answers/)：答えを出させるのではなく導いてもらい、キーワード分解で文献を探す｜Vista Cheng（鄭緯筌）
 - [アウトプットノート・ツール](https://lab.vista.tw/m/output-note/)：アウトプットノートの4ステップで、読んだ本を行動に変える｜Vista Cheng（鄭緯筌）
 - [video-notes：YouTube 動画を要点ノートと文字起こしに](https://github.com/iamvista/video-notes)：動画を要点と文字起こしにする Claude Code スキル｜Vista Cheng（鄭緯筌）
 - [YouTube の文字起こしが汚くて重複だらけ？ 午前中でクリーンなオープンソースツール video-notes を作った](https://www.vista.tw/blog/clean-youtube-transcript-tool/)：Vibe Coding で作った、きれいな YouTube 文字起こしツール｜Vista Cheng（鄭緯筌）
 - [第二の脳の次の一歩：Obsidian と Anytype に MCP を入れる](https://www.vista.tw/blog/mcp-second-brain-obsidian-anytype/)：Obsidian と Anytype に MCP を入れる方法｜Vista Cheng（鄭緯筌）
-- [AI はあなたを愚かにしないが、強くもしない：脳を守る AI 学習法](https://www.vista.tw/blog/ai-learning-not-making-you-dumb/)：認知の丸投げを避ける、脳を守る AI 学習法｜Vista Cheng（鄭緯筌）
 
 ## [ステージ 07｜AI で小さなツールを作る（Vibe Coding）](../stations/07-vibe-coding.md)
 

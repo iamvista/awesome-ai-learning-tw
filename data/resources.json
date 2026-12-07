@@ -3577,5 +3577,23 @@
       "creator"
     ],
     "desc": "用 AI 玩教育、創意與生活的文章"
+  },
+  {
+    "id": "post-good-ai-teacher-no-rush-answers",
+    "title": "好的 AI 老師，不急著給答案",
+    "url": "https://www.vista.tw/blog/good-ai-teacher-no-rush-answers/",
+    "type": "article",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "05",
+      "09"
+    ],
+    "roles": [
+      "student",
+      "teacher"
+    ],
+    "desc": "讓 AI 引導而非直接給答案，用它拆關鍵字找文獻",
+    "date": "2026-11-19"
   }
 ]

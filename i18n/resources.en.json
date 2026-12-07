@@ -846,5 +846,9 @@
   "inno-teardown-air-canada-chatbot-is-not-a-separate-entity": {
     "title": "A Chatbot Is Not a Separate Legal Entity: The Air Canada Chatbot Ruling",
     "desc": "Reading the tribunal decision on who is liable when an AI customer service bot gets it wrong"
+  },
+  "post-good-ai-teacher-no-rush-answers": {
+    "title": "A Good AI Teacher Doesn't Rush to Give Answers",
+    "desc": "Let AI guide instead of answer, and use it to break down keywords for literature search"
   }
 }

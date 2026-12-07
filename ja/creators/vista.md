@@ -8,7 +8,7 @@
 
 - **ブランド・コミュニティ**：AI好好用、Vibe Coding 實戰社群
 - **対象**：会社員、コンテンツクリエイター、経営者・起業家、教師、大学院生・研究者
-- **掲載数**：無料リソース 193 件、有料の発展教材 11 件
+- **掲載数**：無料リソース 194 件、有料の発展教材 11 件
 
 ## サイト
 
@@ -150,6 +150,7 @@
 ### [ステージ 05｜学習とナレッジ管理](../stations/05-knowledge.md)
 
 - [Google Gemini Notebook 初心者入門：渡した資料だけを読み、回答には原文の出典が付く](https://slides.vista.tw/gemini-notebook-beginner-guide/)：Gemini Notebook の初心者入門。回答に原文の出典が付く　⭐
+- [よい AI 教師は、答えを急がない](https://www.vista.tw/blog/good-ai-teacher-no-rush-answers/)：答えを出させるのではなく導いてもらい、キーワード分解で文献を探す
 - [ひらめき貯金帳](https://lab.vista.tw/m/vault/)：ひらめきの断片を集めて自動で分類し、執筆時に引き出す
 - [アウトプットノート・ツール](https://lab.vista.tw/m/output-note/)：アウトプットノートの4ステップで、読んだ本を行動に変える
 - [Claude Code × Anytype：職場の第二の脳を作る](https://slides.vista.tw/claude-code-anytype/)：Claude Code と Anytype で第二の脳を作る

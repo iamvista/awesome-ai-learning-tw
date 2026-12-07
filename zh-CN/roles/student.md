@@ -28,11 +28,11 @@
 ## [第 05 站｜学习与知识管理](../stations/05-knowledge.md)
 
 - [Google Gemini Notebook 新手入门：只读你给的数据，回答都附原文引注](https://slides.vista.tw/gemini-notebook-beginner-guide/)：Gemini Notebook 新手入门，回答附原文引注　⭐｜Vista Cheng（郑纬筌）
+- [好的 AI 老师，不急着给答案](https://www.vista.tw/blog/good-ai-teacher-no-rush-answers/)：让 AI 引导而非直接给答案，用它拆关键字找文献｜Vista Cheng（郑纬筌）
 - [输出笔记器](https://lab.vista.tw/m/output-note/)：用输出笔记四步，把读过的书转成行动｜Vista Cheng（郑纬筌）
 - [video-notes：YouTube 视频转重点笔记与逐字稿](https://github.com/iamvista/video-notes)：Claude Code skill，视频转重点与逐字稿｜Vista Cheng（郑纬筌）
 - [YouTube 逐字稿总是又脏又重复？我用一个早上做了一个干净的开源小工具 video-notes](https://www.vista.tw/blog/clean-youtube-transcript-tool/)：Vibe Coding 做干净的 YouTube 逐字稿工具｜Vista Cheng（郑纬筌）
 - [第二大脑的下一步：替 Obsidian 与 Anytype 装上 MCP](https://www.vista.tw/blog/mcp-second-brain-obsidian-anytype/)：替 Obsidian 与 Anytype 装上 MCP｜Vista Cheng（郑纬筌）
-- [AI 不会让你变笨，但也不会把你变强：谈护脑的 AI 学习法](https://www.vista.tw/blog/ai-learning-not-making-you-dumb/)：避免认知卸载的护脑 AI 学习法｜Vista Cheng（郑纬筌）
 
 ## [第 07 站｜用 AI 做出小工具（Vibe Coding）](../stations/07-vibe-coding.md)
 

@@ -36,6 +36,7 @@
 
 ## 記事
 
+- [よい AI 教師は、答えを急がない](https://www.vista.tw/blog/good-ai-teacher-no-rush-answers/)：答えを出させるのではなく導いてもらい、キーワード分解で文献を探す｜Vista Cheng（鄭緯筌）
 - [ナレッジワーカーのデジタル資産：AI でスライド庫とツール実験室を作った](https://www.vista.tw/blog/knowledge-worker-digital-assets/)：AI でスライドとツールを長期のデジタル資産に育てる｜Vista Cheng（鄭緯筌）
 - [YouTube の文字起こしが汚くて重複だらけ？ 午前中でクリーンなオープンソースツール video-notes を作った](https://www.vista.tw/blog/clean-youtube-transcript-tool/)：Vibe Coding で作った、きれいな YouTube 文字起こしツール｜Vista Cheng（鄭緯筌）
 - [ノートが返事をし始めたら：Claude × Anytype の9つの活用法で、第二の脳を考える仕事仲間に](https://www.vista.tw/blog/claude-anytype-notes-that-talk-back/)：Claude と Anytype をつなぐ、仕事での9つの使い方｜Vista Cheng（鄭緯筌）

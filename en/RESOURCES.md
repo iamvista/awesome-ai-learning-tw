@@ -6,7 +6,7 @@
 
 > Almost every resource listed here is in Traditional Chinese. Titles and descriptions are translated.
 
-200 resources, grouped by type. ⭐ marks where to start in each group. Paid courses and handbooks are listed in [PRODUCTS.md](PRODUCTS.md).
+201 resources, grouped by type. ⭐ marks where to start in each group. Paid courses and handbooks are listed in [PRODUCTS.md](PRODUCTS.md).
 
 ## Free tools (49)
 
@@ -126,7 +126,7 @@
 | [The P in PhD Is Not Prompt: Defending Graduate Students' Judgment](https://deck.researcher.tw/decks/phd-not-prompt/) | A 100-page deck on the risks of outsourcing thinking and three criteria for outsourcing | [00](stations/00-boundaries.md) |
 | [Let an AI Agent Be Your Research Copilot](https://deck.researcher.tw/decks/research-copilot/) | Chat tools versus agents, and the line between a copilot and ghostwriting | [08](stations/08-agent.md), [00](stations/00-boundaries.md) |
 
-## Articles (103)
+## Articles (104)
 
 | Resource | Description | Stage |
 |---|---|---|
@@ -134,6 +134,7 @@
 | [A Chatbot Is Not a Separate Legal Entity: The Air Canada Chatbot Ruling](https://inno.tw/teardowns/air-canada-chatbot-is-not-a-separate-entity/) | Reading the tribunal decision on who is liable when an AI customer service bot gets it wrong | [00](stations/00-boundaries.md), [09](stations/09-adoption.md) |
 | [Before You Let AI Act, Write It a Brief](https://www.vista.tw/blog/brief-ai-agent-before-it-acts/) | How to state the goal, materials and format before handing a task to an AI agent | [08](stations/08-agent.md) |
 | [AI Leaders’ Private Salon: No Pomp, Just Chemistry, from AI Co-Learning to Cross-Border Business](https://vocus.cc/article/6b0e8433fd897800017702b9) | A record of AILeader Hub, from online co-learning to in-person meetups | [09](stations/09-adoption.md) |
+| [A Good AI Teacher Doesn't Rush to Give Answers](https://www.vista.tw/blog/good-ai-teacher-no-rush-answers/) | Let AI guide instead of answer, and use it to break down keywords for literature search | [05](stations/05-knowledge.md), [09](stations/09-adoption.md) |
 | [By the Fifth Time You Do It, Turn It Into a Tool](https://www.vista.tw/blog/turn-repeated-work-into-tools/) | Turn a task you repeat for the fifth time into a Claude Code skill | [08](stations/08-agent.md), [06](stations/06-automation.md) |
 | [The Next Step for One-Person Companies: An AI Company of None That Runs Like a Team](https://www.vista.tw/blog/ai-unmanned-company/) | Uses a morning-briefing butler to show how a company of none works | [08](stations/08-agent.md), [06](stations/06-automation.md) |
 | [Ten Months of Teaching Myself Vibe Coding: 52 Projects](https://www.vista.tw/blog/vibe-coding-ten-months-52-projects/) | A review of the projects and timeline from ten months of self-taught Vibe Coding | [07](stations/07-vibe-coding.md) |

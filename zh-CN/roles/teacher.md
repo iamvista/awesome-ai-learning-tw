@@ -28,6 +28,7 @@
 
 ## [第 05 站｜学习与知识管理](../stations/05-knowledge.md)
 
+- [好的 AI 老师，不急着给答案](https://www.vista.tw/blog/good-ai-teacher-no-rush-answers/)：让 AI 引导而非直接给答案，用它拆关键字找文献｜Vista Cheng（郑纬筌）
 - [知识工作者的数字资产：我用 AI 盖了一座演示文稿库与一间工具实验室](https://www.vista.tw/blog/knowledge-worker-digital-assets/)：用 AI 把演示文稿与工具累积成长期数字资产｜Vista Cheng（郑纬筌）
 - [AI 不会让你变笨，但也不会把你变强：谈护脑的 AI 学习法](https://www.vista.tw/blog/ai-learning-not-making-you-dumb/)：避免认知卸载的护脑 AI 学习法｜Vista Cheng（郑纬筌）
 - [讲师的数字资产管理术：用 AI 把授课经验变成可复利的系统](https://www.vista.tw/blog/turn-teaching-into-long-term-assets-with-ai/)：讲师用 AI 整理授课经验成长期资产｜Vista Cheng（郑纬筌）
@@ -38,10 +39,10 @@
 
 - [AI 能力地图：五个等级的完整定义](https://empower.tw/map/)：定义 AI Beginner 到 Leader 五级能力　⭐｜Vista Cheng（郑纬筌）
 - [在线课程录制检查清单](https://www.vista.tw/lecture-recording-checklist)：开录前、录制中、录完后各五项检查｜Vista Cheng（郑纬筌）
+- [好的 AI 老师，不急着给答案](https://www.vista.tw/blog/good-ai-teacher-no-rush-answers/)：让 AI 引导而非直接给答案，用它拆关键字找文献｜Vista Cheng（郑纬筌）
 - [我替自己做了一套录课系统，最后只留下两个按键](https://www.vista.tw/blog/course-recording-system-two-hotkeys/)：做一套只用两个按键的录课系统｜Vista Cheng（郑纬筌）
 - [《零基础学 Vibe Coding》教师授课演示文稿：逐章逐节对照教材](https://slides.vista.tw/vibe-coding-teaching-kit/)：用书授课的教师演示文稿，逐章逐节对照教材｜Vista Cheng（郑纬筌）
 - [一屋子老板来学 Vibe Coding：卡住他们的不是预算，是不知道 AI 能拿来做什么](https://builder.tw/blog/boss-vibe-coding-class/)：经营者学 Vibe Coding 的课堂纪实与提醒｜Vista Cheng（郑纬筌）
-- [讲师 AI 备课自我检核清单](https://www.vista.tw/teaching-ai-prep-checklist)：讲师课前自问的 28 条检核项｜Vista Cheng（郑纬筌）
 
 ## 其他站的相关资源
 

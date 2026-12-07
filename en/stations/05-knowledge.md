@@ -36,6 +36,7 @@
 
 ## Articles
 
+- [A Good AI Teacher Doesn't Rush to Give Answers](https://www.vista.tw/blog/good-ai-teacher-no-rush-answers/): Let AI guide instead of answer, and use it to break down keywords for literature search | Vista Cheng (鄭緯筌)
 - [Digital Assets for Knowledge Workers: I Built a Slide Library and a Tool Lab with AI](https://www.vista.tw/blog/knowledge-worker-digital-assets/): Using AI to turn slides and tools into long-term digital assets | Vista Cheng (鄭緯筌)
 - [YouTube Transcripts Always Messy and Repetitive? I Built a Clean Open-Source Tool, video-notes, in One Morning](https://www.vista.tw/blog/clean-youtube-transcript-tool/): Building a clean YouTube transcript tool with Vibe Coding | Vista Cheng (鄭緯筌)
 - [When Your Notes Start Talking Back: 9 Ways to Use Claude × Anytype to Turn a Second Brain into a Thinking Partner](https://www.vista.tw/blog/claude-anytype-notes-that-talk-back/): Nine workplace uses for connecting Claude to Anytype | Vista Cheng (鄭緯筌)

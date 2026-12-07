@@ -28,6 +28,7 @@ Suggested route: Stage 00 → Stage 02 → Stage 03 → Stage 05 → Stage 09
 
 ## [Stage 05 · Learning and Knowledge Management](../stations/05-knowledge.md)
 
+- [A Good AI Teacher Doesn't Rush to Give Answers](https://www.vista.tw/blog/good-ai-teacher-no-rush-answers/): Let AI guide instead of answer, and use it to break down keywords for literature search | Vista Cheng (鄭緯筌)
 - [Digital Assets for Knowledge Workers: I Built a Slide Library and a Tool Lab with AI](https://www.vista.tw/blog/knowledge-worker-digital-assets/): Using AI to turn slides and tools into long-term digital assets | Vista Cheng (鄭緯筌)
 - [AI Won't Make You Dumber, but It Won't Make You Stronger: A Brain-Protecting Way to Learn with AI](https://www.vista.tw/blog/ai-learning-not-making-you-dumb/): A way to learn with AI that avoids cognitive offloading | Vista Cheng (鄭緯筌)
 - [Digital Asset Management for Trainers: Use AI to Turn Teaching Experience into a Compounding System](https://www.vista.tw/blog/turn-teaching-into-long-term-assets-with-ai/): Trainers use AI to turn teaching experience into long-term assets | Vista Cheng (鄭緯筌)
@@ -38,10 +39,10 @@ Suggested route: Stage 00 → Stage 02 → Stage 03 → Stage 05 → Stage 09
 
 - [AI Skills Map: Full Definitions of Five Levels](https://empower.tw/map/): Defines five levels, from AI Beginner to Leader　⭐ | Vista Cheng (鄭緯筌)
 - [Online Course Recording Checklist](https://www.vista.tw/lecture-recording-checklist): Five checks each before, during and after recording | Vista Cheng (鄭緯筌)
+- [A Good AI Teacher Doesn't Rush to Give Answers](https://www.vista.tw/blog/good-ai-teacher-no-rush-answers/): Let AI guide instead of answer, and use it to break down keywords for literature search | Vista Cheng (鄭緯筌)
 - [I Built Myself a Course Recording System and Kept Only Two Hotkeys](https://www.vista.tw/blog/course-recording-system-two-hotkeys/): Building a course recording system that runs on just two hotkeys | Vista Cheng (鄭緯筌)
 - [《零基礎學 Vibe Coding》 (*Vibe Coding from Zero*) Instructor Slides: Chapter by Chapter](https://slides.vista.tw/vibe-coding-teaching-kit/): Instructor slides for teaching with the book, matched chapter by chapter and section by section | Vista Cheng (鄭緯筌)
 - [A Room Full of Bosses Learning Vibe Coding: What Holds Them Back Isn't Budget but Not Knowing What AI Can Do](https://builder.tw/blog/boss-vibe-coding-class/): A classroom report and reminders from business owners learning Vibe Coding | Vista Cheng (鄭緯筌)
-- [Trainer's AI Lesson Prep Self-Check List](https://www.vista.tw/teaching-ai-prep-checklist): 28 self-check items for trainers before class | Vista Cheng (鄭緯筌)
 
 ## Related resources from other stages
 

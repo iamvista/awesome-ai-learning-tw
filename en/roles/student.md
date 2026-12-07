@@ -28,11 +28,11 @@ Suggested route: Stage 00 → Stage 02 → Stage 05 → Stage 07
 ## [Stage 05 · Learning and Knowledge Management](../stations/05-knowledge.md)
 
 - [Google Gemini Notebook for Beginners: It Reads Only What You Give It, and Every Answer Cites the Source](https://slides.vista.tw/gemini-notebook-beginner-guide/): Gemini Notebook for beginners, with answers cited to the original text　⭐ | Vista Cheng (鄭緯筌)
+- [A Good AI Teacher Doesn't Rush to Give Answers](https://www.vista.tw/blog/good-ai-teacher-no-rush-answers/): Let AI guide instead of answer, and use it to break down keywords for literature search | Vista Cheng (鄭緯筌)
 - [Output Note Maker](https://lab.vista.tw/m/output-note/): Turn books you have read into action with a four-step output note | Vista Cheng (鄭緯筌)
 - [video-notes: Turn YouTube Videos into Key-Point Notes and Transcripts](https://github.com/iamvista/video-notes): A Claude Code skill that turns videos into key points and transcripts | Vista Cheng (鄭緯筌)
 - [YouTube Transcripts Always Messy and Repetitive? I Built a Clean Open-Source Tool, video-notes, in One Morning](https://www.vista.tw/blog/clean-youtube-transcript-tool/): Building a clean YouTube transcript tool with Vibe Coding | Vista Cheng (鄭緯筌)
 - [The Next Step for Your Second Brain: Install MCP on Obsidian and Anytype](https://www.vista.tw/blog/mcp-second-brain-obsidian-anytype/): Installing MCP on Obsidian and Anytype | Vista Cheng (鄭緯筌)
-- [AI Won't Make You Dumber, but It Won't Make You Stronger: A Brain-Protecting Way to Learn with AI](https://www.vista.tw/blog/ai-learning-not-making-you-dumb/): A way to learn with AI that avoids cognitive offloading | Vista Cheng (鄭緯筌)
 
 ## [Stage 07 · Building Small Tools with AI (Vibe Coding)](../stations/07-vibe-coding.md)
 

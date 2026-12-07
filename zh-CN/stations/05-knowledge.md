@@ -34,6 +34,7 @@
 
 ## 文章
 
+- [好的 AI 老师，不急着给答案](https://www.vista.tw/blog/good-ai-teacher-no-rush-answers/)：让 AI 引导而非直接给答案，用它拆关键字找文献｜Vista Cheng（郑纬筌）
 - [知识工作者的数字资产：我用 AI 盖了一座演示文稿库与一间工具实验室](https://www.vista.tw/blog/knowledge-worker-digital-assets/)：用 AI 把演示文稿与工具累积成长期数字资产｜Vista Cheng（郑纬筌）
 - [YouTube 逐字稿总是又脏又重复？我用一个早上做了一个干净的开源小工具 video-notes](https://www.vista.tw/blog/clean-youtube-transcript-tool/)：Vibe Coding 做干净的 YouTube 逐字稿工具｜Vista Cheng（郑纬筌）
 - [当笔记开始回话：9 个 Claude × Anytype 妙用，把第二大脑变成会思考的工作伙伴](https://www.vista.tw/blog/claude-anytype-notes-that-talk-back/)：Claude 串接 Anytype 的九个职场用法｜Vista Cheng（郑纬筌）

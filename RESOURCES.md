@@ -4,7 +4,7 @@
 
 [回到總覽](README.md)
 
-共 200 項，依類型排列。⭐ 是各類型裡建議先看的項目。付費課程與手冊另列在 [PRODUCTS.md](PRODUCTS.md)。
+共 201 項，依類型排列。⭐ 是各類型裡建議先看的項目。付費課程與手冊另列在 [PRODUCTS.md](PRODUCTS.md)。
 
 ## 免費工具（49）
 
@@ -124,7 +124,7 @@
 | [博士的 P 不是 prompt：研究生的判斷力保衛戰](https://deck.researcher.tw/decks/phd-not-prompt/) | 談思考外包的風險與三個外包判準的百頁簡報 | [00](stations/00-boundaries.md) |
 | [讓 AI Agent 當你的研究副駕駛](https://deck.researcher.tw/decks/research-copilot/) | 聊天工具與 Agent 的差別、副駕駛與代寫的界線 | [08](stations/08-agent.md)、[00](stations/00-boundaries.md) |
 
-## 文章（103）
+## 文章（104）
 
 | 資源 | 說明 | 站別 |
 |---|---|---|
@@ -132,6 +132,7 @@
 | [聊天機器人不是另一個法人：加拿大航空聊天機器人判決](https://inno.tw/teardowns/air-canada-chatbot-is-not-a-separate-entity/) | 從判決原文看 AI 客服說錯話時，責任由誰承擔 | [00](stations/00-boundaries.md)、[09](stations/09-adoption.md) |
 | [讓 AI 動手之前，先寫好交辦單](https://www.vista.tw/blog/brief-ai-agent-before-it-acts/) | 交辦 AI Agent 前，先寫目標、材料、格式的做法 | [08](stations/08-agent.md) |
 | [【AI領袖私享匯】沒有排場，只有磁場！從AI共學到跨境商業共榮](https://vocus.cc/article/6b0e8433fd897800017702b9) | AILeader Hub 從線上共學到實體交流的紀錄 | [09](stations/09-adoption.md) |
+| [好的 AI 老師，不急著給答案](https://www.vista.tw/blog/good-ai-teacher-no-rush-answers/) | 讓 AI 引導而非直接給答案，用它拆關鍵字找文獻 | [05](stations/05-knowledge.md)、[09](stations/09-adoption.md) |
 | [同一件事做到第五次，就該把它變成工具](https://www.vista.tw/blog/turn-repeated-work-into-tools/) | 第五次重複做的事，改成 Claude Code skill | [08](stations/08-agent.md)、[06](stations/06-automation.md) |
 | [一人公司的下一步：沒有員工，也能運作得像一個團隊的 AI 無人公司](https://www.vista.tw/blog/ai-unmanned-company/) | 以晨報管家為例，說明無人公司怎麼運作 | [08](stations/08-agent.md)、[06](stations/06-automation.md) |
 | [自學 Vibe Coding 十個月，我做了 52 個專案](https://www.vista.tw/blog/vibe-coding-ten-months-52-projects/) | 十個月自學 Vibe Coding 的專案與時間軸覆盤 | [07](stations/07-vibe-coding.md) |

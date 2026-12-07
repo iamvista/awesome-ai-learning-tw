@@ -8,7 +8,7 @@ Author and trainer, and maintainer of this map. Teaches office workers, creators
 
 - **Brands and communities**: AI好好用、Vibe Coding 實戰社群
 - **For**: Office workers, content creators, business owners and founders, teachers, graduate students and researchers
-- **Listed**: 193 free resources, 11 paid extras
+- **Listed**: 194 free resources, 11 paid extras
 
 ## Websites
 
@@ -150,6 +150,7 @@ Author and trainer, and maintainer of this map. Teaches office workers, creators
 ### [Stage 05 · Learning and Knowledge Management](../stations/05-knowledge.md)
 
 - [Google Gemini Notebook for Beginners: It Reads Only What You Give It, and Every Answer Cites the Source](https://slides.vista.tw/gemini-notebook-beginner-guide/): Gemini Notebook for beginners, with answers cited to the original text　⭐
+- [A Good AI Teacher Doesn't Rush to Give Answers](https://www.vista.tw/blog/good-ai-teacher-no-rush-answers/): Let AI guide instead of answer, and use it to break down keywords for literature search
 - [Idea Passbook](https://lab.vista.tw/m/vault/): Collect idea fragments, auto-sort them, and withdraw them when you write
 - [Output Note Maker](https://lab.vista.tw/m/output-note/): Turn books you have read into action with a four-step output note
 - [Claude Code × Anytype: Build a Second Brain for Work](https://slides.vista.tw/claude-code-anytype/): Using Claude Code and Anytype to build a second brain

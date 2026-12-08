@@ -844,11 +844,43 @@
     "desc": "AI でウェブサイトや小さなツールを作る実践グループ。メンバー 6,347 人（2026 年 12 月時点）"
   },
   "inno-teardown-air-canada-chatbot-is-not-a-separate-entity": {
-    "title": "チャットボットは別の法人ではない：エア・カナダのチャットボット判決",
+    "title": "チャットボットは別の法人ではない：650 カナダドルで法廷に立ったエア・カナダが失った、より高くつく主張",
     "desc": "判決原文から、AI カスタマーサービスが誤った案内をしたときの責任の所在を読み解く"
   },
   "post-good-ai-teacher-no-rush-answers": {
     "title": "よい AI 教師は、答えを急がない",
     "desc": "答えを出させるのではなく導いてもらい、キーワード分解で文献を探す"
+  },
+  "post-ai-agent-networking-management": {
+    "title": "AI エージェントで人脈を管理する",
+    "desc": "名刺の整理と人脈のフォローを、AI エージェントが回す決まった流れにする"
+  },
+  "post-ai-brand-reputation-early-warning": {
+    "title": "AI による早期警戒でブランドを守る",
+    "desc": "言語モデルと AI エージェントでブランドの評判を監視し、早めに警告を出す"
+  },
+  "post-ai-intel-translation-competitiveness": {
+    "title": "AI が集めた情報を行動に変える",
+    "desc": "AI が要約した業界ニュースを、チームが動ける行動に変える"
+  },
+  "post-ai-year-end-marketing-review": {
+    "title": "年末の振り返りに AI を使う",
+    "desc": "マーケターが AI で一年のレポートを分析し、来年の企画をストレステストする"
+  },
+  "post-forward-deployed-engineer-ai-adoption": {
+    "title": "フォワード・デプロイド・エンジニアで AI 導入を加速する",
+    "desc": "現場に入り込むエンジニアで、AI 導入を PoC 止まりから抜け出させる"
+  },
+  "post-hospitality-ai-keep-the-warmth": {
+    "title": "宿泊業の AI 導入、おもてなしの温かさを忘れずに",
+    "desc": "宿泊業の AI 導入事例と、人を中心に据えた進め方"
+  },
+  "post-artists-ai-collaboration-survival": {
+    "title": "芸術・文化の仕事に携わる人の AI サバイバル術：恐れは損失より先に走る。雑務の7割は AI に、判断の3割は自分に",
+    "desc": "クリエイターが何を AI に任せるかを決め、作品を守る方法"
+  },
+  "builder-blog-toeic-lift-race-classroom-game": {
+    "title": "Vibe Coding で TOEIC の授業用ゲームを作る：「TOEIC エレベーター大会」の設計の考え方と開発メモ",
+    "desc": "教師が AI で授業用のインタラクティブなゲームを設計した記録"
   }
 }

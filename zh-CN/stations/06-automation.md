@@ -32,6 +32,8 @@
 
 ## 文章
 
+- [AI 情报转译，扩大竞争力](https://www.vista.tw/blog/ai-intel-translation-competitiveness/)：把 AI 摘要的产业情报转成团队能用的行动｜Vista Cheng（郑纬筌）
+- [导入智能预警，强化品牌防护](https://www.vista.tw/blog/ai-brand-reputation-early-warning/)：用语言模型与 AI 代理创建品牌舆情预警｜Vista Cheng（郑纬筌）
 - [同一件事做到第五次，就该把它变成工具](https://www.vista.tw/blog/turn-repeated-work-into-tools/)：第五次重复做的事，改成 Claude Code skill｜Vista Cheng（郑纬筌）
 - [一人公司的下一步：没有员工，也能运作得像一个团队的 AI 无人公司](https://www.vista.tw/blog/ai-unmanned-company/)：以晨报管家为例，说明无人公司怎么运作｜Vista Cheng（郑纬筌）
 - [别再把 AI 当问答机：一个人经营多平台，靠内容产制五层系统撑住产能](https://www.vista.tw/blog/ai-content-five-layer-system/)：把内容产制拆成五层架构，一人撑多平台｜Vista Cheng（郑纬筌）

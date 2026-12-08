@@ -41,6 +41,7 @@
 - [讓 AI 動手之前，先寫好交辦單](https://www.vista.tw/blog/brief-ai-agent-before-it-acts/)：交辦 AI Agent 前，先寫目標、材料、格式的做法｜Vista Cheng（鄭緯筌）
 - [同一件事做到第五次，就該把它變成工具](https://www.vista.tw/blog/turn-repeated-work-into-tools/)：第五次重複做的事，改成 Claude Code skill｜Vista Cheng（鄭緯筌）
 - [一人公司的下一步：沒有員工，也能運作得像一個團隊的 AI 無人公司](https://www.vista.tw/blog/ai-unmanned-company/)：以晨報管家為例，說明無人公司怎麼運作｜Vista Cheng（鄭緯筌）
+- [人脈管理，善用 AI Agent](https://www.vista.tw/blog/ai-agent-networking-management/)：用 AI Agent 把名片整理與人脈跟進變成固定流程｜Vista Cheng（鄭緯筌）
 - [從憑感覺寫程式，到有紀律的 Agent 工程：2026 年 Vibe Coding 全面進化指南](https://builder.tw/blog/vibe-coding-to-agentic-engineering-2026/)：整理 Agentic Engineering 採用數據與案例｜Vista Cheng（鄭緯筌）
 - [日本偶像轉型記：她連一行程式碼都不懂，卻在十天內做出了整套直播系統](https://builder.tw/blog/karin-live-stream-vibe-coding/)：一位非工程師用 Claude Code 十天做出直播系統｜Vista Cheng（鄭緯筌）
 - [別再什麼都自己扛：把工作交給 AI 軍團的六步工作流](https://www.vista.tw/blog/ai-army-delegation-pipeline/)：把工作交給 AI 軍團的六步工作流｜Vista Cheng（鄭緯筌）

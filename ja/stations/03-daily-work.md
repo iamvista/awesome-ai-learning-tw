@@ -36,6 +36,7 @@
 
 ## 記事
 
+- [年末の振り返りに AI を使う](https://www.vista.tw/blog/ai-year-end-marketing-review/)：マーケターが AI で一年のレポートを分析し、来年の企画をストレステストする｜Vista Cheng（鄭緯筌）
 - [輸出チームはどう AI を使う？ 作業量を半分にする5つの場面](https://www.vista.tw/blog/ai-for-export-teams/)：輸出チームが AI で作業量を半減させる5つの場面｜Vista Cheng（鄭緯筌）
 - [職場サバイバルガイド：AI はあなたを奪わないが、AI ワークフローを持つ人は奪う](https://www.vista.tw/blog/ai-marketing-workflow/)：AI マーケティングのワークフローを作る、職場向け実践ガイド｜Vista Cheng（鄭緯筌）
 - [中小企業のデジタル化はどこから？ 経営者がまず AI を使う、頻度の高い5つの場面](https://www.vista.tw/blog/where-smes-start-ai-transformation/)：中小企業の経営者が最初に AI を使う、よくある5つの場面｜Vista Cheng（鄭緯筌）

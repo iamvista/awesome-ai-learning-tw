@@ -36,9 +36,11 @@
 ## 記事
 
 - [AI 能力マップ：5段階のレベル定義](https://empower.tw/map/)：AI Beginner から Leader までの5段階の能力を定義　⭐｜Vista Cheng（鄭緯筌）
-- [チャットボットは別の法人ではない：エア・カナダのチャットボット判決](https://inno.tw/teardowns/air-canada-chatbot-is-not-a-separate-entity/)：判決原文から、AI カスタマーサービスが誤った案内をしたときの責任の所在を読み解く｜Vista Cheng（鄭緯筌）
+- [チャットボットは別の法人ではない：650 カナダドルで法廷に立ったエア・カナダが失った、より高くつく主張](https://inno.tw/teardowns/air-canada-chatbot-is-not-a-separate-entity/)：判決原文から、AI カスタマーサービスが誤った案内をしたときの責任の所在を読み解く｜Vista Cheng（鄭緯筌）
 - [【AI リーダー私的サロン】派手さはなくても引き合う力：AI の共学から越境ビジネスの共栄へ](https://vocus.cc/article/6b0e8433fd897800017702b9)：AILeader Hub のオンライン共学からリアル交流までの記録｜鍾婷
 - [よい AI 教師は、答えを急がない](https://www.vista.tw/blog/good-ai-teacher-no-rush-answers/)：答えを出させるのではなく導いてもらい、キーワード分解で文献を探す｜Vista Cheng（鄭緯筌）
+- [宿泊業の AI 導入、おもてなしの温かさを忘れずに](https://www.vista.tw/blog/hospitality-ai-keep-the-warmth/)：宿泊業の AI 導入事例と、人を中心に据えた進め方｜Vista Cheng（鄭緯筌）
+- [フォワード・デプロイド・エンジニアで AI 導入を加速する](https://www.vista.tw/blog/forward-deployed-engineer-ai-adoption/)：現場に入り込むエンジニアで、AI 導入を PoC 止まりから抜け出させる｜Vista Cheng（鄭緯筌）
 - [本当の AI 変革はツールを買うことではなく、誰が決めるかを書き換えること](https://inno.tw/teardowns/ai-transformation-rewrite-decision-rights/)：3つの事例から、AI 導入での意思決定権の移り変わりを論じる｜Vista Cheng（鄭緯筌）
 - [自分用の講座収録システムを作ったら、最後に残ったのは2つのキーだけだった](https://www.vista.tw/blog/course-recording-system-two-hotkeys/)：2つのキーだけで動く講座収録システムの作り方｜Vista Cheng（鄭緯筌）
 - [AI 導入は仕事の困りごとから：中小企業は奇跡を待たない](https://www.vista.tw/blog/ai-adoption-start-from-pain-points/)：中小企業が仕事の困りごとから AI 導入を始める方法｜Vista Cheng（鄭緯筌）

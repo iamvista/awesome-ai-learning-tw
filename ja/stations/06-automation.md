@@ -34,6 +34,8 @@
 
 ## 記事
 
+- [AI が集めた情報を行動に変える](https://www.vista.tw/blog/ai-intel-translation-competitiveness/)：AI が要約した業界ニュースを、チームが動ける行動に変える｜Vista Cheng（鄭緯筌）
+- [AI による早期警戒でブランドを守る](https://www.vista.tw/blog/ai-brand-reputation-early-warning/)：言語モデルと AI エージェントでブランドの評判を監視し、早めに警告を出す｜Vista Cheng（鄭緯筌）
 - [同じ作業を5回やったら、ツールにする時だ](https://www.vista.tw/blog/turn-repeated-work-into-tools/)：5回目の繰り返し作業を Claude Code のスキルに変える方法｜Vista Cheng（鄭緯筌）
 - [一人会社の次の一歩：社員がいなくてもチームのように回る、AI 無人会社](https://www.vista.tw/blog/ai-unmanned-company/)：朝のレポート担当の執事を例に、無人会社の仕組みを説明｜Vista Cheng（鄭緯筌）
 - [AI を質問応答マシンにするのはやめよう：一人で複数プラットフォームを回す、コンテンツ制作の5層システム](https://www.vista.tw/blog/ai-content-five-layer-system/)：コンテンツ制作を5層に分け、一人で複数プラットフォームを支える構成｜Vista Cheng（鄭緯筌）

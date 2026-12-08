@@ -4,7 +4,7 @@
 
 [回到总览](README.md)
 
-共 201 项，依类型排列。⭐ 是各类型里建议先看的项目。付费课程与手册另列在 [PRODUCTS.md](PRODUCTS.md)。
+共 209 项，依类型排列。⭐ 是各类型里建议先看的项目。付费课程与手册另列在 [PRODUCTS.md](PRODUCTS.md)。
 
 ## 免费工具（49）
 
@@ -124,18 +124,26 @@
 | [博士的 P 不是 prompt：研究生的判断力保卫战](https://deck.researcher.tw/decks/phd-not-prompt/) | 谈思考外包的风险与三个外包判准的百页演示文稿 | [00](stations/00-boundaries.md) |
 | [让 AI Agent 当你的研究副驾驶](https://deck.researcher.tw/decks/research-copilot/) | 聊天工具与 Agent 的差别、副驾驶与代写的界线 | [08](stations/08-agent.md)、[00](stations/00-boundaries.md) |
 
-## 文章（104）
+## 文章（112）
 
 | 资源 | 说明 | 站别 |
 |---|---|---|
 | [AI 能力地图：五个等级的完整定义](https://empower.tw/map/) ⭐ | 定义 AI Beginner 到 Leader 五级能力 | [01](stations/01-getting-started.md)、[09](stations/09-adoption.md) |
-| [聊天机器人不是另一个法人：加拿大航空聊天机器人判决](https://inno.tw/teardowns/air-canada-chatbot-is-not-a-separate-entity/) | 从判决原文看 AI 客服说错话时，责任由谁承担 | [00](stations/00-boundaries.md)、[09](stations/09-adoption.md) |
+| [用 Vibe Coding 做一个多益课堂游戏：多益电梯大赛的设计逻辑与开发笔记](https://builder.tw/blog/toeic-lift-race-classroom-game/) | 老师用 Vibe Coding 做课堂交互游戏的设计笔记 | [07](stations/07-vibe-coding.md) |
+| [聊天机器人不是另一个法人：加拿大航空为了 650 加币上法庭，输掉的是一个更贵的主张](https://inno.tw/teardowns/air-canada-chatbot-is-not-a-separate-entity/) | 从判决原文看 AI 客服说错话时，责任由谁承担 | [00](stations/00-boundaries.md)、[09](stations/09-adoption.md) |
+| [年终检讨报告，AI 帮大忙](https://www.vista.tw/blog/ai-year-end-marketing-review/) | 行销人用 AI 做年终报表归因与企画压力测试 | [03](stations/03-daily-work.md) |
 | [让 AI 动手之前，先写好交办单](https://www.vista.tw/blog/brief-ai-agent-before-it-acts/) | 交办 AI Agent 前，先写目标、材料、格式的做法 | [08](stations/08-agent.md) |
 | [【AI领袖私享汇】没有排场，只有磁场！从AI共学到跨境商业共荣](https://vocus.cc/article/6b0e8433fd897800017702b9) | AILeader Hub 从在线共学到实体交流的纪录 | [09](stations/09-adoption.md) |
+| [AI 情报转译，扩大竞争力](https://www.vista.tw/blog/ai-intel-translation-competitiveness/) | 把 AI 摘要的产业情报转成团队能用的行动 | [05](stations/05-knowledge.md)、[06](stations/06-automation.md) |
+| [艺文工作者的 AI 生存术：恐惧跑在损失前面，七成杂事交给 AI，三成判断留给自己](https://www.vista.tw/blog/artists-ai-collaboration-survival/) | 创作者用人机三七分决定哪些交给 AI，并保护作品 | [04](stations/04-content.md)、[00](stations/00-boundaries.md) |
+| [导入智能预警，强化品牌防护](https://www.vista.tw/blog/ai-brand-reputation-early-warning/) | 用语言模型与 AI 代理创建品牌舆情预警 | [06](stations/06-automation.md) |
 | [好的 AI 老师，不急着给答案](https://www.vista.tw/blog/good-ai-teacher-no-rush-answers/) | 让 AI 引导而非直接给答案，用它拆关键字找文献 | [05](stations/05-knowledge.md)、[09](stations/09-adoption.md) |
+| [旅宿业导入 AI，莫忘待客温度](https://www.vista.tw/blog/hospitality-ai-keep-the-warmth/) | 旅宿业导入 AI 的国际案例与以人为本的做法 | [09](stations/09-adoption.md) |
 | [同一件事做到第五次，就该把它变成工具](https://www.vista.tw/blog/turn-repeated-work-into-tools/) | 第五次重复做的事，改成 Claude Code skill | [08](stations/08-agent.md)、[06](stations/06-automation.md) |
 | [一人公司的下一步：没有员工，也能运作得像一个团队的 AI 无人公司](https://www.vista.tw/blog/ai-unmanned-company/) | 以晨报管家为例，说明无人公司怎么运作 | [08](stations/08-agent.md)、[06](stations/06-automation.md) |
+| [善用前线工程师，加速 AI 应用](https://www.vista.tw/blog/forward-deployed-engineer-ai-adoption/) | 用前线工程师让 AI 导入走出概念验证 | [09](stations/09-adoption.md) |
 | [自学 Vibe Coding 十个月，我做了 52 个项目](https://www.vista.tw/blog/vibe-coding-ten-months-52-projects/) | 十个月自学 Vibe Coding 的项目与时间轴覆盘 | [07](stations/07-vibe-coding.md) |
+| [人脉管理，善用 AI Agent](https://www.vista.tw/blog/ai-agent-networking-management/) | 用 AI Agent 把名片整理与人脉跟进变成固定流程 | [08](stations/08-agent.md) |
 | [我把 800 多份资源，盖成一座可以逛的岛屿](https://www.vista.tw/blog/vibe-coding-knowledge-islands/) | 用 Vibe Coding 把八百份资源做成 3D 群岛 | [07](stations/07-vibe-coding.md) |
 | [2027 年的 Vibe Coding：当人人都做得出东西之后，差距会出现在哪里](https://builder.tw/blog/vibe-coding-2027-trends/) | 整理四个 Vibe Coding 趋势与一套练习方法 | [07](stations/07-vibe-coding.md) |
 | [真正的 AI 转型不是买工具，是改写谁做决策](https://inno.tw/teardowns/ai-transformation-rewrite-decision-rights/) | 从三个案例谈导入 AI 时决策权的换手 | [09](stations/09-adoption.md)、[00](stations/00-boundaries.md) |

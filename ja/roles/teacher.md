@@ -54,6 +54,7 @@ AI で授業準備や教材づくりをし、学生には責任ある AI の使�
 
 ### [ステージ 07｜AI で小さなツールを作る（Vibe Coding）](../stations/07-vibe-coding.md)
 
+- [Vibe Coding で TOEIC の授業用ゲームを作る：「TOEIC エレベーター大会」の設計の考え方と開発メモ](https://builder.tw/blog/toeic-lift-race-classroom-game/)：教師が AI で授業用のインタラクティブなゲームを設計した記録｜Vista Cheng（鄭緯筌）
 - [Vibe Coding 實戰社群（Facebook グループ）](https://www.facebook.com/groups/vibecoding.club)：AI でウェブサイトや小さなツールを作る実践グループ。メンバー 6,347 人（2026 年 12 月時点）｜Vista Cheng（鄭緯筌）
 
 ### [ステージ 08｜AI エージェントと Claude Code](../stations/08-agent.md)

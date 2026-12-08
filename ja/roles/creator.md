@@ -11,6 +11,7 @@
 ## [ステージ 00｜準備：AI の限界・プライバシー・事実確認](../stations/00-boundaries.md)
 
 - [転送情報ファクトチェッカー](https://lab.vista.tw/factcheck/)：SIFT の検証法で、転送された情報の出どころを追う　⭐｜Vista Cheng（鄭緯筌）
+- [芸術・文化の仕事に携わる人の AI サバイバル術：恐れは損失より先に走る。雑務の7割は AI に、判断の3割は自分に](https://www.vista.tw/blog/artists-ai-collaboration-survival/)：クリエイターが何を AI に任せるかを決め、作品を守る方法｜Vista Cheng（鄭緯筌）
 - [報道の公開前リスクセルフチェック](https://lab.vista.tw/prepublish/)：報道内容にチェックを入れ、公開前の法的・倫理的リスクを点検｜Vista Cheng（鄭緯筌）
 - [AI と協力して、中身の濃い記事を書こう！](https://www.vista.tw/blog/collaborate-with-ai-to-write-an/)：AI と協力して記事を書き、ハルシネーションを避ける｜Vista Cheng（鄭緯筌）
 - [執筆の AI 境界カード：8つの段階で、どこまで AI に任せるか](https://writers.tw/tools/writing-boundary/)：執筆の8段階で AI に任せる度合いを示し、プロフィールを作成｜Vista Cheng（鄭緯筌）
@@ -27,11 +28,11 @@
 ## [ステージ 04｜コンテンツ制作：記事・SNS・動画・画像](../stations/04-content.md)
 
 - [AI っぽさセルフチェッカー：文章を貼って、読み取れる AI 調を見つける](https://writers.tw/tools/ai-taste-check/)：台湾の用字、半角句読点、AI 調の型を一文ずつ点検　⭐｜Vista Cheng（鄭緯筌）
+- [芸術・文化の仕事に携わる人の AI サバイバル術：恐れは損失より先に走る。雑務の7割は AI に、判断の3割は自分に](https://www.vista.tw/blog/artists-ai-collaboration-survival/)：クリエイターが何を AI に任せるかを決め、作品を守る方法｜Vista Cheng（鄭緯筌）
 - [オンライン講座の収録チェックリスト](https://www.vista.tw/lecture-recording-checklist)：収録前・収録中・収録後に各5項目を確認｜Vista Cheng（鄭緯筌）
 - [LINE グループ向けセグメント文案ジェネレーター](https://lab.vista.tw/line-group-post/)：記事の URL を貼り、LINE グループごとの文案を作成｜Vista Cheng（鄭緯筌）
 - [ひらめき貯金帳](https://lab.vista.tw/m/vault/)：ひらめきの断片を集めて自動で分類し、執筆時に引き出す｜Vista Cheng（鄭緯筌）
 - [ショート動画「小さな幸せ」フック・ジェネレーター](https://lab.vista.tw/m/short-hook/)：4つの質問に答え、15秒ショート動画のフック台本を3本作成｜Vista Cheng（鄭緯筌）
-- [映像制作スタートの4要素](https://lab.vista.tw/m/video-starter/)：4つの質問に答え、位置づけの一言と毎週のワークフローを入手｜Vista Cheng（鄭緯筌）
 
 ## [ステージ 05｜学習とナレッジ管理](../stations/05-knowledge.md)
 

@@ -54,6 +54,7 @@ These resources are tagged for this role but sit at stages outside the suggested
 
 ### [Stage 07 · Building Small Tools with AI (Vibe Coding)](../stations/07-vibe-coding.md)
 
+- [Building a TOEIC Classroom Game with Vibe Coding: Design Logic and Development Notes for the TOEIC Lift Race](https://builder.tw/blog/toeic-lift-race-classroom-game/): A teacher's notes on designing an interactive classroom game with AI | Vista Cheng (鄭緯筌)
 - [Vibe Coding 實戰社群 (Facebook group)](https://www.facebook.com/groups/vibecoding.club): A hands-on group on building websites and small tools with AI, 6,347 members (December 2026) | Vista Cheng (鄭緯筌)
 
 ### [Stage 08 · AI Agents and Claude Code](../stations/08-agent.md)

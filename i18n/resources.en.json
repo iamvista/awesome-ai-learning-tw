@@ -844,11 +844,43 @@
     "desc": "A hands-on group on building websites and small tools with AI, 6,347 members (December 2026)"
   },
   "inno-teardown-air-canada-chatbot-is-not-a-separate-entity": {
-    "title": "A Chatbot Is Not a Separate Legal Entity: The Air Canada Chatbot Ruling",
+    "title": "A Chatbot Is Not a Separate Legal Entity: Air Canada Went to Court over C$650 and Lost a Far Costlier Argument",
     "desc": "Reading the tribunal decision on who is liable when an AI customer service bot gets it wrong"
   },
   "post-good-ai-teacher-no-rush-answers": {
     "title": "A Good AI Teacher Doesn't Rush to Give Answers",
     "desc": "Let AI guide instead of answer, and use it to break down keywords for literature search"
+  },
+  "post-ai-agent-networking-management": {
+    "title": "Managing Your Network with AI Agents",
+    "desc": "Turn business-card notes and follow-ups into a routine an AI agent can run"
+  },
+  "post-ai-brand-reputation-early-warning": {
+    "title": "Building an AI Early-Warning System for Brand Reputation",
+    "desc": "Using language models and AI agents to monitor brand sentiment and flag issues early"
+  },
+  "post-ai-intel-translation-competitiveness": {
+    "title": "Turning AI-Summarized Intelligence into Action",
+    "desc": "Make the industry news AI summarizes for you lead to decisions your team can act on"
+  },
+  "post-ai-year-end-marketing-review": {
+    "title": "Let AI Help with Your Year-End Review",
+    "desc": "How marketers can use AI to analyze the year's reports and stress-test next year's plan"
+  },
+  "post-forward-deployed-engineer-ai-adoption": {
+    "title": "Forward Deployed Engineers: Getting AI Adoption Past the Pilot",
+    "desc": "How embedding engineers in the business helps AI projects escape proof-of-concept limbo"
+  },
+  "post-hospitality-ai-keep-the-warmth": {
+    "title": "Bringing AI to Hotels Without Losing the Warmth",
+    "desc": "International cases of AI in hospitality and why people-first adoption works"
+  },
+  "post-artists-ai-collaboration-survival": {
+    "title": "An AI Survival Guide for Artists: Fear Runs Ahead of Loss, Hand 70% of the Chores to AI and Keep 30% of the Judgment",
+    "desc": "How creators can decide what to hand to AI and protect their work"
+  },
+  "builder-blog-toeic-lift-race-classroom-game": {
+    "title": "Building a TOEIC Classroom Game with Vibe Coding: Design Logic and Development Notes for the TOEIC Lift Race",
+    "desc": "A teacher's notes on designing an interactive classroom game with AI"
   }
 }

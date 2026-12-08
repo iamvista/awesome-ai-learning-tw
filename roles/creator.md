@@ -11,6 +11,7 @@
 ## [第 00 站｜先修：AI 的界線、隱私與查證](../stations/00-boundaries.md)
 
 - [轉傳消息查證器](https://lab.vista.tw/factcheck/)：照 SIFT 查證法追查轉傳消息的來源　⭐｜Vista Cheng（鄭緯筌）
+- [藝文工作者的 AI 生存術：恐懼跑在損失前面，七成雜事交給 AI，三成判斷留給自己](https://www.vista.tw/blog/artists-ai-collaboration-survival/)：創作者用人機三七分決定哪些交給 AI，並保護作品｜Vista Cheng（鄭緯筌）
 - [報導發布前風險自檢](https://lab.vista.tw/prepublish/)：勾選報導內容，檢查發布前的法律與倫理風險｜Vista Cheng（鄭緯筌）
 - [與AI協作寫一篇充滿乾貨的精彩文章吧！](https://www.vista.tw/blog/collaborate-with-ai-to-write-an/)：與 AI 協作寫文章並避開幻覺｜Vista Cheng（鄭緯筌）
 - [寫作 AI 界線卡：八個階段，你交出去多少給 AI](https://writers.tw/tools/writing-boundary/)：標出寫作八階段交給 AI 的程度並產出畫像｜Vista Cheng（鄭緯筌）
@@ -27,11 +28,11 @@
 ## [第 04 站｜內容創作：文章、社群、影音與圖像](../stations/04-content.md)
 
 - [AI 味自檢器：貼上文字，抓出讀得出來的 AI 腔](https://writers.tw/tools/ai-taste-check/)：逐句檢查臺灣用字、半形標點與 AI 腔套路　⭐｜Vista Cheng（鄭緯筌）
+- [藝文工作者的 AI 生存術：恐懼跑在損失前面，七成雜事交給 AI，三成判斷留給自己](https://www.vista.tw/blog/artists-ai-collaboration-survival/)：創作者用人機三七分決定哪些交給 AI，並保護作品｜Vista Cheng（鄭緯筌）
 - [線上課程錄製檢查清單](https://www.vista.tw/lecture-recording-checklist)：開錄前、錄製中、錄完後各五項檢查｜Vista Cheng（鄭緯筌）
 - [LINE 群組分眾文案產生器](https://lab.vista.tw/line-group-post/)：貼上文章網址，產生各 LINE 群組的分眾文案｜Vista Cheng（鄭緯筌）
 - [靈感存摺](https://lab.vista.tw/m/vault/)：收集靈感碎片並自動分類，寫作時再提領｜Vista Cheng（鄭緯筌）
 - [短影音小確幸鉤子器](https://lab.vista.tw/m/short-hook/)：回答四題，產出三個 15 秒短影音鉤子腳本｜Vista Cheng（鄭緯筌）
-- [影音創作起步四要素](https://lab.vista.tw/m/video-starter/)：回答四題，拿到定位一句話與每週工作流｜Vista Cheng（鄭緯筌）
 
 ## [第 05 站｜學習與知識管理](../stations/05-knowledge.md)
 

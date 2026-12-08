@@ -54,6 +54,7 @@
 
 ### [第 07 站｜用 AI 做出小工具（Vibe Coding）](../stations/07-vibe-coding.md)
 
+- [用 Vibe Coding 做一個多益課堂遊戲：多益電梯大賽的設計邏輯與開發筆記](https://builder.tw/blog/toeic-lift-race-classroom-game/)：老師用 Vibe Coding 做課堂互動遊戲的設計筆記｜Vista Cheng（鄭緯筌）
 - [Vibe Coding 實戰社群（臉書社團）](https://www.facebook.com/groups/vibecoding.club)：交流用 AI 做出網站與小工具的實作社團，會員 6,347 人（2026 年 12 月）｜Vista Cheng（鄭緯筌）
 
 ### [第 08 站｜AI Agent 與 Claude Code](../stations/08-agent.md)

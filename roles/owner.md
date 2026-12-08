@@ -10,7 +10,7 @@
 
 ## [第 00 站｜先修：AI 的界線、隱私與查證](../stations/00-boundaries.md)
 
-- [聊天機器人不是另一個法人：加拿大航空聊天機器人判決](https://inno.tw/teardowns/air-canada-chatbot-is-not-a-separate-entity/)：從判決原文看 AI 客服說錯話時，責任由誰承擔｜Vista Cheng（鄭緯筌）
+- [聊天機器人不是另一個法人：加拿大航空為了 650 加幣上法庭，輸掉的是一個更貴的主張](https://inno.tw/teardowns/air-canada-chatbot-is-not-a-separate-entity/)：從判決原文看 AI 客服說錯話時，責任由誰承擔｜Vista Cheng（鄭緯筌）
 - [真正的 AI 轉型不是買工具，是改寫誰做決策](https://inno.tw/teardowns/ai-transformation-rewrite-decision-rights/)：從三個案例談導入 AI 時決策權的換手｜Vista Cheng（鄭緯筌）
 - [證照貶值、判斷升值：AI 時代四份關鍵報告，給靠專業吃飯的你](https://founders.tw/articles/ai-labor-divide-2026/)：整理四份 2026 年報告，談 AI 對專業工作者的影響｜Vista Cheng（鄭緯筌）
 - [Klarna 沒有為了 AI 裁掉 700 人：一個被講錯的故事，與它真正的教訓](https://inno.tw/teardowns/klarna-ai-boomerang/)：查證 Klarna 案例，給評估 AI 導入的企業參考｜Vista Cheng（鄭緯筌）
@@ -28,11 +28,11 @@
 ## [第 06 站｜自動化與工作流程](../stations/06-automation.md)
 
 - [AI 委派地圖](https://lab.vista.tw/m/delegate/)：把工作放進四象限，分出該交給 AI 或自己留　⭐｜Vista Cheng（鄭緯筌）
+- [導入智慧預警，強化品牌防護](https://www.vista.tw/blog/ai-brand-reputation-early-warning/)：用語言模型與 AI 代理建立品牌輿情預警｜Vista Cheng（鄭緯筌）
 - [一人公司的下一步：沒有員工，也能運作得像一個團隊的 AI 無人公司](https://www.vista.tw/blog/ai-unmanned-company/)：以晨報管家為例，說明無人公司怎麼運作｜Vista Cheng（鄭緯筌）
 - [別再把 AI 當問答機：一個人經營多平臺，靠內容產製五層系統撐住產能](https://www.vista.tw/blog/ai-content-five-layer-system/)：把內容產製拆成五層架構，一人撐多平臺｜Vista Cheng（鄭緯筌）
 - [無人公司啟動包](https://www.vista.tw/company-of-none-kit)：含工作盤點表、AI 員工設定卡與九十天計畫｜Vista Cheng（鄭緯筌）
 - [這事該不該交出去](https://lab.vista.tw/m/handoff/)：用八個訊號判斷事情該自己做或交給人與 AI｜Vista Cheng（鄭緯筌）
-- [每天早上那一頁](https://lab.vista.tw/dashboard/)：填七個指標，算出每月花多少時間湊報表｜Vista Cheng（鄭緯筌）
 
 ## [第 08 站｜AI Agent 與 Claude Code](../stations/08-agent.md)
 
@@ -46,11 +46,11 @@
 ## [第 09 站｜導入團隊與教學現場](../stations/09-adoption.md)
 
 - [AI 能力地圖：五個等級的完整定義](https://empower.tw/map/)：定義 AI Beginner 到 Leader 五級能力　⭐｜Vista Cheng（鄭緯筌）
-- [聊天機器人不是另一個法人：加拿大航空聊天機器人判決](https://inno.tw/teardowns/air-canada-chatbot-is-not-a-separate-entity/)：從判決原文看 AI 客服說錯話時，責任由誰承擔｜Vista Cheng（鄭緯筌）
+- [聊天機器人不是另一個法人：加拿大航空為了 650 加幣上法庭，輸掉的是一個更貴的主張](https://inno.tw/teardowns/air-canada-chatbot-is-not-a-separate-entity/)：從判決原文看 AI 客服說錯話時，責任由誰承擔｜Vista Cheng（鄭緯筌）
 - [【AI領袖私享匯】沒有排場，只有磁場！從AI共學到跨境商業共榮](https://vocus.cc/article/6b0e8433fd897800017702b9)：AILeader Hub 從線上共學到實體交流的紀錄｜鍾婷
+- [旅宿業導入 AI，莫忘待客溫度](https://www.vista.tw/blog/hospitality-ai-keep-the-warmth/)：旅宿業導入 AI 的國際案例與以人為本的做法｜Vista Cheng（鄭緯筌）
+- [善用前線工程師，加速 AI 應用](https://www.vista.tw/blog/forward-deployed-engineer-ai-adoption/)：用前線工程師讓 AI 導入走出概念驗證｜Vista Cheng（鄭緯筌）
 - [真正的 AI 轉型不是買工具，是改寫誰做決策](https://inno.tw/teardowns/ai-transformation-rewrite-decision-rights/)：從三個案例談導入 AI 時決策權的換手｜Vista Cheng（鄭緯筌）
-- [導入 AI，從工作痛點下手：中小企業別再坐等奇蹟發生](https://www.vista.tw/blog/ai-adoption-start-from-pain-points/)：中小企業導入 AI，從工作痛點下手｜Vista Cheng（鄭緯筌）
-- [AI 軍團指揮官控制檯](https://lab.vista.tw/m/commander/)：設定指揮哲學與委派範本，下載四份制度檔｜Vista Cheng（鄭緯筌）
 
 ## 其他站的相關資源
 

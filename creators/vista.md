@@ -8,7 +8,7 @@
 
 - **品牌與社群**：AI好好用、Vibe Coding 實戰社群
 - **適合**：職場工作者、內容創作者、老闆與創業者、教師、研究生與研究者
-- **收錄**：194 項免費資源、11 項付費延伸
+- **收錄**：202 項免費資源、11 項付費延伸
 
 ## 網站
 
@@ -40,7 +40,7 @@
 ### [第 00 站｜先修：AI 的界線、隱私與查證](../stations/00-boundaries.md)
 
 - [轉傳消息查證器](https://lab.vista.tw/factcheck/)：照 SIFT 查證法追查轉傳消息的來源　⭐
-- [聊天機器人不是另一個法人：加拿大航空聊天機器人判決](https://inno.tw/teardowns/air-canada-chatbot-is-not-a-separate-entity/)：從判決原文看 AI 客服說錯話時，責任由誰承擔
+- [聊天機器人不是另一個法人：加拿大航空為了 650 加幣上法庭，輸掉的是一個更貴的主張](https://inno.tw/teardowns/air-canada-chatbot-is-not-a-separate-entity/)：從判決原文看 AI 客服說錯話時，責任由誰承擔
 - [AI 給的參考文獻，你點開過幾篇？](https://www.vista.tw/blog/ai-fake-references-check/)：檢查 AI 給的參考文獻是否真實存在
 - [報導發布前風險自檢](https://lab.vista.tw/prepublish/)：勾選報導內容，檢查發布前的法律與倫理風險
 - [證照貶值、判斷升值：AI 時代四份關鍵報告，給靠專業吃飯的你](https://founders.tw/articles/ai-labor-divide-2026/)：整理四份 2026 年報告，談 AI 對專業工作者的影響
@@ -91,6 +91,7 @@
 
 - [AI 委派地圖](https://lab.vista.tw/m/delegate/)：把工作放進四象限，分出該交給 AI 或自己留　⭐
 - [預見未來的 AI 工作術（線上迷你課）](https://share.minicoursegenerator.com/yu-jian-wei-lai-de-aigong-zuo-shu-f61ca7)：七章十八課，把 AI 接進日常工作流程　⭐
+- [年終檢討報告，AI 幫大忙](https://www.vista.tw/blog/ai-year-end-marketing-review/)：行銷人用 AI 做年終報表歸因與企畫壓力測試
 - [這事該不該交出去](https://lab.vista.tw/m/handoff/)：用八個訊號判斷事情該自己做或交給人與 AI
 - [早晨點子變現器](https://lab.vista.tw/m/morning-idea/)：把早晨記下的點子拆成三階產品階梯
 - [外銷團隊怎麼用 AI？把工作量減半的 5 個情境](https://www.vista.tw/blog/ai-for-export-teams/)：外銷團隊用 AI 減半工作量的五個情境
@@ -104,6 +105,7 @@
 ### [第 04 站｜內容創作：文章、社群、影音與圖像](../stations/04-content.md)
 
 - [AI 味自檢器：貼上文字，抓出讀得出來的 AI 腔](https://writers.tw/tools/ai-taste-check/)：逐句檢查臺灣用字、半形標點與 AI 腔套路　⭐
+- [藝文工作者的 AI 生存術：恐懼跑在損失前面，七成雜事交給 AI，三成判斷留給自己](https://www.vista.tw/blog/artists-ai-collaboration-survival/)：創作者用人機三七分決定哪些交給 AI，並保護作品
 - [LINE 群組分眾文案產生器](https://lab.vista.tw/line-group-post/)：貼上文章網址，產生各 LINE 群組的分眾文案
 - [短影音小確幸鉤子器](https://lab.vista.tw/m/short-hook/)：回答四題，產出三個 15 秒短影音鉤子腳本
 - [影音創作起步四要素](https://lab.vista.tw/m/video-starter/)：回答四題，拿到定位一句話與每週工作流
@@ -150,6 +152,7 @@
 ### [第 05 站｜學習與知識管理](../stations/05-knowledge.md)
 
 - [Google Gemini Notebook 新手入門：只讀你給的資料，回答都附原文引註](https://slides.vista.tw/gemini-notebook-beginner-guide/)：Gemini Notebook 新手入門，回答附原文引註　⭐
+- [AI 情報轉譯，擴大競爭力](https://www.vista.tw/blog/ai-intel-translation-competitiveness/)：把 AI 摘要的產業情報轉成團隊能用的行動
 - [好的 AI 老師，不急著給答案](https://www.vista.tw/blog/good-ai-teacher-no-rush-answers/)：讓 AI 引導而非直接給答案，用它拆關鍵字找文獻
 - [靈感存摺](https://lab.vista.tw/m/vault/)：收集靈感碎片並自動分類，寫作時再提領
 - [輸出筆記器](https://lab.vista.tw/m/output-note/)：用輸出筆記四步，把讀過的書轉成行動
@@ -173,6 +176,7 @@
 
 ### [第 06 站｜自動化與工作流程](../stations/06-automation.md)
 
+- [導入智慧預警，強化品牌防護](https://www.vista.tw/blog/ai-brand-reputation-early-warning/)：用語言模型與 AI 代理建立品牌輿情預警
 - [無人公司啟動包](https://www.vista.tw/company-of-none-kit)：含工作盤點表、AI 員工設定卡與九十天計畫
 - [每天早上那一頁](https://lab.vista.tw/dashboard/)：填七個指標，算出每月花多少時間湊報表
 - [從陌生人到客戶：創作者如何用 AI 自建名單磁鐵與 Email 自動化序列](https://builder.tw/blog/lead-magnet-email-sequence/)：說明名單磁鐵與 Email 序列的自建做法
@@ -188,6 +192,7 @@
 ### [第 07 站｜用 AI 做出小工具（Vibe Coding）](../stations/07-vibe-coding.md)
 
 - [零基礎學 Vibe Coding（線上迷你課）](https://share.minicoursegenerator.com/category/c/e441a757-2035-4ef2-a513-7c7ec06ed5f6)：五章二十一課，從需求描述、除錯走到部署上線　⭐
+- [用 Vibe Coding 做一個多益課堂遊戲：多益電梯大賽的設計邏輯與開發筆記](https://builder.tw/blog/toeic-lift-race-classroom-game/)：老師用 Vibe Coding 做課堂互動遊戲的設計筆記
 - [自學 Vibe Coding 十個月，我做了 52 個專案](https://www.vista.tw/blog/vibe-coding-ten-months-52-projects/)：十個月自學 Vibe Coding 的專案與時間軸覆盤
 - [我把 800 多份資源，蓋成一座可以逛的島嶼](https://www.vista.tw/blog/vibe-coding-knowledge-islands/)：用 Vibe Coding 把八百份資源做成 3D 群島
 - [2027 年的 Vibe Coding：當人人都做得出東西之後，差距會出現在哪裡](https://builder.tw/blog/vibe-coding-2027-trends/)：整理四個 Vibe Coding 趨勢與一套練習方法
@@ -226,6 +231,7 @@
 - [讓 AI 動手之前，先寫好交辦單](https://www.vista.tw/blog/brief-ai-agent-before-it-acts/)：交辦 AI Agent 前，先寫目標、材料、格式的做法
 - [同一件事做到第五次，就該把它變成工具](https://www.vista.tw/blog/turn-repeated-work-into-tools/)：第五次重複做的事，改成 Claude Code skill
 - [一人公司的下一步：沒有員工，也能運作得像一個團隊的 AI 無人公司](https://www.vista.tw/blog/ai-unmanned-company/)：以晨報管家為例，說明無人公司怎麼運作
+- [人脈管理，善用 AI Agent](https://www.vista.tw/blog/ai-agent-networking-management/)：用 AI Agent 把名片整理與人脈跟進變成固定流程
 - [AI 軍團指揮官控制檯](https://lab.vista.tw/m/commander/)：設定指揮哲學與委派範本，下載四份制度檔
 - [三個月，一個人，一支名為 Claude Code 的軍隊：我怎麼用 AI 蓋出一整季的事業地基](https://www.vista.tw/blog/claude-code-army-three-months/)：一個人用 Claude Code 三個月建事業地基
 - [我用 Claude Code 投出人生第一支 Facebook 廣告：新手踩過的五個雷，與最後找到的那條活路](https://www.vista.tw/blog/claude-code-first-facebook-ad/)：Claude Code 投 Facebook 廣告的五個坑
@@ -245,6 +251,8 @@
 ### [第 09 站｜導入團隊與教學現場](../stations/09-adoption.md)
 
 - [線上課程錄製檢查清單](https://www.vista.tw/lecture-recording-checklist)：開錄前、錄製中、錄完後各五項檢查
+- [旅宿業導入 AI，莫忘待客溫度](https://www.vista.tw/blog/hospitality-ai-keep-the-warmth/)：旅宿業導入 AI 的國際案例與以人為本的做法
+- [善用前線工程師，加速 AI 應用](https://www.vista.tw/blog/forward-deployed-engineer-ai-adoption/)：用前線工程師讓 AI 導入走出概念驗證
 - [真正的 AI 轉型不是買工具，是改寫誰做決策](https://inno.tw/teardowns/ai-transformation-rewrite-decision-rights/)：從三個案例談導入 AI 時決策權的換手
 - [導入 AI，從工作痛點下手：中小企業別再坐等奇蹟發生](https://www.vista.tw/blog/ai-adoption-start-from-pain-points/)：中小企業導入 AI，從工作痛點下手
 - [B2B 行銷的 AI 突圍](https://slides.vista.tw/b2b-ai-marketing/)：B2B 行銷團隊如何把 AI 從個人技巧變成系統

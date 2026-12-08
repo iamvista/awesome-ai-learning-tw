@@ -43,6 +43,7 @@
 - [Before You Let AI Act, Write It a Brief](https://www.vista.tw/blog/brief-ai-agent-before-it-acts/): How to state the goal, materials and format before handing a task to an AI agent | Vista Cheng (鄭緯筌)
 - [By the Fifth Time You Do It, Turn It Into a Tool](https://www.vista.tw/blog/turn-repeated-work-into-tools/): Turn a task you repeat for the fifth time into a Claude Code skill | Vista Cheng (鄭緯筌)
 - [The Next Step for One-Person Companies: An AI Company of None That Runs Like a Team](https://www.vista.tw/blog/ai-unmanned-company/): Uses a morning-briefing butler to show how a company of none works | Vista Cheng (鄭緯筌)
+- [Managing Your Network with AI Agents](https://www.vista.tw/blog/ai-agent-networking-management/): Turn business-card notes and follow-ups into a routine an AI agent can run | Vista Cheng (鄭緯筌)
 - [From Coding by Feel to Disciplined Agent Engineering: The 2026 Guide to Vibe Coding's Evolution](https://builder.tw/blog/vibe-coding-to-agentic-engineering-2026/): Agentic Engineering adoption data and cases | Vista Cheng (鄭緯筌)
 - [A Japanese Idol's Career Change: She Didn't Know a Line of Code, Yet Built a Full Live-Streaming System in Ten Days](https://builder.tw/blog/karin-live-stream-vibe-coding/): A non-engineer builds a live-streaming system in ten days with Claude Code | Vista Cheng (鄭緯筌)
 - [Stop Doing Everything Yourself: A Six-Step Workflow for Delegating to an AI Army](https://www.vista.tw/blog/ai-army-delegation-pipeline/): A six-step workflow for handing work to a team of AI agents | Vista Cheng (鄭緯筌)

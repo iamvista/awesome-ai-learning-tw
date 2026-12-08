@@ -32,6 +32,8 @@
 
 ## 文章
 
+- [AI 情報轉譯，擴大競爭力](https://www.vista.tw/blog/ai-intel-translation-competitiveness/)：把 AI 摘要的產業情報轉成團隊能用的行動｜Vista Cheng（鄭緯筌）
+- [導入智慧預警，強化品牌防護](https://www.vista.tw/blog/ai-brand-reputation-early-warning/)：用語言模型與 AI 代理建立品牌輿情預警｜Vista Cheng（鄭緯筌）
 - [同一件事做到第五次，就該把它變成工具](https://www.vista.tw/blog/turn-repeated-work-into-tools/)：第五次重複做的事，改成 Claude Code skill｜Vista Cheng（鄭緯筌）
 - [一人公司的下一步：沒有員工，也能運作得像一個團隊的 AI 無人公司](https://www.vista.tw/blog/ai-unmanned-company/)：以晨報管家為例，說明無人公司怎麼運作｜Vista Cheng（鄭緯筌）
 - [別再把 AI 當問答機：一個人經營多平臺，靠內容產製五層系統撐住產能](https://www.vista.tw/blog/ai-content-five-layer-system/)：把內容產製拆成五層架構，一人撐多平臺｜Vista Cheng（鄭緯筌）

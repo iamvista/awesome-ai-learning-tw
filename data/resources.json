@@ -2751,7 +2751,7 @@
   },
   {
     "id": "inno-teardown-air-canada-chatbot-is-not-a-separate-entity",
-    "title": "聊天機器人不是另一個法人：加拿大航空聊天機器人判決",
+    "title": "聊天機器人不是另一個法人：加拿大航空為了 650 加幣上法庭，輸掉的是一個更貴的主張",
     "url": "https://inno.tw/teardowns/air-canada-chatbot-is-not-a-separate-entity/",
     "type": "article",
     "free": true,
@@ -3595,5 +3595,136 @@
     ],
     "desc": "讓 AI 引導而非直接給答案，用它拆關鍵字找文獻",
     "date": "2026-11-19"
+  },
+  {
+    "id": "post-ai-agent-networking-management",
+    "title": "人脈管理，善用 AI Agent",
+    "url": "https://www.vista.tw/blog/ai-agent-networking-management/",
+    "type": "article",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "08"
+    ],
+    "roles": [
+      "workplace"
+    ],
+    "desc": "用 AI Agent 把名片整理與人脈跟進變成固定流程",
+    "date": "2026-11-01"
+  },
+  {
+    "id": "post-ai-brand-reputation-early-warning",
+    "title": "導入智慧預警，強化品牌防護",
+    "url": "https://www.vista.tw/blog/ai-brand-reputation-early-warning/",
+    "type": "article",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "06"
+    ],
+    "roles": [
+      "owner",
+      "workplace"
+    ],
+    "desc": "用語言模型與 AI 代理建立品牌輿情預警",
+    "date": "2026-11-23"
+  },
+  {
+    "id": "post-ai-intel-translation-competitiveness",
+    "title": "AI 情報轉譯，擴大競爭力",
+    "url": "https://www.vista.tw/blog/ai-intel-translation-competitiveness/",
+    "type": "article",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "05",
+      "06"
+    ],
+    "roles": [
+      "workplace"
+    ],
+    "desc": "把 AI 摘要的產業情報轉成團隊能用的行動",
+    "date": "2026-11-30"
+  },
+  {
+    "id": "post-ai-year-end-marketing-review",
+    "title": "年終檢討報告，AI 幫大忙",
+    "url": "https://www.vista.tw/blog/ai-year-end-marketing-review/",
+    "type": "article",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "03"
+    ],
+    "roles": [
+      "workplace"
+    ],
+    "desc": "行銷人用 AI 做年終報表歸因與企畫壓力測試",
+    "date": "2026-12-06"
+  },
+  {
+    "id": "post-forward-deployed-engineer-ai-adoption",
+    "title": "善用前線工程師，加速 AI 應用",
+    "url": "https://www.vista.tw/blog/forward-deployed-engineer-ai-adoption/",
+    "type": "article",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "09"
+    ],
+    "roles": [
+      "owner"
+    ],
+    "desc": "用前線工程師讓 AI 導入走出概念驗證",
+    "date": "2026-11-09"
+  },
+  {
+    "id": "post-hospitality-ai-keep-the-warmth",
+    "title": "旅宿業導入 AI，莫忘待客溫度",
+    "url": "https://www.vista.tw/blog/hospitality-ai-keep-the-warmth/",
+    "type": "article",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "09"
+    ],
+    "roles": [
+      "owner"
+    ],
+    "desc": "旅宿業導入 AI 的國際案例與以人為本的做法",
+    "date": "2026-11-16"
+  },
+  {
+    "id": "post-artists-ai-collaboration-survival",
+    "title": "藝文工作者的 AI 生存術：恐懼跑在損失前面，七成雜事交給 AI，三成判斷留給自己",
+    "url": "https://www.vista.tw/blog/artists-ai-collaboration-survival/",
+    "type": "article",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "04",
+      "00"
+    ],
+    "roles": [
+      "creator"
+    ],
+    "desc": "創作者用人機三七分決定哪些交給 AI，並保護作品",
+    "date": "2026-11-29"
+  },
+  {
+    "id": "builder-blog-toeic-lift-race-classroom-game",
+    "title": "用 Vibe Coding 做一個多益課堂遊戲：多益電梯大賽的設計邏輯與開發筆記",
+    "url": "https://builder.tw/blog/toeic-lift-race-classroom-game/",
+    "type": "article",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "07"
+    ],
+    "roles": [
+      "teacher"
+    ],
+    "desc": "老師用 Vibe Coding 做課堂互動遊戲的設計筆記",
+    "date": "2026-12-06"
   }
 ]

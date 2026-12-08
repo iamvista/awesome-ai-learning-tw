@@ -11,6 +11,7 @@ Suggested route: Stage 00 → Stage 02 → Stage 04 → Stage 05 → Stage 06
 ## [Stage 00 · Prerequisites: AI's Limits, Privacy and Fact-Checking](../stations/00-boundaries.md)
 
 - [Forwarded Message Fact-Checker](https://lab.vista.tw/factcheck/): Trace the source of a forwarded message using the SIFT method　⭐ | Vista Cheng (鄭緯筌)
+- [An AI Survival Guide for Artists: Fear Runs Ahead of Loss, Hand 70% of the Chores to AI and Keep 30% of the Judgment](https://www.vista.tw/blog/artists-ai-collaboration-survival/): How creators can decide what to hand to AI and protect their work | Vista Cheng (鄭緯筌)
 - [Pre-Publication Risk Self-Check for Reporting](https://lab.vista.tw/prepublish/): Tick the report's contents to check legal and ethical risks before publishing | Vista Cheng (鄭緯筌)
 - [Write a Content-Rich Article in Collaboration with AI!](https://www.vista.tw/blog/collaborate-with-ai-to-write-an/): Writing an article with AI while avoiding hallucinations | Vista Cheng (鄭緯筌)
 - [Writing AI Boundary Card: Eight Stages, How Much You Hand to AI](https://writers.tw/tools/writing-boundary/): Mark how much of eight writing stages you give AI and get a profile | Vista Cheng (鄭緯筌)
@@ -27,11 +28,11 @@ Suggested route: Stage 00 → Stage 02 → Stage 04 → Stage 05 → Stage 06
 ## [Stage 04 · Content Creation: Articles, Social Media, Video and Images](../stations/04-content.md)
 
 - [AI Tone Self-Check: Paste Text and Catch the Telltale AI Voice](https://writers.tw/tools/ai-taste-check/): Checks sentence by sentence for Taiwan usage, half-width punctuation and AI patterns　⭐ | Vista Cheng (鄭緯筌)
+- [An AI Survival Guide for Artists: Fear Runs Ahead of Loss, Hand 70% of the Chores to AI and Keep 30% of the Judgment](https://www.vista.tw/blog/artists-ai-collaboration-survival/): How creators can decide what to hand to AI and protect their work | Vista Cheng (鄭緯筌)
 - [Online Course Recording Checklist](https://www.vista.tw/lecture-recording-checklist): Five checks each before, during and after recording | Vista Cheng (鄭緯筌)
 - [LINE Group Audience Copy Generator](https://lab.vista.tw/line-group-post/): Paste an article URL to generate tailored copy for each LINE group | Vista Cheng (鄭緯筌)
 - [Idea Passbook](https://lab.vista.tw/m/vault/): Collect idea fragments, auto-sort them, and withdraw them when you write | Vista Cheng (鄭緯筌)
 - [Short Video Hook Maker](https://lab.vista.tw/m/short-hook/): Answer four questions to get three 15-second short video hook scripts | Vista Cheng (鄭緯筌)
-- [Four Essentials for Starting Video Creation](https://lab.vista.tw/m/video-starter/): Answer four questions to get a one-line positioning and a weekly workflow | Vista Cheng (鄭緯筌)
 
 ## [Stage 05 · Learning and Knowledge Management](../stations/05-knowledge.md)
 

@@ -55,6 +55,7 @@
 
 ## 文章
 
+- [艺文工作者的 AI 生存术：恐惧跑在损失前面，七成杂事交给 AI，三成判断留给自己](https://www.vista.tw/blog/artists-ai-collaboration-survival/)：创作者用人机三七分决定哪些交给 AI，并保护作品｜Vista Cheng（郑纬筌）
 - [别再把 AI 当问答机：一个人经营多平台，靠内容产制五层系统撑住产能](https://www.vista.tw/blog/ai-content-five-layer-system/)：把内容产制拆成五层架构，一人撑多平台｜Vista Cheng（郑纬筌）
 - [2027 年 SEO、AEO、GEO 攻略：趁年底前做好七件事，让 Google 和 ChatGPT 都找得到你的网站](https://www.vista.tw/blog/seo-geo-trends-2026/)：年底前做好七件事，让搜索与 AI 都找得到网站｜Vista Cheng（郑纬筌）
 - [你用 AI 做的网站，为什么看起来跟别人一样？](https://builder.tw/blog/why-ai-made-websites-look-alike/)：拆解 AI 味的长相，附十三条规则的网站检查工具｜Vista Cheng（郑纬筌）

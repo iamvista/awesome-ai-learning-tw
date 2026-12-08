@@ -6,7 +6,7 @@
 
 > 掲載リソースのほとんどは繁体字中国語です。タイトルと説明は日本語訳です。
 
-全 201 件を種類別に並べています。⭐ は各種類でまず見てほしいものです。有料の講座とハンドブックは [PRODUCTS.md](PRODUCTS.md) にあります。
+全 209 件を種類別に並べています。⭐ は各種類でまず見てほしいものです。有料の講座とハンドブックは [PRODUCTS.md](PRODUCTS.md) にあります。
 
 ## 無料ツール（49）
 
@@ -126,18 +126,26 @@
 | [博士の P は prompt の P ではない：大学院生の判断力を守る戦い](https://deck.researcher.tw/decks/phd-not-prompt/) | 思考の外注のリスクと、3つの外注基準を扱う百枚のスライド | [00](stations/00-boundaries.md) |
 | [AI エージェントを研究の副操縦士に](https://deck.researcher.tw/decks/research-copilot/) | チャットツールとエージェントの違い、副操縦士と代筆の境界 | [08](stations/08-agent.md)、[00](stations/00-boundaries.md) |
 
-## 記事（104）
+## 記事（112）
 
 | リソース | 説明 | ステージ |
 |---|---|---|
 | [AI 能力マップ：5段階のレベル定義](https://empower.tw/map/) ⭐ | AI Beginner から Leader までの5段階の能力を定義 | [01](stations/01-getting-started.md)、[09](stations/09-adoption.md) |
-| [チャットボットは別の法人ではない：エア・カナダのチャットボット判決](https://inno.tw/teardowns/air-canada-chatbot-is-not-a-separate-entity/) | 判決原文から、AI カスタマーサービスが誤った案内をしたときの責任の所在を読み解く | [00](stations/00-boundaries.md)、[09](stations/09-adoption.md) |
+| [Vibe Coding で TOEIC の授業用ゲームを作る：「TOEIC エレベーター大会」の設計の考え方と開発メモ](https://builder.tw/blog/toeic-lift-race-classroom-game/) | 教師が AI で授業用のインタラクティブなゲームを設計した記録 | [07](stations/07-vibe-coding.md) |
+| [チャットボットは別の法人ではない：650 カナダドルで法廷に立ったエア・カナダが失った、より高くつく主張](https://inno.tw/teardowns/air-canada-chatbot-is-not-a-separate-entity/) | 判決原文から、AI カスタマーサービスが誤った案内をしたときの責任の所在を読み解く | [00](stations/00-boundaries.md)、[09](stations/09-adoption.md) |
+| [年末の振り返りに AI を使う](https://www.vista.tw/blog/ai-year-end-marketing-review/) | マーケターが AI で一年のレポートを分析し、来年の企画をストレステストする | [03](stations/03-daily-work.md) |
 | [AI に動いてもらう前に、依頼書を書いておく](https://www.vista.tw/blog/brief-ai-agent-before-it-acts/) | AI エージェントに任せる前に、目的・材料・形式を書き出す方法 | [08](stations/08-agent.md) |
 | [【AI リーダー私的サロン】派手さはなくても引き合う力：AI の共学から越境ビジネスの共栄へ](https://vocus.cc/article/6b0e8433fd897800017702b9) | AILeader Hub のオンライン共学からリアル交流までの記録 | [09](stations/09-adoption.md) |
+| [AI が集めた情報を行動に変える](https://www.vista.tw/blog/ai-intel-translation-competitiveness/) | AI が要約した業界ニュースを、チームが動ける行動に変える | [05](stations/05-knowledge.md)、[06](stations/06-automation.md) |
+| [芸術・文化の仕事に携わる人の AI サバイバル術：恐れは損失より先に走る。雑務の7割は AI に、判断の3割は自分に](https://www.vista.tw/blog/artists-ai-collaboration-survival/) | クリエイターが何を AI に任せるかを決め、作品を守る方法 | [04](stations/04-content.md)、[00](stations/00-boundaries.md) |
+| [AI による早期警戒でブランドを守る](https://www.vista.tw/blog/ai-brand-reputation-early-warning/) | 言語モデルと AI エージェントでブランドの評判を監視し、早めに警告を出す | [06](stations/06-automation.md) |
 | [よい AI 教師は、答えを急がない](https://www.vista.tw/blog/good-ai-teacher-no-rush-answers/) | 答えを出させるのではなく導いてもらい、キーワード分解で文献を探す | [05](stations/05-knowledge.md)、[09](stations/09-adoption.md) |
+| [宿泊業の AI 導入、おもてなしの温かさを忘れずに](https://www.vista.tw/blog/hospitality-ai-keep-the-warmth/) | 宿泊業の AI 導入事例と、人を中心に据えた進め方 | [09](stations/09-adoption.md) |
 | [同じ作業を5回やったら、ツールにする時だ](https://www.vista.tw/blog/turn-repeated-work-into-tools/) | 5回目の繰り返し作業を Claude Code のスキルに変える方法 | [08](stations/08-agent.md)、[06](stations/06-automation.md) |
 | [一人会社の次の一歩：社員がいなくてもチームのように回る、AI 無人会社](https://www.vista.tw/blog/ai-unmanned-company/) | 朝のレポート担当の執事を例に、無人会社の仕組みを説明 | [08](stations/08-agent.md)、[06](stations/06-automation.md) |
+| [フォワード・デプロイド・エンジニアで AI 導入を加速する](https://www.vista.tw/blog/forward-deployed-engineer-ai-adoption/) | 現場に入り込むエンジニアで、AI 導入を PoC 止まりから抜け出させる | [09](stations/09-adoption.md) |
 | [Vibe Coding を独学して10か月、52のプロジェクトを作った](https://www.vista.tw/blog/vibe-coding-ten-months-52-projects/) | 10か月の Vibe Coding 独学で作ったプロジェクトと時系列の振り返り | [07](stations/07-vibe-coding.md) |
+| [AI エージェントで人脈を管理する](https://www.vista.tw/blog/ai-agent-networking-management/) | 名刺の整理と人脈のフォローを、AI エージェントが回す決まった流れにする | [08](stations/08-agent.md) |
 | [800本超の資源を、歩いて回れる島に作り上げた](https://www.vista.tw/blog/vibe-coding-knowledge-islands/) | Vibe Coding で800本の資源を3Dの群島にした記録 | [07](stations/07-vibe-coding.md) |
 | [2027年の Vibe Coding：誰もが作れるようになった後、差はどこに出るのか](https://builder.tw/blog/vibe-coding-2027-trends/) | Vibe Coding の4つのトレンドと、1つの練習法を整理 | [07](stations/07-vibe-coding.md) |
 | [本当の AI 変革はツールを買うことではなく、誰が決めるかを書き換えること](https://inno.tw/teardowns/ai-transformation-rewrite-decision-rights/) | 3つの事例から、AI 導入での意思決定権の移り変わりを論じる | [09](stations/09-adoption.md)、[00](stations/00-boundaries.md) |

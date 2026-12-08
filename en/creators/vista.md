@@ -8,7 +8,7 @@ Author and trainer, and maintainer of this map. Teaches office workers, creators
 
 - **Brands and communities**: AI好好用、Vibe Coding 實戰社群
 - **For**: Office workers, content creators, business owners and founders, teachers, graduate students and researchers
-- **Listed**: 194 free resources, 11 paid extras
+- **Listed**: 202 free resources, 11 paid extras
 
 ## Websites
 
@@ -40,7 +40,7 @@ Author and trainer, and maintainer of this map. Teaches office workers, creators
 ### [Stage 00 · Prerequisites: AI's Limits, Privacy and Fact-Checking](../stations/00-boundaries.md)
 
 - [Forwarded Message Fact-Checker](https://lab.vista.tw/factcheck/): Trace the source of a forwarded message using the SIFT method　⭐
-- [A Chatbot Is Not a Separate Legal Entity: The Air Canada Chatbot Ruling](https://inno.tw/teardowns/air-canada-chatbot-is-not-a-separate-entity/): Reading the tribunal decision on who is liable when an AI customer service bot gets it wrong
+- [A Chatbot Is Not a Separate Legal Entity: Air Canada Went to Court over C$650 and Lost a Far Costlier Argument](https://inno.tw/teardowns/air-canada-chatbot-is-not-a-separate-entity/): Reading the tribunal decision on who is liable when an AI customer service bot gets it wrong
 - [How Many of the References AI Gave You Did You Actually Open?](https://www.vista.tw/blog/ai-fake-references-check/): How to check whether the references AI gives you really exist
 - [Pre-Publication Risk Self-Check for Reporting](https://lab.vista.tw/prepublish/): Tick the report's contents to check legal and ethical risks before publishing
 - [Certificates Lose Value, Judgment Gains It: Four Key Reports on the AI Era for Professionals](https://founders.tw/articles/ai-labor-divide-2026/): Four 2026 reports on AI's impact on professional work
@@ -91,6 +91,7 @@ Author and trainer, and maintainer of this map. Teaches office workers, creators
 
 - [AI Delegation Map](https://lab.vista.tw/m/delegate/): Sort work into four quadrants to see what to give AI and what to keep　⭐
 - [AI Work Skills for the Future (Online Mini Course)](https://share.minicoursegenerator.com/yu-jian-wei-lai-de-aigong-zuo-shu-f61ca7): Seven chapters, 18 lessons on bringing AI into your daily workflow　⭐
+- [Let AI Help with Your Year-End Review](https://www.vista.tw/blog/ai-year-end-marketing-review/): How marketers can use AI to analyze the year's reports and stress-test next year's plan
 - [Should You Hand This Off?](https://lab.vista.tw/m/handoff/): Use eight signals to decide whether to do it yourself or hand it to people or AI
 - [Morning Idea Monetizer](https://lab.vista.tw/m/morning-idea/): Break an idea noted in the morning into a three-tier product ladder
 - [How Can Export Teams Use AI? Five Scenarios That Halve the Workload](https://www.vista.tw/blog/ai-for-export-teams/): Five scenarios where export teams can use AI to halve their workload
@@ -104,6 +105,7 @@ Author and trainer, and maintainer of this map. Teaches office workers, creators
 ### [Stage 04 · Content Creation: Articles, Social Media, Video and Images](../stations/04-content.md)
 
 - [AI Tone Self-Check: Paste Text and Catch the Telltale AI Voice](https://writers.tw/tools/ai-taste-check/): Checks sentence by sentence for Taiwan usage, half-width punctuation and AI patterns　⭐
+- [An AI Survival Guide for Artists: Fear Runs Ahead of Loss, Hand 70% of the Chores to AI and Keep 30% of the Judgment](https://www.vista.tw/blog/artists-ai-collaboration-survival/): How creators can decide what to hand to AI and protect their work
 - [LINE Group Audience Copy Generator](https://lab.vista.tw/line-group-post/): Paste an article URL to generate tailored copy for each LINE group
 - [Short Video Hook Maker](https://lab.vista.tw/m/short-hook/): Answer four questions to get three 15-second short video hook scripts
 - [Four Essentials for Starting Video Creation](https://lab.vista.tw/m/video-starter/): Answer four questions to get a one-line positioning and a weekly workflow
@@ -150,6 +152,7 @@ Author and trainer, and maintainer of this map. Teaches office workers, creators
 ### [Stage 05 · Learning and Knowledge Management](../stations/05-knowledge.md)
 
 - [Google Gemini Notebook for Beginners: It Reads Only What You Give It, and Every Answer Cites the Source](https://slides.vista.tw/gemini-notebook-beginner-guide/): Gemini Notebook for beginners, with answers cited to the original text　⭐
+- [Turning AI-Summarized Intelligence into Action](https://www.vista.tw/blog/ai-intel-translation-competitiveness/): Make the industry news AI summarizes for you lead to decisions your team can act on
 - [A Good AI Teacher Doesn't Rush to Give Answers](https://www.vista.tw/blog/good-ai-teacher-no-rush-answers/): Let AI guide instead of answer, and use it to break down keywords for literature search
 - [Idea Passbook](https://lab.vista.tw/m/vault/): Collect idea fragments, auto-sort them, and withdraw them when you write
 - [Output Note Maker](https://lab.vista.tw/m/output-note/): Turn books you have read into action with a four-step output note
@@ -173,6 +176,7 @@ Author and trainer, and maintainer of this map. Teaches office workers, creators
 
 ### [Stage 06 · Automation and Workflows](../stations/06-automation.md)
 
+- [Building an AI Early-Warning System for Brand Reputation](https://www.vista.tw/blog/ai-brand-reputation-early-warning/): Using language models and AI agents to monitor brand sentiment and flag issues early
 - [Company of None Starter Kit](https://www.vista.tw/company-of-none-kit): Includes a work inventory sheet, AI employee profile cards and a 90-day plan
 - [The Page You Open Every Morning](https://lab.vista.tw/dashboard/): Fill in seven metrics to see how much time you spend each month assembling reports
 - [From Stranger to Customer: How Creators Build Their Own Lead Magnet and Email Automation with AI](https://builder.tw/blog/lead-magnet-email-sequence/): How to build your own lead magnet and email sequence
@@ -188,6 +192,7 @@ Author and trainer, and maintainer of this map. Teaches office workers, creators
 ### [Stage 07 · Building Small Tools with AI (Vibe Coding)](../stations/07-vibe-coding.md)
 
 - [Vibe Coding from Zero (Online Mini Course)](https://share.minicoursegenerator.com/category/c/e441a757-2035-4ef2-a513-7c7ec06ed5f6): Five chapters, 21 lessons, from describing needs and debugging to deployment　⭐
+- [Building a TOEIC Classroom Game with Vibe Coding: Design Logic and Development Notes for the TOEIC Lift Race](https://builder.tw/blog/toeic-lift-race-classroom-game/): A teacher's notes on designing an interactive classroom game with AI
 - [Ten Months of Teaching Myself Vibe Coding: 52 Projects](https://www.vista.tw/blog/vibe-coding-ten-months-52-projects/): A review of the projects and timeline from ten months of self-taught Vibe Coding
 - [I Built 800+ Resources into an Island You Can Explore](https://www.vista.tw/blog/vibe-coding-knowledge-islands/): Using Vibe Coding to turn 800 resources into a 3D archipelago
 - [Vibe Coding in 2027: Where the Gap Appears When Everyone Can Build](https://builder.tw/blog/vibe-coding-2027-trends/): Four Vibe Coding trends and a way to practice
@@ -226,6 +231,7 @@ Author and trainer, and maintainer of this map. Teaches office workers, creators
 - [Before You Let AI Act, Write It a Brief](https://www.vista.tw/blog/brief-ai-agent-before-it-acts/): How to state the goal, materials and format before handing a task to an AI agent
 - [By the Fifth Time You Do It, Turn It Into a Tool](https://www.vista.tw/blog/turn-repeated-work-into-tools/): Turn a task you repeat for the fifth time into a Claude Code skill
 - [The Next Step for One-Person Companies: An AI Company of None That Runs Like a Team](https://www.vista.tw/blog/ai-unmanned-company/): Uses a morning-briefing butler to show how a company of none works
+- [Managing Your Network with AI Agents](https://www.vista.tw/blog/ai-agent-networking-management/): Turn business-card notes and follow-ups into a routine an AI agent can run
 - [AI Army Commander Console](https://lab.vista.tw/m/commander/): Set a command philosophy and delegation templates, and download four system files
 - [Three Months, One Person, an Army Called Claude Code: How I Built a Season of Business Foundations with AI](https://www.vista.tw/blog/claude-code-army-three-months/): How one person built business foundations in three months with Claude Code
 - [I Ran My First Facebook Ad with Claude Code: Five Pitfalls for Beginners and the Path That Finally Worked](https://www.vista.tw/blog/claude-code-first-facebook-ad/): Five pitfalls when running Facebook ads with Claude Code
@@ -245,6 +251,8 @@ Author and trainer, and maintainer of this map. Teaches office workers, creators
 ### [Stage 09 · Bringing AI to Teams and Classrooms](../stations/09-adoption.md)
 
 - [Online Course Recording Checklist](https://www.vista.tw/lecture-recording-checklist): Five checks each before, during and after recording
+- [Bringing AI to Hotels Without Losing the Warmth](https://www.vista.tw/blog/hospitality-ai-keep-the-warmth/): International cases of AI in hospitality and why people-first adoption works
+- [Forward Deployed Engineers: Getting AI Adoption Past the Pilot](https://www.vista.tw/blog/forward-deployed-engineer-ai-adoption/): How embedding engineers in the business helps AI projects escape proof-of-concept limbo
 - [Real AI Transformation Isn't Buying Tools, It's Rewriting Who Decides](https://inno.tw/teardowns/ai-transformation-rewrite-decision-rights/): Three cases on how decision rights shift when adopting AI
 - [Adopt AI Starting from Work Pain Points: SMEs, Stop Waiting for a Miracle](https://www.vista.tw/blog/ai-adoption-start-from-pain-points/): How small and midsize businesses can start adopting AI from work pain points
 - [Breaking Through in B2B Marketing with AI](https://slides.vista.tw/b2b-ai-marketing/): How B2B marketing teams can turn AI from personal tricks into a system

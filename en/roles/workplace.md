@@ -11,7 +11,7 @@ Suggested route: Stage 00 → Stage 01 → Stage 02 → Stage 03 → Stage 06
 ## [Stage 00 · Prerequisites: AI's Limits, Privacy and Fact-Checking](../stations/00-boundaries.md)
 
 - [Forwarded Message Fact-Checker](https://lab.vista.tw/factcheck/): Trace the source of a forwarded message using the SIFT method　⭐ | Vista Cheng (鄭緯筌)
-- [A Chatbot Is Not a Separate Legal Entity: The Air Canada Chatbot Ruling](https://inno.tw/teardowns/air-canada-chatbot-is-not-a-separate-entity/): Reading the tribunal decision on who is liable when an AI customer service bot gets it wrong | Vista Cheng (鄭緯筌)
+- [A Chatbot Is Not a Separate Legal Entity: Air Canada Went to Court over C$650 and Lost a Far Costlier Argument](https://inno.tw/teardowns/air-canada-chatbot-is-not-a-separate-entity/): Reading the tribunal decision on who is liable when an AI customer service bot gets it wrong | Vista Cheng (鄭緯筌)
 - [Real AI Transformation Isn't Buying Tools, It's Rewriting Who Decides](https://inno.tw/teardowns/ai-transformation-rewrite-decision-rights/): Three cases on how decision rights shift when adopting AI | Vista Cheng (鄭緯筌)
 - [How Many of the References AI Gave You Did You Actually Open?](https://www.vista.tw/blog/ai-fake-references-check/): How to check whether the references AI gives you really exist | Vista Cheng (鄭緯筌)
 - [Certificates Lose Value, Judgment Gains It: Four Key Reports on the AI Era for Professionals](https://founders.tw/articles/ai-labor-divide-2026/): Four 2026 reports on AI's impact on professional work | Vista Cheng (鄭緯筌)
@@ -39,19 +39,19 @@ Suggested route: Stage 00 → Stage 01 → Stage 02 → Stage 03 → Stage 06
 
 - [AI Delegation Map](https://lab.vista.tw/m/delegate/): Sort work into four quadrants to see what to give AI and what to keep　⭐ | Vista Cheng (鄭緯筌)
 - [AI Work Skills for the Future (Online Mini Course)](https://share.minicoursegenerator.com/yu-jian-wei-lai-de-aigong-zuo-shu-f61ca7): Seven chapters, 18 lessons on bringing AI into your daily workflow　⭐ | Vista Cheng (鄭緯筌)
+- [Let AI Help with Your Year-End Review](https://www.vista.tw/blog/ai-year-end-marketing-review/): How marketers can use AI to analyze the year's reports and stress-test next year's plan | Vista Cheng (鄭緯筌)
 - [Should You Hand This Off?](https://lab.vista.tw/m/handoff/): Use eight signals to decide whether to do it yourself or hand it to people or AI | Vista Cheng (鄭緯筌)
 - [Breaking Through in B2B Marketing with AI](https://slides.vista.tw/b2b-ai-marketing/): How B2B marketing teams can turn AI from personal tricks into a system | Vista Cheng (鄭緯筌)
 - [How Can Export Teams Use AI? Five Scenarios That Halve the Workload](https://www.vista.tw/blog/ai-for-export-teams/): Five scenarios where export teams can use AI to halve their workload | Vista Cheng (鄭緯筌)
-- [A Workplace Survival Guide: AI Won't Replace You, but People with AI Workflows Will](https://www.vista.tw/blog/ai-marketing-workflow/): A practical guide to building an AI marketing workflow at work | Vista Cheng (鄭緯筌)
 
 ## [Stage 06 · Automation and Workflows](../stations/06-automation.md)
 
 - [AI Delegation Map](https://lab.vista.tw/m/delegate/): Sort work into four quadrants to see what to give AI and what to keep　⭐ | Vista Cheng (鄭緯筌)
 - [AI Work Skills for the Future (Online Mini Course)](https://share.minicoursegenerator.com/yu-jian-wei-lai-de-aigong-zuo-shu-f61ca7): Seven chapters, 18 lessons on bringing AI into your daily workflow　⭐ | Vista Cheng (鄭緯筌)
+- [Turning AI-Summarized Intelligence into Action](https://www.vista.tw/blog/ai-intel-translation-competitiveness/): Make the industry news AI summarizes for you lead to decisions your team can act on | Vista Cheng (鄭緯筌)
+- [Building an AI Early-Warning System for Brand Reputation](https://www.vista.tw/blog/ai-brand-reputation-early-warning/): Using language models and AI agents to monitor brand sentiment and flag issues early | Vista Cheng (鄭緯筌)
 - [By the Fifth Time You Do It, Turn It Into a Tool](https://www.vista.tw/blog/turn-repeated-work-into-tools/): Turn a task you repeat for the fifth time into a Claude Code skill | Vista Cheng (鄭緯筌)
 - [Should You Hand This Off?](https://lab.vista.tw/m/handoff/): Use eight signals to decide whether to do it yourself or hand it to people or AI | Vista Cheng (鄭緯筌)
-- [Stop Doing Everything Yourself: A Six-Step Workflow for Delegating to an AI Army](https://www.vista.tw/blog/ai-army-delegation-pipeline/): A six-step workflow for handing work to a team of AI agents | Vista Cheng (鄭緯筌)
-- [How a Daily Review Grew into a Dashboard That Reminds Me: A Company of None Built Without Writing a Line of Code](https://www.vista.tw/blog/daily-review-pulse-dashboard/): How voice reviews became a dashboard that sends reminders | Vista Cheng (鄭緯筌)
 
 ## Related resources from other stages
 
@@ -107,6 +107,7 @@ These resources are tagged for this role but sit at stages outside the suggested
 ### [Stage 08 · AI Agents and Claude Code](../stations/08-agent.md)
 
 - [Before You Let AI Act, Write It a Brief](https://www.vista.tw/blog/brief-ai-agent-before-it-acts/): How to state the goal, materials and format before handing a task to an AI agent | Vista Cheng (鄭緯筌)
+- [Managing Your Network with AI Agents](https://www.vista.tw/blog/ai-agent-networking-management/): Turn business-card notes and follow-ups into a routine an AI agent can run | Vista Cheng (鄭緯筌)
 - [I Built Myself an 8-Person Secretary Team with Claude Code](https://www.vista.tw/blog/ai-secretary-team/): Building an eight-person virtual secretary team with Claude Code | Vista Cheng (鄭緯筌)
 - [Claude Code Isn't Just for Engineers: Five Impressive Uses for Knowledge Workers](https://www.vista.tw/blog/claude-code-for-knowledge-workers/): Five practical ways knowledge workers use Claude Code | Vista Cheng (鄭緯筌)
 

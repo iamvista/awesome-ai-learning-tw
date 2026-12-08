@@ -10,7 +10,7 @@ Suggested route: Stage 00 → Stage 03 → Stage 06 → Stage 08 → Stage 09
 
 ## [Stage 00 · Prerequisites: AI's Limits, Privacy and Fact-Checking](../stations/00-boundaries.md)
 
-- [A Chatbot Is Not a Separate Legal Entity: The Air Canada Chatbot Ruling](https://inno.tw/teardowns/air-canada-chatbot-is-not-a-separate-entity/): Reading the tribunal decision on who is liable when an AI customer service bot gets it wrong | Vista Cheng (鄭緯筌)
+- [A Chatbot Is Not a Separate Legal Entity: Air Canada Went to Court over C$650 and Lost a Far Costlier Argument](https://inno.tw/teardowns/air-canada-chatbot-is-not-a-separate-entity/): Reading the tribunal decision on who is liable when an AI customer service bot gets it wrong | Vista Cheng (鄭緯筌)
 - [Real AI Transformation Isn't Buying Tools, It's Rewriting Who Decides](https://inno.tw/teardowns/ai-transformation-rewrite-decision-rights/): Three cases on how decision rights shift when adopting AI | Vista Cheng (鄭緯筌)
 - [Certificates Lose Value, Judgment Gains It: Four Key Reports on the AI Era for Professionals](https://founders.tw/articles/ai-labor-divide-2026/): Four 2026 reports on AI's impact on professional work | Vista Cheng (鄭緯筌)
 - [Klarna Didn't Lay Off 700 People for AI: A Misreported Story and Its Real Lesson](https://inno.tw/teardowns/klarna-ai-boomerang/): Fact-checks the Klarna case, a reference for companies assessing AI adoption | Vista Cheng (鄭緯筌)
@@ -28,11 +28,11 @@ Suggested route: Stage 00 → Stage 03 → Stage 06 → Stage 08 → Stage 09
 ## [Stage 06 · Automation and Workflows](../stations/06-automation.md)
 
 - [AI Delegation Map](https://lab.vista.tw/m/delegate/): Sort work into four quadrants to see what to give AI and what to keep　⭐ | Vista Cheng (鄭緯筌)
+- [Building an AI Early-Warning System for Brand Reputation](https://www.vista.tw/blog/ai-brand-reputation-early-warning/): Using language models and AI agents to monitor brand sentiment and flag issues early | Vista Cheng (鄭緯筌)
 - [The Next Step for One-Person Companies: An AI Company of None That Runs Like a Team](https://www.vista.tw/blog/ai-unmanned-company/): Uses a morning-briefing butler to show how a company of none works | Vista Cheng (鄭緯筌)
 - [Stop Treating AI as a Q&A Machine: A Five-Layer System Keeps One Person Producing on Many Platforms](https://www.vista.tw/blog/ai-content-five-layer-system/): Splits content production into five layers so one person can cover many platforms | Vista Cheng (鄭緯筌)
 - [Company of None Starter Kit](https://www.vista.tw/company-of-none-kit): Includes a work inventory sheet, AI employee profile cards and a 90-day plan | Vista Cheng (鄭緯筌)
 - [Should You Hand This Off?](https://lab.vista.tw/m/handoff/): Use eight signals to decide whether to do it yourself or hand it to people or AI | Vista Cheng (鄭緯筌)
-- [The Page You Open Every Morning](https://lab.vista.tw/dashboard/): Fill in seven metrics to see how much time you spend each month assembling reports | Vista Cheng (鄭緯筌)
 
 ## [Stage 08 · AI Agents and Claude Code](../stations/08-agent.md)
 
@@ -46,11 +46,11 @@ Suggested route: Stage 00 → Stage 03 → Stage 06 → Stage 08 → Stage 09
 ## [Stage 09 · Bringing AI to Teams and Classrooms](../stations/09-adoption.md)
 
 - [AI Skills Map: Full Definitions of Five Levels](https://empower.tw/map/): Defines five levels, from AI Beginner to Leader　⭐ | Vista Cheng (鄭緯筌)
-- [A Chatbot Is Not a Separate Legal Entity: The Air Canada Chatbot Ruling](https://inno.tw/teardowns/air-canada-chatbot-is-not-a-separate-entity/): Reading the tribunal decision on who is liable when an AI customer service bot gets it wrong | Vista Cheng (鄭緯筌)
+- [A Chatbot Is Not a Separate Legal Entity: Air Canada Went to Court over C$650 and Lost a Far Costlier Argument](https://inno.tw/teardowns/air-canada-chatbot-is-not-a-separate-entity/): Reading the tribunal decision on who is liable when an AI customer service bot gets it wrong | Vista Cheng (鄭緯筌)
 - [AI Leaders’ Private Salon: No Pomp, Just Chemistry, from AI Co-Learning to Cross-Border Business](https://vocus.cc/article/6b0e8433fd897800017702b9): A record of AILeader Hub, from online co-learning to in-person meetups | Chung Ting (鍾婷)
+- [Bringing AI to Hotels Without Losing the Warmth](https://www.vista.tw/blog/hospitality-ai-keep-the-warmth/): International cases of AI in hospitality and why people-first adoption works | Vista Cheng (鄭緯筌)
+- [Forward Deployed Engineers: Getting AI Adoption Past the Pilot](https://www.vista.tw/blog/forward-deployed-engineer-ai-adoption/): How embedding engineers in the business helps AI projects escape proof-of-concept limbo | Vista Cheng (鄭緯筌)
 - [Real AI Transformation Isn't Buying Tools, It's Rewriting Who Decides](https://inno.tw/teardowns/ai-transformation-rewrite-decision-rights/): Three cases on how decision rights shift when adopting AI | Vista Cheng (鄭緯筌)
-- [Adopt AI Starting from Work Pain Points: SMEs, Stop Waiting for a Miracle](https://www.vista.tw/blog/ai-adoption-start-from-pain-points/): How small and midsize businesses can start adopting AI from work pain points | Vista Cheng (鄭緯筌)
-- [AI Army Commander Console](https://lab.vista.tw/m/commander/): Set a command philosophy and delegation templates, and download four system files | Vista Cheng (鄭緯筌)
 
 ## Related resources from other stages
 

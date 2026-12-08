@@ -8,7 +8,7 @@
 
 - **ブランド・コミュニティ**：AI好好用、Vibe Coding 實戰社群
 - **対象**：会社員、コンテンツクリエイター、経営者・起業家、教師、大学院生・研究者
-- **掲載数**：無料リソース 194 件、有料の発展教材 11 件
+- **掲載数**：無料リソース 202 件、有料の発展教材 11 件
 
 ## サイト
 
@@ -40,7 +40,7 @@
 ### [ステージ 00｜準備：AI の限界・プライバシー・事実確認](../stations/00-boundaries.md)
 
 - [転送情報ファクトチェッカー](https://lab.vista.tw/factcheck/)：SIFT の検証法で、転送された情報の出どころを追う　⭐
-- [チャットボットは別の法人ではない：エア・カナダのチャットボット判決](https://inno.tw/teardowns/air-canada-chatbot-is-not-a-separate-entity/)：判決原文から、AI カスタマーサービスが誤った案内をしたときの責任の所在を読み解く
+- [チャットボットは別の法人ではない：650 カナダドルで法廷に立ったエア・カナダが失った、より高くつく主張](https://inno.tw/teardowns/air-canada-chatbot-is-not-a-separate-entity/)：判決原文から、AI カスタマーサービスが誤った案内をしたときの責任の所在を読み解く
 - [AI が挙げた参考文献、何本開いて確かめましたか？](https://www.vista.tw/blog/ai-fake-references-check/)：AI が示した参考文献が実在するかを確かめる方法
 - [報道の公開前リスクセルフチェック](https://lab.vista.tw/prepublish/)：報道内容にチェックを入れ、公開前の法的・倫理的リスクを点検
 - [資格は値下がりし、判断は値上がりする：AI 時代の4つの重要レポート。専門で食べていく人へ](https://founders.tw/articles/ai-labor-divide-2026/)：2026年の4つのレポートから、AI が専門職に与える影響を整理
@@ -91,6 +91,7 @@
 
 - [AI 委任マップ](https://lab.vista.tw/m/delegate/)：仕事を4象限に置き、AI に任せるものと自分で持つものを分ける　⭐
 - [未来を見据えた AI 仕事術（オンラインミニ講座）](https://share.minicoursegenerator.com/yu-jian-wei-lai-de-aigong-zuo-shu-f61ca7)：7章18レッスン。AI を日々の仕事の流れに組み込む　⭐
+- [年末の振り返りに AI を使う](https://www.vista.tw/blog/ai-year-end-marketing-review/)：マーケターが AI で一年のレポートを分析し、来年の企画をストレステストする
 - [これは任せるべき？ 判定ツール](https://lab.vista.tw/m/handoff/)：8つのサインで、自分でやるか人と AI に任せるかを判断
 - [朝のアイデア収益化ツール](https://lab.vista.tw/m/morning-idea/)：朝に書き留めたアイデアを3段階の商品ラダーに分解
 - [輸出チームはどう AI を使う？ 作業量を半分にする5つの場面](https://www.vista.tw/blog/ai-for-export-teams/)：輸出チームが AI で作業量を半減させる5つの場面
@@ -104,6 +105,7 @@
 ### [ステージ 04｜コンテンツ制作：記事・SNS・動画・画像](../stations/04-content.md)
 
 - [AI っぽさセルフチェッカー：文章を貼って、読み取れる AI 調を見つける](https://writers.tw/tools/ai-taste-check/)：台湾の用字、半角句読点、AI 調の型を一文ずつ点検　⭐
+- [芸術・文化の仕事に携わる人の AI サバイバル術：恐れは損失より先に走る。雑務の7割は AI に、判断の3割は自分に](https://www.vista.tw/blog/artists-ai-collaboration-survival/)：クリエイターが何を AI に任せるかを決め、作品を守る方法
 - [LINE グループ向けセグメント文案ジェネレーター](https://lab.vista.tw/line-group-post/)：記事の URL を貼り、LINE グループごとの文案を作成
 - [ショート動画「小さな幸せ」フック・ジェネレーター](https://lab.vista.tw/m/short-hook/)：4つの質問に答え、15秒ショート動画のフック台本を3本作成
 - [映像制作スタートの4要素](https://lab.vista.tw/m/video-starter/)：4つの質問に答え、位置づけの一言と毎週のワークフローを入手
@@ -150,6 +152,7 @@
 ### [ステージ 05｜学習とナレッジ管理](../stations/05-knowledge.md)
 
 - [Google Gemini Notebook 初心者入門：渡した資料だけを読み、回答には原文の出典が付く](https://slides.vista.tw/gemini-notebook-beginner-guide/)：Gemini Notebook の初心者入門。回答に原文の出典が付く　⭐
+- [AI が集めた情報を行動に変える](https://www.vista.tw/blog/ai-intel-translation-competitiveness/)：AI が要約した業界ニュースを、チームが動ける行動に変える
 - [よい AI 教師は、答えを急がない](https://www.vista.tw/blog/good-ai-teacher-no-rush-answers/)：答えを出させるのではなく導いてもらい、キーワード分解で文献を探す
 - [ひらめき貯金帳](https://lab.vista.tw/m/vault/)：ひらめきの断片を集めて自動で分類し、執筆時に引き出す
 - [アウトプットノート・ツール](https://lab.vista.tw/m/output-note/)：アウトプットノートの4ステップで、読んだ本を行動に変える
@@ -173,6 +176,7 @@
 
 ### [ステージ 06｜自動化とワークフロー](../stations/06-automation.md)
 
+- [AI による早期警戒でブランドを守る](https://www.vista.tw/blog/ai-brand-reputation-early-warning/)：言語モデルと AI エージェントでブランドの評判を監視し、早めに警告を出す
 - [無人会社スタートキット](https://www.vista.tw/company-of-none-kit)：業務の棚卸し表、AI 社員の設定カード、90日計画を収録
 - [毎朝のあの1ページ](https://lab.vista.tw/dashboard/)：7つの指標を入力し、レポート作りに毎月かかる時間を算出
 - [見知らぬ人から顧客へ：クリエイターが AI でリードマグネットとメール自動配信を自作する方法](https://builder.tw/blog/lead-magnet-email-sequence/)：リードマグネットとメール配信シーケンスを自作する方法
@@ -188,6 +192,7 @@
 ### [ステージ 07｜AI で小さなツールを作る（Vibe Coding）](../stations/07-vibe-coding.md)
 
 - [ゼロから学ぶ Vibe Coding（オンラインミニ講座）](https://share.minicoursegenerator.com/category/c/e441a757-2035-4ef2-a513-7c7ec06ed5f6)：5章21レッスン。要件の伝え方、デバッグから公開まで　⭐
+- [Vibe Coding で TOEIC の授業用ゲームを作る：「TOEIC エレベーター大会」の設計の考え方と開発メモ](https://builder.tw/blog/toeic-lift-race-classroom-game/)：教師が AI で授業用のインタラクティブなゲームを設計した記録
 - [Vibe Coding を独学して10か月、52のプロジェクトを作った](https://www.vista.tw/blog/vibe-coding-ten-months-52-projects/)：10か月の Vibe Coding 独学で作ったプロジェクトと時系列の振り返り
 - [800本超の資源を、歩いて回れる島に作り上げた](https://www.vista.tw/blog/vibe-coding-knowledge-islands/)：Vibe Coding で800本の資源を3Dの群島にした記録
 - [2027年の Vibe Coding：誰もが作れるようになった後、差はどこに出るのか](https://builder.tw/blog/vibe-coding-2027-trends/)：Vibe Coding の4つのトレンドと、1つの練習法を整理
@@ -226,6 +231,7 @@
 - [AI に動いてもらう前に、依頼書を書いておく](https://www.vista.tw/blog/brief-ai-agent-before-it-acts/)：AI エージェントに任せる前に、目的・材料・形式を書き出す方法
 - [同じ作業を5回やったら、ツールにする時だ](https://www.vista.tw/blog/turn-repeated-work-into-tools/)：5回目の繰り返し作業を Claude Code のスキルに変える方法
 - [一人会社の次の一歩：社員がいなくてもチームのように回る、AI 無人会社](https://www.vista.tw/blog/ai-unmanned-company/)：朝のレポート担当の執事を例に、無人会社の仕組みを説明
+- [AI エージェントで人脈を管理する](https://www.vista.tw/blog/ai-agent-networking-management/)：名刺の整理と人脈のフォローを、AI エージェントが回す決まった流れにする
 - [AI 軍団司令官コンソール](https://lab.vista.tw/m/commander/)：指揮方針と委任テンプレートを設定し、4つの制度ファイルをダウンロード
 - [3か月、一人、Claude Code という軍隊：AI で一シーズン分の事業の土台を築いた方法](https://www.vista.tw/blog/claude-code-army-three-months/)：一人が Claude Code で3か月かけて事業の土台を築いた記録
 - [Claude Code で人生初の Facebook 広告を出した：初心者が踏んだ5つの落とし穴と、見つけた抜け道](https://www.vista.tw/blog/claude-code-first-facebook-ad/)：Claude Code で Facebook 広告を出す時の5つの落とし穴
@@ -245,6 +251,8 @@
 ### [ステージ 09｜チームと教育現場への導入](../stations/09-adoption.md)
 
 - [オンライン講座の収録チェックリスト](https://www.vista.tw/lecture-recording-checklist)：収録前・収録中・収録後に各5項目を確認
+- [宿泊業の AI 導入、おもてなしの温かさを忘れずに](https://www.vista.tw/blog/hospitality-ai-keep-the-warmth/)：宿泊業の AI 導入事例と、人を中心に据えた進め方
+- [フォワード・デプロイド・エンジニアで AI 導入を加速する](https://www.vista.tw/blog/forward-deployed-engineer-ai-adoption/)：現場に入り込むエンジニアで、AI 導入を PoC 止まりから抜け出させる
 - [本当の AI 変革はツールを買うことではなく、誰が決めるかを書き換えること](https://inno.tw/teardowns/ai-transformation-rewrite-decision-rights/)：3つの事例から、AI 導入での意思決定権の移り変わりを論じる
 - [AI 導入は仕事の困りごとから：中小企業は奇跡を待たない](https://www.vista.tw/blog/ai-adoption-start-from-pain-points/)：中小企業が仕事の困りごとから AI 導入を始める方法
 - [B2B マーケティングの AI 突破口](https://slides.vista.tw/b2b-ai-marketing/)：B2B チームが AI を個人技からシステムに変える方法

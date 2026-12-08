@@ -34,9 +34,11 @@
 ## 文章
 
 - [AI 能力地图：五个等级的完整定义](https://empower.tw/map/)：定义 AI Beginner 到 Leader 五级能力　⭐｜Vista Cheng（郑纬筌）
-- [聊天机器人不是另一个法人：加拿大航空聊天机器人判决](https://inno.tw/teardowns/air-canada-chatbot-is-not-a-separate-entity/)：从判决原文看 AI 客服说错话时，责任由谁承担｜Vista Cheng（郑纬筌）
+- [聊天机器人不是另一个法人：加拿大航空为了 650 加币上法庭，输掉的是一个更贵的主张](https://inno.tw/teardowns/air-canada-chatbot-is-not-a-separate-entity/)：从判决原文看 AI 客服说错话时，责任由谁承担｜Vista Cheng（郑纬筌）
 - [【AI领袖私享汇】没有排场，只有磁场！从AI共学到跨境商业共荣](https://vocus.cc/article/6b0e8433fd897800017702b9)：AILeader Hub 从在线共学到实体交流的纪录｜钟婷
 - [好的 AI 老师，不急着给答案](https://www.vista.tw/blog/good-ai-teacher-no-rush-answers/)：让 AI 引导而非直接给答案，用它拆关键字找文献｜Vista Cheng（郑纬筌）
+- [旅宿业导入 AI，莫忘待客温度](https://www.vista.tw/blog/hospitality-ai-keep-the-warmth/)：旅宿业导入 AI 的国际案例与以人为本的做法｜Vista Cheng（郑纬筌）
+- [善用前线工程师，加速 AI 应用](https://www.vista.tw/blog/forward-deployed-engineer-ai-adoption/)：用前线工程师让 AI 导入走出概念验证｜Vista Cheng（郑纬筌）
 - [真正的 AI 转型不是买工具，是改写谁做决策](https://inno.tw/teardowns/ai-transformation-rewrite-decision-rights/)：从三个案例谈导入 AI 时决策权的换手｜Vista Cheng（郑纬筌）
 - [我替自己做了一套录课系统，最后只留下两个按键](https://www.vista.tw/blog/course-recording-system-two-hotkeys/)：做一套只用两个按键的录课系统｜Vista Cheng（郑纬筌）
 - [导入 AI，从工作痛点下手：中小企业别再坐等奇迹发生](https://www.vista.tw/blog/ai-adoption-start-from-pain-points/)：中小企业导入 AI，从工作痛点下手｜Vista Cheng（郑纬筌）

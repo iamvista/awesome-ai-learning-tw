@@ -11,7 +11,7 @@
 ## [第 00 站｜先修：AI 的界线、隐私与查证](../stations/00-boundaries.md)
 
 - [转传消息查证器](https://lab.vista.tw/factcheck/)：照 SIFT 查证法追查转传消息的来源　⭐｜Vista Cheng（郑纬筌）
-- [聊天机器人不是另一个法人：加拿大航空聊天机器人判决](https://inno.tw/teardowns/air-canada-chatbot-is-not-a-separate-entity/)：从判决原文看 AI 客服说错话时，责任由谁承担｜Vista Cheng（郑纬筌）
+- [聊天机器人不是另一个法人：加拿大航空为了 650 加币上法庭，输掉的是一个更贵的主张](https://inno.tw/teardowns/air-canada-chatbot-is-not-a-separate-entity/)：从判决原文看 AI 客服说错话时，责任由谁承担｜Vista Cheng（郑纬筌）
 - [真正的 AI 转型不是买工具，是改写谁做决策](https://inno.tw/teardowns/ai-transformation-rewrite-decision-rights/)：从三个案例谈导入 AI 时决策权的换手｜Vista Cheng（郑纬筌）
 - [AI 给的参考文献，你点开过几篇？](https://www.vista.tw/blog/ai-fake-references-check/)：检查 AI 给的参考文献是否真实存在｜Vista Cheng（郑纬筌）
 - [证照贬值、判断升值：AI 时代四份关键报告，给靠专业吃饭的你](https://founders.tw/articles/ai-labor-divide-2026/)：整理四份 2026 年报告，谈 AI 对专业工作者的影响｜Vista Cheng（郑纬筌）
@@ -39,19 +39,19 @@
 
 - [AI 委派地图](https://lab.vista.tw/m/delegate/)：把工作放进四象限，分出该交给 AI 或自己留　⭐｜Vista Cheng（郑纬筌）
 - [预见未来的 AI 工作术（在线迷你课）](https://share.minicoursegenerator.com/yu-jian-wei-lai-de-aigong-zuo-shu-f61ca7)：七章十八课，把 AI 接进日常工作流程　⭐｜Vista Cheng（郑纬筌）
+- [年终检讨报告，AI 帮大忙](https://www.vista.tw/blog/ai-year-end-marketing-review/)：行销人用 AI 做年终报表归因与企画压力测试｜Vista Cheng（郑纬筌）
 - [这事该不该交出去](https://lab.vista.tw/m/handoff/)：用八个信号判断事情该自己做或交给人与 AI｜Vista Cheng（郑纬筌）
 - [B2B 行销的 AI 突围](https://slides.vista.tw/b2b-ai-marketing/)：B2B 行销团队如何把 AI 从个人技巧变成系统｜Vista Cheng（郑纬筌）
 - [外销团队怎么用 AI？把工作量减半的 5 个情境](https://www.vista.tw/blog/ai-for-export-teams/)：外销团队用 AI 减半工作量的五个情境｜Vista Cheng（郑纬筌）
-- [职场自救指南：AI 不会取代你，但拥有 AI 工作流的人会](https://www.vista.tw/blog/ai-marketing-workflow/)：创建 AI 行销工作流的职场实战指南｜Vista Cheng（郑纬筌）
 
 ## [第 06 站｜自动化与工作流程](../stations/06-automation.md)
 
 - [AI 委派地图](https://lab.vista.tw/m/delegate/)：把工作放进四象限，分出该交给 AI 或自己留　⭐｜Vista Cheng（郑纬筌）
 - [预见未来的 AI 工作术（在线迷你课）](https://share.minicoursegenerator.com/yu-jian-wei-lai-de-aigong-zuo-shu-f61ca7)：七章十八课，把 AI 接进日常工作流程　⭐｜Vista Cheng（郑纬筌）
+- [AI 情报转译，扩大竞争力](https://www.vista.tw/blog/ai-intel-translation-competitiveness/)：把 AI 摘要的产业情报转成团队能用的行动｜Vista Cheng（郑纬筌）
+- [导入智能预警，强化品牌防护](https://www.vista.tw/blog/ai-brand-reputation-early-warning/)：用语言模型与 AI 代理创建品牌舆情预警｜Vista Cheng（郑纬筌）
 - [同一件事做到第五次，就该把它变成工具](https://www.vista.tw/blog/turn-repeated-work-into-tools/)：第五次重复做的事，改成 Claude Code skill｜Vista Cheng（郑纬筌）
 - [这事该不该交出去](https://lab.vista.tw/m/handoff/)：用八个信号判断事情该自己做或交给人与 AI｜Vista Cheng（郑纬筌）
-- [别再什么都自己扛：把工作交给 AI 军团的六步工作流](https://www.vista.tw/blog/ai-army-delegation-pipeline/)：把工作交给 AI 军团的六步工作流｜Vista Cheng（郑纬筌）
-- [每日覆盘如何长成一座会回头提醒我的仪表板：我一进程式都没写的无人公司实录](https://www.vista.tw/blog/daily-review-pulse-dashboard/)：语音覆盘如何接成会提醒人的仪表板｜Vista Cheng（郑纬筌）
 
 ## 其他站的相关资源
 
@@ -107,6 +107,7 @@
 ### [第 08 站｜AI Agent 与 Claude Code](../stations/08-agent.md)
 
 - [让 AI 动手之前，先写好交办单](https://www.vista.tw/blog/brief-ai-agent-before-it-acts/)：交办 AI Agent 前，先写目标、材料、格式的做法｜Vista Cheng（郑纬筌）
+- [人脉管理，善用 AI Agent](https://www.vista.tw/blog/ai-agent-networking-management/)：用 AI Agent 把名片整理与人脉跟进变成固定流程｜Vista Cheng（郑纬筌）
 - [我用 Claude Code 帮自己组了一个 8 人秘书团队](https://www.vista.tw/blog/ai-secretary-team/)：用 Claude Code 组八人虚拟秘书团队｜Vista Cheng（郑纬筌）
 - [Claude Code 不只是工程师的工具：五个让知识工作者惊艳的实战用法](https://www.vista.tw/blog/claude-code-for-knowledge-workers/)：知识工作者用 Claude Code 的五个实战用法｜Vista Cheng（郑纬筌）
 

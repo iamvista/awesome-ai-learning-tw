@@ -35,6 +35,7 @@
 
 ## 文章
 
+- [用 Vibe Coding 做一個多益課堂遊戲：多益電梯大賽的設計邏輯與開發筆記](https://builder.tw/blog/toeic-lift-race-classroom-game/)：老師用 Vibe Coding 做課堂互動遊戲的設計筆記｜Vista Cheng（鄭緯筌）
 - [自學 Vibe Coding 十個月，我做了 52 個專案](https://www.vista.tw/blog/vibe-coding-ten-months-52-projects/)：十個月自學 Vibe Coding 的專案與時間軸覆盤｜Vista Cheng（鄭緯筌）
 - [我把 800 多份資源，蓋成一座可以逛的島嶼](https://www.vista.tw/blog/vibe-coding-knowledge-islands/)：用 Vibe Coding 把八百份資源做成 3D 群島｜Vista Cheng（鄭緯筌）
 - [2027 年的 Vibe Coding：當人人都做得出東西之後，差距會出現在哪裡](https://builder.tw/blog/vibe-coding-2027-trends/)：整理四個 Vibe Coding 趨勢與一套練習方法｜Vista Cheng（鄭緯筌）

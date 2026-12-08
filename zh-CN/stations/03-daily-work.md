@@ -34,6 +34,7 @@
 
 ## 文章
 
+- [年终检讨报告，AI 帮大忙](https://www.vista.tw/blog/ai-year-end-marketing-review/)：行销人用 AI 做年终报表归因与企画压力测试｜Vista Cheng（郑纬筌）
 - [外销团队怎么用 AI？把工作量减半的 5 个情境](https://www.vista.tw/blog/ai-for-export-teams/)：外销团队用 AI 减半工作量的五个情境｜Vista Cheng（郑纬筌）
 - [职场自救指南：AI 不会取代你，但拥有 AI 工作流的人会](https://www.vista.tw/blog/ai-marketing-workflow/)：创建 AI 行销工作流的职场实战指南｜Vista Cheng（郑纬筌）
 - [中小企业数字转型从哪开始？老板先用 AI 的五个高频场景](https://www.vista.tw/blog/where-smes-start-ai-transformation/)：中小企业老板先用 AI 的五个高频场景｜Vista Cheng（郑纬筌）

@@ -11,7 +11,7 @@
 ## [ステージ 00｜準備：AI の限界・プライバシー・事実確認](../stations/00-boundaries.md)
 
 - [転送情報ファクトチェッカー](https://lab.vista.tw/factcheck/)：SIFT の検証法で、転送された情報の出どころを追う　⭐｜Vista Cheng（鄭緯筌）
-- [チャットボットは別の法人ではない：エア・カナダのチャットボット判決](https://inno.tw/teardowns/air-canada-chatbot-is-not-a-separate-entity/)：判決原文から、AI カスタマーサービスが誤った案内をしたときの責任の所在を読み解く｜Vista Cheng（鄭緯筌）
+- [チャットボットは別の法人ではない：650 カナダドルで法廷に立ったエア・カナダが失った、より高くつく主張](https://inno.tw/teardowns/air-canada-chatbot-is-not-a-separate-entity/)：判決原文から、AI カスタマーサービスが誤った案内をしたときの責任の所在を読み解く｜Vista Cheng（鄭緯筌）
 - [本当の AI 変革はツールを買うことではなく、誰が決めるかを書き換えること](https://inno.tw/teardowns/ai-transformation-rewrite-decision-rights/)：3つの事例から、AI 導入での意思決定権の移り変わりを論じる｜Vista Cheng（鄭緯筌）
 - [AI が挙げた参考文献、何本開いて確かめましたか？](https://www.vista.tw/blog/ai-fake-references-check/)：AI が示した参考文献が実在するかを確かめる方法｜Vista Cheng（鄭緯筌）
 - [資格は値下がりし、判断は値上がりする：AI 時代の4つの重要レポート。専門で食べていく人へ](https://founders.tw/articles/ai-labor-divide-2026/)：2026年の4つのレポートから、AI が専門職に与える影響を整理｜Vista Cheng（鄭緯筌）
@@ -39,19 +39,19 @@
 
 - [AI 委任マップ](https://lab.vista.tw/m/delegate/)：仕事を4象限に置き、AI に任せるものと自分で持つものを分ける　⭐｜Vista Cheng（鄭緯筌）
 - [未来を見据えた AI 仕事術（オンラインミニ講座）](https://share.minicoursegenerator.com/yu-jian-wei-lai-de-aigong-zuo-shu-f61ca7)：7章18レッスン。AI を日々の仕事の流れに組み込む　⭐｜Vista Cheng（鄭緯筌）
+- [年末の振り返りに AI を使う](https://www.vista.tw/blog/ai-year-end-marketing-review/)：マーケターが AI で一年のレポートを分析し、来年の企画をストレステストする｜Vista Cheng（鄭緯筌）
 - [これは任せるべき？ 判定ツール](https://lab.vista.tw/m/handoff/)：8つのサインで、自分でやるか人と AI に任せるかを判断｜Vista Cheng（鄭緯筌）
 - [B2B マーケティングの AI 突破口](https://slides.vista.tw/b2b-ai-marketing/)：B2B チームが AI を個人技からシステムに変える方法｜Vista Cheng（鄭緯筌）
 - [輸出チームはどう AI を使う？ 作業量を半分にする5つの場面](https://www.vista.tw/blog/ai-for-export-teams/)：輸出チームが AI で作業量を半減させる5つの場面｜Vista Cheng（鄭緯筌）
-- [職場サバイバルガイド：AI はあなたを奪わないが、AI ワークフローを持つ人は奪う](https://www.vista.tw/blog/ai-marketing-workflow/)：AI マーケティングのワークフローを作る、職場向け実践ガイド｜Vista Cheng（鄭緯筌）
 
 ## [ステージ 06｜自動化とワークフロー](../stations/06-automation.md)
 
 - [AI 委任マップ](https://lab.vista.tw/m/delegate/)：仕事を4象限に置き、AI に任せるものと自分で持つものを分ける　⭐｜Vista Cheng（鄭緯筌）
 - [未来を見据えた AI 仕事術（オンラインミニ講座）](https://share.minicoursegenerator.com/yu-jian-wei-lai-de-aigong-zuo-shu-f61ca7)：7章18レッスン。AI を日々の仕事の流れに組み込む　⭐｜Vista Cheng（鄭緯筌）
+- [AI が集めた情報を行動に変える](https://www.vista.tw/blog/ai-intel-translation-competitiveness/)：AI が要約した業界ニュースを、チームが動ける行動に変える｜Vista Cheng（鄭緯筌）
+- [AI による早期警戒でブランドを守る](https://www.vista.tw/blog/ai-brand-reputation-early-warning/)：言語モデルと AI エージェントでブランドの評判を監視し、早めに警告を出す｜Vista Cheng（鄭緯筌）
 - [同じ作業を5回やったら、ツールにする時だ](https://www.vista.tw/blog/turn-repeated-work-into-tools/)：5回目の繰り返し作業を Claude Code のスキルに変える方法｜Vista Cheng（鄭緯筌）
 - [これは任せるべき？ 判定ツール](https://lab.vista.tw/m/handoff/)：8つのサインで、自分でやるか人と AI に任せるかを判断｜Vista Cheng（鄭緯筌）
-- [何でも自分で抱えない：AI 軍団に仕事を任せる6ステップのワークフロー](https://www.vista.tw/blog/ai-army-delegation-pipeline/)：仕事を AI 軍団に任せるための6ステップのワークフロー｜Vista Cheng（鄭緯筌）
-- [毎日の振り返りが、声をかけてくれるダッシュボードに育つまで：コードを1行も書かない無人会社の記録](https://www.vista.tw/blog/daily-review-pulse-dashboard/)：音声での振り返りを、リマインドするダッシュボードにつなぐ｜Vista Cheng（鄭緯筌）
 
 ## ほかのステージの関連リソース
 
@@ -107,6 +107,7 @@
 ### [ステージ 08｜AI エージェントと Claude Code](../stations/08-agent.md)
 
 - [AI に動いてもらう前に、依頼書を書いておく](https://www.vista.tw/blog/brief-ai-agent-before-it-acts/)：AI エージェントに任せる前に、目的・材料・形式を書き出す方法｜Vista Cheng（鄭緯筌）
+- [AI エージェントで人脈を管理する](https://www.vista.tw/blog/ai-agent-networking-management/)：名刺の整理と人脈のフォローを、AI エージェントが回す決まった流れにする｜Vista Cheng（鄭緯筌）
 - [Claude Code で8人の秘書チームを作った](https://www.vista.tw/blog/ai-secretary-team/)：Claude Code で8人の仮想秘書チームを組む方法｜Vista Cheng（鄭緯筌）
 - [Claude Code はエンジニア専用ではない：ナレッジワーカーが驚く5つの実践的な使い方](https://www.vista.tw/blog/claude-code-for-knowledge-workers/)：ナレッジワーカーが Claude Code を使う5つの実践例｜Vista Cheng（鄭緯筌）
 

@@ -36,6 +36,7 @@
 
 ## Articles
 
+- [Let AI Help with Your Year-End Review](https://www.vista.tw/blog/ai-year-end-marketing-review/): How marketers can use AI to analyze the year's reports and stress-test next year's plan | Vista Cheng (鄭緯筌)
 - [How Can Export Teams Use AI? Five Scenarios That Halve the Workload](https://www.vista.tw/blog/ai-for-export-teams/): Five scenarios where export teams can use AI to halve their workload | Vista Cheng (鄭緯筌)
 - [A Workplace Survival Guide: AI Won't Replace You, but People with AI Workflows Will](https://www.vista.tw/blog/ai-marketing-workflow/): A practical guide to building an AI marketing workflow at work | Vista Cheng (鄭緯筌)
 - [Where Should SME Digital Transformation Start? Five High-Frequency Scenarios for Owners to Try AI First](https://www.vista.tw/blog/where-smes-start-ai-transformation/): Five high-frequency scenarios where SME owners can start using AI | Vista Cheng (鄭緯筌)

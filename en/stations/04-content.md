@@ -57,6 +57,7 @@
 
 ## Articles
 
+- [An AI Survival Guide for Artists: Fear Runs Ahead of Loss, Hand 70% of the Chores to AI and Keep 30% of the Judgment](https://www.vista.tw/blog/artists-ai-collaboration-survival/): How creators can decide what to hand to AI and protect their work | Vista Cheng (鄭緯筌)
 - [Stop Treating AI as a Q&A Machine: A Five-Layer System Keeps One Person Producing on Many Platforms](https://www.vista.tw/blog/ai-content-five-layer-system/): Splits content production into five layers so one person can cover many platforms | Vista Cheng (鄭緯筌)
 - [2027 SEO, AEO and GEO Playbook: Seven Things to Do Before Year-End So Google and ChatGPT Can Both Find Your Site](https://www.vista.tw/blog/seo-geo-trends-2026/): Seven things to finish before year-end so search engines and AI can find your site | Vista Cheng (鄭緯筌)
 - [Why Does Your AI-Built Website Look Like Everyone Else's?](https://builder.tw/blog/why-ai-made-websites-look-alike/): What the AI look looks like, with a website checking tool of thirteen rules | Vista Cheng (鄭緯筌)

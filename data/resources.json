@@ -1,5 +1,23 @@
 [
   {
+    "id": "post-how-i-design-slides-with-claude",
+    "title": "三個月做了八十份簡報：我怎麼用 Claude 設計簡報，讓每一頁都改得動、驗得了",
+    "url": "https://www.vista.tw/blog/how-i-design-slides-with-claude/",
+    "type": "article",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "03",
+      "08"
+    ],
+    "roles": [
+      "teacher",
+      "workplace"
+    ],
+    "desc": "用 Claude Code 做 HTML 簡報，加上設計系統與驗收流程",
+    "date": "2026-12-09"
+  },
+  {
     "id": "post-brief-ai-agent-before-it-acts",
     "title": "讓 AI 動手之前，先寫好交辦單",
     "url": "https://www.vista.tw/blog/brief-ai-agent-before-it-acts/",

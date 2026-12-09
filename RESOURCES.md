@@ -4,7 +4,7 @@
 
 [回到總覽](README.md)
 
-共 209 項，依類型排列。⭐ 是各類型裡建議先看的項目。付費課程與手冊另列在 [PRODUCTS.md](PRODUCTS.md)。
+共 210 項，依類型排列。⭐ 是各類型裡建議先看的項目。付費課程與手冊另列在 [PRODUCTS.md](PRODUCTS.md)。
 
 ## 免費工具（49）
 
@@ -124,11 +124,12 @@
 | [博士的 P 不是 prompt：研究生的判斷力保衛戰](https://deck.researcher.tw/decks/phd-not-prompt/) | 談思考外包的風險與三個外包判準的百頁簡報 | [00](stations/00-boundaries.md) |
 | [讓 AI Agent 當你的研究副駕駛](https://deck.researcher.tw/decks/research-copilot/) | 聊天工具與 Agent 的差別、副駕駛與代寫的界線 | [08](stations/08-agent.md)、[00](stations/00-boundaries.md) |
 
-## 文章（112）
+## 文章（113）
 
 | 資源 | 說明 | 站別 |
 |---|---|---|
 | [AI 能力地圖：五個等級的完整定義](https://empower.tw/map/) ⭐ | 定義 AI Beginner 到 Leader 五級能力 | [01](stations/01-getting-started.md)、[09](stations/09-adoption.md) |
+| [三個月做了八十份簡報：我怎麼用 Claude 設計簡報，讓每一頁都改得動、驗得了](https://www.vista.tw/blog/how-i-design-slides-with-claude/) | 用 Claude Code 做 HTML 簡報，加上設計系統與驗收流程 | [03](stations/03-daily-work.md)、[08](stations/08-agent.md) |
 | [用 Vibe Coding 做一個多益課堂遊戲：多益電梯大賽的設計邏輯與開發筆記](https://builder.tw/blog/toeic-lift-race-classroom-game/) | 老師用 Vibe Coding 做課堂互動遊戲的設計筆記 | [07](stations/07-vibe-coding.md) |
 | [聊天機器人不是另一個法人：加拿大航空為了 650 加幣上法庭，輸掉的是一個更貴的主張](https://inno.tw/teardowns/air-canada-chatbot-is-not-a-separate-entity/) | 從判決原文看 AI 客服說錯話時，責任由誰承擔 | [00](stations/00-boundaries.md)、[09](stations/09-adoption.md) |
 | [年終檢討報告，AI 幫大忙](https://www.vista.tw/blog/ai-year-end-marketing-review/) | 行銷人用 AI 做年終報表歸因與企畫壓力測試 | [03](stations/03-daily-work.md) |

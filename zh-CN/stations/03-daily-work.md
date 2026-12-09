@@ -34,6 +34,7 @@
 
 ## 文章
 
+- [三个月做了八十份演示文稿：我怎么用 Claude 设计演示文稿，让每一页都改得动、验得了](https://www.vista.tw/blog/how-i-design-slides-with-claude/)：用 Claude Code 做 HTML 演示文稿，加上设计系统与验收流程｜Vista Cheng（郑纬筌）
 - [年终检讨报告，AI 帮大忙](https://www.vista.tw/blog/ai-year-end-marketing-review/)：行销人用 AI 做年终报表归因与企画压力测试｜Vista Cheng（郑纬筌）
 - [外销团队怎么用 AI？把工作量减半的 5 个情境](https://www.vista.tw/blog/ai-for-export-teams/)：外销团队用 AI 减半工作量的五个情境｜Vista Cheng（郑纬筌）
 - [职场自救指南：AI 不会取代你，但拥有 AI 工作流的人会](https://www.vista.tw/blog/ai-marketing-workflow/)：创建 AI 行销工作流的职场实战指南｜Vista Cheng（郑纬筌）

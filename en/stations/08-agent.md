@@ -40,6 +40,7 @@
 
 ## Articles
 
+- [Eighty Slide Decks in Three Months: How I Design Presentations with Claude So Every Slide Stays Editable and Verifiable](https://www.vista.tw/blog/how-i-design-slides-with-claude/): Building HTML slide decks with Claude Code, plus a design system and a review process | Vista Cheng (鄭緯筌)
 - [Before You Let AI Act, Write It a Brief](https://www.vista.tw/blog/brief-ai-agent-before-it-acts/): How to state the goal, materials and format before handing a task to an AI agent | Vista Cheng (鄭緯筌)
 - [By the Fifth Time You Do It, Turn It Into a Tool](https://www.vista.tw/blog/turn-repeated-work-into-tools/): Turn a task you repeat for the fifth time into a Claude Code skill | Vista Cheng (鄭緯筌)
 - [The Next Step for One-Person Companies: An AI Company of None That Runs Like a Team](https://www.vista.tw/blog/ai-unmanned-company/): Uses a morning-briefing butler to show how a company of none works | Vista Cheng (鄭緯筌)

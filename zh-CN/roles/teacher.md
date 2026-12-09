@@ -23,6 +23,7 @@
 
 ## [第 03 站｜日常工作：写作、演示文稿、会议与数据整理](../stations/03-daily-work.md)
 
+- [三个月做了八十份演示文稿：我怎么用 Claude 设计演示文稿，让每一页都改得动、验得了](https://www.vista.tw/blog/how-i-design-slides-with-claude/)：用 Claude Code 做 HTML 演示文稿，加上设计系统与验收流程｜Vista Cheng（郑纬筌）
 - [如何运用 AI 工具快速摘要、整理讲座内容](https://www.vista.tw/blog/how-to-use-ai-tools-to/)：用 AI 工具摘要与整理讲座内容｜Vista Cheng（郑纬筌）
 - [把 AI 变成你的第二大脑：你不是在做演示文稿，你在设计影响力！](https://www.vista.tw/blog/turn-ai-into-your-second-brain/)：用 AI 协助演示文稿的说服与故事设计｜Vista Cheng（郑纬筌）
 

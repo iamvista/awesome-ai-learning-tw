@@ -1,4 +1,8 @@
 {
+  "post-how-i-design-slides-with-claude": {
+    "title": "Eighty Slide Decks in Three Months: How I Design Presentations with Claude So Every Slide Stays Editable and Verifiable",
+    "desc": "Building HTML slide decks with Claude Code, plus a design system and a review process"
+  },
   "post-brief-ai-agent-before-it-acts": {
     "title": "Before You Let AI Act, Write It a Brief",
     "desc": "How to state the goal, materials and format before handing a task to an AI agent"

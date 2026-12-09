@@ -1,4 +1,8 @@
 {
+  "post-how-i-design-slides-with-claude": {
+    "title": "3 か月で 80 本のスライド：Claude でプレゼンをデザインし、どのページも直せて検証できるようにする方法",
+    "desc": "Claude Code で HTML スライドを作り、デザインシステムと検収の流れで品質を保つ方法"
+  },
   "post-brief-ai-agent-before-it-acts": {
     "title": "AI に動いてもらう前に、依頼書を書いておく",
     "desc": "AI エージェントに任せる前に、目的・材料・形式を書き出す方法"

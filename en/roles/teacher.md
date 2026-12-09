@@ -23,6 +23,7 @@ Suggested route: Stage 00 → Stage 02 → Stage 03 → Stage 05 → Stage 09
 
 ## [Stage 03 · Everyday Work: Writing, Slides, Meetings and Organizing Information](../stations/03-daily-work.md)
 
+- [Eighty Slide Decks in Three Months: How I Design Presentations with Claude So Every Slide Stays Editable and Verifiable](https://www.vista.tw/blog/how-i-design-slides-with-claude/): Building HTML slide decks with Claude Code, plus a design system and a review process | Vista Cheng (鄭緯筌)
 - [How to Use AI Tools to Quickly Summarize and Organize Lecture Content](https://www.vista.tw/blog/how-to-use-ai-tools-to/): Using AI tools to summarize and organize lectures | Vista Cheng (鄭緯筌)
 - [Turn AI into Your Second Brain: You're Not Making Slides, You're Designing Influence!](https://www.vista.tw/blog/turn-ai-into-your-second-brain/): Using AI to help with persuasion and story design in presentations | Vista Cheng (鄭緯筌)
 

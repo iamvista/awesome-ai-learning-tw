@@ -8,7 +8,7 @@
 
 - **ブランド・コミュニティ**：AI好好用、Vibe Coding 實戰社群
 - **対象**：会社員、コンテンツクリエイター、経営者・起業家、教師、大学院生・研究者
-- **掲載数**：無料リソース 202 件、有料の発展教材 11 件
+- **掲載数**：無料リソース 203 件、有料の発展教材 11 件
 
 ## サイト
 
@@ -91,6 +91,7 @@
 
 - [AI 委任マップ](https://lab.vista.tw/m/delegate/)：仕事を4象限に置き、AI に任せるものと自分で持つものを分ける　⭐
 - [未来を見据えた AI 仕事術（オンラインミニ講座）](https://share.minicoursegenerator.com/yu-jian-wei-lai-de-aigong-zuo-shu-f61ca7)：7章18レッスン。AI を日々の仕事の流れに組み込む　⭐
+- [3 か月で 80 本のスライド：Claude でプレゼンをデザインし、どのページも直せて検証できるようにする方法](https://www.vista.tw/blog/how-i-design-slides-with-claude/)：Claude Code で HTML スライドを作り、デザインシステムと検収の流れで品質を保つ方法
 - [年末の振り返りに AI を使う](https://www.vista.tw/blog/ai-year-end-marketing-review/)：マーケターが AI で一年のレポートを分析し、来年の企画をストレステストする
 - [これは任せるべき？ 判定ツール](https://lab.vista.tw/m/handoff/)：8つのサインで、自分でやるか人と AI に任せるかを判断
 - [朝のアイデア収益化ツール](https://lab.vista.tw/m/morning-idea/)：朝に書き留めたアイデアを3段階の商品ラダーに分解

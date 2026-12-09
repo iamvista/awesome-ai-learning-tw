@@ -23,6 +23,7 @@
 
 ## [第 03 站｜日常工作：寫作、簡報、會議與資料整理](../stations/03-daily-work.md)
 
+- [三個月做了八十份簡報：我怎麼用 Claude 設計簡報，讓每一頁都改得動、驗得了](https://www.vista.tw/blog/how-i-design-slides-with-claude/)：用 Claude Code 做 HTML 簡報，加上設計系統與驗收流程｜Vista Cheng（鄭緯筌）
 - [如何運用 AI 工具快速摘要、整理講座內容](https://www.vista.tw/blog/how-to-use-ai-tools-to/)：用 AI 工具摘要與整理講座內容｜Vista Cheng（鄭緯筌）
 - [把 AI 變成你的第二大腦：你不是在做簡報，你在設計影響力！](https://www.vista.tw/blog/turn-ai-into-your-second-brain/)：用 AI 協助簡報的說服與故事設計｜Vista Cheng（鄭緯筌）
 

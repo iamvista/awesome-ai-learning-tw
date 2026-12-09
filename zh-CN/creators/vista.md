@@ -8,7 +8,7 @@
 
 - **品牌与社区**：AI好好用、Vibe Coding 实战社区
 - **适合**：职场工作者、内容创作者、老板与创业者、教师、研究生与研究者
-- **收录**：202 项免费资源、11 项付费延伸
+- **收录**：203 项免费资源、11 项付费延伸
 
 ## 网站
 
@@ -91,6 +91,7 @@
 
 - [AI 委派地图](https://lab.vista.tw/m/delegate/)：把工作放进四象限，分出该交给 AI 或自己留　⭐
 - [预见未来的 AI 工作术（在线迷你课）](https://share.minicoursegenerator.com/yu-jian-wei-lai-de-aigong-zuo-shu-f61ca7)：七章十八课，把 AI 接进日常工作流程　⭐
+- [三个月做了八十份演示文稿：我怎么用 Claude 设计演示文稿，让每一页都改得动、验得了](https://www.vista.tw/blog/how-i-design-slides-with-claude/)：用 Claude Code 做 HTML 演示文稿，加上设计系统与验收流程
 - [年终检讨报告，AI 帮大忙](https://www.vista.tw/blog/ai-year-end-marketing-review/)：行销人用 AI 做年终报表归因与企画压力测试
 - [这事该不该交出去](https://lab.vista.tw/m/handoff/)：用八个信号判断事情该自己做或交给人与 AI
 - [早晨点子变现器](https://lab.vista.tw/m/morning-idea/)：把早晨记下的点子拆成三阶产品阶梯

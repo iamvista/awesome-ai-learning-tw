@@ -39,10 +39,10 @@
 
 - [AI 委派地图](https://lab.vista.tw/m/delegate/)：把工作放进四象限，分出该交给 AI 或自己留　⭐｜Vista Cheng（郑纬筌）
 - [预见未来的 AI 工作术（在线迷你课）](https://share.minicoursegenerator.com/yu-jian-wei-lai-de-aigong-zuo-shu-f61ca7)：七章十八课，把 AI 接进日常工作流程　⭐｜Vista Cheng（郑纬筌）
+- [三个月做了八十份演示文稿：我怎么用 Claude 设计演示文稿，让每一页都改得动、验得了](https://www.vista.tw/blog/how-i-design-slides-with-claude/)：用 Claude Code 做 HTML 演示文稿，加上设计系统与验收流程｜Vista Cheng（郑纬筌）
 - [年终检讨报告，AI 帮大忙](https://www.vista.tw/blog/ai-year-end-marketing-review/)：行销人用 AI 做年终报表归因与企画压力测试｜Vista Cheng（郑纬筌）
 - [这事该不该交出去](https://lab.vista.tw/m/handoff/)：用八个信号判断事情该自己做或交给人与 AI｜Vista Cheng（郑纬筌）
 - [B2B 行销的 AI 突围](https://slides.vista.tw/b2b-ai-marketing/)：B2B 行销团队如何把 AI 从个人技巧变成系统｜Vista Cheng（郑纬筌）
-- [外销团队怎么用 AI？把工作量减半的 5 个情境](https://www.vista.tw/blog/ai-for-export-teams/)：外销团队用 AI 减半工作量的五个情境｜Vista Cheng（郑纬筌）
 
 ## [第 06 站｜自动化与工作流程](../stations/06-automation.md)
 

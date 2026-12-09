@@ -6,7 +6,7 @@
 
 > 掲載リソースのほとんどは繁体字中国語です。タイトルと説明は日本語訳です。
 
-全 209 件を種類別に並べています。⭐ は各種類でまず見てほしいものです。有料の講座とハンドブックは [PRODUCTS.md](PRODUCTS.md) にあります。
+全 210 件を種類別に並べています。⭐ は各種類でまず見てほしいものです。有料の講座とハンドブックは [PRODUCTS.md](PRODUCTS.md) にあります。
 
 ## 無料ツール（49）
 
@@ -126,11 +126,12 @@
 | [博士の P は prompt の P ではない：大学院生の判断力を守る戦い](https://deck.researcher.tw/decks/phd-not-prompt/) | 思考の外注のリスクと、3つの外注基準を扱う百枚のスライド | [00](stations/00-boundaries.md) |
 | [AI エージェントを研究の副操縦士に](https://deck.researcher.tw/decks/research-copilot/) | チャットツールとエージェントの違い、副操縦士と代筆の境界 | [08](stations/08-agent.md)、[00](stations/00-boundaries.md) |
 
-## 記事（112）
+## 記事（113）
 
 | リソース | 説明 | ステージ |
 |---|---|---|
 | [AI 能力マップ：5段階のレベル定義](https://empower.tw/map/) ⭐ | AI Beginner から Leader までの5段階の能力を定義 | [01](stations/01-getting-started.md)、[09](stations/09-adoption.md) |
+| [3 か月で 80 本のスライド：Claude でプレゼンをデザインし、どのページも直せて検証できるようにする方法](https://www.vista.tw/blog/how-i-design-slides-with-claude/) | Claude Code で HTML スライドを作り、デザインシステムと検収の流れで品質を保つ方法 | [03](stations/03-daily-work.md)、[08](stations/08-agent.md) |
 | [Vibe Coding で TOEIC の授業用ゲームを作る：「TOEIC エレベーター大会」の設計の考え方と開発メモ](https://builder.tw/blog/toeic-lift-race-classroom-game/) | 教師が AI で授業用のインタラクティブなゲームを設計した記録 | [07](stations/07-vibe-coding.md) |
 | [チャットボットは別の法人ではない：650 カナダドルで法廷に立ったエア・カナダが失った、より高くつく主張](https://inno.tw/teardowns/air-canada-chatbot-is-not-a-separate-entity/) | 判決原文から、AI カスタマーサービスが誤った案内をしたときの責任の所在を読み解く | [00](stations/00-boundaries.md)、[09](stations/09-adoption.md) |
 | [年末の振り返りに AI を使う](https://www.vista.tw/blog/ai-year-end-marketing-review/) | マーケターが AI で一年のレポートを分析し、来年の企画をストレステストする | [03](stations/03-daily-work.md) |

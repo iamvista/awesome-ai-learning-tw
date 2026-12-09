@@ -8,7 +8,7 @@ Author and trainer, and maintainer of this map. Teaches office workers, creators
 
 - **Brands and communities**: AI好好用、Vibe Coding 實戰社群
 - **For**: Office workers, content creators, business owners and founders, teachers, graduate students and researchers
-- **Listed**: 202 free resources, 11 paid extras
+- **Listed**: 203 free resources, 11 paid extras
 
 ## Websites
 
@@ -91,6 +91,7 @@ Author and trainer, and maintainer of this map. Teaches office workers, creators
 
 - [AI Delegation Map](https://lab.vista.tw/m/delegate/): Sort work into four quadrants to see what to give AI and what to keep　⭐
 - [AI Work Skills for the Future (Online Mini Course)](https://share.minicoursegenerator.com/yu-jian-wei-lai-de-aigong-zuo-shu-f61ca7): Seven chapters, 18 lessons on bringing AI into your daily workflow　⭐
+- [Eighty Slide Decks in Three Months: How I Design Presentations with Claude So Every Slide Stays Editable and Verifiable](https://www.vista.tw/blog/how-i-design-slides-with-claude/): Building HTML slide decks with Claude Code, plus a design system and a review process
 - [Let AI Help with Your Year-End Review](https://www.vista.tw/blog/ai-year-end-marketing-review/): How marketers can use AI to analyze the year's reports and stress-test next year's plan
 - [Should You Hand This Off?](https://lab.vista.tw/m/handoff/): Use eight signals to decide whether to do it yourself or hand it to people or AI
 - [Morning Idea Monetizer](https://lab.vista.tw/m/morning-idea/): Break an idea noted in the morning into a three-tier product ladder

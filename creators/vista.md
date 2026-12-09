@@ -8,7 +8,7 @@
 
 - **品牌與社群**：AI好好用、Vibe Coding 實戰社群
 - **適合**：職場工作者、內容創作者、老闆與創業者、教師、研究生與研究者
-- **收錄**：202 項免費資源、11 項付費延伸
+- **收錄**：203 項免費資源、11 項付費延伸
 
 ## 網站
 
@@ -91,6 +91,7 @@
 
 - [AI 委派地圖](https://lab.vista.tw/m/delegate/)：把工作放進四象限，分出該交給 AI 或自己留　⭐
 - [預見未來的 AI 工作術（線上迷你課）](https://share.minicoursegenerator.com/yu-jian-wei-lai-de-aigong-zuo-shu-f61ca7)：七章十八課，把 AI 接進日常工作流程　⭐
+- [三個月做了八十份簡報：我怎麼用 Claude 設計簡報，讓每一頁都改得動、驗得了](https://www.vista.tw/blog/how-i-design-slides-with-claude/)：用 Claude Code 做 HTML 簡報，加上設計系統與驗收流程
 - [年終檢討報告，AI 幫大忙](https://www.vista.tw/blog/ai-year-end-marketing-review/)：行銷人用 AI 做年終報表歸因與企畫壓力測試
 - [這事該不該交出去](https://lab.vista.tw/m/handoff/)：用八個訊號判斷事情該自己做或交給人與 AI
 - [早晨點子變現器](https://lab.vista.tw/m/morning-idea/)：把早晨記下的點子拆成三階產品階梯

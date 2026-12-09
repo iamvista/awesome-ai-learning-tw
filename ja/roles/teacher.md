@@ -23,6 +23,7 @@ AI で授業準備や教材づくりをし、学生には責任ある AI の使�
 
 ## [ステージ 03｜日常業務：文章・スライド・会議・資料整理](../stations/03-daily-work.md)
 
+- [3 か月で 80 本のスライド：Claude でプレゼンをデザインし、どのページも直せて検証できるようにする方法](https://www.vista.tw/blog/how-i-design-slides-with-claude/)：Claude Code で HTML スライドを作り、デザインシステムと検収の流れで品質を保つ方法｜Vista Cheng（鄭緯筌）
 - [AI ツールで講演内容を素早く要約・整理する方法](https://www.vista.tw/blog/how-to-use-ai-tools-to/)：AI ツールで講演の内容を要約し、整理する方法｜Vista Cheng（鄭緯筌）
 - [AI を第二の脳に：スライドを作っているのではなく、影響力を設計している！](https://www.vista.tw/blog/turn-ai-into-your-second-brain/)：AI で説得力とストーリーを設計し、プレゼンを作る｜Vista Cheng（鄭緯筌）
 

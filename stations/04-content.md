@@ -57,6 +57,7 @@
 
 - [藝文工作者的 AI 生存術：恐懼跑在損失前面，七成雜事交給 AI，三成判斷留給自己](https://www.vista.tw/blog/artists-ai-collaboration-survival/)：創作者用人機三七分決定哪些交給 AI，並保護作品｜Vista Cheng（鄭緯筌）
 - [別再把 AI 當問答機：一個人經營多平臺，靠內容產製五層系統撐住產能](https://www.vista.tw/blog/ai-content-five-layer-system/)：把內容產製拆成五層架構，一人撐多平臺｜Vista Cheng（鄭緯筌）
+- [別再一鏡一鏡抽卡：一套能拍完整故事的 AI 短片製片 SOP](https://blog.es2idea.com/posts/ai-film-production-sop/)：從拆鏡、固定角色與場景，到粗剪和終檢｜徐享（享哥）
 - [2027 年 SEO、AEO、GEO 攻略：趁年底前做好七件事，讓 Google 和 ChatGPT 都找得到你的網站](https://www.vista.tw/blog/seo-geo-trends-2026/)：年底前做好七件事，讓搜尋與 AI 都找得到網站｜Vista Cheng（鄭緯筌）
 - [你用 AI 做的網站，為什麼看起來跟別人一樣？](https://builder.tw/blog/why-ai-made-websites-look-alike/)：拆解 AI 味的長相，附十三條規則的網站檢查工具｜Vista Cheng（鄭緯筌）
 - [讓時間替你的內容工作：一種很少人用的再利用方式](https://content.tw/articles/content-time-capsule/)：談用時間標記讓舊內容成為證據的再利用做法｜Vista Cheng（鄭緯筌）

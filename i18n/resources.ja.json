@@ -886,5 +886,25 @@
   "builder-blog-toeic-lift-race-classroom-game": {
     "title": "Vibe Coding で TOEIC の授業用ゲームを作る：「TOEIC エレベーター大会」の設計の考え方と開発メモ",
     "desc": "教師が AI で授業用のインタラクティブなゲームを設計した記録"
+  },
+  "xiangge-vibe-coding-sales-page-line": {
+    "title": "Vibe Coding で自動化セールスページを作る：3 時間で LINE 申込と Google Sheets を連携",
+    "desc": "セールスページ、LINE 申込、Google Sheets での照合をつなぐ方法"
+  },
+  "xiangge-n8n-mcp-install": {
+    "title": "n8n MCP インストール完全ガイド：AI に n8n ワークフローを自動生成させる",
+    "desc": "Mac で n8n MCP を接続し、ニュース要約を試作する"
+  },
+  "xiangge-codex-skills-vs-plugins": {
+    "title": "Codex の Skill と Plugin は何が違う？個人のワークフローからチームへの引き渡しまで",
+    "desc": "引き継ぎの場面から Skill、MCP、Plugin の役割分担を説明"
+  },
+  "xiangge-agent-use-cases-guide": {
+    "title": "Agent Use Cases 入門：1,800 件以上の事例から AI Agent のワークフローを見つける",
+    "desc": "公開事例を自分のワークフローに作り替え、指標で検収する"
+  },
+  "xiangge-ai-film-production-sop": {
+    "title": "1 カットずつのガチャはやめよう：物語を最後まで撮れる AI ショートフィルム制作 SOP",
+    "desc": "カット割り、キャラクターと場面の固定から、粗編集と最終チェックまで"
   }
 }

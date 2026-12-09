@@ -59,6 +59,7 @@
 - [YouTube の文字起こしが汚くて重複だらけ？ 午前中でクリーンなオープンソースツール video-notes を作った](https://www.vista.tw/blog/clean-youtube-transcript-tool/)：Vibe Coding で作った、きれいな YouTube 文字起こしツール｜Vista Cheng（鄭緯筌）
 - [マーケターの頭に、ようやく手が追いついた：Vibe Coding でアイデアを当日に公開作品へ](https://www.vista.tw/blog/marketer-vibe-coding/)：マーケターが Vibe Coding でアイデアを当日に公開する｜Vista Cheng（鄭緯筌）
 - [ゼロから Vibe Coding で個人サイトを作る：書き手も週末に自分の看板を公開できる](https://www.vista.tw/blog/vibe-coding-personal-site/)：書き手が Vibe Coding で週末に個人サイトを公開する｜Vista Cheng（鄭緯筌）
+- [Vibe Coding で自動化セールスページを作る：3 時間で LINE 申込と Google Sheets を連携](https://blog.es2idea.com/posts/vibe-coding-ai-sales-page-line-registration/)：セールスページ、LINE 申込、Google Sheets での照合をつなぐ方法｜徐享（享哥）
 - [Vibe Coding でイベント申込システムを作る：非エンジニアの実開発レビュー](https://www.vista.tw/blog/vibe-coding-build-event-registration/)：非エンジニアが Vibe Coding でイベント申込システムを作った｜Vista Cheng（鄭緯筌）
 - [Vibe Coding：プログラムが書けなくても、自然言語でデジタル作品を作れる](https://www.vista.tw/blog/vibe-coding-natural-language-creation/)：コードを書かず、自然言語でデジタル作品を作る｜Vista Cheng（鄭緯筌）
 - [Vibe Coding ガイド：非エンジニアが、アイデアから公開まで](https://builder.tw/guides/)：Vibe Coding の定義、テーマ選び、ツール選び、検収を解説｜Vista Cheng（鄭緯筌）

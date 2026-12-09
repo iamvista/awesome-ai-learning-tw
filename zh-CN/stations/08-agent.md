@@ -42,7 +42,9 @@
 - [让 AI 动手之前，先写好交办单](https://www.vista.tw/blog/brief-ai-agent-before-it-acts/)：交办 AI Agent 前，先写目标、材料、格式的做法｜Vista Cheng（郑纬筌）
 - [同一件事做到第五次，就该把它变成工具](https://www.vista.tw/blog/turn-repeated-work-into-tools/)：第五次重复做的事，改成 Claude Code skill｜Vista Cheng（郑纬筌）
 - [一人公司的下一步：没有员工，也能运作得像一个团队的 AI 无人公司](https://www.vista.tw/blog/ai-unmanned-company/)：以晨报管家为例，说明无人公司怎么运作｜Vista Cheng（郑纬筌）
+- [Agent Use Cases 教学：从 1,800 多个案例找到 AI Agent 工作流](https://blog.es2idea.com/posts/agent-use-cases-guide/)：把公开案例改成自己的工作流程，再用指针验收｜徐享（享哥）
 - [人脉管理，善用 AI Agent](https://www.vista.tw/blog/ai-agent-networking-management/)：用 AI Agent 把名片整理与人脉跟进变成固定流程｜Vista Cheng（郑纬筌）
+- [Codex Skill 与 Plugin 到底差在哪？从个人工作流到团队交付](https://blog.es2idea.com/posts/codex-skills-vs-plugins/)：用交接情境说明 Skill、MCP 和 Plugin 的分工｜徐享（享哥）
 - [从凭感觉写程序，到有纪律的 Agent 工程：2026 年 Vibe Coding 全面进化指南](https://builder.tw/blog/vibe-coding-to-agentic-engineering-2026/)：整理 Agentic Engineering 采用数据与案例｜Vista Cheng（郑纬筌）
 - [日本偶像转型记：她连一进程式码都不懂，却在十天内做出了整套直播系统](https://builder.tw/blog/karin-live-stream-vibe-coding/)：一位非工程师用 Claude Code 十天做出直播系统｜Vista Cheng（郑纬筌）
 - [别再什么都自己扛：把工作交给 AI 军团的六步工作流](https://www.vista.tw/blog/ai-army-delegation-pipeline/)：把工作交给 AI 军团的六步工作流｜Vista Cheng（郑纬筌）
@@ -61,6 +63,7 @@
 - [为什么现在是学习 Claude Code 的最佳时机？](https://www.vista.tw/blog/why-now-best-time-learn-claude-code/)：说明为何现在适合开始学 Claude Code｜Vista Cheng（郑纬筌）
 - [用 Claude Code 写程序：文组人零基础完全自学指南（方案、安装、路线图）](https://www.vista.tw/blog/claude-code-liberal-arts-guide/)：文组零基础自学 Claude Code 的方案与路线图｜Vista Cheng（郑纬筌）
 - [职场人士如何善用 AI Agent？从问 AI 到让 AI 帮你做的关键转变](https://www.vista.tw/blog/how-professionals-leverage-ai-agents/)：AI Agent 与聊天机器人的差异与三个导入场景｜Vista Cheng（郑纬筌）
+- [n8n MCP 完整安装教学：让 AI 帮你自动生成 n8n 工作流](https://blog.es2idea.com/posts/n8n-mcp-installation-guide-ai-workflow/)：在 Mac 接上 n8n MCP，试做新闻摘要｜徐享（享哥）
 - [当 AI 不只帮你写，还帮你研究、排版和发布：我用 Claude Code 打造的内容生产线](https://www.vista.tw/blog/claude-code-content-creation-workflow/)：用 Claude Code 串起研究到发布的内容线｜Vista Cheng（郑纬筌）
 - [Claude Code 不只是工程师的工具：五个让知识工作者惊艳的实战用法](https://www.vista.tw/blog/claude-code-for-knowledge-workers/)：知识工作者用 Claude Code 的五个实战用法｜Vista Cheng（郑纬筌）
 - [Ulysses + Claude + MCP：打造 AI 驱动的智能写作系统，让产出效率翻倍](https://www.vista.tw/blog/ulysses-claude-mcp-writing-workflow/)：Ulysses 搭配 Claude 与 MCP 的写作系统｜Vista Cheng（郑纬筌）

@@ -53,6 +53,10 @@
 
 - [免费资源库](https://www.vista.tw/resources)：Vista 整理的免费下载资源总索引｜Vista Cheng（郑纬筌）
 
+### [第 06 站｜自动化与工作流程](../stations/06-automation.md)
+
+- [用 Vibe Coding 打造自动化销售页：3 小时完成 LINE 报名与 Google Sheets 串接](https://blog.es2idea.com/posts/vibe-coding-ai-sales-page-line-registration/)：串起销售页、LINE 报名与 Google Sheets 对帐｜徐享（享哥）
+
 ### [第 07 站｜用 AI 做出小工具（Vibe Coding）](../stations/07-vibe-coding.md)
 
 - [用 Vibe Coding 做一个多益课堂游戏：多益电梯大赛的设计逻辑与开发笔记](https://builder.tw/blog/toeic-lift-race-classroom-game/)：老师用 Vibe Coding 做课堂交互游戏的设计笔记｜Vista Cheng（郑纬筌）

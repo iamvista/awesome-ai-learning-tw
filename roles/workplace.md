@@ -107,7 +107,9 @@
 ### [第 08 站｜AI Agent 與 Claude Code](../stations/08-agent.md)
 
 - [讓 AI 動手之前，先寫好交辦單](https://www.vista.tw/blog/brief-ai-agent-before-it-acts/)：交辦 AI Agent 前，先寫目標、材料、格式的做法｜Vista Cheng（鄭緯筌）
+- [Agent Use Cases 教學：從 1,800 多個案例找到 AI Agent 工作流](https://blog.es2idea.com/posts/agent-use-cases-guide/)：把公開案例改成自己的工作流程，再用指標驗收｜徐享（享哥）
 - [人脈管理，善用 AI Agent](https://www.vista.tw/blog/ai-agent-networking-management/)：用 AI Agent 把名片整理與人脈跟進變成固定流程｜Vista Cheng（鄭緯筌）
+- [Codex Skill 與 Plugin 到底差在哪？從個人工作流到團隊交付](https://blog.es2idea.com/posts/codex-skills-vs-plugins/)：用交接情境說明 Skill、MCP 和 Plugin 的分工｜徐享（享哥）
 - [我用 Claude Code 幫自己組了一個 8 人秘書團隊](https://www.vista.tw/blog/ai-secretary-team/)：用 Claude Code 組八人虛擬秘書團隊｜Vista Cheng（鄭緯筌）
 - [Claude Code 不只是工程師的工具：五個讓知識工作者驚豔的實戰用法](https://www.vista.tw/blog/claude-code-for-knowledge-workers/)：知識工作者用 Claude Code 的五個實戰用法｜Vista Cheng（鄭緯筌）
 

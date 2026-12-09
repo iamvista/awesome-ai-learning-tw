@@ -37,11 +37,11 @@
 ## [第 08 站｜AI Agent 与 Claude Code](../stations/08-agent.md)
 
 - [一人公司的下一步：没有员工，也能运作得像一个团队的 AI 无人公司](https://www.vista.tw/blog/ai-unmanned-company/)：以晨报管家为例，说明无人公司怎么运作｜Vista Cheng（郑纬筌）
+- [Agent Use Cases 教学：从 1,800 多个案例找到 AI Agent 工作流](https://blog.es2idea.com/posts/agent-use-cases-guide/)：把公开案例改成自己的工作流程，再用指针验收｜徐享（享哥）
 - [无人公司启动包](https://www.vista.tw/company-of-none-kit)：含工作盘点表、AI 员工设置卡与九十天计划｜Vista Cheng（郑纬筌）
+- [Codex Skill 与 Plugin 到底差在哪？从个人工作流到团队交付](https://blog.es2idea.com/posts/codex-skills-vs-plugins/)：用交接情境说明 Skill、MCP 和 Plugin 的分工｜徐享（享哥）
 - [AI 军团指挥官控制台](https://lab.vista.tw/m/commander/)：设置指挥哲学与委派范本，下载四份制度档｜Vista Cheng（郑纬筌）
 - [从凭感觉写程序，到有纪律的 Agent 工程：2026 年 Vibe Coding 全面进化指南](https://builder.tw/blog/vibe-coding-to-agentic-engineering-2026/)：整理 Agentic Engineering 采用数据与案例｜Vista Cheng（郑纬筌）
-- [别再什么都自己扛：把工作交给 AI 军团的六步工作流](https://www.vista.tw/blog/ai-army-delegation-pipeline/)：把工作交给 AI 军团的六步工作流｜Vista Cheng（郑纬筌）
-- [三个月，一个人，一支名为 Claude Code 的军队：我怎么用 AI 盖出一整季的事业地基](https://www.vista.tw/blog/claude-code-army-three-months/)：一个人用 Claude Code 三个月建事业地基｜Vista Cheng（郑纬筌）
 
 ## [第 09 站｜导入团队与教学现场](../stations/09-adoption.md)
 
@@ -50,7 +50,7 @@
 - [【AI领袖私享汇】没有排场，只有磁场！从AI共学到跨境商业共荣](https://vocus.cc/article/6b0e8433fd897800017702b9)：AILeader Hub 从在线共学到实体交流的纪录｜钟婷
 - [旅宿业导入 AI，莫忘待客温度](https://www.vista.tw/blog/hospitality-ai-keep-the-warmth/)：旅宿业导入 AI 的国际案例与以人为本的做法｜Vista Cheng（郑纬筌）
 - [善用前线工程师，加速 AI 应用](https://www.vista.tw/blog/forward-deployed-engineer-ai-adoption/)：用前线工程师让 AI 导入走出概念验证｜Vista Cheng（郑纬筌）
-- [真正的 AI 转型不是买工具，是改写谁做决策](https://inno.tw/teardowns/ai-transformation-rewrite-decision-rights/)：从三个案例谈导入 AI 时决策权的换手｜Vista Cheng（郑纬筌）
+- [Agent Use Cases 教学：从 1,800 多个案例找到 AI Agent 工作流](https://blog.es2idea.com/posts/agent-use-cases-guide/)：把公开案例改成自己的工作流程，再用指针验收｜徐享（享哥）
 
 ## 其他站的相关资源
 

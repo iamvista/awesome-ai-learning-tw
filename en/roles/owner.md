@@ -37,11 +37,11 @@ Suggested route: Stage 00 → Stage 03 → Stage 06 → Stage 08 → Stage 09
 ## [Stage 08 · AI Agents and Claude Code](../stations/08-agent.md)
 
 - [The Next Step for One-Person Companies: An AI Company of None That Runs Like a Team](https://www.vista.tw/blog/ai-unmanned-company/): Uses a morning-briefing butler to show how a company of none works | Vista Cheng (鄭緯筌)
+- [Agent Use Cases Guide: Finding AI Agent Workflows in 1,800+ Examples](https://blog.es2idea.com/posts/agent-use-cases-guide/): Adapting public cases into your own workflow, then checking results against metrics | Xu Xiang (徐享, “Xiang-ge”)
 - [Company of None Starter Kit](https://www.vista.tw/company-of-none-kit): Includes a work inventory sheet, AI employee profile cards and a 90-day plan | Vista Cheng (鄭緯筌)
+- [Codex Skills vs. Plugins: From Personal Workflows to Team Delivery](https://blog.es2idea.com/posts/codex-skills-vs-plugins/): How Skills, MCP and Plugins divide the work, explained through handoff scenarios | Xu Xiang (徐享, “Xiang-ge”)
 - [AI Army Commander Console](https://lab.vista.tw/m/commander/): Set a command philosophy and delegation templates, and download four system files | Vista Cheng (鄭緯筌)
 - [From Coding by Feel to Disciplined Agent Engineering: The 2026 Guide to Vibe Coding's Evolution](https://builder.tw/blog/vibe-coding-to-agentic-engineering-2026/): Agentic Engineering adoption data and cases | Vista Cheng (鄭緯筌)
-- [Stop Doing Everything Yourself: A Six-Step Workflow for Delegating to an AI Army](https://www.vista.tw/blog/ai-army-delegation-pipeline/): A six-step workflow for handing work to a team of AI agents | Vista Cheng (鄭緯筌)
-- [Three Months, One Person, an Army Called Claude Code: How I Built a Season of Business Foundations with AI](https://www.vista.tw/blog/claude-code-army-three-months/): How one person built business foundations in three months with Claude Code | Vista Cheng (鄭緯筌)
 
 ## [Stage 09 · Bringing AI to Teams and Classrooms](../stations/09-adoption.md)
 
@@ -50,7 +50,7 @@ Suggested route: Stage 00 → Stage 03 → Stage 06 → Stage 08 → Stage 09
 - [AI Leaders’ Private Salon: No Pomp, Just Chemistry, from AI Co-Learning to Cross-Border Business](https://vocus.cc/article/6b0e8433fd897800017702b9): A record of AILeader Hub, from online co-learning to in-person meetups | Chung Ting (鍾婷)
 - [Bringing AI to Hotels Without Losing the Warmth](https://www.vista.tw/blog/hospitality-ai-keep-the-warmth/): International cases of AI in hospitality and why people-first adoption works | Vista Cheng (鄭緯筌)
 - [Forward Deployed Engineers: Getting AI Adoption Past the Pilot](https://www.vista.tw/blog/forward-deployed-engineer-ai-adoption/): How embedding engineers in the business helps AI projects escape proof-of-concept limbo | Vista Cheng (鄭緯筌)
-- [Real AI Transformation Isn't Buying Tools, It's Rewriting Who Decides](https://inno.tw/teardowns/ai-transformation-rewrite-decision-rights/): Three cases on how decision rights shift when adopting AI | Vista Cheng (鄭緯筌)
+- [Agent Use Cases Guide: Finding AI Agent Workflows in 1,800+ Examples](https://blog.es2idea.com/posts/agent-use-cases-guide/): Adapting public cases into your own workflow, then checking results against metrics | Xu Xiang (徐享, “Xiang-ge”)
 
 ## Related resources from other stages
 

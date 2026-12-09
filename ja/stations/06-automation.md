@@ -51,6 +51,8 @@
 - [ひらめきは待ってくれない：MCP で Voicenotes とコンテンツ制作スキルをつなぎ、音声を記事にする完全な方法](https://www.vista.tw/blog/voicenotes-mcp-content-production-pipeline/)：MCP で音声メモを記事にする流れ｜Vista Cheng（鄭緯筌）
 - [AI ツールを集めるだけはやめよう：4ステップでワークフローを設計し、第二の AI 波に乗る](https://www.vista.tw/blog/stop-collecting-design-ai-workflow/)：4ステップで自分の AI ワークフローを設計する｜Vista Cheng（鄭緯筌）
 - [AI 公開パイプラインの設計方法：6段階で、記事づくりを4時間から40分に](https://www.vista.tw/blog/how-i-designed-ai-publish-pipeline/)：AI 公開パイプラインを6段階で設計した考え方｜Vista Cheng（鄭緯筌）
+- [n8n MCP インストール完全ガイド：AI に n8n ワークフローを自動生成させる](https://blog.es2idea.com/posts/n8n-mcp-installation-guide-ai-workflow/)：Mac で n8n MCP を接続し、ニュース要約を試作する｜徐享（享哥）
+- [Vibe Coding で自動化セールスページを作る：3 時間で LINE 申込と Google Sheets を連携](https://blog.es2idea.com/posts/vibe-coding-ai-sales-page-line-registration/)：セールスページ、LINE 申込、Google Sheets での照合をつなぐ方法｜徐享（享哥）
 - [AI でコンテンツ制作ライン一式を組んだ：1本の記事が自動で6種類の成果物に](https://www.vista.tw/blog/ai-content-factory-system/)：1本の記事が自動で6種類の成果物になるコンテンツシステム｜Vista Cheng（鄭緯筌）
 - [もう日記を「書く」のはやめた：AI のおかげで「話す」ようになり、人生がデータベースになった](https://www.vista.tw/blog/ai-voice-diary-database/)：音声と AI で日記を整理し、検索できるデータベースにする｜Vista Cheng（鄭緯筌）
 

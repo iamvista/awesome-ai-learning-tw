@@ -3744,5 +3744,91 @@
     ],
     "desc": "老師用 Vibe Coding 做課堂互動遊戲的設計筆記",
     "date": "2026-12-06"
+  },
+  {
+    "id": "xiangge-vibe-coding-sales-page-line",
+    "title": "用 Vibe Coding 打造自動化銷售頁：3 小時完成 LINE 報名與 Google Sheets 串接",
+    "url": "https://blog.es2idea.com/posts/vibe-coding-ai-sales-page-line-registration/",
+    "type": "article",
+    "free": true,
+    "creator": "xiangge",
+    "stations": [
+      "07",
+      "06"
+    ],
+    "roles": [
+      "owner",
+      "teacher"
+    ],
+    "desc": "串起銷售頁、LINE 報名與 Google Sheets 對帳",
+    "date": "2026-03-07"
+  },
+  {
+    "id": "xiangge-n8n-mcp-install",
+    "title": "n8n MCP 完整安裝教學：讓 AI 幫你自動生成 n8n 工作流",
+    "url": "https://blog.es2idea.com/posts/n8n-mcp-installation-guide-ai-workflow/",
+    "type": "article",
+    "free": true,
+    "creator": "xiangge",
+    "stations": [
+      "06",
+      "08"
+    ],
+    "roles": [
+      "workplace"
+    ],
+    "desc": "在 Mac 接上 n8n MCP，試做新聞摘要",
+    "date": "2026-03-11"
+  },
+  {
+    "id": "xiangge-codex-skills-vs-plugins",
+    "title": "Codex Skill 與 Plugin 到底差在哪？從個人工作流到團隊交付",
+    "url": "https://blog.es2idea.com/posts/codex-skills-vs-plugins/",
+    "type": "article",
+    "free": true,
+    "creator": "xiangge",
+    "stations": [
+      "08"
+    ],
+    "roles": [
+      "workplace",
+      "owner"
+    ],
+    "desc": "用交接情境說明 Skill、MCP 和 Plugin 的分工",
+    "date": "2026-09-27"
+  },
+  {
+    "id": "xiangge-agent-use-cases-guide",
+    "title": "Agent Use Cases 教學：從 1,800 多個案例找到 AI Agent 工作流",
+    "url": "https://blog.es2idea.com/posts/agent-use-cases-guide/",
+    "type": "article",
+    "free": true,
+    "creator": "xiangge",
+    "stations": [
+      "08",
+      "09"
+    ],
+    "roles": [
+      "workplace",
+      "owner"
+    ],
+    "desc": "把公開案例改成自己的工作流程，再用指標驗收",
+    "date": "2026-11-05"
+  },
+  {
+    "id": "xiangge-ai-film-production-sop",
+    "title": "別再一鏡一鏡抽卡：一套能拍完整故事的 AI 短片製片 SOP",
+    "url": "https://blog.es2idea.com/posts/ai-film-production-sop/",
+    "type": "article",
+    "free": true,
+    "creator": "xiangge",
+    "stations": [
+      "04"
+    ],
+    "roles": [
+      "creator"
+    ],
+    "desc": "從拆鏡、固定角色與場景，到粗剪和終檢",
+    "date": "2026-10-04"
   }
 ]

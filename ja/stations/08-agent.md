@@ -44,7 +44,9 @@
 - [AI に動いてもらう前に、依頼書を書いておく](https://www.vista.tw/blog/brief-ai-agent-before-it-acts/)：AI エージェントに任せる前に、目的・材料・形式を書き出す方法｜Vista Cheng（鄭緯筌）
 - [同じ作業を5回やったら、ツールにする時だ](https://www.vista.tw/blog/turn-repeated-work-into-tools/)：5回目の繰り返し作業を Claude Code のスキルに変える方法｜Vista Cheng（鄭緯筌）
 - [一人会社の次の一歩：社員がいなくてもチームのように回る、AI 無人会社](https://www.vista.tw/blog/ai-unmanned-company/)：朝のレポート担当の執事を例に、無人会社の仕組みを説明｜Vista Cheng（鄭緯筌）
+- [Agent Use Cases 入門：1,800 件以上の事例から AI Agent のワークフローを見つける](https://blog.es2idea.com/posts/agent-use-cases-guide/)：公開事例を自分のワークフローに作り替え、指標で検収する｜徐享（享哥）
 - [AI エージェントで人脈を管理する](https://www.vista.tw/blog/ai-agent-networking-management/)：名刺の整理と人脈のフォローを、AI エージェントが回す決まった流れにする｜Vista Cheng（鄭緯筌）
+- [Codex の Skill と Plugin は何が違う？個人のワークフローからチームへの引き渡しまで](https://blog.es2idea.com/posts/codex-skills-vs-plugins/)：引き継ぎの場面から Skill、MCP、Plugin の役割分担を説明｜徐享（享哥）
 - [勢い任せのコーディングから、規律あるエージェントエンジニアリングへ：2026年 Vibe Coding 進化ガイド](https://builder.tw/blog/vibe-coding-to-agentic-engineering-2026/)：Agentic Engineering の採用データと事例を整理｜Vista Cheng（鄭緯筌）
 - [日本のアイドルの転身記：コードを1行も知らなかった彼女が、10日で配信システム一式を作った](https://builder.tw/blog/karin-live-stream-vibe-coding/)：非エンジニアが Claude Code で10日間かけて配信システムを作った｜Vista Cheng（鄭緯筌）
 - [何でも自分で抱えない：AI 軍団に仕事を任せる6ステップのワークフロー](https://www.vista.tw/blog/ai-army-delegation-pipeline/)：仕事を AI 軍団に任せるための6ステップのワークフロー｜Vista Cheng（鄭緯筌）
@@ -63,6 +65,7 @@
 - [なぜ今が Claude Code を学ぶ最良のタイミングなのか？](https://www.vista.tw/blog/why-now-best-time-learn-claude-code/)：今 Claude Code を学び始めるのがよい理由を説明｜Vista Cheng（鄭緯筌）
 - [Claude Code でプログラミング：文系・ゼロからの完全独学ガイド（プラン、インストール、ロードマップ）](https://www.vista.tw/blog/claude-code-liberal-arts-guide/)：文系の初心者が Claude Code を独学するプランとロードマップ｜Vista Cheng（鄭緯筌）
 - [会社員は AI エージェントをどう使う？ AI に聞くから、AI にやってもらうへの転換](https://www.vista.tw/blog/how-professionals-leverage-ai-agents/)：AI エージェントとチャットボットの違いと、3つの導入場面｜Vista Cheng（鄭緯筌）
+- [n8n MCP インストール完全ガイド：AI に n8n ワークフローを自動生成させる](https://blog.es2idea.com/posts/n8n-mcp-installation-guide-ai-workflow/)：Mac で n8n MCP を接続し、ニュース要約を試作する｜徐享（享哥）
 - [AI が書くだけでなく、調査・レイアウト・公開までやってくれたら：Claude Code で作ったコンテンツ制作ライン](https://www.vista.tw/blog/claude-code-content-creation-workflow/)：Claude Code で調査から公開までをつなぐコンテンツライン｜Vista Cheng（鄭緯筌）
 - [Claude Code はエンジニア専用ではない：ナレッジワーカーが驚く5つの実践的な使い方](https://www.vista.tw/blog/claude-code-for-knowledge-workers/)：ナレッジワーカーが Claude Code を使う5つの実践例｜Vista Cheng（鄭緯筌）
 - [Ulysses + Claude + MCP：AI で動くスマートな執筆システムを作り、生産性を倍にする](https://www.vista.tw/blog/ulysses-claude-mcp-writing-workflow/)：Ulysses に Claude と MCP を組み合わせた執筆システム｜Vista Cheng（鄭緯筌）

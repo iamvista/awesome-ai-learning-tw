@@ -204,5 +204,26 @@
         "url": "https://linktr.ee/piaopiaoclass"
       }
     ]
+  },
+  {
+    "slug": "xiangge",
+    "name": "徐享（享哥）",
+    "brand": "AI 應用規劃師",
+    "intro": "教講師、行銷人與中小企業用 Codex、n8n 和 LINE 做出能交接的工作流程，也分享 AI 短片的製作方法。",
+    "audience": "職場工作者、教師與講師、老闆與創業者、內容創作者",
+    "sites": [
+      {
+        "name": "blog.es2idea.com",
+        "url": "https://blog.es2idea.com/",
+        "desc": "個人部落格，AI 工作流程、n8n 自動化與 AI 短片教學",
+        "audience": "職場工作者、講師、老闆、創作者"
+      }
+    ],
+    "channels": [
+      {
+        "label": "YouTube：AI享哥哥",
+        "url": "https://www.youtube.com/channel/UC8f4hKwj7P4ca_lcaDFoxiQ"
+      }
+    ]
   }
 ]

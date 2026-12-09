@@ -4,7 +4,7 @@
 
 [回到總覽](README.md)
 
-共 210 項，依類型排列。⭐ 是各類型裡建議先看的項目。付費課程與手冊另列在 [PRODUCTS.md](PRODUCTS.md)。
+共 215 項，依類型排列。⭐ 是各類型裡建議先看的項目。付費課程與手冊另列在 [PRODUCTS.md](PRODUCTS.md)。
 
 ## 免費工具（49）
 
@@ -124,7 +124,7 @@
 | [博士的 P 不是 prompt：研究生的判斷力保衛戰](https://deck.researcher.tw/decks/phd-not-prompt/) | 談思考外包的風險與三個外包判準的百頁簡報 | [00](stations/00-boundaries.md) |
 | [讓 AI Agent 當你的研究副駕駛](https://deck.researcher.tw/decks/research-copilot/) | 聊天工具與 Agent 的差別、副駕駛與代寫的界線 | [08](stations/08-agent.md)、[00](stations/00-boundaries.md) |
 
-## 文章（113）
+## 文章（118）
 
 | 資源 | 說明 | 站別 |
 |---|---|---|
@@ -143,6 +143,7 @@
 | [同一件事做到第五次，就該把它變成工具](https://www.vista.tw/blog/turn-repeated-work-into-tools/) | 第五次重複做的事，改成 Claude Code skill | [08](stations/08-agent.md)、[06](stations/06-automation.md) |
 | [一人公司的下一步：沒有員工，也能運作得像一個團隊的 AI 無人公司](https://www.vista.tw/blog/ai-unmanned-company/) | 以晨報管家為例，說明無人公司怎麼運作 | [08](stations/08-agent.md)、[06](stations/06-automation.md) |
 | [善用前線工程師，加速 AI 應用](https://www.vista.tw/blog/forward-deployed-engineer-ai-adoption/) | 用前線工程師讓 AI 導入走出概念驗證 | [09](stations/09-adoption.md) |
+| [Agent Use Cases 教學：從 1,800 多個案例找到 AI Agent 工作流](https://blog.es2idea.com/posts/agent-use-cases-guide/) | 把公開案例改成自己的工作流程，再用指標驗收 | [08](stations/08-agent.md)、[09](stations/09-adoption.md) |
 | [自學 Vibe Coding 十個月，我做了 52 個專案](https://www.vista.tw/blog/vibe-coding-ten-months-52-projects/) | 十個月自學 Vibe Coding 的專案與時間軸覆盤 | [07](stations/07-vibe-coding.md) |
 | [人脈管理，善用 AI Agent](https://www.vista.tw/blog/ai-agent-networking-management/) | 用 AI Agent 把名片整理與人脈跟進變成固定流程 | [08](stations/08-agent.md) |
 | [我把 800 多份資源，蓋成一座可以逛的島嶼](https://www.vista.tw/blog/vibe-coding-knowledge-islands/) | 用 Vibe Coding 把八百份資源做成 3D 群島 | [07](stations/07-vibe-coding.md) |
@@ -151,8 +152,10 @@
 | [AI 給的參考文獻，你點開過幾篇？](https://www.vista.tw/blog/ai-fake-references-check/) | 檢查 AI 給的參考文獻是否真實存在 | [00](stations/00-boundaries.md) |
 | [別再把 AI 當問答機：一個人經營多平臺，靠內容產製五層系統撐住產能](https://www.vista.tw/blog/ai-content-five-layer-system/) | 把內容產製拆成五層架構，一人撐多平臺 | [04](stations/04-content.md)、[06](stations/06-automation.md) |
 | [AI 做不出你要的東西，多半是需求沒講清楚](https://www.vista.tw/blog/ai-tool-requirements-five-part-spec/) | 請 AI 做小工具前，寫出五段式需求 | [02](stations/02-prompting.md)、[07](stations/07-vibe-coding.md) |
+| [別再一鏡一鏡抽卡：一套能拍完整故事的 AI 短片製片 SOP](https://blog.es2idea.com/posts/ai-film-production-sop/) | 從拆鏡、固定角色與場景，到粗剪和終檢 | [04](stations/04-content.md) |
 | [2027 年 SEO、AEO、GEO 攻略：趁年底前做好七件事，讓 Google 和 ChatGPT 都找得到你的網站](https://www.vista.tw/blog/seo-geo-trends-2026/) | 年底前做好七件事，讓搜尋與 AI 都找得到網站 | [04](stations/04-content.md) |
 | [我替自己做了一套錄課系統，最後只留下兩個按鍵](https://www.vista.tw/blog/course-recording-system-two-hotkeys/) | 做一套只用兩個按鍵的錄課系統 | [07](stations/07-vibe-coding.md)、[09](stations/09-adoption.md) |
+| [Codex Skill 與 Plugin 到底差在哪？從個人工作流到團隊交付](https://blog.es2idea.com/posts/codex-skills-vs-plugins/) | 用交接情境說明 Skill、MCP 和 Plugin 的分工 | [08](stations/08-agent.md) |
 | [導入 AI，從工作痛點下手：中小企業別再坐等奇蹟發生](https://www.vista.tw/blog/ai-adoption-start-from-pain-points/) | 中小企業導入 AI，從工作痛點下手 | [09](stations/09-adoption.md) |
 | [你用 AI 做的網站，為什麼看起來跟別人一樣？](https://builder.tw/blog/why-ai-made-websites-look-alike/) | 拆解 AI 味的長相，附十三條規則的網站檢查工具 | [07](stations/07-vibe-coding.md)、[04](stations/04-content.md) |
 | [你用 Vibe Coding 做的東西，為什麼只能當 Demo？](https://builder.tw/blog/vibe-coding-demo-to-product/) | 用一個週末練習，分辨玩具與產品的四個問題 | [07](stations/07-vibe-coding.md) |
@@ -210,6 +213,8 @@
 | [用 Claude Code 寫程式：文組人零基礎完全自學指南（方案、安裝、路線圖）](https://www.vista.tw/blog/claude-code-liberal-arts-guide/) | 文組零基礎自學 Claude Code 的方案與路線圖 | [08](stations/08-agent.md)、[01](stations/01-getting-started.md) |
 | [我如何設計一套 AI 發布流水線：6 個階段，讓寫文章從 4 小時縮短到 40 分鐘](https://www.vista.tw/blog/how-i-designed-ai-publish-pipeline/) | AI 發布流水線六階段的設計思路 | [06](stations/06-automation.md)、[04](stations/04-content.md) |
 | [職場人士如何善用 AI Agent？從問 AI 到讓 AI 幫你做的關鍵轉變](https://www.vista.tw/blog/how-professionals-leverage-ai-agents/) | AI Agent 與聊天機器人的差異與三個導入場景 | [08](stations/08-agent.md)、[01](stations/01-getting-started.md) |
+| [n8n MCP 完整安裝教學：讓 AI 幫你自動生成 n8n 工作流](https://blog.es2idea.com/posts/n8n-mcp-installation-guide-ai-workflow/) | 在 Mac 接上 n8n MCP，試做新聞摘要 | [06](stations/06-automation.md)、[08](stations/08-agent.md) |
+| [用 Vibe Coding 打造自動化銷售頁：3 小時完成 LINE 報名與 Google Sheets 串接](https://blog.es2idea.com/posts/vibe-coding-ai-sales-page-line-registration/) | 串起銷售頁、LINE 報名與 Google Sheets 對帳 | [07](stations/07-vibe-coding.md)、[06](stations/06-automation.md) |
 | [用 Vibe Coding 打造活動報名系統：一個非工程師的真實開發覆盤](https://www.vista.tw/blog/vibe-coding-build-event-registration/) | 非工程師用 Vibe Coding 做活動報名系統 | [07](stations/07-vibe-coding.md) |
 | [Vibe Coding：不會寫程式也沒關係，用自然語言打造你的數位作品](https://www.vista.tw/blog/vibe-coding-natural-language-creation/) | 不寫程式，用自然語言做出數位作品 | [07](stations/07-vibe-coding.md) |
 | [我用 AI 搭建一整條內容生產線：讓一篇文章自動變成六種產出](https://www.vista.tw/blog/ai-content-factory-system/) | 一篇文章自動變成六種產出的內容系統 | [04](stations/04-content.md)、[06](stations/06-automation.md) |

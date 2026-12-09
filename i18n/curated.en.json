@@ -204,6 +204,20 @@
         "LINE TODAY channel",
         "Linktree"
       ]
+    },
+    "xiangge": {
+      "name": "Xu Xiang (徐享, “Xiang-ge”)",
+      "intro": "Teaches trainers, marketers and small businesses to build workflows others can take over, using Codex, n8n and LINE, and shares how to make AI short films.",
+      "audience": "Office workers, teachers and trainers, business owners and founders, content creators",
+      "sites": {
+        "blog.es2idea.com": [
+          "Personal blog: AI workflows, n8n automation and AI short-film tutorials",
+          "Office workers, trainers, business owners, creators"
+        ]
+      },
+      "channels": [
+        "YouTube: AI享哥哥"
+      ]
     }
   }
 }

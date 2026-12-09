@@ -12,5 +12,6 @@ This map is organized around resources; authors are their sources. Each author's
 | [Chung Ting (鍾婷)](anngus.md) | 鍾婷的AI元宇宙、AILeader Hub | Independent media creators, content creators, business owners and brand teams | 4 | 1 | Confirmed |
 | [Mr. Corn (黃昱銘)](mr-corn.md) | AI好好玩、AI咒術師 | Small and medium businesses, university and community college learners, video creators | 1 | 0 | Confirmed |
 | [Teacher Piaopiao (蔡雅琦)](piaopiao.md) | － | Students and followers learning creative design and AI applications | 2 | 0 | Confirmed |
+| [Xu Xiang (徐享, “Xiang-ge”)](xiangge.md) | AI 應用規劃師 | Office workers, teachers and trainers, business owners and founders, content creators | 5 | 0 | Confirmed |
 
 [Full introductions of all authors](../CREATORS.md)

@@ -39,6 +39,7 @@
 - [好的 AI 老师，不急着给答案](https://www.vista.tw/blog/good-ai-teacher-no-rush-answers/)：让 AI 引导而非直接给答案，用它拆关键字找文献｜Vista Cheng（郑纬筌）
 - [旅宿业导入 AI，莫忘待客温度](https://www.vista.tw/blog/hospitality-ai-keep-the-warmth/)：旅宿业导入 AI 的国际案例与以人为本的做法｜Vista Cheng（郑纬筌）
 - [善用前线工程师，加速 AI 应用](https://www.vista.tw/blog/forward-deployed-engineer-ai-adoption/)：用前线工程师让 AI 导入走出概念验证｜Vista Cheng（郑纬筌）
+- [Agent Use Cases 教学：从 1,800 多个案例找到 AI Agent 工作流](https://blog.es2idea.com/posts/agent-use-cases-guide/)：把公开案例改成自己的工作流程，再用指针验收｜徐享（享哥）
 - [真正的 AI 转型不是买工具，是改写谁做决策](https://inno.tw/teardowns/ai-transformation-rewrite-decision-rights/)：从三个案例谈导入 AI 时决策权的换手｜Vista Cheng（郑纬筌）
 - [我替自己做了一套录课系统，最后只留下两个按键](https://www.vista.tw/blog/course-recording-system-two-hotkeys/)：做一套只用两个按键的录课系统｜Vista Cheng（郑纬筌）
 - [导入 AI，从工作痛点下手：中小企业别再坐等奇迹发生](https://www.vista.tw/blog/ai-adoption-start-from-pain-points/)：中小企业导入 AI，从工作痛点下手｜Vista Cheng（郑纬筌）

@@ -51,6 +51,8 @@
 - [Ideas Won't Wait: Connect Voicenotes to Content Production Skills with MCP and Turn Voice into Articles](https://www.vista.tw/blog/voicenotes-mcp-content-production-pipeline/): Using MCP to turn voice notes into articles | Vista Cheng (鄭緯筌)
 - [Stop Just Collecting AI Tools: Design a Workflow in Four Steps and Catch the Second Wave of AI Gains](https://www.vista.tw/blog/stop-collecting-design-ai-workflow/): Four steps to design your own AI workflow | Vista Cheng (鄭緯筌)
 - [How I Designed an AI Publishing Pipeline: 6 Stages That Cut Writing an Article from 4 Hours to 40 Minutes](https://www.vista.tw/blog/how-i-designed-ai-publish-pipeline/): The design thinking behind a six-stage AI publishing pipeline | Vista Cheng (鄭緯筌)
+- [Complete n8n MCP Setup Guide: Let AI Generate Your n8n Workflows](https://blog.es2idea.com/posts/n8n-mcp-installation-guide-ai-workflow/): Connecting n8n MCP on a Mac and trying it on a news digest | Xu Xiang (徐享, “Xiang-ge”)
+- [Building an Automated Sales Page with Vibe Coding: LINE Registration and Google Sheets in 3 Hours](https://blog.es2idea.com/posts/vibe-coding-ai-sales-page-line-registration/): Connecting a sales page, LINE sign-ups and Google Sheets reconciliation | Xu Xiang (徐享, “Xiang-ge”)
 - [I Built a Whole Content Production Line with AI: One Article Automatically Becomes Six Outputs](https://www.vista.tw/blog/ai-content-factory-system/): A content system that turns one article into six outputs | Vista Cheng (鄭緯筌)
 - [I No Longer "Write" My Diary: AI Lets Me Speak It and Save My Life as a Database](https://www.vista.tw/blog/ai-voice-diary-database/): Using voice and AI to organize a diary into a searchable database | Vista Cheng (鄭緯筌)
 

@@ -57,6 +57,7 @@
 - [YouTube 逐字稿总是又脏又重复？我用一个早上做了一个干净的开源小工具 video-notes](https://www.vista.tw/blog/clean-youtube-transcript-tool/)：Vibe Coding 做干净的 YouTube 逐字稿工具｜Vista Cheng（郑纬筌）
 - [行销人的脑袋，终于追得上你的手：用 Vibe Coding 把点子当天变成上线作品](https://www.vista.tw/blog/marketer-vibe-coding/)：行销人用 Vibe Coding 把点子当天上线｜Vista Cheng（郑纬筌）
 - [从零开始用 Vibe Coding 打造个人网站：写作者也能在周末上线自己的数字门面](https://www.vista.tw/blog/vibe-coding-personal-site/)：写作者用 Vibe Coding 周末上线个人网站｜Vista Cheng（郑纬筌）
+- [用 Vibe Coding 打造自动化销售页：3 小时完成 LINE 报名与 Google Sheets 串接](https://blog.es2idea.com/posts/vibe-coding-ai-sales-page-line-registration/)：串起销售页、LINE 报名与 Google Sheets 对帐｜徐享（享哥）
 - [用 Vibe Coding 打造活动报名系统：一个非工程师的真实开发覆盘](https://www.vista.tw/blog/vibe-coding-build-event-registration/)：非工程师用 Vibe Coding 做活动报名系统｜Vista Cheng（郑纬筌）
 - [Vibe Coding：不会写程序也没关系，用自然语言打造你的数字作品](https://www.vista.tw/blog/vibe-coding-natural-language-creation/)：不写程序，用自然语言做出数字作品｜Vista Cheng（郑纬筌）
 - [Vibe Coding 指南：非工程师从想法到上线](https://builder.tw/guides/)：说明 Vibe Coding 的定义、选题、工具选择与验收｜Vista Cheng（郑纬筌）

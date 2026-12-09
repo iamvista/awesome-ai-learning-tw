@@ -13,7 +13,7 @@ Every resource credits its source. AI trainers with free public learning resourc
 > **About this English edition**: the map is written for Taiwanese readers, and almost every resource it lists is in Traditional Chinese. Titles and descriptions are translated here so you can decide what to open; browser translation works well on most of the linked pages.
 
 <!-- BEGIN:stats -->
-10 learning stages | 210 free resources | 12 paid extras | 4 authors
+10 learning stages | 215 free resources | 12 paid extras | 5 authors
 <!-- END:stats -->
 
 ---
@@ -87,6 +87,7 @@ Every resource credits its source. AI trainers with free public learning resourc
 | [Chung Ting (鍾婷)](creators/anngus.md) | 鍾婷的AI元宇宙、AILeader Hub | Independent media creators, content creators, business owners and brand teams | 4 | 1 | Confirmed |
 | [Mr. Corn (黃昱銘)](creators/mr-corn.md) | AI好好玩、AI咒術師 | Small and medium businesses, university and community college learners, video creators | 1 | 0 | Confirmed |
 | [Teacher Piaopiao (蔡雅琦)](creators/piaopiao.md) | － | Students and followers learning creative design and AI applications | 2 | 0 | Confirmed |
+| [Xu Xiang (徐享, “Xiang-ge”)](creators/xiangge.md) | AI 應用規劃師 | Office workers, teachers and trainers, business owners and founders, content creators | 5 | 0 | Confirmed |
 <!-- END:creators -->
 
 **Are you an AI trainer or expert?** If you have at least 5 public, free AI learning resources, you can apply to join, no coding required. See [JOIN.md](JOIN.md) for the criteria and how to apply.

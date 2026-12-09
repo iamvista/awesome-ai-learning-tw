@@ -59,6 +59,7 @@
 
 - [芸術・文化の仕事に携わる人の AI サバイバル術：恐れは損失より先に走る。雑務の7割は AI に、判断の3割は自分に](https://www.vista.tw/blog/artists-ai-collaboration-survival/)：クリエイターが何を AI に任せるかを決め、作品を守る方法｜Vista Cheng（鄭緯筌）
 - [AI を質問応答マシンにするのはやめよう：一人で複数プラットフォームを回す、コンテンツ制作の5層システム](https://www.vista.tw/blog/ai-content-five-layer-system/)：コンテンツ制作を5層に分け、一人で複数プラットフォームを支える構成｜Vista Cheng（鄭緯筌）
+- [1 カットずつのガチャはやめよう：物語を最後まで撮れる AI ショートフィルム制作 SOP](https://blog.es2idea.com/posts/ai-film-production-sop/)：カット割り、キャラクターと場面の固定から、粗編集と最終チェックまで｜徐享（享哥）
 - [2027年の SEO・AEO・GEO 攻略：年内に済ませたい7つのこと。Google にも ChatGPT にも見つけてもらうために](https://www.vista.tw/blog/seo-geo-trends-2026/)：年内に7つの対策を済ませ、検索にも AI にも見つかるサイトにする｜Vista Cheng（鄭緯筌）
 - [AI で作ったサイトが、なぜ他の人と同じに見えるのか？](https://builder.tw/blog/why-ai-made-websites-look-alike/)：AI っぽさの見た目を分解。13のルールのサイト点検ツール付き｜Vista Cheng（鄭緯筌）
 - [時間にコンテンツを働かせる：あまり使われていない再利用の方法](https://content.tw/articles/content-time-capsule/)：時間の記録を付け、古いコンテンツを証拠として再利用する方法｜Vista Cheng（鄭緯筌）

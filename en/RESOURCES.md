@@ -6,7 +6,7 @@
 
 > Almost every resource listed here is in Traditional Chinese. Titles and descriptions are translated.
 
-210 resources, grouped by type. ⭐ marks where to start in each group. Paid courses and handbooks are listed in [PRODUCTS.md](PRODUCTS.md).
+215 resources, grouped by type. ⭐ marks where to start in each group. Paid courses and handbooks are listed in [PRODUCTS.md](PRODUCTS.md).
 
 ## Free tools (49)
 
@@ -126,7 +126,7 @@
 | [The P in PhD Is Not Prompt: Defending Graduate Students' Judgment](https://deck.researcher.tw/decks/phd-not-prompt/) | A 100-page deck on the risks of outsourcing thinking and three criteria for outsourcing | [00](stations/00-boundaries.md) |
 | [Let an AI Agent Be Your Research Copilot](https://deck.researcher.tw/decks/research-copilot/) | Chat tools versus agents, and the line between a copilot and ghostwriting | [08](stations/08-agent.md), [00](stations/00-boundaries.md) |
 
-## Articles (113)
+## Articles (118)
 
 | Resource | Description | Stage |
 |---|---|---|
@@ -145,6 +145,7 @@
 | [By the Fifth Time You Do It, Turn It Into a Tool](https://www.vista.tw/blog/turn-repeated-work-into-tools/) | Turn a task you repeat for the fifth time into a Claude Code skill | [08](stations/08-agent.md), [06](stations/06-automation.md) |
 | [The Next Step for One-Person Companies: An AI Company of None That Runs Like a Team](https://www.vista.tw/blog/ai-unmanned-company/) | Uses a morning-briefing butler to show how a company of none works | [08](stations/08-agent.md), [06](stations/06-automation.md) |
 | [Forward Deployed Engineers: Getting AI Adoption Past the Pilot](https://www.vista.tw/blog/forward-deployed-engineer-ai-adoption/) | How embedding engineers in the business helps AI projects escape proof-of-concept limbo | [09](stations/09-adoption.md) |
+| [Agent Use Cases Guide: Finding AI Agent Workflows in 1,800+ Examples](https://blog.es2idea.com/posts/agent-use-cases-guide/) | Adapting public cases into your own workflow, then checking results against metrics | [08](stations/08-agent.md), [09](stations/09-adoption.md) |
 | [Ten Months of Teaching Myself Vibe Coding: 52 Projects](https://www.vista.tw/blog/vibe-coding-ten-months-52-projects/) | A review of the projects and timeline from ten months of self-taught Vibe Coding | [07](stations/07-vibe-coding.md) |
 | [Managing Your Network with AI Agents](https://www.vista.tw/blog/ai-agent-networking-management/) | Turn business-card notes and follow-ups into a routine an AI agent can run | [08](stations/08-agent.md) |
 | [I Built 800+ Resources into an Island You Can Explore](https://www.vista.tw/blog/vibe-coding-knowledge-islands/) | Using Vibe Coding to turn 800 resources into a 3D archipelago | [07](stations/07-vibe-coding.md) |
@@ -153,8 +154,10 @@
 | [How Many of the References AI Gave You Did You Actually Open?](https://www.vista.tw/blog/ai-fake-references-check/) | How to check whether the references AI gives you really exist | [00](stations/00-boundaries.md) |
 | [Stop Treating AI as a Q&A Machine: A Five-Layer System Keeps One Person Producing on Many Platforms](https://www.vista.tw/blog/ai-content-five-layer-system/) | Splits content production into five layers so one person can cover many platforms | [04](stations/04-content.md), [06](stations/06-automation.md) |
 | [When AI Can't Build What You Want, Your Requirements Are Usually Unclear](https://www.vista.tw/blog/ai-tool-requirements-five-part-spec/) | A five-part spec to write before asking AI to build a small tool | [02](stations/02-prompting.md), [07](stations/07-vibe-coding.md) |
+| [Stop Rerolling Shot by Shot: An AI Short Film Production SOP for Telling a Whole Story](https://blog.es2idea.com/posts/ai-film-production-sop/) | From shot lists and locking characters and sets to rough cut and final check | [04](stations/04-content.md) |
 | [2027 SEO, AEO and GEO Playbook: Seven Things to Do Before Year-End So Google and ChatGPT Can Both Find Your Site](https://www.vista.tw/blog/seo-geo-trends-2026/) | Seven things to finish before year-end so search engines and AI can find your site | [04](stations/04-content.md) |
 | [I Built Myself a Course Recording System and Kept Only Two Hotkeys](https://www.vista.tw/blog/course-recording-system-two-hotkeys/) | Building a course recording system that runs on just two hotkeys | [07](stations/07-vibe-coding.md), [09](stations/09-adoption.md) |
+| [Codex Skills vs. Plugins: From Personal Workflows to Team Delivery](https://blog.es2idea.com/posts/codex-skills-vs-plugins/) | How Skills, MCP and Plugins divide the work, explained through handoff scenarios | [08](stations/08-agent.md) |
 | [Adopt AI Starting from Work Pain Points: SMEs, Stop Waiting for a Miracle](https://www.vista.tw/blog/ai-adoption-start-from-pain-points/) | How small and midsize businesses can start adopting AI from work pain points | [09](stations/09-adoption.md) |
 | [Why Does Your AI-Built Website Look Like Everyone Else's?](https://builder.tw/blog/why-ai-made-websites-look-alike/) | What the AI look looks like, with a website checking tool of thirteen rules | [07](stations/07-vibe-coding.md), [04](stations/04-content.md) |
 | [Why Is What You Built with Vibe Coding Only a Demo?](https://builder.tw/blog/vibe-coding-demo-to-product/) | Four questions, practiced over a weekend, to tell a toy from a product | [07](stations/07-vibe-coding.md) |
@@ -212,6 +215,8 @@
 | [Coding with Claude Code: A Self-Study Guide for Liberal Arts Beginners (Plans, Setup, Roadmap)](https://www.vista.tw/blog/claude-code-liberal-arts-guide/) | A plan and roadmap for liberal arts beginners teaching themselves Claude Code | [08](stations/08-agent.md), [01](stations/01-getting-started.md) |
 | [How I Designed an AI Publishing Pipeline: 6 Stages That Cut Writing an Article from 4 Hours to 40 Minutes](https://www.vista.tw/blog/how-i-designed-ai-publish-pipeline/) | The design thinking behind a six-stage AI publishing pipeline | [06](stations/06-automation.md), [04](stations/04-content.md) |
 | [How Can Professionals Use AI Agents? The Key Shift from Asking AI to Having AI Do It](https://www.vista.tw/blog/how-professionals-leverage-ai-agents/) | How AI agents differ from chatbots, with three adoption scenarios | [08](stations/08-agent.md), [01](stations/01-getting-started.md) |
+| [Complete n8n MCP Setup Guide: Let AI Generate Your n8n Workflows](https://blog.es2idea.com/posts/n8n-mcp-installation-guide-ai-workflow/) | Connecting n8n MCP on a Mac and trying it on a news digest | [06](stations/06-automation.md), [08](stations/08-agent.md) |
+| [Building an Automated Sales Page with Vibe Coding: LINE Registration and Google Sheets in 3 Hours](https://blog.es2idea.com/posts/vibe-coding-ai-sales-page-line-registration/) | Connecting a sales page, LINE sign-ups and Google Sheets reconciliation | [07](stations/07-vibe-coding.md), [06](stations/06-automation.md) |
 | [Building an Event Registration System with Vibe Coding: A Non-Engineer's Real Development Review](https://www.vista.tw/blog/vibe-coding-build-event-registration/) | A non-engineer builds an event registration system with Vibe Coding | [07](stations/07-vibe-coding.md) |
 | [Vibe Coding: You Don't Need to Code, Just Use Natural Language to Build Your Digital Work](https://www.vista.tw/blog/vibe-coding-natural-language-creation/) | Making digital work in natural language without writing code | [07](stations/07-vibe-coding.md) |
 | [I Built a Whole Content Production Line with AI: One Article Automatically Becomes Six Outputs](https://www.vista.tw/blog/ai-content-factory-system/) | A content system that turns one article into six outputs | [04](stations/04-content.md), [06](stations/06-automation.md) |

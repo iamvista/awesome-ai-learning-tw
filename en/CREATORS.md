@@ -14,6 +14,7 @@ This map is organized around resources; authors are their sources. Each author's
 | [Chung Ting (鍾婷)](creators/anngus.md) | 鍾婷的AI元宇宙、AILeader Hub | Independent media creators, content creators, business owners and brand teams | 4 | 1 | Confirmed |
 | [Mr. Corn (黃昱銘)](creators/mr-corn.md) | AI好好玩、AI咒術師 | Small and medium businesses, university and community college learners, video creators | 1 | 0 | Confirmed |
 | [Teacher Piaopiao (蔡雅琦)](creators/piaopiao.md) | － | Students and followers learning creative design and AI applications | 2 | 0 | Confirmed |
+| [Xu Xiang (徐享, “Xiang-ge”)](creators/xiangge.md) | AI 應用規劃師 | Office workers, teachers and trainers, business owners and founders, content creators | 5 | 0 | Confirmed |
 
 ## About the authors
 
@@ -51,3 +52,12 @@ The first teacher of creative LINE sticker design and a bestselling author, dedi
 - **For**: Students and followers learning creative design and AI applications
 - **Listed**: 2 free resources, 0 paid extras
 - [Full page](creators/piaopiao.md)
+
+### Xu Xiang (徐享, “Xiang-ge”)
+
+Teaches trainers, marketers and small businesses to build workflows others can take over, using Codex, n8n and LINE, and shares how to make AI short films.
+
+- **Brands and communities**: AI 應用規劃師
+- **For**: Office workers, teachers and trainers, business owners and founders, content creators
+- **Listed**: 5 free resources, 0 paid extras
+- [Full page](creators/xiangge.md)

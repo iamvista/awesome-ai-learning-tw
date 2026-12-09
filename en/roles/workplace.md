@@ -107,7 +107,9 @@ These resources are tagged for this role but sit at stages outside the suggested
 ### [Stage 08 · AI Agents and Claude Code](../stations/08-agent.md)
 
 - [Before You Let AI Act, Write It a Brief](https://www.vista.tw/blog/brief-ai-agent-before-it-acts/): How to state the goal, materials and format before handing a task to an AI agent | Vista Cheng (鄭緯筌)
+- [Agent Use Cases Guide: Finding AI Agent Workflows in 1,800+ Examples](https://blog.es2idea.com/posts/agent-use-cases-guide/): Adapting public cases into your own workflow, then checking results against metrics | Xu Xiang (徐享, “Xiang-ge”)
 - [Managing Your Network with AI Agents](https://www.vista.tw/blog/ai-agent-networking-management/): Turn business-card notes and follow-ups into a routine an AI agent can run | Vista Cheng (鄭緯筌)
+- [Codex Skills vs. Plugins: From Personal Workflows to Team Delivery](https://blog.es2idea.com/posts/codex-skills-vs-plugins/): How Skills, MCP and Plugins divide the work, explained through handoff scenarios | Xu Xiang (徐享, “Xiang-ge”)
 - [I Built Myself an 8-Person Secretary Team with Claude Code](https://www.vista.tw/blog/ai-secretary-team/): Building an eight-person virtual secretary team with Claude Code | Vista Cheng (鄭緯筌)
 - [Claude Code Isn't Just for Engineers: Five Impressive Uses for Knowledge Workers](https://www.vista.tw/blog/claude-code-for-knowledge-workers/): Five practical ways knowledge workers use Claude Code | Vista Cheng (鄭緯筌)
 

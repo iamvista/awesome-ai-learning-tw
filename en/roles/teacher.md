@@ -53,6 +53,10 @@ These resources are tagged for this role but sit at stages outside the suggested
 
 - [Free Resource Library](https://www.vista.tw/resources): Master index of the free downloads Vista has collected | Vista Cheng (鄭緯筌)
 
+### [Stage 06 · Automation and Workflows](../stations/06-automation.md)
+
+- [Building an Automated Sales Page with Vibe Coding: LINE Registration and Google Sheets in 3 Hours](https://blog.es2idea.com/posts/vibe-coding-ai-sales-page-line-registration/): Connecting a sales page, LINE sign-ups and Google Sheets reconciliation | Xu Xiang (徐享, “Xiang-ge”)
+
 ### [Stage 07 · Building Small Tools with AI (Vibe Coding)](../stations/07-vibe-coding.md)
 
 - [Building a TOEIC Classroom Game with Vibe Coding: Design Logic and Development Notes for the TOEIC Lift Race](https://builder.tw/blog/toeic-lift-race-classroom-game/): A teacher's notes on designing an interactive classroom game with AI | Vista Cheng (鄭緯筌)

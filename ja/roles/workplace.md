@@ -107,7 +107,9 @@
 ### [ステージ 08｜AI エージェントと Claude Code](../stations/08-agent.md)
 
 - [AI に動いてもらう前に、依頼書を書いておく](https://www.vista.tw/blog/brief-ai-agent-before-it-acts/)：AI エージェントに任せる前に、目的・材料・形式を書き出す方法｜Vista Cheng（鄭緯筌）
+- [Agent Use Cases 入門：1,800 件以上の事例から AI Agent のワークフローを見つける](https://blog.es2idea.com/posts/agent-use-cases-guide/)：公開事例を自分のワークフローに作り替え、指標で検収する｜徐享（享哥）
 - [AI エージェントで人脈を管理する](https://www.vista.tw/blog/ai-agent-networking-management/)：名刺の整理と人脈のフォローを、AI エージェントが回す決まった流れにする｜Vista Cheng（鄭緯筌）
+- [Codex の Skill と Plugin は何が違う？個人のワークフローからチームへの引き渡しまで](https://blog.es2idea.com/posts/codex-skills-vs-plugins/)：引き継ぎの場面から Skill、MCP、Plugin の役割分担を説明｜徐享（享哥）
 - [Claude Code で8人の秘書チームを作った](https://www.vista.tw/blog/ai-secretary-team/)：Claude Code で8人の仮想秘書チームを組む方法｜Vista Cheng（鄭緯筌）
 - [Claude Code はエンジニア専用ではない：ナレッジワーカーが驚く5つの実践的な使い方](https://www.vista.tw/blog/claude-code-for-knowledge-workers/)：ナレッジワーカーが Claude Code を使う5つの実践例｜Vista Cheng（鄭緯筌）
 

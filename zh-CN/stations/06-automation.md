@@ -49,6 +49,8 @@
 - [灵感不会等你：用 MCP 串接 Voicenotes 与内容产制 Skills，把语音变成文章的完整方法](https://www.vista.tw/blog/voicenotes-mcp-content-production-pipeline/)：用 MCP 把语音笔记变成文章的流程｜Vista Cheng（郑纬筌）
 - [别再只收藏 AI 工具：四步骤设计工作流，搭上第二波 AI 红利](https://www.vista.tw/blog/stop-collecting-design-ai-workflow/)：四步骤设计自己的 AI 工作流｜Vista Cheng（郑纬筌）
 - [我如何设计一套 AI 发布流水线：6 个阶段，让写文章从 4 小时缩短到 40 分钟](https://www.vista.tw/blog/how-i-designed-ai-publish-pipeline/)：AI 发布流水线六阶段的设计思路｜Vista Cheng（郑纬筌）
+- [n8n MCP 完整安装教学：让 AI 帮你自动生成 n8n 工作流](https://blog.es2idea.com/posts/n8n-mcp-installation-guide-ai-workflow/)：在 Mac 接上 n8n MCP，试做新闻摘要｜徐享（享哥）
+- [用 Vibe Coding 打造自动化销售页：3 小时完成 LINE 报名与 Google Sheets 串接](https://blog.es2idea.com/posts/vibe-coding-ai-sales-page-line-registration/)：串起销售页、LINE 报名与 Google Sheets 对帐｜徐享（享哥）
 - [我用 AI 搭建一整条内容生产线：让一篇文章自动变成六种产出](https://www.vista.tw/blog/ai-content-factory-system/)：一篇文章自动变成六种产出的内容系统｜Vista Cheng（郑纬筌）
 - [我不再「写」日记了：AI 让我改用「说」的，把人生存成数据库](https://www.vista.tw/blog/ai-voice-diary-database/)：用语音与 AI 整理日记，创建可查找数据库｜Vista Cheng（郑纬筌）
 

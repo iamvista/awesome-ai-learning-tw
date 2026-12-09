@@ -6,7 +6,7 @@
 
 > 掲載リソースのほとんどは繁体字中国語です。タイトルと説明は日本語訳です。
 
-全 210 件を種類別に並べています。⭐ は各種類でまず見てほしいものです。有料の講座とハンドブックは [PRODUCTS.md](PRODUCTS.md) にあります。
+全 215 件を種類別に並べています。⭐ は各種類でまず見てほしいものです。有料の講座とハンドブックは [PRODUCTS.md](PRODUCTS.md) にあります。
 
 ## 無料ツール（49）
 
@@ -126,7 +126,7 @@
 | [博士の P は prompt の P ではない：大学院生の判断力を守る戦い](https://deck.researcher.tw/decks/phd-not-prompt/) | 思考の外注のリスクと、3つの外注基準を扱う百枚のスライド | [00](stations/00-boundaries.md) |
 | [AI エージェントを研究の副操縦士に](https://deck.researcher.tw/decks/research-copilot/) | チャットツールとエージェントの違い、副操縦士と代筆の境界 | [08](stations/08-agent.md)、[00](stations/00-boundaries.md) |
 
-## 記事（113）
+## 記事（118）
 
 | リソース | 説明 | ステージ |
 |---|---|---|
@@ -145,6 +145,7 @@
 | [同じ作業を5回やったら、ツールにする時だ](https://www.vista.tw/blog/turn-repeated-work-into-tools/) | 5回目の繰り返し作業を Claude Code のスキルに変える方法 | [08](stations/08-agent.md)、[06](stations/06-automation.md) |
 | [一人会社の次の一歩：社員がいなくてもチームのように回る、AI 無人会社](https://www.vista.tw/blog/ai-unmanned-company/) | 朝のレポート担当の執事を例に、無人会社の仕組みを説明 | [08](stations/08-agent.md)、[06](stations/06-automation.md) |
 | [フォワード・デプロイド・エンジニアで AI 導入を加速する](https://www.vista.tw/blog/forward-deployed-engineer-ai-adoption/) | 現場に入り込むエンジニアで、AI 導入を PoC 止まりから抜け出させる | [09](stations/09-adoption.md) |
+| [Agent Use Cases 入門：1,800 件以上の事例から AI Agent のワークフローを見つける](https://blog.es2idea.com/posts/agent-use-cases-guide/) | 公開事例を自分のワークフローに作り替え、指標で検収する | [08](stations/08-agent.md)、[09](stations/09-adoption.md) |
 | [Vibe Coding を独学して10か月、52のプロジェクトを作った](https://www.vista.tw/blog/vibe-coding-ten-months-52-projects/) | 10か月の Vibe Coding 独学で作ったプロジェクトと時系列の振り返り | [07](stations/07-vibe-coding.md) |
 | [AI エージェントで人脈を管理する](https://www.vista.tw/blog/ai-agent-networking-management/) | 名刺の整理と人脈のフォローを、AI エージェントが回す決まった流れにする | [08](stations/08-agent.md) |
 | [800本超の資源を、歩いて回れる島に作り上げた](https://www.vista.tw/blog/vibe-coding-knowledge-islands/) | Vibe Coding で800本の資源を3Dの群島にした記録 | [07](stations/07-vibe-coding.md) |
@@ -153,8 +154,10 @@
 | [AI が挙げた参考文献、何本開いて確かめましたか？](https://www.vista.tw/blog/ai-fake-references-check/) | AI が示した参考文献が実在するかを確かめる方法 | [00](stations/00-boundaries.md) |
 | [AI を質問応答マシンにするのはやめよう：一人で複数プラットフォームを回す、コンテンツ制作の5層システム](https://www.vista.tw/blog/ai-content-five-layer-system/) | コンテンツ制作を5層に分け、一人で複数プラットフォームを支える構成 | [04](stations/04-content.md)、[06](stations/06-automation.md) |
 | [AI が思い通りに作れないのは、要件が伝わっていないから](https://www.vista.tw/blog/ai-tool-requirements-five-part-spec/) | AI に小さなツールを頼む前に書く、5段構成の要件 | [02](stations/02-prompting.md)、[07](stations/07-vibe-coding.md) |
+| [1 カットずつのガチャはやめよう：物語を最後まで撮れる AI ショートフィルム制作 SOP](https://blog.es2idea.com/posts/ai-film-production-sop/) | カット割り、キャラクターと場面の固定から、粗編集と最終チェックまで | [04](stations/04-content.md) |
 | [2027年の SEO・AEO・GEO 攻略：年内に済ませたい7つのこと。Google にも ChatGPT にも見つけてもらうために](https://www.vista.tw/blog/seo-geo-trends-2026/) | 年内に7つの対策を済ませ、検索にも AI にも見つかるサイトにする | [04](stations/04-content.md) |
 | [自分用の講座収録システムを作ったら、最後に残ったのは2つのキーだけだった](https://www.vista.tw/blog/course-recording-system-two-hotkeys/) | 2つのキーだけで動く講座収録システムの作り方 | [07](stations/07-vibe-coding.md)、[09](stations/09-adoption.md) |
+| [Codex の Skill と Plugin は何が違う？個人のワークフローからチームへの引き渡しまで](https://blog.es2idea.com/posts/codex-skills-vs-plugins/) | 引き継ぎの場面から Skill、MCP、Plugin の役割分担を説明 | [08](stations/08-agent.md) |
 | [AI 導入は仕事の困りごとから：中小企業は奇跡を待たない](https://www.vista.tw/blog/ai-adoption-start-from-pain-points/) | 中小企業が仕事の困りごとから AI 導入を始める方法 | [09](stations/09-adoption.md) |
 | [AI で作ったサイトが、なぜ他の人と同じに見えるのか？](https://builder.tw/blog/why-ai-made-websites-look-alike/) | AI っぽさの見た目を分解。13のルールのサイト点検ツール付き | [07](stations/07-vibe-coding.md)、[04](stations/04-content.md) |
 | [Vibe Coding で作ったものが、なぜデモ止まりなのか？](https://builder.tw/blog/vibe-coding-demo-to-product/) | 週末の練習で、おもちゃとプロダクトを分ける4つの問い | [07](stations/07-vibe-coding.md) |
@@ -212,6 +215,8 @@
 | [Claude Code でプログラミング：文系・ゼロからの完全独学ガイド（プラン、インストール、ロードマップ）](https://www.vista.tw/blog/claude-code-liberal-arts-guide/) | 文系の初心者が Claude Code を独学するプランとロードマップ | [08](stations/08-agent.md)、[01](stations/01-getting-started.md) |
 | [AI 公開パイプラインの設計方法：6段階で、記事づくりを4時間から40分に](https://www.vista.tw/blog/how-i-designed-ai-publish-pipeline/) | AI 公開パイプラインを6段階で設計した考え方 | [06](stations/06-automation.md)、[04](stations/04-content.md) |
 | [会社員は AI エージェントをどう使う？ AI に聞くから、AI にやってもらうへの転換](https://www.vista.tw/blog/how-professionals-leverage-ai-agents/) | AI エージェントとチャットボットの違いと、3つの導入場面 | [08](stations/08-agent.md)、[01](stations/01-getting-started.md) |
+| [n8n MCP インストール完全ガイド：AI に n8n ワークフローを自動生成させる](https://blog.es2idea.com/posts/n8n-mcp-installation-guide-ai-workflow/) | Mac で n8n MCP を接続し、ニュース要約を試作する | [06](stations/06-automation.md)、[08](stations/08-agent.md) |
+| [Vibe Coding で自動化セールスページを作る：3 時間で LINE 申込と Google Sheets を連携](https://blog.es2idea.com/posts/vibe-coding-ai-sales-page-line-registration/) | セールスページ、LINE 申込、Google Sheets での照合をつなぐ方法 | [07](stations/07-vibe-coding.md)、[06](stations/06-automation.md) |
 | [Vibe Coding でイベント申込システムを作る：非エンジニアの実開発レビュー](https://www.vista.tw/blog/vibe-coding-build-event-registration/) | 非エンジニアが Vibe Coding でイベント申込システムを作った | [07](stations/07-vibe-coding.md) |
 | [Vibe Coding：プログラムが書けなくても、自然言語でデジタル作品を作れる](https://www.vista.tw/blog/vibe-coding-natural-language-creation/) | コードを書かず、自然言語でデジタル作品を作る | [07](stations/07-vibe-coding.md) |
 | [AI でコンテンツ制作ライン一式を組んだ：1本の記事が自動で6種類の成果物に](https://www.vista.tw/blog/ai-content-factory-system/) | 1本の記事が自動で6種類の成果物になるコンテンツシステム | [04](stations/04-content.md)、[06](stations/06-automation.md) |

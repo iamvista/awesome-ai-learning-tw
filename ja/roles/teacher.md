@@ -53,6 +53,10 @@ AI で授業準備や教材づくりをし、学生には責任ある AI の使�
 
 - [無料リソースライブラリ](https://www.vista.tw/resources)：Vista がまとめた無料ダウンロード資料の総合インデックス｜Vista Cheng（鄭緯筌）
 
+### [ステージ 06｜自動化とワークフロー](../stations/06-automation.md)
+
+- [Vibe Coding で自動化セールスページを作る：3 時間で LINE 申込と Google Sheets を連携](https://blog.es2idea.com/posts/vibe-coding-ai-sales-page-line-registration/)：セールスページ、LINE 申込、Google Sheets での照合をつなぐ方法｜徐享（享哥）
+
 ### [ステージ 07｜AI で小さなツールを作る（Vibe Coding）](../stations/07-vibe-coding.md)
 
 - [Vibe Coding で TOEIC の授業用ゲームを作る：「TOEIC エレベーター大会」の設計の考え方と開発メモ](https://builder.tw/blog/toeic-lift-race-classroom-game/)：教師が AI で授業用のインタラクティブなゲームを設計した記録｜Vista Cheng（鄭緯筌）

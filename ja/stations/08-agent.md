@@ -12,6 +12,8 @@
 
 > エージェントはあなたのファイルやアカウントを操作できます。壊れても困らない場所で試し、権限は小さく始めましょう。
 
+> 関連：[台湾 Muse 学習リソースマップ](https://github.com/iamvista/awesome-muse-map-tw)
+
 ## 無料ツール
 
 - [AI 軍団司令官コンソール](https://lab.vista.tw/m/commander/)：指揮方針と委任テンプレートを設定し、4つの制度ファイルをダウンロード｜Vista Cheng（鄭緯筌）
@@ -40,7 +42,7 @@
 
 ## 記事
 
-- [Facebook アカウントでログインできる Meta Muse が台湾で提供開始：会社員と SNS 運用者のための入門ガイド](https://www.vista.tw/blog/meta-muse-ai-agent-taiwan-guide/)：Meta のパーソナル AI エージェント Muse の始め方、指示の書き方、権限の設定｜Vista Cheng（鄭緯筌）
+- [Facebook アカウントでログインできる Meta Muse が台湾で提供開始：会社員と SNS 運用者のための入門ガイド](https://www.vista.tw/blog/meta-muse-ai-agent-taiwan-guide/)：Meta のパーソナル AI エージェント Muse の始め方、指示の書き方、権限の設定｜Vista Cheng（鄭緯筌）｜関連：[台湾 Muse 学習リソースマップ](https://github.com/iamvista/awesome-muse-map-tw)
 - [3 か月で 80 本のスライド：Claude でプレゼンをデザインし、どのページも直せて検証できるようにする方法](https://www.vista.tw/blog/how-i-design-slides-with-claude/)：Claude Code で HTML スライドを作り、デザインシステムと検収の流れで品質を保つ方法｜Vista Cheng（鄭緯筌）
 - [AI に動いてもらう前に、依頼書を書いておく](https://www.vista.tw/blog/brief-ai-agent-before-it-acts/)：AI エージェントに任せる前に、目的・材料・形式を書き出す方法｜Vista Cheng（鄭緯筌）
 - [同じ作業を5回やったら、ツールにする時だ](https://www.vista.tw/blog/turn-repeated-work-into-tools/)：5回目の繰り返し作業を Claude Code のスキルに変える方法｜Vista Cheng（鄭緯筌）

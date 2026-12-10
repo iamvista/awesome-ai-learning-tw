@@ -909,7 +909,8 @@
   },
   "post-meta-muse-ai-agent-taiwan-guide": {
     "title": "Facebook アカウントでログインできる Meta Muse が台湾で提供開始：会社員と SNS 運用者のための入門ガイド",
-    "desc": "Meta のパーソナル AI エージェント Muse の始め方、指示の書き方、権限の設定"
+    "desc": "Meta のパーソナル AI エージェント Muse の始め方、指示の書き方、権限の設定",
+    "seeAlso": "台湾 Muse 学習リソースマップ"
   },
   "post-ai-workflow-year-end-checkup": {
     "title": "今年、あなたの AI ワークフローは本当に速くなりましたか？",

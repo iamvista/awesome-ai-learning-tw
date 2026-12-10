@@ -29,7 +29,7 @@
 ## 記事
 
 - [AI 能力マップ：5段階のレベル定義](https://empower.tw/map/)：AI Beginner から Leader までの5段階の能力を定義　⭐｜Vista Cheng（鄭緯筌）
-- [Facebook アカウントでログインできる Meta Muse が台湾で提供開始：会社員と SNS 運用者のための入門ガイド](https://www.vista.tw/blog/meta-muse-ai-agent-taiwan-guide/)：Meta のパーソナル AI エージェント Muse の始め方、指示の書き方、権限の設定｜Vista Cheng（鄭緯筌）
+- [Facebook アカウントでログインできる Meta Muse が台湾で提供開始：会社員と SNS 運用者のための入門ガイド](https://www.vista.tw/blog/meta-muse-ai-agent-taiwan-guide/)：Meta のパーソナル AI エージェント Muse の始め方、指示の書き方、権限の設定｜Vista Cheng（鄭緯筌）｜関連：[台湾 Muse 学習リソースマップ](https://github.com/iamvista/awesome-muse-map-tw)
 - [一人で、チームとして生きる：10分で複数の AI 分身を設定できる「AI ペルソナジェネレーター」を作った](https://www.vista.tw/blog/ai-persona-generator-guide/)：ツールで複数の AI 分身のペルソナを設定する方法｜Vista Cheng（鄭緯筌）
 - [AI ツールを集めるだけはやめよう：4ステップでワークフローを設計し、第二の AI 波に乗る](https://www.vista.tw/blog/stop-collecting-design-ai-workflow/)：4ステップで自分の AI ワークフローを設計する｜Vista Cheng（鄭緯筌）
 - [なぜ今が Claude Code を学ぶ最良のタイミングなのか？](https://www.vista.tw/blog/why-now-best-time-learn-claude-code/)：今 Claude Code を学び始めるのがよい理由を説明｜Vista Cheng（鄭緯筌）

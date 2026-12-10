@@ -80,7 +80,8 @@
       "solves": "聊天機器人只會一問一答，想讓 AI 直接讀檔、做事、跑完一整段流程。",
       "outcome": "理解 Agent 跟聊天的差別，能把一件多步驟的工作交辦給 Agent，並驗收它的成果。",
       "symptom": "聽說 Agent 很強，但不知道它跟 ChatGPT 差在哪",
-      "reminder": "Agent 能動到你的檔案與帳號。先在不怕弄壞的地方試，給它的權限從小開始。"
+      "reminder": "Agent 能動到你的檔案與帳號。先在不怕弄壞的地方試，給它的權限從小開始。",
+      "seeAlso": {"title": "臺灣 Muse 學習資源地圖", "url": "https://github.com/iamvista/awesome-muse-map-tw"}
     },
     {
       "no": "09",

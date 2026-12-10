@@ -61,7 +61,8 @@
       "solves": "A chatbot only answers one question at a time. You want AI to read files, take actions and carry a whole process through.",
       "outcome": "You understand how an agent differs from a chatbot, can delegate a multi-step task to one, and can check its work.",
       "symptom": "I hear agents are powerful but don't know how they differ from ChatGPT",
-      "reminder": "An agent can touch your files and accounts. Try it somewhere you can afford to break things, and start with minimal permissions."
+      "reminder": "An agent can touch your files and accounts. Try it somewhere you can afford to break things, and start with minimal permissions.",
+      "seeAlso": "Taiwan Muse Learning Map"
     },
     "09": {
       "title": "Bringing AI to Teams and Classrooms",

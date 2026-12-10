@@ -214,7 +214,8 @@ function pack(lang) {
   const st = (no) => {
     const t = cur.stations?.[no];
     if (lang !== "zh" && !t) miss.add(`站 ${no}`);
-    return { ...ST[no], ...(t ?? {}) };
+    const s = ST[no];
+    return { ...s, ...(t ?? {}), seeAlso: s.seeAlso && { ...s.seeAlso, title: t?.seeAlso ?? s.seeAlso.title } };
   };
   const ro = (slug) => {
     const t = cur.roles?.[slug];
@@ -225,7 +226,7 @@ function pack(lang) {
   const rs = resources.map((r) => {
     const t = res[r.id];
     if (lang !== "zh" && !t) miss.add(`資源 ${r.id}`);
-    return { ...r, ...(t ?? {}) };
+    return { ...r, ...(t ?? {}), seeAlso: r.seeAlso && { ...r.seeAlso, title: t?.seeAlso ?? r.seeAlso.title } };
   });
   for (const id of Object.keys(res)) if (!seen.has(id)) miss.add(`多餘的譯文 ${id}（resources.json 已無此 id）`);
   const cr = creators.map((c) => {
@@ -265,7 +266,8 @@ function render(lang) {
       return `| [${c.name}](${base}${c.slug}.md) | ${c.brand || "－"} | ${c.audience} | ${n.filter((r) => r.free).length} | ${n.filter((r) => !r.free).length} | ${c.status === "draft" ? u.idxDraft : u.idxOk} |`;
     }).join("\n");
   const itemPlain = (r) => `- [${r.title}](${r.url})${u.sep}${r.desc}${r.featured ? "　⭐" : ""}`;
-  const item = (r) => `${itemPlain(r)}${by(r)}`;
+  const also = (x) => (x.seeAlso ? `${u.seeAlso}[${x.seeAlso.title}](${x.seeAlso.url})` : "");
+  const item = (r) => `${itemPlain(r)}${by(r)}${r.seeAlso ? `${u.navSep}${also(r)}` : ""}`;
   const groupByType = (list, order) => order.map((t) => [t, list.filter((r) => r.type === t).sort(sortRes)]).filter(([, l]) => l.length);
 
   const out = new Map();
@@ -282,6 +284,7 @@ function render(lang) {
     const next = STATIONS[idx + 1];
     const nav = [prev && `← ${stLink(prev.no, "../")}`, `[${u.home}](../README.md)`, next && `${stLink(next.no, "../")} →`].filter(Boolean).join(u.navSep);
     let body = `# ${u.stageFull(s.no, s.title)}\n\n${nav}\n\n${u.note ? `${u.note}\n` : ""}${u.solves}${s.solves}\n\n${u.outcome}${s.outcome}\n\n> ${s.reminder}\n`;
+    if (s.seeAlso) body += `\n> ${also(s)}\n`;
     for (const [t, l] of groupByType(f, FREE_ORDER)) body += `\n## ${u.type[t]}\n\n${l.map(item).join("\n")}\n`;
     if (!f.length) body += `\n${u.empty}\n`;
     if (p.length) body += `\n## ${u.paidHead}\n\n${u.paidNote}\n\n${p.map(item).join("\n")}\n`;

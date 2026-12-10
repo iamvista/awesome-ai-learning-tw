@@ -52,7 +52,11 @@
       "creator"
     ],
     "desc": "Meta 個人 AI 代理 Muse 的上手步驟、指令寫法與權限設定",
-    "date": "2026-12-10"
+    "date": "2026-12-10",
+    "seeAlso": {
+      "title": "臺灣 Muse 學習資源地圖",
+      "url": "https://github.com/iamvista/awesome-muse-map-tw"
+    }
   },
   {
     "id": "post-brief-ai-agent-before-it-acts",

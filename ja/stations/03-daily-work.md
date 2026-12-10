@@ -36,6 +36,7 @@
 
 ## 記事
 
+- [今年、あなたの AI ワークフローは本当に速くなりましたか？](https://www.vista.tw/blog/ai-workflow-year-end-checkup/)：ツールより先にプロセスを描く：4 つの要素と 5 つの問いで行う AI ワークフローの年末点検｜Vista Cheng（鄭緯筌）
 - [3 か月で 80 本のスライド：Claude でプレゼンをデザインし、どのページも直せて検証できるようにする方法](https://www.vista.tw/blog/how-i-design-slides-with-claude/)：Claude Code で HTML スライドを作り、デザインシステムと検収の流れで品質を保つ方法｜Vista Cheng（鄭緯筌）
 - [年末の振り返りに AI を使う](https://www.vista.tw/blog/ai-year-end-marketing-review/)：マーケターが AI で一年のレポートを分析し、来年の企画をストレステストする｜Vista Cheng（鄭緯筌）
 - [輸出チームはどう AI を使う？ 作業量を半分にする5つの場面](https://www.vista.tw/blog/ai-for-export-teams/)：輸出チームが AI で作業量を半減させる5つの場面｜Vista Cheng（鄭緯筌）

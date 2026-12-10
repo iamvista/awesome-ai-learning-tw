@@ -4,7 +4,7 @@
 
 [回到總覽](README.md)
 
-共 216 項，依類型排列。⭐ 是各類型裡建議先看的項目。付費課程與手冊另列在 [PRODUCTS.md](PRODUCTS.md)。
+共 217 項，依類型排列。⭐ 是各類型裡建議先看的項目。付費課程與手冊另列在 [PRODUCTS.md](PRODUCTS.md)。
 
 ## 免費工具（49）
 
@@ -124,11 +124,12 @@
 | [博士的 P 不是 prompt：研究生的判斷力保衛戰](https://deck.researcher.tw/decks/phd-not-prompt/) | 談思考外包的風險與三個外包判準的百頁簡報 | [00](stations/00-boundaries.md) |
 | [讓 AI Agent 當你的研究副駕駛](https://deck.researcher.tw/decks/research-copilot/) | 聊天工具與 Agent 的差別、副駕駛與代寫的界線 | [08](stations/08-agent.md)、[00](stations/00-boundaries.md) |
 
-## 文章（119）
+## 文章（120）
 
 | 資源 | 說明 | 站別 |
 |---|---|---|
 | [AI 能力地圖：五個等級的完整定義](https://empower.tw/map/) ⭐ | 定義 AI Beginner 到 Leader 五級能力 | [01](stations/01-getting-started.md)、[09](stations/09-adoption.md) |
+| [今年，你的 AI 工作流真的有變快嗎？](https://www.vista.tw/blog/ai-workflow-year-end-checkup/) | 先畫流程再挑工具，用四個零件與五個問題做 AI 工作流年底盤點 | [06](stations/06-automation.md)、[03](stations/03-daily-work.md) |
 | [用臉書帳號就能登入的 Meta Muse 開放臺灣了：上班族與社群經營者的上手教學](https://www.vista.tw/blog/meta-muse-ai-agent-taiwan-guide/) | Meta 個人 AI 代理 Muse 的上手步驟、指令寫法與權限設定 | [08](stations/08-agent.md)、[01](stations/01-getting-started.md) |
 | [三個月做了八十份簡報：我怎麼用 Claude 設計簡報，讓每一頁都改得動、驗得了](https://www.vista.tw/blog/how-i-design-slides-with-claude/) | 用 Claude Code 做 HTML 簡報，加上設計系統與驗收流程 | [03](stations/03-daily-work.md)、[08](stations/08-agent.md) |
 | [用 Vibe Coding 做一個多益課堂遊戲：多益電梯大賽的設計邏輯與開發筆記](https://builder.tw/blog/toeic-lift-race-classroom-game/) | 老師用 Vibe Coding 做課堂互動遊戲的設計筆記 | [07](stations/07-vibe-coding.md) |

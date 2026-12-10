@@ -44,12 +44,12 @@
 
 ## [ステージ 06｜自動化とワークフロー](../stations/06-automation.md)
 
+- [今年、あなたの AI ワークフローは本当に速くなりましたか？](https://www.vista.tw/blog/ai-workflow-year-end-checkup/)：ツールより先にプロセスを描く：4 つの要素と 5 つの問いで行う AI ワークフローの年末点検｜Vista Cheng（鄭緯筌）
 - [同じ作業を5回やったら、ツールにする時だ](https://www.vista.tw/blog/turn-repeated-work-into-tools/)：5回目の繰り返し作業を Claude Code のスキルに変える方法｜Vista Cheng（鄭緯筌）
 - [AI を質問応答マシンにするのはやめよう：一人で複数プラットフォームを回す、コンテンツ制作の5層システム](https://www.vista.tw/blog/ai-content-five-layer-system/)：コンテンツ制作を5層に分け、一人で複数プラットフォームを支える構成｜Vista Cheng（鄭緯筌）
 - [6つのプラットフォームをどう両立する？ 必要なのは文才ではなく、効率のよい制作ライン](https://www.vista.tw/blog/six-platforms-content-production-line/)：制作ラインの発想で、1本の内容を6つのプラットフォームに展開｜Vista Cheng（鄭緯筌）
 - [見知らぬ人から顧客へ：クリエイターが AI でリードマグネットとメール自動配信を自作する方法](https://builder.tw/blog/lead-magnet-email-sequence/)：リードマグネットとメール配信シーケンスを自作する方法｜Vista Cheng（鄭緯筌）
 - [動画編集を AI に任せた：半日で「素材を入れれば完成品が出る」編集ワークフローができた](https://www.vista.tw/blog/ai-video-editing-workflow/)：AI に編集を任せる「素材から完成品まで」のワークフロー｜Vista Cheng（鄭緯筌）
-- [AI コンテンツ制作システムの設計図](https://www.vista.tw/ai-content-system-starter)：5層の制作ラインと4つのストーリー枠組みを1枚の図で説明｜Vista Cheng（鄭緯筌）
 
 ## ほかのステージの関連リソース
 

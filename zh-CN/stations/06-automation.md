@@ -32,6 +32,7 @@
 
 ## 文章
 
+- [今年，你的 AI 工作流真的有变快吗？](https://www.vista.tw/blog/ai-workflow-year-end-checkup/)：先画流程再挑工具，用四个零件与五个问题做 AI 工作流年底盘点｜Vista Cheng（郑纬筌）
 - [AI 情报转译，扩大竞争力](https://www.vista.tw/blog/ai-intel-translation-competitiveness/)：把 AI 摘要的产业情报转成团队能用的行动｜Vista Cheng（郑纬筌）
 - [导入智能预警，强化品牌防护](https://www.vista.tw/blog/ai-brand-reputation-early-warning/)：用语言模型与 AI 代理创建品牌舆情预警｜Vista Cheng（郑纬筌）
 - [同一件事做到第五次，就该把它变成工具](https://www.vista.tw/blog/turn-repeated-work-into-tools/)：第五次重复做的事，改成 Claude Code skill｜Vista Cheng（郑纬筌）

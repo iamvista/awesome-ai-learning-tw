@@ -6,7 +6,7 @@
 
 > Almost every resource listed here is in Traditional Chinese. Titles and descriptions are translated.
 
-216 resources, grouped by type. ⭐ marks where to start in each group. Paid courses and handbooks are listed in [PRODUCTS.md](PRODUCTS.md).
+217 resources, grouped by type. ⭐ marks where to start in each group. Paid courses and handbooks are listed in [PRODUCTS.md](PRODUCTS.md).
 
 ## Free tools (49)
 
@@ -126,11 +126,12 @@
 | [The P in PhD Is Not Prompt: Defending Graduate Students' Judgment](https://deck.researcher.tw/decks/phd-not-prompt/) | A 100-page deck on the risks of outsourcing thinking and three criteria for outsourcing | [00](stations/00-boundaries.md) |
 | [Let an AI Agent Be Your Research Copilot](https://deck.researcher.tw/decks/research-copilot/) | Chat tools versus agents, and the line between a copilot and ghostwriting | [08](stations/08-agent.md), [00](stations/00-boundaries.md) |
 
-## Articles (119)
+## Articles (120)
 
 | Resource | Description | Stage |
 |---|---|---|
 | [AI Skills Map: Full Definitions of Five Levels](https://empower.tw/map/) ⭐ | Defines five levels, from AI Beginner to Leader | [01](stations/01-getting-started.md), [09](stations/09-adoption.md) |
+| [Has Your AI Workflow Really Gotten Faster This Year?](https://www.vista.tw/blog/ai-workflow-year-end-checkup/) | Map your process before picking tools: a year-end AI workflow review with four building blocks and five questions | [06](stations/06-automation.md), [03](stations/03-daily-work.md) |
 | [Meta Muse Is Now Available in Taiwan with Your Facebook Account: A Getting-Started Guide for Office Workers and Social Media Managers](https://www.vista.tw/blog/meta-muse-ai-agent-taiwan-guide/) | Getting started with Meta's personal AI agent Muse: setup, writing instructions, and permission settings | [08](stations/08-agent.md), [01](stations/01-getting-started.md) |
 | [Eighty Slide Decks in Three Months: How I Design Presentations with Claude So Every Slide Stays Editable and Verifiable](https://www.vista.tw/blog/how-i-design-slides-with-claude/) | Building HTML slide decks with Claude Code, plus a design system and a review process | [03](stations/03-daily-work.md), [08](stations/08-agent.md) |
 | [Building a TOEIC Classroom Game with Vibe Coding: Design Logic and Development Notes for the TOEIC Lift Race](https://builder.tw/blog/toeic-lift-race-classroom-game/) | A teacher's notes on designing an interactive classroom game with AI | [07](stations/07-vibe-coding.md) |

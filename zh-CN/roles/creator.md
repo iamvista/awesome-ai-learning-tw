@@ -44,12 +44,12 @@
 
 ## [第 06 站｜自动化与工作流程](../stations/06-automation.md)
 
+- [今年，你的 AI 工作流真的有变快吗？](https://www.vista.tw/blog/ai-workflow-year-end-checkup/)：先画流程再挑工具，用四个零件与五个问题做 AI 工作流年底盘点｜Vista Cheng（郑纬筌）
 - [同一件事做到第五次，就该把它变成工具](https://www.vista.tw/blog/turn-repeated-work-into-tools/)：第五次重复做的事，改成 Claude Code skill｜Vista Cheng（郑纬筌）
 - [别再把 AI 当问答机：一个人经营多平台，靠内容产制五层系统撑住产能](https://www.vista.tw/blog/ai-content-five-layer-system/)：把内容产制拆成五层架构，一人撑多平台｜Vista Cheng（郑纬筌）
 - [如何兼顾六个平台？你需要的不是文笔，而是一条有效率的生产线](https://www.vista.tw/blog/six-platforms-content-production-line/)：用生产线思维，一份内容发六个平台｜Vista Cheng（郑纬筌）
 - [从陌生人到客户：创作者如何用 AI 自建名单磁铁与 Email 自动化串行](https://builder.tw/blog/lead-magnet-email-sequence/)：说明名单磁铁与 Email 串行的自建做法｜Vista Cheng（郑纬筌）
 - [我让 AI 接手剪片：半天长出一套「素材进、成片出」的剪辑工作流](https://www.vista.tw/blog/ai-video-editing-workflow/)：让 AI 接手剪片的素材进成片出工作流｜Vista Cheng（郑纬筌）
-- [AI 内容产制系统蓝图](https://www.vista.tw/ai-content-system-starter)：一张图说明五层内容产线与四大叙事框架｜Vista Cheng（郑纬筌）
 
 ## 其他站的相关资源
 

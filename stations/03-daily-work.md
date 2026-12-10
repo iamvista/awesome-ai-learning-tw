@@ -34,6 +34,7 @@
 
 ## 文章
 
+- [今年，你的 AI 工作流真的有變快嗎？](https://www.vista.tw/blog/ai-workflow-year-end-checkup/)：先畫流程再挑工具，用四個零件與五個問題做 AI 工作流年底盤點｜Vista Cheng（鄭緯筌）
 - [三個月做了八十份簡報：我怎麼用 Claude 設計簡報，讓每一頁都改得動、驗得了](https://www.vista.tw/blog/how-i-design-slides-with-claude/)：用 Claude Code 做 HTML 簡報，加上設計系統與驗收流程｜Vista Cheng（鄭緯筌）
 - [年終檢討報告，AI 幫大忙](https://www.vista.tw/blog/ai-year-end-marketing-review/)：行銷人用 AI 做年終報表歸因與企畫壓力測試｜Vista Cheng（鄭緯筌）
 - [外銷團隊怎麼用 AI？把工作量減半的 5 個情境](https://www.vista.tw/blog/ai-for-export-teams/)：外銷團隊用 AI 減半工作量的五個情境｜Vista Cheng（鄭緯筌）

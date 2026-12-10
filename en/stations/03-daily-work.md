@@ -36,6 +36,7 @@
 
 ## Articles
 
+- [Has Your AI Workflow Really Gotten Faster This Year?](https://www.vista.tw/blog/ai-workflow-year-end-checkup/): Map your process before picking tools: a year-end AI workflow review with four building blocks and five questions | Vista Cheng (鄭緯筌)
 - [Eighty Slide Decks in Three Months: How I Design Presentations with Claude So Every Slide Stays Editable and Verifiable](https://www.vista.tw/blog/how-i-design-slides-with-claude/): Building HTML slide decks with Claude Code, plus a design system and a review process | Vista Cheng (鄭緯筌)
 - [Let AI Help with Your Year-End Review](https://www.vista.tw/blog/ai-year-end-marketing-review/): How marketers can use AI to analyze the year's reports and stress-test next year's plan | Vista Cheng (鄭緯筌)
 - [How Can Export Teams Use AI? Five Scenarios That Halve the Workload](https://www.vista.tw/blog/ai-for-export-teams/): Five scenarios where export teams can use AI to halve their workload | Vista Cheng (鄭緯筌)

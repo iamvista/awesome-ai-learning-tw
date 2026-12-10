@@ -34,6 +34,7 @@
 
 ## 記事
 
+- [今年、あなたの AI ワークフローは本当に速くなりましたか？](https://www.vista.tw/blog/ai-workflow-year-end-checkup/)：ツールより先にプロセスを描く：4 つの要素と 5 つの問いで行う AI ワークフローの年末点検｜Vista Cheng（鄭緯筌）
 - [AI が集めた情報を行動に変える](https://www.vista.tw/blog/ai-intel-translation-competitiveness/)：AI が要約した業界ニュースを、チームが動ける行動に変える｜Vista Cheng（鄭緯筌）
 - [AI による早期警戒でブランドを守る](https://www.vista.tw/blog/ai-brand-reputation-early-warning/)：言語モデルと AI エージェントでブランドの評判を監視し、早めに警告を出す｜Vista Cheng（鄭緯筌）
 - [同じ作業を5回やったら、ツールにする時だ](https://www.vista.tw/blog/turn-repeated-work-into-tools/)：5回目の繰り返し作業を Claude Code のスキルに変える方法｜Vista Cheng（鄭緯筌）

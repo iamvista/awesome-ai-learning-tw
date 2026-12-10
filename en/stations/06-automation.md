@@ -34,6 +34,7 @@
 
 ## Articles
 
+- [Has Your AI Workflow Really Gotten Faster This Year?](https://www.vista.tw/blog/ai-workflow-year-end-checkup/): Map your process before picking tools: a year-end AI workflow review with four building blocks and five questions | Vista Cheng (鄭緯筌)
 - [Turning AI-Summarized Intelligence into Action](https://www.vista.tw/blog/ai-intel-translation-competitiveness/): Make the industry news AI summarizes for you lead to decisions your team can act on | Vista Cheng (鄭緯筌)
 - [Building an AI Early-Warning System for Brand Reputation](https://www.vista.tw/blog/ai-brand-reputation-early-warning/): Using language models and AI agents to monitor brand sentiment and flag issues early | Vista Cheng (鄭緯筌)
 - [By the Fifth Time You Do It, Turn It Into a Tool](https://www.vista.tw/blog/turn-repeated-work-into-tools/): Turn a task you repeat for the fifth time into a Claude Code skill | Vista Cheng (鄭緯筌)

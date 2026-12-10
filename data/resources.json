@@ -18,6 +18,25 @@
     "date": "2026-12-09"
   },
   {
+    "id": "post-ai-workflow-year-end-checkup",
+    "title": "今年，你的 AI 工作流真的有變快嗎？",
+    "url": "https://www.vista.tw/blog/ai-workflow-year-end-checkup/",
+    "type": "article",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "06",
+      "03"
+    ],
+    "roles": [
+      "workplace",
+      "creator",
+      "teacher"
+    ],
+    "desc": "先畫流程再挑工具，用四個零件與五個問題做 AI 工作流年底盤點",
+    "date": "2026-12-10"
+  },
+  {
     "id": "post-meta-muse-ai-agent-taiwan-guide",
     "title": "用臉書帳號就能登入的 Meta Muse 開放臺灣了：上班族與社群經營者的上手教學",
     "url": "https://www.vista.tw/blog/meta-muse-ai-agent-taiwan-guide/",

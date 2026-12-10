@@ -44,12 +44,12 @@ Suggested route: Stage 00 → Stage 02 → Stage 04 → Stage 05 → Stage 06
 
 ## [Stage 06 · Automation and Workflows](../stations/06-automation.md)
 
+- [Has Your AI Workflow Really Gotten Faster This Year?](https://www.vista.tw/blog/ai-workflow-year-end-checkup/): Map your process before picking tools: a year-end AI workflow review with four building blocks and five questions | Vista Cheng (鄭緯筌)
 - [By the Fifth Time You Do It, Turn It Into a Tool](https://www.vista.tw/blog/turn-repeated-work-into-tools/): Turn a task you repeat for the fifth time into a Claude Code skill | Vista Cheng (鄭緯筌)
 - [Stop Treating AI as a Q&A Machine: A Five-Layer System Keeps One Person Producing on Many Platforms](https://www.vista.tw/blog/ai-content-five-layer-system/): Splits content production into five layers so one person can cover many platforms | Vista Cheng (鄭緯筌)
 - [How to Cover Six Platforms? You Need a Production Line, Not Better Prose](https://www.vista.tw/blog/six-platforms-content-production-line/): Think in production lines: one piece of content published on six platforms | Vista Cheng (鄭緯筌)
 - [From Stranger to Customer: How Creators Build Their Own Lead Magnet and Email Automation with AI](https://builder.tw/blog/lead-magnet-email-sequence/): How to build your own lead magnet and email sequence | Vista Cheng (鄭緯筌)
 - [I Let AI Take Over Video Editing: Half a Day to a "Footage In, Final Cut Out" Workflow](https://www.vista.tw/blog/ai-video-editing-workflow/): A footage-in, final-cut-out video editing workflow built with AI in half a day | Vista Cheng (鄭緯筌)
-- [AI Content Production System Blueprint](https://www.vista.tw/ai-content-system-starter): One diagram of a five-layer content line and four narrative frameworks | Vista Cheng (鄭緯筌)
 
 ## Related resources from other stages
 

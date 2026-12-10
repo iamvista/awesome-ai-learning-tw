@@ -8,7 +8,7 @@ Author and trainer, and maintainer of this map. Teaches office workers, creators
 
 - **Brands and communities**: AI好好用、Vibe Coding 實戰社群
 - **For**: Office workers, content creators, business owners and founders, teachers, graduate students and researchers
-- **Listed**: 204 free resources, 11 paid extras
+- **Listed**: 205 free resources, 11 paid extras
 
 ## Websites
 
@@ -177,6 +177,7 @@ Author and trainer, and maintainer of this map. Teaches office workers, creators
 
 ### [Stage 06 · Automation and Workflows](../stations/06-automation.md)
 
+- [Has Your AI Workflow Really Gotten Faster This Year?](https://www.vista.tw/blog/ai-workflow-year-end-checkup/): Map your process before picking tools: a year-end AI workflow review with four building blocks and five questions
 - [Building an AI Early-Warning System for Brand Reputation](https://www.vista.tw/blog/ai-brand-reputation-early-warning/): Using language models and AI agents to monitor brand sentiment and flag issues early
 - [Company of None Starter Kit](https://www.vista.tw/company-of-none-kit): Includes a work inventory sheet, AI employee profile cards and a 90-day plan
 - [The Page You Open Every Morning](https://lab.vista.tw/dashboard/): Fill in seven metrics to see how much time you spend each month assembling reports

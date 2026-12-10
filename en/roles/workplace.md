@@ -39,19 +39,19 @@ Suggested route: Stage 00 → Stage 01 → Stage 02 → Stage 03 → Stage 06
 
 - [AI Delegation Map](https://lab.vista.tw/m/delegate/): Sort work into four quadrants to see what to give AI and what to keep　⭐ | Vista Cheng (鄭緯筌)
 - [AI Work Skills for the Future (Online Mini Course)](https://share.minicoursegenerator.com/yu-jian-wei-lai-de-aigong-zuo-shu-f61ca7): Seven chapters, 18 lessons on bringing AI into your daily workflow　⭐ | Vista Cheng (鄭緯筌)
+- [Has Your AI Workflow Really Gotten Faster This Year?](https://www.vista.tw/blog/ai-workflow-year-end-checkup/): Map your process before picking tools: a year-end AI workflow review with four building blocks and five questions | Vista Cheng (鄭緯筌)
 - [Eighty Slide Decks in Three Months: How I Design Presentations with Claude So Every Slide Stays Editable and Verifiable](https://www.vista.tw/blog/how-i-design-slides-with-claude/): Building HTML slide decks with Claude Code, plus a design system and a review process | Vista Cheng (鄭緯筌)
 - [Let AI Help with Your Year-End Review](https://www.vista.tw/blog/ai-year-end-marketing-review/): How marketers can use AI to analyze the year's reports and stress-test next year's plan | Vista Cheng (鄭緯筌)
 - [Should You Hand This Off?](https://lab.vista.tw/m/handoff/): Use eight signals to decide whether to do it yourself or hand it to people or AI | Vista Cheng (鄭緯筌)
-- [Breaking Through in B2B Marketing with AI](https://slides.vista.tw/b2b-ai-marketing/): How B2B marketing teams can turn AI from personal tricks into a system | Vista Cheng (鄭緯筌)
 
 ## [Stage 06 · Automation and Workflows](../stations/06-automation.md)
 
 - [AI Delegation Map](https://lab.vista.tw/m/delegate/): Sort work into four quadrants to see what to give AI and what to keep　⭐ | Vista Cheng (鄭緯筌)
 - [AI Work Skills for the Future (Online Mini Course)](https://share.minicoursegenerator.com/yu-jian-wei-lai-de-aigong-zuo-shu-f61ca7): Seven chapters, 18 lessons on bringing AI into your daily workflow　⭐ | Vista Cheng (鄭緯筌)
+- [Has Your AI Workflow Really Gotten Faster This Year?](https://www.vista.tw/blog/ai-workflow-year-end-checkup/): Map your process before picking tools: a year-end AI workflow review with four building blocks and five questions | Vista Cheng (鄭緯筌)
 - [Turning AI-Summarized Intelligence into Action](https://www.vista.tw/blog/ai-intel-translation-competitiveness/): Make the industry news AI summarizes for you lead to decisions your team can act on | Vista Cheng (鄭緯筌)
 - [Building an AI Early-Warning System for Brand Reputation](https://www.vista.tw/blog/ai-brand-reputation-early-warning/): Using language models and AI agents to monitor brand sentiment and flag issues early | Vista Cheng (鄭緯筌)
 - [By the Fifth Time You Do It, Turn It Into a Tool](https://www.vista.tw/blog/turn-repeated-work-into-tools/): Turn a task you repeat for the fifth time into a Claude Code skill | Vista Cheng (鄭緯筌)
-- [Should You Hand This Off?](https://lab.vista.tw/m/handoff/): Use eight signals to decide whether to do it yourself or hand it to people or AI | Vista Cheng (鄭緯筌)
 
 ## Related resources from other stages
 

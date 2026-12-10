@@ -8,7 +8,7 @@
 
 - **品牌與社群**：AI好好用、Vibe Coding 實戰社群
 - **適合**：職場工作者、內容創作者、老闆與創業者、教師、研究生與研究者
-- **收錄**：204 項免費資源、11 項付費延伸
+- **收錄**：205 項免費資源、11 項付費延伸
 
 ## 網站
 
@@ -177,6 +177,7 @@
 
 ### [第 06 站｜自動化與工作流程](../stations/06-automation.md)
 
+- [今年，你的 AI 工作流真的有變快嗎？](https://www.vista.tw/blog/ai-workflow-year-end-checkup/)：先畫流程再挑工具，用四個零件與五個問題做 AI 工作流年底盤點
 - [導入智慧預警，強化品牌防護](https://www.vista.tw/blog/ai-brand-reputation-early-warning/)：用語言模型與 AI 代理建立品牌輿情預警
 - [無人公司啟動包](https://www.vista.tw/company-of-none-kit)：含工作盤點表、AI 員工設定卡與九十天計畫
 - [每天早上那一頁](https://lab.vista.tw/dashboard/)：填七個指標，算出每月花多少時間湊報表

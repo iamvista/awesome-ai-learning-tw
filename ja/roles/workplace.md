@@ -39,19 +39,19 @@
 
 - [AI 委任マップ](https://lab.vista.tw/m/delegate/)：仕事を4象限に置き、AI に任せるものと自分で持つものを分ける　⭐｜Vista Cheng（鄭緯筌）
 - [未来を見据えた AI 仕事術（オンラインミニ講座）](https://share.minicoursegenerator.com/yu-jian-wei-lai-de-aigong-zuo-shu-f61ca7)：7章18レッスン。AI を日々の仕事の流れに組み込む　⭐｜Vista Cheng（鄭緯筌）
+- [今年、あなたの AI ワークフローは本当に速くなりましたか？](https://www.vista.tw/blog/ai-workflow-year-end-checkup/)：ツールより先にプロセスを描く：4 つの要素と 5 つの問いで行う AI ワークフローの年末点検｜Vista Cheng（鄭緯筌）
 - [3 か月で 80 本のスライド：Claude でプレゼンをデザインし、どのページも直せて検証できるようにする方法](https://www.vista.tw/blog/how-i-design-slides-with-claude/)：Claude Code で HTML スライドを作り、デザインシステムと検収の流れで品質を保つ方法｜Vista Cheng（鄭緯筌）
 - [年末の振り返りに AI を使う](https://www.vista.tw/blog/ai-year-end-marketing-review/)：マーケターが AI で一年のレポートを分析し、来年の企画をストレステストする｜Vista Cheng（鄭緯筌）
 - [これは任せるべき？ 判定ツール](https://lab.vista.tw/m/handoff/)：8つのサインで、自分でやるか人と AI に任せるかを判断｜Vista Cheng（鄭緯筌）
-- [B2B マーケティングの AI 突破口](https://slides.vista.tw/b2b-ai-marketing/)：B2B チームが AI を個人技からシステムに変える方法｜Vista Cheng（鄭緯筌）
 
 ## [ステージ 06｜自動化とワークフロー](../stations/06-automation.md)
 
 - [AI 委任マップ](https://lab.vista.tw/m/delegate/)：仕事を4象限に置き、AI に任せるものと自分で持つものを分ける　⭐｜Vista Cheng（鄭緯筌）
 - [未来を見据えた AI 仕事術（オンラインミニ講座）](https://share.minicoursegenerator.com/yu-jian-wei-lai-de-aigong-zuo-shu-f61ca7)：7章18レッスン。AI を日々の仕事の流れに組み込む　⭐｜Vista Cheng（鄭緯筌）
+- [今年、あなたの AI ワークフローは本当に速くなりましたか？](https://www.vista.tw/blog/ai-workflow-year-end-checkup/)：ツールより先にプロセスを描く：4 つの要素と 5 つの問いで行う AI ワークフローの年末点検｜Vista Cheng（鄭緯筌）
 - [AI が集めた情報を行動に変える](https://www.vista.tw/blog/ai-intel-translation-competitiveness/)：AI が要約した業界ニュースを、チームが動ける行動に変える｜Vista Cheng（鄭緯筌）
 - [AI による早期警戒でブランドを守る](https://www.vista.tw/blog/ai-brand-reputation-early-warning/)：言語モデルと AI エージェントでブランドの評判を監視し、早めに警告を出す｜Vista Cheng（鄭緯筌）
 - [同じ作業を5回やったら、ツールにする時だ](https://www.vista.tw/blog/turn-repeated-work-into-tools/)：5回目の繰り返し作業を Claude Code のスキルに変える方法｜Vista Cheng（鄭緯筌）
-- [これは任せるべき？ 判定ツール](https://lab.vista.tw/m/handoff/)：8つのサインで、自分でやるか人と AI に任せるかを判断｜Vista Cheng（鄭緯筌）
 
 ## ほかのステージの関連リソース
 

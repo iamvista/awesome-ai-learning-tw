@@ -27,6 +27,7 @@
 ## 文章
 
 - [AI 能力地图：五个等级的完整定义](https://empower.tw/map/)：定义 AI Beginner 到 Leader 五级能力　⭐｜Vista Cheng（郑纬筌）
+- [用脸书帐号就能登录的 Meta Muse 开放台湾了：上班族与社区经营者的上手教学](https://www.vista.tw/blog/meta-muse-ai-agent-taiwan-guide/)：Meta 个人 AI 代理 Muse 的上手步骤、指令写法与权限设置｜Vista Cheng（郑纬筌）
 - [一个人，活成一支团队：我做了一个「AI 人格产生器」，10 分钟帮你设置好多重 AI 分身](https://www.vista.tw/blog/ai-persona-generator-guide/)：用工具设置多重 AI 分身人格｜Vista Cheng（郑纬筌）
 - [别再只收藏 AI 工具：四步骤设计工作流，搭上第二波 AI 红利](https://www.vista.tw/blog/stop-collecting-design-ai-workflow/)：四步骤设计自己的 AI 工作流｜Vista Cheng（郑纬筌）
 - [为什么现在是学习 Claude Code 的最佳时机？](https://www.vista.tw/blog/why-now-best-time-learn-claude-code/)：说明为何现在适合开始学 Claude Code｜Vista Cheng（郑纬筌）

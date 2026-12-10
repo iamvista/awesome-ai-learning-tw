@@ -8,7 +8,7 @@
 
 - **ブランド・コミュニティ**：AI好好用、Vibe Coding 實戰社群
 - **対象**：会社員、コンテンツクリエイター、経営者・起業家、教師、大学院生・研究者
-- **掲載数**：無料リソース 203 件、有料の発展教材 11 件
+- **掲載数**：無料リソース 204 件、有料の発展教材 11 件
 
 ## サイト
 
@@ -229,6 +229,7 @@
 ### [ステージ 08｜AI エージェントと Claude Code](../stations/08-agent.md)
 
 - [Claude Code インストール完全ガイド](https://slides.vista.tw/claude-code-install-guide/)：Claude Code のインストールを一歩ずつ解説。プログラミング知識は不要　⭐
+- [Facebook アカウントでログインできる Meta Muse が台湾で提供開始：会社員と SNS 運用者のための入門ガイド](https://www.vista.tw/blog/meta-muse-ai-agent-taiwan-guide/)：Meta のパーソナル AI エージェント Muse の始め方、指示の書き方、権限の設定
 - [AI に動いてもらう前に、依頼書を書いておく](https://www.vista.tw/blog/brief-ai-agent-before-it-acts/)：AI エージェントに任せる前に、目的・材料・形式を書き出す方法
 - [同じ作業を5回やったら、ツールにする時だ](https://www.vista.tw/blog/turn-repeated-work-into-tools/)：5回目の繰り返し作業を Claude Code のスキルに変える方法
 - [一人会社の次の一歩：社員がいなくてもチームのように回る、AI 無人会社](https://www.vista.tw/blog/ai-unmanned-company/)：朝のレポート担当の執事を例に、無人会社の仕組みを説明

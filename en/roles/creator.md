@@ -58,6 +58,7 @@ These resources are tagged for this role but sit at stages outside the suggested
 ### [Stage 01 · Getting Started: Choosing a Tool and Starting the Conversation](../stations/01-getting-started.md)
 
 - [Complete Claude Code Installation Guide](https://slides.vista.tw/claude-code-install-guide/): Step-by-step Claude Code installation, no programming background needed　⭐ | Vista Cheng (鄭緯筌)
+- [Meta Muse Is Now Available in Taiwan with Your Facebook Account: A Getting-Started Guide for Office Workers and Social Media Managers](https://www.vista.tw/blog/meta-muse-ai-agent-taiwan-guide/): Getting started with Meta's personal AI agent Muse: setup, writing instructions, and permission settings | Vista Cheng (鄭緯筌)
 - [Why Now Is the Best Time to Learn Claude Code](https://www.vista.tw/blog/why-now-best-time-learn-claude-code/): Why now is a good time to start learning Claude Code | Vista Cheng (鄭緯筌)
 - [Vista Cheng YouTube Channel](https://www.youtube.com/@vistacheng): Entry point to Vista's YouTube channel | Vista Cheng (鄭緯筌)
 - [Learning Paths: Three Routes, All Leading to the Summit](https://empower.tw/paths/): Three paths: Builder, Content and Research | Vista Cheng (鄭緯筌)

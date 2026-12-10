@@ -8,7 +8,7 @@ Author and trainer, and maintainer of this map. Teaches office workers, creators
 
 - **Brands and communities**: AI好好用、Vibe Coding 實戰社群
 - **For**: Office workers, content creators, business owners and founders, teachers, graduate students and researchers
-- **Listed**: 203 free resources, 11 paid extras
+- **Listed**: 204 free resources, 11 paid extras
 
 ## Websites
 
@@ -229,6 +229,7 @@ Author and trainer, and maintainer of this map. Teaches office workers, creators
 ### [Stage 08 · AI Agents and Claude Code](../stations/08-agent.md)
 
 - [Complete Claude Code Installation Guide](https://slides.vista.tw/claude-code-install-guide/): Step-by-step Claude Code installation, no programming background needed　⭐
+- [Meta Muse Is Now Available in Taiwan with Your Facebook Account: A Getting-Started Guide for Office Workers and Social Media Managers](https://www.vista.tw/blog/meta-muse-ai-agent-taiwan-guide/): Getting started with Meta's personal AI agent Muse: setup, writing instructions, and permission settings
 - [Before You Let AI Act, Write It a Brief](https://www.vista.tw/blog/brief-ai-agent-before-it-acts/): How to state the goal, materials and format before handing a task to an AI agent
 - [By the Fifth Time You Do It, Turn It Into a Tool](https://www.vista.tw/blog/turn-repeated-work-into-tools/): Turn a task you repeat for the fifth time into a Claude Code skill
 - [The Next Step for One-Person Companies: An AI Company of None That Runs Like a Team](https://www.vista.tw/blog/ai-unmanned-company/): Uses a morning-briefing butler to show how a company of none works

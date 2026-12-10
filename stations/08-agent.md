@@ -38,6 +38,7 @@
 
 ## 文章
 
+- [用臉書帳號就能登入的 Meta Muse 開放臺灣了：上班族與社群經營者的上手教學](https://www.vista.tw/blog/meta-muse-ai-agent-taiwan-guide/)：Meta 個人 AI 代理 Muse 的上手步驟、指令寫法與權限設定｜Vista Cheng（鄭緯筌）
 - [三個月做了八十份簡報：我怎麼用 Claude 設計簡報，讓每一頁都改得動、驗得了](https://www.vista.tw/blog/how-i-design-slides-with-claude/)：用 Claude Code 做 HTML 簡報，加上設計系統與驗收流程｜Vista Cheng（鄭緯筌）
 - [讓 AI 動手之前，先寫好交辦單](https://www.vista.tw/blog/brief-ai-agent-before-it-acts/)：交辦 AI Agent 前，先寫目標、材料、格式的做法｜Vista Cheng（鄭緯筌）
 - [同一件事做到第五次，就該把它變成工具](https://www.vista.tw/blog/turn-repeated-work-into-tools/)：第五次重複做的事，改成 Claude Code skill｜Vista Cheng（鄭緯筌）

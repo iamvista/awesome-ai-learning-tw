@@ -906,5 +906,9 @@
   "xiangge-ai-film-production-sop": {
     "title": "1 カットずつのガチャはやめよう：物語を最後まで撮れる AI ショートフィルム制作 SOP",
     "desc": "カット割り、キャラクターと場面の固定から、粗編集と最終チェックまで"
+  },
+  "post-meta-muse-ai-agent-taiwan-guide": {
+    "title": "Facebook アカウントでログインできる Meta Muse が台湾で提供開始：会社員と SNS 運用者のための入門ガイド",
+    "desc": "Meta のパーソナル AI エージェント Muse の始め方、指示の書き方、権限の設定"
   }
 }

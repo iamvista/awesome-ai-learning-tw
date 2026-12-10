@@ -58,6 +58,7 @@
 ### [第 01 站｜起步：選工具、開始跟 AI 對話](../stations/01-getting-started.md)
 
 - [Claude Code 完全安裝指南](https://slides.vista.tw/claude-code-install-guide/)：一步步教你安裝 Claude Code，不需程式基礎　⭐｜Vista Cheng（鄭緯筌）
+- [用臉書帳號就能登入的 Meta Muse 開放臺灣了：上班族與社群經營者的上手教學](https://www.vista.tw/blog/meta-muse-ai-agent-taiwan-guide/)：Meta 個人 AI 代理 Muse 的上手步驟、指令寫法與權限設定｜Vista Cheng（鄭緯筌）
 - [為什麼現在是學習 Claude Code 的最佳時機？](https://www.vista.tw/blog/why-now-best-time-learn-claude-code/)：說明為何現在適合開始學 Claude Code｜Vista Cheng（鄭緯筌）
 - [Vista Cheng YouTube 頻道](https://www.youtube.com/@vistacheng)：Vista 的 YouTube 頻道入口｜Vista Cheng（鄭緯筌）
 - [學習路徑：三條路線，都通往山頂](https://empower.tw/paths/)：Builder、Content、Research 三條路徑｜Vista Cheng（鄭緯筌）

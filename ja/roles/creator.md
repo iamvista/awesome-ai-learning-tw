@@ -58,6 +58,7 @@
 ### [ステージ 01｜はじめの一歩：ツールを選び、AI と対話を始める](../stations/01-getting-started.md)
 
 - [Claude Code インストール完全ガイド](https://slides.vista.tw/claude-code-install-guide/)：Claude Code のインストールを一歩ずつ解説。プログラミング知識は不要　⭐｜Vista Cheng（鄭緯筌）
+- [Facebook アカウントでログインできる Meta Muse が台湾で提供開始：会社員と SNS 運用者のための入門ガイド](https://www.vista.tw/blog/meta-muse-ai-agent-taiwan-guide/)：Meta のパーソナル AI エージェント Muse の始め方、指示の書き方、権限の設定｜Vista Cheng（鄭緯筌）
 - [なぜ今が Claude Code を学ぶ最良のタイミングなのか？](https://www.vista.tw/blog/why-now-best-time-learn-claude-code/)：今 Claude Code を学び始めるのがよい理由を説明｜Vista Cheng（鄭緯筌）
 - [Vista Cheng YouTube チャンネル](https://www.youtube.com/@vistacheng)：Vista の YouTube チャンネルの入口｜Vista Cheng（鄭緯筌）
 - [学習パス：3つのルート、行き先は同じ山頂](https://empower.tw/paths/)：Builder、Content、Research の3つのパス｜Vista Cheng（鄭緯筌）

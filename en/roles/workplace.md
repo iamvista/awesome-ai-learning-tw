@@ -22,9 +22,9 @@ Suggested route: Stage 00 → Stage 01 → Stage 02 → Stage 03 → Stage 06
 - [Complete Claude Code Installation Guide](https://slides.vista.tw/claude-code-install-guide/): Step-by-step Claude Code installation, no programming background needed　⭐ | Vista Cheng (鄭緯筌)
 - [Google Gemini Notebook for Beginners: It Reads Only What You Give It, and Every Answer Cites the Source](https://slides.vista.tw/gemini-notebook-beginner-guide/): Gemini Notebook for beginners, with answers cited to the original text　⭐ | Vista Cheng (鄭緯筌)
 - [AI Skills Map: Full Definitions of Five Levels](https://empower.tw/map/): Defines five levels, from AI Beginner to Leader　⭐ | Vista Cheng (鄭緯筌)
+- [Meta Muse Is Now Available in Taiwan with Your Facebook Account: A Getting-Started Guide for Office Workers and Social Media Managers](https://www.vista.tw/blog/meta-muse-ai-agent-taiwan-guide/): Getting started with Meta's personal AI agent Muse: setup, writing instructions, and permission settings | Vista Cheng (鄭緯筌)
 - [AI Subscription Declutter Check](https://lab.vista.tw/m/sub-detox/): List your subscriptions and decide which to keep, watch or cut | Vista Cheng (鄭緯筌)
 - [AI Persona Generator](https://lab.vista.tw/persona/): A guided conversation that produces settings for multiple AI personas | Vista Cheng (鄭緯筌)
-- [One Person, Living as a Team: I Built an "AI Persona Generator" That Sets Up Multiple AI Alter Egos in 10 Minutes](https://www.vista.tw/blog/ai-persona-generator-guide/): Using a tool to set up several AI personas | Vista Cheng (鄭緯筌)
 
 ## [Stage 02 · Prompting: Saying Clearly What You Need](../stations/02-prompting.md)
 

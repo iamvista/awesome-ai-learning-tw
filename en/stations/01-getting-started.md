@@ -29,6 +29,7 @@
 ## Articles
 
 - [AI Skills Map: Full Definitions of Five Levels](https://empower.tw/map/): Defines five levels, from AI Beginner to Leader　⭐ | Vista Cheng (鄭緯筌)
+- [Claude Duet Is Now Available in Taiwan with a Claude Subscription: A Getting-Started Guide for Office Workers, Freelancers and Small Business Owners](https://www.vista.tw/blog/claude-duet-ai-agent-taiwan-guide/): Getting started with Claude Duet: setup, usage limits, five parts of a good instruction, permissions, and a comparison with Muse and Dots | Vista Cheng (鄭緯筌)
 - [Meta Muse Is Now Available in Taiwan with Your Facebook Account: A Getting-Started Guide for Office Workers and Social Media Managers](https://www.vista.tw/blog/meta-muse-ai-agent-taiwan-guide/): Getting started with Meta's personal AI agent Muse: setup, writing instructions, and permission settings | Vista Cheng (鄭緯筌) | See also: [Taiwan Muse Learning Map](https://github.com/iamvista/awesome-muse-map-tw)
 - [One Person, Living as a Team: I Built an "AI Persona Generator" That Sets Up Multiple AI Alter Egos in 10 Minutes](https://www.vista.tw/blog/ai-persona-generator-guide/): Using a tool to set up several AI personas | Vista Cheng (鄭緯筌)
 - [Stop Just Collecting AI Tools: Design a Workflow in Four Steps and Catch the Second Wave of AI Gains](https://www.vista.tw/blog/stop-collecting-design-ai-workflow/): Four steps to design your own AI workflow | Vista Cheng (鄭緯筌)

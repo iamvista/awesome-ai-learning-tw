@@ -915,5 +915,9 @@
   "post-ai-workflow-year-end-checkup": {
     "title": "Has Your AI Workflow Really Gotten Faster This Year?",
     "desc": "Map your process before picking tools: a year-end AI workflow review with four building blocks and five questions"
+  },
+  "post-claude-duet-ai-agent-taiwan-guide": {
+    "title": "Claude Duet Is Now Available in Taiwan with a Claude Subscription: A Getting-Started Guide for Office Workers, Freelancers and Small Business Owners",
+    "desc": "Getting started with Claude Duet: setup, usage limits, five parts of a good instruction, permissions, and a comparison with Muse and Dots"
   }
 }

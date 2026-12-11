@@ -42,6 +42,7 @@
 
 ## Articles
 
+- [Claude Duet Is Now Available in Taiwan with a Claude Subscription: A Getting-Started Guide for Office Workers, Freelancers and Small Business Owners](https://www.vista.tw/blog/claude-duet-ai-agent-taiwan-guide/): Getting started with Claude Duet: setup, usage limits, five parts of a good instruction, permissions, and a comparison with Muse and Dots | Vista Cheng (鄭緯筌)
 - [Meta Muse Is Now Available in Taiwan with Your Facebook Account: A Getting-Started Guide for Office Workers and Social Media Managers](https://www.vista.tw/blog/meta-muse-ai-agent-taiwan-guide/): Getting started with Meta's personal AI agent Muse: setup, writing instructions, and permission settings | Vista Cheng (鄭緯筌) | See also: [Taiwan Muse Learning Map](https://github.com/iamvista/awesome-muse-map-tw)
 - [Eighty Slide Decks in Three Months: How I Design Presentations with Claude So Every Slide Stays Editable and Verifiable](https://www.vista.tw/blog/how-i-design-slides-with-claude/): Building HTML slide decks with Claude Code, plus a design system and a review process | Vista Cheng (鄭緯筌)
 - [Before You Let AI Act, Write It a Brief](https://www.vista.tw/blog/brief-ai-agent-before-it-acts/): How to state the goal, materials and format before handing a task to an AI agent | Vista Cheng (鄭緯筌)

@@ -8,7 +8,7 @@
 
 - **品牌與社群**：AI好好用、Vibe Coding 實戰社群
 - **適合**：職場工作者、內容創作者、老闆與創業者、教師、研究生與研究者
-- **收錄**：205 項免費資源、11 項付費延伸
+- **收錄**：206 項免費資源、11 項付費延伸
 
 ## 網站
 
@@ -230,6 +230,7 @@
 ### [第 08 站｜AI Agent 與 Claude Code](../stations/08-agent.md)
 
 - [Claude Code 完全安裝指南](https://slides.vista.tw/claude-code-install-guide/)：一步步教你安裝 Claude Code，不需程式基礎　⭐
+- [訂閱 Claude 就能用的 Claude Duet，現在正式對臺灣開放了：上班族、接案者與小老闆的上手教學](https://www.vista.tw/blog/claude-duet-ai-agent-taiwan-guide/)：Claude Duet 的上手步驟、額度、指令五要素與權限設定，並與 Muse、Dots 比較
 - [用臉書帳號就能登入的 Meta Muse 開放臺灣了：上班族與社群經營者的上手教學](https://www.vista.tw/blog/meta-muse-ai-agent-taiwan-guide/)：Meta 個人 AI 代理 Muse 的上手步驟、指令寫法與權限設定
 - [讓 AI 動手之前，先寫好交辦單](https://www.vista.tw/blog/brief-ai-agent-before-it-acts/)：交辦 AI Agent 前，先寫目標、材料、格式的做法
 - [同一件事做到第五次，就該把它變成工具](https://www.vista.tw/blog/turn-repeated-work-into-tools/)：第五次重複做的事，改成 Claude Code skill

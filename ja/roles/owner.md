@@ -36,12 +36,12 @@ AI が会社のために何をできるかを知りたい人。自分で使う�
 
 ## [ステージ 08｜AI エージェントと Claude Code](../stations/08-agent.md)
 
+- [Claude の有料プランで使える Claude Duet が台湾で正式リリース：会社員、フリーランス、小規模事業者のための入門ガイド](https://www.vista.tw/blog/claude-duet-ai-agent-taiwan-guide/)：Claude Duet の始め方、利用上限、良い指示の五要素、権限設定、Muse・Dots との比較｜Vista Cheng（鄭緯筌）
 - [一人会社の次の一歩：社員がいなくてもチームのように回る、AI 無人会社](https://www.vista.tw/blog/ai-unmanned-company/)：朝のレポート担当の執事を例に、無人会社の仕組みを説明｜Vista Cheng（鄭緯筌）
 - [Agent Use Cases 入門：1,800 件以上の事例から AI Agent のワークフローを見つける](https://blog.es2idea.com/posts/agent-use-cases-guide/)：公開事例を自分のワークフローに作り替え、指標で検収する｜徐享（享哥）
 - [無人会社スタートキット](https://www.vista.tw/company-of-none-kit)：業務の棚卸し表、AI 社員の設定カード、90日計画を収録｜Vista Cheng（鄭緯筌）
 - [Codex の Skill と Plugin は何が違う？個人のワークフローからチームへの引き渡しまで](https://blog.es2idea.com/posts/codex-skills-vs-plugins/)：引き継ぎの場面から Skill、MCP、Plugin の役割分担を説明｜徐享（享哥）
 - [AI 軍団司令官コンソール](https://lab.vista.tw/m/commander/)：指揮方針と委任テンプレートを設定し、4つの制度ファイルをダウンロード｜Vista Cheng（鄭緯筌）
-- [勢い任せのコーディングから、規律あるエージェントエンジニアリングへ：2026年 Vibe Coding 進化ガイド](https://builder.tw/blog/vibe-coding-to-agentic-engineering-2026/)：Agentic Engineering の採用データと事例を整理｜Vista Cheng（鄭緯筌）
 
 ## [ステージ 09｜チームと教育現場への導入](../stations/09-adoption.md)
 

@@ -40,6 +40,7 @@
 
 ## 文章
 
+- [订阅 Claude 就能用的 Claude Duet，现在正式对台湾开放了：上班族、接案者与小老板的上手教学](https://www.vista.tw/blog/claude-duet-ai-agent-taiwan-guide/)：Claude Duet 的上手步骤、额度、指令五要素与权限设置，并与 Muse、Dots 比较｜Vista Cheng（郑纬筌）
 - [用脸书帐号就能登录的 Meta Muse 开放台湾了：上班族与社区经营者的上手教学](https://www.vista.tw/blog/meta-muse-ai-agent-taiwan-guide/)：Meta 个人 AI 代理 Muse 的上手步骤、指令写法与权限设置｜Vista Cheng（郑纬筌）｜延伸阅读：[台湾 Muse 学习资源地图](https://github.com/iamvista/awesome-muse-map-tw)
 - [三个月做了八十份演示文稿：我怎么用 Claude 设计演示文稿，让每一页都改得动、验得了](https://www.vista.tw/blog/how-i-design-slides-with-claude/)：用 Claude Code 做 HTML 演示文稿，加上设计系统与验收流程｜Vista Cheng（郑纬筌）
 - [让 AI 动手之前，先写好交办单](https://www.vista.tw/blog/brief-ai-agent-before-it-acts/)：交办 AI Agent 前，先写目标、材料、格式的做法｜Vista Cheng（郑纬筌）

@@ -6,7 +6,7 @@
 
 > 掲載リソースのほとんどは繁体字中国語です。タイトルと説明は日本語訳です。
 
-全 217 件を種類別に並べています。⭐ は各種類でまず見てほしいものです。有料の講座とハンドブックは [PRODUCTS.md](PRODUCTS.md) にあります。
+全 218 件を種類別に並べています。⭐ は各種類でまず見てほしいものです。有料の講座とハンドブックは [PRODUCTS.md](PRODUCTS.md) にあります。
 
 ## 無料ツール（49）
 
@@ -126,11 +126,12 @@
 | [博士の P は prompt の P ではない：大学院生の判断力を守る戦い](https://deck.researcher.tw/decks/phd-not-prompt/) | 思考の外注のリスクと、3つの外注基準を扱う百枚のスライド | [00](stations/00-boundaries.md) |
 | [AI エージェントを研究の副操縦士に](https://deck.researcher.tw/decks/research-copilot/) | チャットツールとエージェントの違い、副操縦士と代筆の境界 | [08](stations/08-agent.md)、[00](stations/00-boundaries.md) |
 
-## 記事（120）
+## 記事（121）
 
 | リソース | 説明 | ステージ |
 |---|---|---|
 | [AI 能力マップ：5段階のレベル定義](https://empower.tw/map/) ⭐ | AI Beginner から Leader までの5段階の能力を定義 | [01](stations/01-getting-started.md)、[09](stations/09-adoption.md) |
+| [Claude の有料プランで使える Claude Duet が台湾で正式リリース：会社員、フリーランス、小規模事業者のための入門ガイド](https://www.vista.tw/blog/claude-duet-ai-agent-taiwan-guide/) | Claude Duet の始め方、利用上限、良い指示の五要素、権限設定、Muse・Dots との比較 | [08](stations/08-agent.md)、[01](stations/01-getting-started.md) |
 | [今年、あなたの AI ワークフローは本当に速くなりましたか？](https://www.vista.tw/blog/ai-workflow-year-end-checkup/) | ツールより先にプロセスを描く：4 つの要素と 5 つの問いで行う AI ワークフローの年末点検 | [06](stations/06-automation.md)、[03](stations/03-daily-work.md) |
 | [Facebook アカウントでログインできる Meta Muse が台湾で提供開始：会社員と SNS 運用者のための入門ガイド](https://www.vista.tw/blog/meta-muse-ai-agent-taiwan-guide/) | Meta のパーソナル AI エージェント Muse の始め方、指示の書き方、権限の設定 | [08](stations/08-agent.md)、[01](stations/01-getting-started.md) |
 | [3 か月で 80 本のスライド：Claude でプレゼンをデザインし、どのページも直せて検証できるようにする方法](https://www.vista.tw/blog/how-i-design-slides-with-claude/) | Claude Code で HTML スライドを作り、デザインシステムと検収の流れで品質を保つ方法 | [03](stations/03-daily-work.md)、[08](stations/08-agent.md) |

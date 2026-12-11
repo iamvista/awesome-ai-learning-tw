@@ -22,9 +22,9 @@
 - [Claude Code 完全安裝指南](https://slides.vista.tw/claude-code-install-guide/)：一步步教你安裝 Claude Code，不需程式基礎　⭐｜Vista Cheng（鄭緯筌）
 - [Google Gemini Notebook 新手入門：只讀你給的資料，回答都附原文引註](https://slides.vista.tw/gemini-notebook-beginner-guide/)：Gemini Notebook 新手入門，回答附原文引註　⭐｜Vista Cheng（鄭緯筌）
 - [AI 能力地圖：五個等級的完整定義](https://empower.tw/map/)：定義 AI Beginner 到 Leader 五級能力　⭐｜Vista Cheng（鄭緯筌）
+- [訂閱 Claude 就能用的 Claude Duet，現在正式對臺灣開放了：上班族、接案者與小老闆的上手教學](https://www.vista.tw/blog/claude-duet-ai-agent-taiwan-guide/)：Claude Duet 的上手步驟、額度、指令五要素與權限設定，並與 Muse、Dots 比較｜Vista Cheng（鄭緯筌）
 - [用臉書帳號就能登入的 Meta Muse 開放臺灣了：上班族與社群經營者的上手教學](https://www.vista.tw/blog/meta-muse-ai-agent-taiwan-guide/)：Meta 個人 AI 代理 Muse 的上手步驟、指令寫法與權限設定｜Vista Cheng（鄭緯筌）｜延伸閱讀：[臺灣 Muse 學習資源地圖](https://github.com/iamvista/awesome-muse-map-tw)
 - [AI 訂閱斷捨離體檢](https://lab.vista.tw/m/sub-detox/)：盤點訂閱，判出該留用、觀察或砍掉｜Vista Cheng（鄭緯筌）
-- [AI 人格產生器](https://lab.vista.tw/persona/)：對話式導引，產出多重 AI 分身設定｜Vista Cheng（鄭緯筌）
 
 ## [第 02 站｜提問：把需求說清楚](../stations/02-prompting.md)
 

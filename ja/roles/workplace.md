@@ -22,9 +22,9 @@
 - [Claude Code インストール完全ガイド](https://slides.vista.tw/claude-code-install-guide/)：Claude Code のインストールを一歩ずつ解説。プログラミング知識は不要　⭐｜Vista Cheng（鄭緯筌）
 - [Google Gemini Notebook 初心者入門：渡した資料だけを読み、回答には原文の出典が付く](https://slides.vista.tw/gemini-notebook-beginner-guide/)：Gemini Notebook の初心者入門。回答に原文の出典が付く　⭐｜Vista Cheng（鄭緯筌）
 - [AI 能力マップ：5段階のレベル定義](https://empower.tw/map/)：AI Beginner から Leader までの5段階の能力を定義　⭐｜Vista Cheng（鄭緯筌）
+- [Claude の有料プランで使える Claude Duet が台湾で正式リリース：会社員、フリーランス、小規模事業者のための入門ガイド](https://www.vista.tw/blog/claude-duet-ai-agent-taiwan-guide/)：Claude Duet の始め方、利用上限、良い指示の五要素、権限設定、Muse・Dots との比較｜Vista Cheng（鄭緯筌）
 - [Facebook アカウントでログインできる Meta Muse が台湾で提供開始：会社員と SNS 運用者のための入門ガイド](https://www.vista.tw/blog/meta-muse-ai-agent-taiwan-guide/)：Meta のパーソナル AI エージェント Muse の始め方、指示の書き方、権限の設定｜Vista Cheng（鄭緯筌）｜関連：[台湾 Muse 学習リソースマップ](https://github.com/iamvista/awesome-muse-map-tw)
 - [AI サブスク断捨離チェック](https://lab.vista.tw/m/sub-detox/)：契約を棚卸しし、継続・様子見・解約を判定｜Vista Cheng（鄭緯筌）
-- [AI ペルソナジェネレーター](https://lab.vista.tw/persona/)：対話形式で、複数の AI 分身の設定を作成｜Vista Cheng（鄭緯筌）
 
 ## [ステージ 02｜質問の仕方：求めることをはっきり伝える](../stations/02-prompting.md)
 

@@ -915,5 +915,9 @@
   "post-ai-workflow-year-end-checkup": {
     "title": "今年、あなたの AI ワークフローは本当に速くなりましたか？",
     "desc": "ツールより先にプロセスを描く：4 つの要素と 5 つの問いで行う AI ワークフローの年末点検"
+  },
+  "post-claude-duet-ai-agent-taiwan-guide": {
+    "title": "Claude の有料プランで使える Claude Duet が台湾で正式リリース：会社員、フリーランス、小規模事業者のための入門ガイド",
+    "desc": "Claude Duet の始め方、利用上限、良い指示の五要素、権限設定、Muse・Dots との比較"
   }
 }

@@ -59,6 +59,24 @@
     }
   },
   {
+    "id": "post-claude-duet-ai-agent-taiwan-guide",
+    "title": "訂閱 Claude 就能用的 Claude Duet，現在正式對臺灣開放了：上班族、接案者與小老闆的上手教學",
+    "url": "https://www.vista.tw/blog/claude-duet-ai-agent-taiwan-guide/",
+    "type": "article",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "08",
+      "01"
+    ],
+    "roles": [
+      "workplace",
+      "owner"
+    ],
+    "desc": "Claude Duet 的上手步驟、額度、指令五要素與權限設定，並與 Muse、Dots 比較",
+    "date": "2026-12-11"
+  },
+  {
     "id": "post-brief-ai-agent-before-it-acts",
     "title": "讓 AI 動手之前，先寫好交辦單",
     "url": "https://www.vista.tw/blog/brief-ai-agent-before-it-acts/",

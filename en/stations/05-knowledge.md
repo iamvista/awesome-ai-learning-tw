@@ -36,6 +36,7 @@
 
 ## Articles
 
+- [How I Let Muse Collect Journal Articles for Me Every Day and File Them in Obsidian](https://researcher.tw/articles/daily-academic-papers-obsidian/): Muse collects 5 journal papers a day, checks the bibliographic details, fills ten fixed fields and saves them to Obsidian; every Sunday pick 2 to 3 for close reading. Includes selection rules, folder layout and a prompt template. | Vista Cheng (鄭緯筌)
 - [Turning AI-Summarized Intelligence into Action](https://www.vista.tw/blog/ai-intel-translation-competitiveness/): Make the industry news AI summarizes for you lead to decisions your team can act on | Vista Cheng (鄭緯筌)
 - [A Good AI Teacher Doesn't Rush to Give Answers](https://www.vista.tw/blog/good-ai-teacher-no-rush-answers/): Let AI guide instead of answer, and use it to break down keywords for literature search | Vista Cheng (鄭緯筌)
 - [Digital Assets for Knowledge Workers: I Built a Slide Library and a Tool Lab with AI](https://www.vista.tw/blog/knowledge-worker-digital-assets/): Using AI to turn slides and tools into long-term digital assets | Vista Cheng (鄭緯筌)

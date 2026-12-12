@@ -30,12 +30,12 @@ AI で授業準備や教材づくりをし、学生には責任ある AI の使�
 
 ## [ステージ 05｜学習とナレッジ管理](../stations/05-knowledge.md)
 
+- [AI アシスタント Muse に毎日学術論文を集めてもらい、Obsidian に保存する方法](https://researcher.tw/articles/daily-academic-papers-obsidian/)：Muse が毎日 5 本の論文を集め、書誌情報を確認し、10 項目を埋めて Obsidian に保存。日曜に 2〜3 本を精読する。選定ルール、フォルダ構成、プロンプトテンプレート付き。｜Vista Cheng（鄭緯筌）
 - [よい AI 教師は、答えを急がない](https://www.vista.tw/blog/good-ai-teacher-no-rush-answers/)：答えを出させるのではなく導いてもらい、キーワード分解で文献を探す｜Vista Cheng（鄭緯筌）
 - [ナレッジワーカーのデジタル資産：AI でスライド庫とツール実験室を作った](https://www.vista.tw/blog/knowledge-worker-digital-assets/)：AI でスライドとツールを長期のデジタル資産に育てる｜Vista Cheng（鄭緯筌）
 - [AI はあなたを愚かにしないが、強くもしない：脳を守る AI 学習法](https://www.vista.tw/blog/ai-learning-not-making-you-dumb/)：認知の丸投げを避ける、脳を守る AI 学習法｜Vista Cheng（鄭緯筌）
 - [講師のデジタル資産管理術：AI で授業の経験を、複利で育つ仕組みにする](https://www.vista.tw/blog/turn-teaching-into-long-term-assets-with-ai/)：講師が AI で授業の経験を整理し、長期の資産にする｜Vista Cheng（鄭緯筌）
 - [AI ツールで講演内容を素早く要約・整理する方法](https://www.vista.tw/blog/how-to-use-ai-tools-to/)：AI ツールで講演の内容を要約し、整理する方法｜Vista Cheng（鄭緯筌）
-- [Gemini Notebook 学術活用ガイド：文献を、追加で質問できる資料集にする](https://deck.researcher.tw/decks/gemini-notebook-research-guide/)：ノートの分け方、アップロードしてはいけない資料、5つの使い方｜Vista Cheng（鄭緯筌）
 
 ## [ステージ 09｜チームと教育現場への導入](../stations/09-adoption.md)
 

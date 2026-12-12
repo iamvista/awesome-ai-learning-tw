@@ -8,7 +8,7 @@
 
 - **品牌与社区**：AI好好用、Vibe Coding 实战社区
 - **适合**：职场工作者、内容创作者、老板与创业者、教师、研究生与研究者
-- **收录**：207 项免费资源、11 项付费延伸
+- **收录**：208 项免费资源、11 项付费延伸
 
 ## 网站
 
@@ -153,6 +153,7 @@
 ### [第 05 站｜学习与知识管理](../stations/05-knowledge.md)
 
 - [Google Gemini Notebook 新手入门：只读你给的数据，回答都附原文引注](https://slides.vista.tw/gemini-notebook-beginner-guide/)：Gemini Notebook 新手入门，回答附原文引注　⭐
+- [我如何让 Muse 每天帮我搜集期刊文献，并收进 Obsidian](https://researcher.tw/articles/daily-academic-papers-obsidian/)：让 Muse 每天搜集 5 篇期刊论文、核对书目信息、填好十个固定字段存进 Obsidian，周日再挑 2 到 3 篇精读，附筛选规则、文件夹结构与提示词范本
 - [AI 情报转译，扩大竞争力](https://www.vista.tw/blog/ai-intel-translation-competitiveness/)：把 AI 摘要的产业情报转成团队能用的行动
 - [好的 AI 老师，不急着给答案](https://www.vista.tw/blog/good-ai-teacher-no-rush-answers/)：让 AI 引导而非直接给答案，用它拆关键字找文献
 - [灵感存折](https://lab.vista.tw/m/vault/)：收集灵感碎片并自动分类，写作时再提领

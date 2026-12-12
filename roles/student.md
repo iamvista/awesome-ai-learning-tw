@@ -28,11 +28,11 @@
 ## [第 05 站｜學習與知識管理](../stations/05-knowledge.md)
 
 - [Google Gemini Notebook 新手入門：只讀你給的資料，回答都附原文引註](https://slides.vista.tw/gemini-notebook-beginner-guide/)：Gemini Notebook 新手入門，回答附原文引註　⭐｜Vista Cheng（鄭緯筌）
+- [我如何讓 Muse 每天幫我搜集期刊文獻，並收進 Obsidian](https://researcher.tw/articles/daily-academic-papers-obsidian/)：讓 Muse 每天搜集 5 篇期刊論文、核對書目資訊、填好十個固定欄位存進 Obsidian，週日再挑 2 到 3 篇精讀，附篩選規則、資料夾結構與提示詞範本｜Vista Cheng（鄭緯筌）
 - [好的 AI 老師，不急著給答案](https://www.vista.tw/blog/good-ai-teacher-no-rush-answers/)：讓 AI 引導而非直接給答案，用它拆關鍵字找文獻｜Vista Cheng（鄭緯筌）
 - [輸出筆記器](https://lab.vista.tw/m/output-note/)：用輸出筆記四步，把讀過的書轉成行動｜Vista Cheng（鄭緯筌）
 - [video-notes：YouTube 影片轉重點筆記與逐字稿](https://github.com/iamvista/video-notes)：Claude Code skill，影片轉重點與逐字稿｜Vista Cheng（鄭緯筌）
 - [YouTube 逐字稿總是又髒又重複？我用一個早上做了一個乾淨的開源小工具 video-notes](https://www.vista.tw/blog/clean-youtube-transcript-tool/)：Vibe Coding 做乾淨的 YouTube 逐字稿工具｜Vista Cheng（鄭緯筌）
-- [第二大腦的下一步：替 Obsidian 與 Anytype 裝上 MCP](https://www.vista.tw/blog/mcp-second-brain-obsidian-anytype/)：替 Obsidian 與 Anytype 裝上 MCP｜Vista Cheng（鄭緯筌）
 
 ## [第 07 站｜用 AI 做出小工具（Vibe Coding）](../stations/07-vibe-coding.md)
 

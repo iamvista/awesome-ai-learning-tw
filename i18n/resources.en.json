@@ -923,5 +923,9 @@
   "post-ai-assistant-wave-impact": {
     "title": "When Every AI Company Hands You an Assistant: Six Impacts of the 2026 Wave of AI Assistants",
     "desc": "A 2026 timeline of AI assistant launches and six impacts, from delegation and personal data to hijacked agents and platform lock-in, plus three things to do now"
+  },
+  "researcher-daily-academic-papers-obsidian": {
+    "title": "How I Let Muse Collect Journal Articles for Me Every Day and File Them in Obsidian",
+    "desc": "Muse collects 5 journal papers a day, checks the bibliographic details, fills ten fixed fields and saves them to Obsidian; every Sunday pick 2 to 3 for close reading. Includes selection rules, folder layout and a prompt template."
   }
 }

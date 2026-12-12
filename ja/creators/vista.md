@@ -8,7 +8,7 @@
 
 - **ブランド・コミュニティ**：AI好好用、Vibe Coding 實戰社群
 - **対象**：会社員、コンテンツクリエイター、経営者・起業家、教師、大学院生・研究者
-- **掲載数**：無料リソース 207 件、有料の発展教材 11 件
+- **掲載数**：無料リソース 208 件、有料の発展教材 11 件
 
 ## サイト
 
@@ -153,6 +153,7 @@
 ### [ステージ 05｜学習とナレッジ管理](../stations/05-knowledge.md)
 
 - [Google Gemini Notebook 初心者入門：渡した資料だけを読み、回答には原文の出典が付く](https://slides.vista.tw/gemini-notebook-beginner-guide/)：Gemini Notebook の初心者入門。回答に原文の出典が付く　⭐
+- [AI アシスタント Muse に毎日学術論文を集めてもらい、Obsidian に保存する方法](https://researcher.tw/articles/daily-academic-papers-obsidian/)：Muse が毎日 5 本の論文を集め、書誌情報を確認し、10 項目を埋めて Obsidian に保存。日曜に 2〜3 本を精読する。選定ルール、フォルダ構成、プロンプトテンプレート付き。
 - [AI が集めた情報を行動に変える](https://www.vista.tw/blog/ai-intel-translation-competitiveness/)：AI が要約した業界ニュースを、チームが動ける行動に変える
 - [よい AI 教師は、答えを急がない](https://www.vista.tw/blog/good-ai-teacher-no-rush-answers/)：答えを出させるのではなく導いてもらい、キーワード分解で文献を探す
 - [ひらめき貯金帳](https://lab.vista.tw/m/vault/)：ひらめきの断片を集めて自動で分類し、執筆時に引き出す

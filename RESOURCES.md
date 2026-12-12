@@ -4,7 +4,7 @@
 
 [回到總覽](README.md)
 
-共 219 項，依類型排列。⭐ 是各類型裡建議先看的項目。付費課程與手冊另列在 [PRODUCTS.md](PRODUCTS.md)。
+共 220 項，依類型排列。⭐ 是各類型裡建議先看的項目。付費課程與手冊另列在 [PRODUCTS.md](PRODUCTS.md)。
 
 ## 免費工具（49）
 
@@ -124,12 +124,13 @@
 | [博士的 P 不是 prompt：研究生的判斷力保衛戰](https://deck.researcher.tw/decks/phd-not-prompt/) | 談思考外包的風險與三個外包判準的百頁簡報 | [00](stations/00-boundaries.md) |
 | [讓 AI Agent 當你的研究副駕駛](https://deck.researcher.tw/decks/research-copilot/) | 聊天工具與 Agent 的差別、副駕駛與代寫的界線 | [08](stations/08-agent.md)、[00](stations/00-boundaries.md) |
 
-## 文章（122）
+## 文章（123）
 
 | 資源 | 說明 | 站別 |
 |---|---|---|
 | [AI 能力地圖：五個等級的完整定義](https://empower.tw/map/) ⭐ | 定義 AI Beginner 到 Leader 五級能力 | [01](stations/01-getting-started.md)、[09](stations/09-adoption.md) |
 | [當每家 AI 公司都發給你一個助理：2026 年 AI 助理開放潮帶來的六個衝擊](https://www.vista.tw/blog/ai-assistant-wave-impact/) | 整理 2026 年 AI 助理上線時間軸，拆解委派、個資、代理人被駭、平臺鎖定等六個衝擊，附三件現在就能做的事 | [08](stations/08-agent.md)、[00](stations/00-boundaries.md) |
+| [我如何讓 Muse 每天幫我搜集期刊文獻，並收進 Obsidian](https://researcher.tw/articles/daily-academic-papers-obsidian/) | 讓 Muse 每天搜集 5 篇期刊論文、核對書目資訊、填好十個固定欄位存進 Obsidian，週日再挑 2 到 3 篇精讀，附篩選規則、資料夾結構與提示詞範本 | [05](stations/05-knowledge.md)、[08](stations/08-agent.md) |
 | [訂閱 Claude 就能用的 Claude Duet，現在正式對臺灣開放了：上班族、接案者與小老闆的上手教學](https://www.vista.tw/blog/claude-duet-ai-agent-taiwan-guide/) | Claude Duet 的上手步驟、額度、指令五要素與權限設定，並與 Muse、Dots 比較 | [08](stations/08-agent.md)、[01](stations/01-getting-started.md) |
 | [今年，你的 AI 工作流真的有變快嗎？](https://www.vista.tw/blog/ai-workflow-year-end-checkup/) | 先畫流程再挑工具，用四個零件與五個問題做 AI 工作流年底盤點 | [06](stations/06-automation.md)、[03](stations/03-daily-work.md) |
 | [用臉書帳號就能登入的 Meta Muse 開放臺灣了：上班族與社群經營者的上手教學](https://www.vista.tw/blog/meta-muse-ai-agent-taiwan-guide/) | Meta 個人 AI 代理 Muse 的上手步驟、指令寫法與權限設定 | [08](stations/08-agent.md)、[01](stations/01-getting-started.md) |

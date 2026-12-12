@@ -8,7 +8,7 @@
 
 - **品牌與社群**：AI好好用、Vibe Coding 實戰社群
 - **適合**：職場工作者、內容創作者、老闆與創業者、教師、研究生與研究者
-- **收錄**：207 項免費資源、11 項付費延伸
+- **收錄**：208 項免費資源、11 項付費延伸
 
 ## 網站
 
@@ -153,6 +153,7 @@
 ### [第 05 站｜學習與知識管理](../stations/05-knowledge.md)
 
 - [Google Gemini Notebook 新手入門：只讀你給的資料，回答都附原文引註](https://slides.vista.tw/gemini-notebook-beginner-guide/)：Gemini Notebook 新手入門，回答附原文引註　⭐
+- [我如何讓 Muse 每天幫我搜集期刊文獻，並收進 Obsidian](https://researcher.tw/articles/daily-academic-papers-obsidian/)：讓 Muse 每天搜集 5 篇期刊論文、核對書目資訊、填好十個固定欄位存進 Obsidian，週日再挑 2 到 3 篇精讀，附篩選規則、資料夾結構與提示詞範本
 - [AI 情報轉譯，擴大競爭力](https://www.vista.tw/blog/ai-intel-translation-competitiveness/)：把 AI 摘要的產業情報轉成團隊能用的行動
 - [好的 AI 老師，不急著給答案](https://www.vista.tw/blog/good-ai-teacher-no-rush-answers/)：讓 AI 引導而非直接給答案，用它拆關鍵字找文獻
 - [靈感存摺](https://lab.vista.tw/m/vault/)：收集靈感碎片並自動分類，寫作時再提領

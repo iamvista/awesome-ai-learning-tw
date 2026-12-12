@@ -43,6 +43,7 @@
 ## 記事
 
 - [どの AI 企業もアシスタントを配る時代に：2026 年の AI アシスタント開放ラッシュがもたらす 6 つの衝撃](https://www.vista.tw/blog/ai-assistant-wave-impact/)：2026 年の AI アシスタント公開タイムラインと、委任、個人データ、乗っ取られる代理人、プラットフォームの囲い込みなど 6 つの衝撃。今すぐできる 3 つのことつき｜Vista Cheng（鄭緯筌）
+- [AI アシスタント Muse に毎日学術論文を集めてもらい、Obsidian に保存する方法](https://researcher.tw/articles/daily-academic-papers-obsidian/)：Muse が毎日 5 本の論文を集め、書誌情報を確認し、10 項目を埋めて Obsidian に保存。日曜に 2〜3 本を精読する。選定ルール、フォルダ構成、プロンプトテンプレート付き。｜Vista Cheng（鄭緯筌）
 - [Claude の有料プランで使える Claude Duet が台湾で正式リリース：会社員、フリーランス、小規模事業者のための入門ガイド](https://www.vista.tw/blog/claude-duet-ai-agent-taiwan-guide/)：Claude Duet の始め方、利用上限、良い指示の五要素、権限設定、Muse・Dots との比較｜Vista Cheng（鄭緯筌）
 - [Facebook アカウントでログインできる Meta Muse が台湾で提供開始：会社員と SNS 運用者のための入門ガイド](https://www.vista.tw/blog/meta-muse-ai-agent-taiwan-guide/)：Meta のパーソナル AI エージェント Muse の始め方、指示の書き方、権限の設定｜Vista Cheng（鄭緯筌）｜関連：[台湾 Muse 学習リソースマップ](https://github.com/iamvista/awesome-muse-map-tw)
 - [3 か月で 80 本のスライド：Claude でプレゼンをデザインし、どのページも直せて検証できるようにする方法](https://www.vista.tw/blog/how-i-design-slides-with-claude/)：Claude Code で HTML スライドを作り、デザインシステムと検収の流れで品質を保つ方法｜Vista Cheng（鄭緯筌）

@@ -30,12 +30,12 @@
 
 ## [第 05 站｜學習與知識管理](../stations/05-knowledge.md)
 
+- [我如何讓 Muse 每天幫我搜集期刊文獻，並收進 Obsidian](https://researcher.tw/articles/daily-academic-papers-obsidian/)：讓 Muse 每天搜集 5 篇期刊論文、核對書目資訊、填好十個固定欄位存進 Obsidian，週日再挑 2 到 3 篇精讀，附篩選規則、資料夾結構與提示詞範本｜Vista Cheng（鄭緯筌）
 - [好的 AI 老師，不急著給答案](https://www.vista.tw/blog/good-ai-teacher-no-rush-answers/)：讓 AI 引導而非直接給答案，用它拆關鍵字找文獻｜Vista Cheng（鄭緯筌）
 - [知識工作者的數位資產：我用 AI 蓋了一座簡報庫與一間工具實驗室](https://www.vista.tw/blog/knowledge-worker-digital-assets/)：用 AI 把簡報與工具累積成長期數位資產｜Vista Cheng（鄭緯筌）
 - [AI 不會讓你變笨，但也不會把你變強：談護腦的 AI 學習法](https://www.vista.tw/blog/ai-learning-not-making-you-dumb/)：避免認知卸載的護腦 AI 學習法｜Vista Cheng（鄭緯筌）
 - [講師的數位資產管理術：用 AI 把授課經驗變成可複利的系統](https://www.vista.tw/blog/turn-teaching-into-long-term-assets-with-ai/)：講師用 AI 整理授課經驗成長期資產｜Vista Cheng（鄭緯筌）
 - [如何運用 AI 工具快速摘要、整理講座內容](https://www.vista.tw/blog/how-to-use-ai-tools-to/)：用 AI 工具摘要與整理講座內容｜Vista Cheng（鄭緯筌）
-- [Gemini Notebook 學術用法指南：把文獻變成能追問的語料庫](https://deck.researcher.tw/decks/gemini-notebook-research-guide/)：筆記本怎麼切、哪些資料不能上傳與五種用法｜Vista Cheng（鄭緯筌）
 
 ## [第 09 站｜導入團隊與教學現場](../stations/09-adoption.md)
 

@@ -30,12 +30,12 @@ Suggested route: Stage 00 → Stage 02 → Stage 03 → Stage 05 → Stage 09
 
 ## [Stage 05 · Learning and Knowledge Management](../stations/05-knowledge.md)
 
+- [How I Let Muse Collect Journal Articles for Me Every Day and File Them in Obsidian](https://researcher.tw/articles/daily-academic-papers-obsidian/): Muse collects 5 journal papers a day, checks the bibliographic details, fills ten fixed fields and saves them to Obsidian; every Sunday pick 2 to 3 for close reading. Includes selection rules, folder layout and a prompt template. | Vista Cheng (鄭緯筌)
 - [A Good AI Teacher Doesn't Rush to Give Answers](https://www.vista.tw/blog/good-ai-teacher-no-rush-answers/): Let AI guide instead of answer, and use it to break down keywords for literature search | Vista Cheng (鄭緯筌)
 - [Digital Assets for Knowledge Workers: I Built a Slide Library and a Tool Lab with AI](https://www.vista.tw/blog/knowledge-worker-digital-assets/): Using AI to turn slides and tools into long-term digital assets | Vista Cheng (鄭緯筌)
 - [AI Won't Make You Dumber, but It Won't Make You Stronger: A Brain-Protecting Way to Learn with AI](https://www.vista.tw/blog/ai-learning-not-making-you-dumb/): A way to learn with AI that avoids cognitive offloading | Vista Cheng (鄭緯筌)
 - [Digital Asset Management for Trainers: Use AI to Turn Teaching Experience into a Compounding System](https://www.vista.tw/blog/turn-teaching-into-long-term-assets-with-ai/): Trainers use AI to turn teaching experience into long-term assets | Vista Cheng (鄭緯筌)
 - [How to Use AI Tools to Quickly Summarize and Organize Lecture Content](https://www.vista.tw/blog/how-to-use-ai-tools-to/): Using AI tools to summarize and organize lectures | Vista Cheng (鄭緯筌)
-- [Gemini Notebook for Academic Use: Turn Literature into a Corpus You Can Question](https://deck.researcher.tw/decks/gemini-notebook-research-guide/): How to split notebooks, what not to upload, and five uses | Vista Cheng (鄭緯筌)
 
 ## [Stage 09 · Bringing AI to Teams and Classrooms](../stations/09-adoption.md)
 

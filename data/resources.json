@@ -3908,5 +3908,23 @@
     ],
     "desc": "整理 2026 年 AI 助理上線時間軸，拆解委派、個資、代理人被駭、平臺鎖定等六個衝擊，附三件現在就能做的事",
     "date": "2026-12-12"
+  },
+  {
+    "id": "researcher-daily-academic-papers-obsidian",
+    "title": "我如何讓 Muse 每天幫我搜集期刊文獻，並收進 Obsidian",
+    "url": "https://researcher.tw/articles/daily-academic-papers-obsidian/",
+    "type": "article",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "05",
+      "08"
+    ],
+    "roles": [
+      "student",
+      "teacher"
+    ],
+    "desc": "讓 Muse 每天搜集 5 篇期刊論文、核對書目資訊、填好十個固定欄位存進 Obsidian，週日再挑 2 到 3 篇精讀，附篩選規則、資料夾結構與提示詞範本",
+    "date": "2026-12-12"
   }
 ]

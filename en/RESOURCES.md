@@ -6,7 +6,7 @@
 
 > Almost every resource listed here is in Traditional Chinese. Titles and descriptions are translated.
 
-218 resources, grouped by type. ⭐ marks where to start in each group. Paid courses and handbooks are listed in [PRODUCTS.md](PRODUCTS.md).
+219 resources, grouped by type. ⭐ marks where to start in each group. Paid courses and handbooks are listed in [PRODUCTS.md](PRODUCTS.md).
 
 ## Free tools (49)
 
@@ -126,11 +126,12 @@
 | [The P in PhD Is Not Prompt: Defending Graduate Students' Judgment](https://deck.researcher.tw/decks/phd-not-prompt/) | A 100-page deck on the risks of outsourcing thinking and three criteria for outsourcing | [00](stations/00-boundaries.md) |
 | [Let an AI Agent Be Your Research Copilot](https://deck.researcher.tw/decks/research-copilot/) | Chat tools versus agents, and the line between a copilot and ghostwriting | [08](stations/08-agent.md), [00](stations/00-boundaries.md) |
 
-## Articles (121)
+## Articles (122)
 
 | Resource | Description | Stage |
 |---|---|---|
 | [AI Skills Map: Full Definitions of Five Levels](https://empower.tw/map/) ⭐ | Defines five levels, from AI Beginner to Leader | [01](stations/01-getting-started.md), [09](stations/09-adoption.md) |
+| [When Every AI Company Hands You an Assistant: Six Impacts of the 2026 Wave of AI Assistants](https://www.vista.tw/blog/ai-assistant-wave-impact/) | A 2026 timeline of AI assistant launches and six impacts, from delegation and personal data to hijacked agents and platform lock-in, plus three things to do now | [08](stations/08-agent.md), [00](stations/00-boundaries.md) |
 | [Claude Duet Is Now Available in Taiwan with a Claude Subscription: A Getting-Started Guide for Office Workers, Freelancers and Small Business Owners](https://www.vista.tw/blog/claude-duet-ai-agent-taiwan-guide/) | Getting started with Claude Duet: setup, usage limits, five parts of a good instruction, permissions, and a comparison with Muse and Dots | [08](stations/08-agent.md), [01](stations/01-getting-started.md) |
 | [Has Your AI Workflow Really Gotten Faster This Year?](https://www.vista.tw/blog/ai-workflow-year-end-checkup/) | Map your process before picking tools: a year-end AI workflow review with four building blocks and five questions | [06](stations/06-automation.md), [03](stations/03-daily-work.md) |
 | [Meta Muse Is Now Available in Taiwan with Your Facebook Account: A Getting-Started Guide for Office Workers and Social Media Managers](https://www.vista.tw/blog/meta-muse-ai-agent-taiwan-guide/) | Getting started with Meta's personal AI agent Muse: setup, writing instructions, and permission settings | [08](stations/08-agent.md), [01](stations/01-getting-started.md) |

@@ -11,11 +11,11 @@ Suggested route: Stage 00 → Stage 01 → Stage 02 → Stage 03 → Stage 06
 ## [Stage 00 · Prerequisites: AI's Limits, Privacy and Fact-Checking](../stations/00-boundaries.md)
 
 - [Forwarded Message Fact-Checker](https://lab.vista.tw/factcheck/): Trace the source of a forwarded message using the SIFT method　⭐ | Vista Cheng (鄭緯筌)
+- [When Every AI Company Hands You an Assistant: Six Impacts of the 2026 Wave of AI Assistants](https://www.vista.tw/blog/ai-assistant-wave-impact/): A 2026 timeline of AI assistant launches and six impacts, from delegation and personal data to hijacked agents and platform lock-in, plus three things to do now | Vista Cheng (鄭緯筌)
 - [A Chatbot Is Not a Separate Legal Entity: Air Canada Went to Court over C$650 and Lost a Far Costlier Argument](https://inno.tw/teardowns/air-canada-chatbot-is-not-a-separate-entity/): Reading the tribunal decision on who is liable when an AI customer service bot gets it wrong | Vista Cheng (鄭緯筌)
 - [Real AI Transformation Isn't Buying Tools, It's Rewriting Who Decides](https://inno.tw/teardowns/ai-transformation-rewrite-decision-rights/): Three cases on how decision rights shift when adopting AI | Vista Cheng (鄭緯筌)
 - [How Many of the References AI Gave You Did You Actually Open?](https://www.vista.tw/blog/ai-fake-references-check/): How to check whether the references AI gives you really exist | Vista Cheng (鄭緯筌)
 - [Certificates Lose Value, Judgment Gains It: Four Key Reports on the AI Era for Professionals](https://founders.tw/articles/ai-labor-divide-2026/): Four 2026 reports on AI's impact on professional work | Vista Cheng (鄭緯筌)
-- [Klarna Didn't Lay Off 700 People for AI: A Misreported Story and Its Real Lesson](https://inno.tw/teardowns/klarna-ai-boomerang/): Fact-checks the Klarna case, a reference for companies assessing AI adoption | Vista Cheng (鄭緯筌)
 
 ## [Stage 01 · Getting Started: Choosing a Tool and Starting the Conversation](../stations/01-getting-started.md)
 

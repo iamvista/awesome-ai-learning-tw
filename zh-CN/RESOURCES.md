@@ -4,7 +4,7 @@
 
 [回到总览](README.md)
 
-共 218 项，依类型排列。⭐ 是各类型里建议先看的项目。付费课程与手册另列在 [PRODUCTS.md](PRODUCTS.md)。
+共 219 项，依类型排列。⭐ 是各类型里建议先看的项目。付费课程与手册另列在 [PRODUCTS.md](PRODUCTS.md)。
 
 ## 免费工具（49）
 
@@ -124,11 +124,12 @@
 | [博士的 P 不是 prompt：研究生的判断力保卫战](https://deck.researcher.tw/decks/phd-not-prompt/) | 谈思考外包的风险与三个外包判准的百页演示文稿 | [00](stations/00-boundaries.md) |
 | [让 AI Agent 当你的研究副驾驶](https://deck.researcher.tw/decks/research-copilot/) | 聊天工具与 Agent 的差别、副驾驶与代写的界线 | [08](stations/08-agent.md)、[00](stations/00-boundaries.md) |
 
-## 文章（121）
+## 文章（122）
 
 | 资源 | 说明 | 站别 |
 |---|---|---|
 | [AI 能力地图：五个等级的完整定义](https://empower.tw/map/) ⭐ | 定义 AI Beginner 到 Leader 五级能力 | [01](stations/01-getting-started.md)、[09](stations/09-adoption.md) |
+| [当每家 AI 公司都发给你一个助理：2026 年 AI 助理开放潮带来的六个冲击](https://www.vista.tw/blog/ai-assistant-wave-impact/) | 整理 2026 年 AI 助理上线时间轴，拆解委派、个资、代理人被骇、平台锁定等六个冲击，附三件现在就能做的事 | [08](stations/08-agent.md)、[00](stations/00-boundaries.md) |
 | [订阅 Claude 就能用的 Claude Duet，现在正式对台湾开放了：上班族、接案者与小老板的上手教学](https://www.vista.tw/blog/claude-duet-ai-agent-taiwan-guide/) | Claude Duet 的上手步骤、额度、指令五要素与权限设置，并与 Muse、Dots 比较 | [08](stations/08-agent.md)、[01](stations/01-getting-started.md) |
 | [今年，你的 AI 工作流真的有变快吗？](https://www.vista.tw/blog/ai-workflow-year-end-checkup/) | 先画流程再挑工具，用四个零件与五个问题做 AI 工作流年底盘点 | [06](stations/06-automation.md)、[03](stations/03-daily-work.md) |
 | [用脸书帐号就能登录的 Meta Muse 开放台湾了：上班族与社区经营者的上手教学](https://www.vista.tw/blog/meta-muse-ai-agent-taiwan-guide/) | Meta 个人 AI 代理 Muse 的上手步骤、指令写法与权限设置 | [08](stations/08-agent.md)、[01](stations/01-getting-started.md) |

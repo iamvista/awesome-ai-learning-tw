@@ -11,6 +11,7 @@
 ## [ステージ 00｜準備：AI の限界・プライバシー・事実確認](../stations/00-boundaries.md)
 
 - [転送情報ファクトチェッカー](https://lab.vista.tw/factcheck/)：SIFT の検証法で、転送された情報の出どころを追う　⭐｜Vista Cheng（鄭緯筌）
+- [どの AI 企業もアシスタントを配る時代に：2026 年の AI アシスタント開放ラッシュがもたらす 6 つの衝撃](https://www.vista.tw/blog/ai-assistant-wave-impact/)：2026 年の AI アシスタント公開タイムラインと、委任、個人データ、乗っ取られる代理人、プラットフォームの囲い込みなど 6 つの衝撃。今すぐできる 3 つのことつき｜Vista Cheng（鄭緯筌）
 - [芸術・文化の仕事に携わる人の AI サバイバル術：恐れは損失より先に走る。雑務の7割は AI に、判断の3割は自分に](https://www.vista.tw/blog/artists-ai-collaboration-survival/)：クリエイターが何を AI に任せるかを決め、作品を守る方法｜Vista Cheng（鄭緯筌）
 - [報道の公開前リスクセルフチェック](https://lab.vista.tw/prepublish/)：報道内容にチェックを入れ、公開前の法的・倫理的リスクを点検｜Vista Cheng（鄭緯筌）
 - [AI と協力して、中身の濃い記事を書こう！](https://www.vista.tw/blog/collaborate-with-ai-to-write-an/)：AI と協力して記事を書き、ハルシネーションを避ける｜Vista Cheng（鄭緯筌）

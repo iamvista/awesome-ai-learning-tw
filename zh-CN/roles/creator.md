@@ -11,6 +11,7 @@
 ## [第 00 站｜先修：AI 的界线、隐私与查证](../stations/00-boundaries.md)
 
 - [转传消息查证器](https://lab.vista.tw/factcheck/)：照 SIFT 查证法追查转传消息的来源　⭐｜Vista Cheng（郑纬筌）
+- [当每家 AI 公司都发给你一个助理：2026 年 AI 助理开放潮带来的六个冲击](https://www.vista.tw/blog/ai-assistant-wave-impact/)：整理 2026 年 AI 助理上线时间轴，拆解委派、个资、代理人被骇、平台锁定等六个冲击，附三件现在就能做的事｜Vista Cheng（郑纬筌）
 - [艺文工作者的 AI 生存术：恐惧跑在损失前面，七成杂事交给 AI，三成判断留给自己](https://www.vista.tw/blog/artists-ai-collaboration-survival/)：创作者用人机三七分决定哪些交给 AI，并保护作品｜Vista Cheng（郑纬筌）
 - [报导发布前风险自检](https://lab.vista.tw/prepublish/)：勾选报导内容，检查发布前的法律与伦理风险｜Vista Cheng（郑纬筌）
 - [与AI协作写一篇充满干货的精彩文章吧！](https://www.vista.tw/blog/collaborate-with-ai-to-write-an/)：与 AI 协作写文章并避开幻觉｜Vista Cheng（郑纬筌）

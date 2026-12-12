@@ -919,5 +919,9 @@
   "post-claude-duet-ai-agent-taiwan-guide": {
     "title": "Claude の有料プランで使える Claude Duet が台湾で正式リリース：会社員、フリーランス、小規模事業者のための入門ガイド",
     "desc": "Claude Duet の始め方、利用上限、良い指示の五要素、権限設定、Muse・Dots との比較"
+  },
+  "post-ai-assistant-wave-impact": {
+    "title": "どの AI 企業もアシスタントを配る時代に：2026 年の AI アシスタント開放ラッシュがもたらす 6 つの衝撃",
+    "desc": "2026 年の AI アシスタント公開タイムラインと、委任、個人データ、乗っ取られる代理人、プラットフォームの囲い込みなど 6 つの衝撃。今すぐできる 3 つのことつき"
   }
 }

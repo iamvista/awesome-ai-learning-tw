@@ -8,7 +8,7 @@
 
 - **品牌与社区**：AI好好用、Vibe Coding 实战社区
 - **适合**：职场工作者、内容创作者、老板与创业者、教师、研究生与研究者
-- **收录**：206 项免费资源、11 项付费延伸
+- **收录**：207 项免费资源、11 项付费延伸
 
 ## 网站
 
@@ -230,6 +230,7 @@
 ### [第 08 站｜AI Agent 与 Claude Code](../stations/08-agent.md)
 
 - [Claude Code 完全安装指南](https://slides.vista.tw/claude-code-install-guide/)：一步步教你安装 Claude Code，不需程序基础　⭐
+- [当每家 AI 公司都发给你一个助理：2026 年 AI 助理开放潮带来的六个冲击](https://www.vista.tw/blog/ai-assistant-wave-impact/)：整理 2026 年 AI 助理上线时间轴，拆解委派、个资、代理人被骇、平台锁定等六个冲击，附三件现在就能做的事
 - [订阅 Claude 就能用的 Claude Duet，现在正式对台湾开放了：上班族、接案者与小老板的上手教学](https://www.vista.tw/blog/claude-duet-ai-agent-taiwan-guide/)：Claude Duet 的上手步骤、额度、指令五要素与权限设置，并与 Muse、Dots 比较
 - [用脸书帐号就能登录的 Meta Muse 开放台湾了：上班族与社区经营者的上手教学](https://www.vista.tw/blog/meta-muse-ai-agent-taiwan-guide/)：Meta 个人 AI 代理 Muse 的上手步骤、指令写法与权限设置
 - [让 AI 动手之前，先写好交办单](https://www.vista.tw/blog/brief-ai-agent-before-it-acts/)：交办 AI Agent 前，先写目标、材料、格式的做法

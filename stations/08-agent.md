@@ -40,6 +40,7 @@
 
 ## 文章
 
+- [當每家 AI 公司都發給你一個助理：2026 年 AI 助理開放潮帶來的六個衝擊](https://www.vista.tw/blog/ai-assistant-wave-impact/)：整理 2026 年 AI 助理上線時間軸，拆解委派、個資、代理人被駭、平臺鎖定等六個衝擊，附三件現在就能做的事｜Vista Cheng（鄭緯筌）
 - [訂閱 Claude 就能用的 Claude Duet，現在正式對臺灣開放了：上班族、接案者與小老闆的上手教學](https://www.vista.tw/blog/claude-duet-ai-agent-taiwan-guide/)：Claude Duet 的上手步驟、額度、指令五要素與權限設定，並與 Muse、Dots 比較｜Vista Cheng（鄭緯筌）
 - [用臉書帳號就能登入的 Meta Muse 開放臺灣了：上班族與社群經營者的上手教學](https://www.vista.tw/blog/meta-muse-ai-agent-taiwan-guide/)：Meta 個人 AI 代理 Muse 的上手步驟、指令寫法與權限設定｜Vista Cheng（鄭緯筌）｜延伸閱讀：[臺灣 Muse 學習資源地圖](https://github.com/iamvista/awesome-muse-map-tw)
 - [三個月做了八十份簡報：我怎麼用 Claude 設計簡報，讓每一頁都改得動、驗得了](https://www.vista.tw/blog/how-i-design-slides-with-claude/)：用 Claude Code 做 HTML 簡報，加上設計系統與驗收流程｜Vista Cheng（鄭緯筌）

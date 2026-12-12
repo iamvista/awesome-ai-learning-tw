@@ -8,7 +8,7 @@ This map is organized around resources; authors are their sources. Each author's
 
 | Author | Brands and communities | For | Free resources | Paid extras | Status |
 |---|---|---|---|---|---|
-| [Vista Cheng (鄭緯筌)](vista.md) | AI好好用、Vibe Coding 實戰社群 | Office workers, content creators, business owners and founders, teachers, graduate students and researchers | 206 | 11 | Confirmed |
+| [Vista Cheng (鄭緯筌)](vista.md) | AI好好用、Vibe Coding 實戰社群 | Office workers, content creators, business owners and founders, teachers, graduate students and researchers | 207 | 11 | Confirmed |
 | [Chung Ting (鍾婷)](anngus.md) | 鍾婷的AI元宇宙、AILeader Hub | Independent media creators, content creators, business owners and brand teams | 4 | 1 | Confirmed |
 | [Mr. Corn (黃昱銘)](mr-corn.md) | AI好好玩、AI咒術師 | Small and medium businesses, university and community college learners, video creators | 1 | 0 | Confirmed |
 | [Teacher Piaopiao (蔡雅琦)](piaopiao.md) | － | Students and followers learning creative design and AI applications | 2 | 0 | Confirmed |

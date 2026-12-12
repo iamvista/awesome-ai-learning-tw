@@ -3889,5 +3889,24 @@
     ],
     "desc": "從拆鏡、固定角色與場景，到粗剪和終檢",
     "date": "2026-10-04"
+  },
+  {
+    "id": "post-ai-assistant-wave-impact",
+    "title": "當每家 AI 公司都發給你一個助理：2026 年 AI 助理開放潮帶來的六個衝擊",
+    "url": "https://www.vista.tw/blog/ai-assistant-wave-impact/",
+    "type": "article",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "08",
+      "00"
+    ],
+    "roles": [
+      "workplace",
+      "owner",
+      "creator"
+    ],
+    "desc": "整理 2026 年 AI 助理上線時間軸，拆解委派、個資、代理人被駭、平臺鎖定等六個衝擊，附三件現在就能做的事",
+    "date": "2026-12-12"
   }
 ]

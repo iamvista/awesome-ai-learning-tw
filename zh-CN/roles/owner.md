@@ -10,6 +10,7 @@
 
 ## [第 00 站｜先修：AI 的界线、隐私与查证](../stations/00-boundaries.md)
 
+- [当每家 AI 公司都发给你一个助理：2026 年 AI 助理开放潮带来的六个冲击](https://www.vista.tw/blog/ai-assistant-wave-impact/)：整理 2026 年 AI 助理上线时间轴，拆解委派、个资、代理人被骇、平台锁定等六个冲击，附三件现在就能做的事｜Vista Cheng（郑纬筌）
 - [聊天机器人不是另一个法人：加拿大航空为了 650 加币上法庭，输掉的是一个更贵的主张](https://inno.tw/teardowns/air-canada-chatbot-is-not-a-separate-entity/)：从判决原文看 AI 客服说错话时，责任由谁承担｜Vista Cheng（郑纬筌）
 - [真正的 AI 转型不是买工具，是改写谁做决策](https://inno.tw/teardowns/ai-transformation-rewrite-decision-rights/)：从三个案例谈导入 AI 时决策权的换手｜Vista Cheng（郑纬筌）
 - [证照贬值、判断升值：AI 时代四份关键报告，给靠专业吃饭的你](https://founders.tw/articles/ai-labor-divide-2026/)：整理四份 2026 年报告，谈 AI 对专业工作者的影响｜Vista Cheng（郑纬筌）
@@ -36,12 +37,12 @@
 
 ## [第 08 站｜AI Agent 与 Claude Code](../stations/08-agent.md)
 
+- [当每家 AI 公司都发给你一个助理：2026 年 AI 助理开放潮带来的六个冲击](https://www.vista.tw/blog/ai-assistant-wave-impact/)：整理 2026 年 AI 助理上线时间轴，拆解委派、个资、代理人被骇、平台锁定等六个冲击，附三件现在就能做的事｜Vista Cheng（郑纬筌）
 - [订阅 Claude 就能用的 Claude Duet，现在正式对台湾开放了：上班族、接案者与小老板的上手教学](https://www.vista.tw/blog/claude-duet-ai-agent-taiwan-guide/)：Claude Duet 的上手步骤、额度、指令五要素与权限设置，并与 Muse、Dots 比较｜Vista Cheng（郑纬筌）
 - [一人公司的下一步：没有员工，也能运作得像一个团队的 AI 无人公司](https://www.vista.tw/blog/ai-unmanned-company/)：以晨报管家为例，说明无人公司怎么运作｜Vista Cheng（郑纬筌）
 - [Agent Use Cases 教学：从 1,800 多个案例找到 AI Agent 工作流](https://blog.es2idea.com/posts/agent-use-cases-guide/)：把公开案例改成自己的工作流程，再用指针验收｜徐享（享哥）
 - [无人公司启动包](https://www.vista.tw/company-of-none-kit)：含工作盘点表、AI 员工设置卡与九十天计划｜Vista Cheng（郑纬筌）
 - [Codex Skill 与 Plugin 到底差在哪？从个人工作流到团队交付](https://blog.es2idea.com/posts/codex-skills-vs-plugins/)：用交接情境说明 Skill、MCP 和 Plugin 的分工｜徐享（享哥）
-- [AI 军团指挥官控制台](https://lab.vista.tw/m/commander/)：设置指挥哲学与委派范本，下载四份制度档｜Vista Cheng（郑纬筌）
 
 ## [第 09 站｜导入团队与教学现场](../stations/09-adoption.md)
 

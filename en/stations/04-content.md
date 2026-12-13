@@ -57,7 +57,12 @@
 
 ## Articles
 
+- [How to Fix Stuttering Motion in AI-Generated Video: Finding the Missing Beat in Four Seconds of Footage](https://aeternus.page/blog/fix-ai-video-motion): Locating the motion break and deciding whether to regenerate or trim | Aeternus (永恆少年, Jim Chang 張景凱)
+- [HappyWan Long-Take Test: Comparing It with Seedance 2.5 on a 45-Second Tuna Short Drama](https://aeternus.page/blog/happywan-long-take): Comparing two models to check whether AI long takes keep characters and space consistent | Aeternus (永恆少年, Jim Chang 張景凱)
+- [Flubbed and Re-recorded Your Talking-Head Takes? Building a First Rough-Cut List from the Transcript](https://aeternus.page/blog/talking-head-take-selection): Building a rough-cut list from the transcript with AI prompts | Aeternus (永恆少年, Jim Chang 張景凱)
 - [An AI Survival Guide for Artists: Fear Runs Ahead of Loss, Hand 70% of the Chores to AI and Keep 30% of the Judgment](https://www.vista.tw/blog/artists-ai-collaboration-survival/): How creators can decide what to hand to AI and protect their work | Vista Cheng (鄭緯筌)
+- [Choosing an AI Auto-Caption Tool: Deliverable Chinese Subtitles with Clipchamp and Premiere](https://aeternus.page/blog/ai-caption-tools-clipchamp-premiere): Proofreading AI transcripts and delivering SRT files or burned-in captions | Aeternus (永恆少年, Jim Chang 張景凱)
+- [How Should Beginners Edit Video? Learning to Pick Lines, Sync Captions and Review Playback with One Phone Clip](https://aeternus.page/blog/ai-talking-head-editing-skills): Using AI prompts to pick lines, sync captions and check the playback | Aeternus (永恆少年, Jim Chang 張景凱)
 - [Stop Treating AI as a Q&A Machine: A Five-Layer System Keeps One Person Producing on Many Platforms](https://www.vista.tw/blog/ai-content-five-layer-system/): Splits content production into five layers so one person can cover many platforms | Vista Cheng (鄭緯筌)
 - [Stop Rerolling Shot by Shot: An AI Short Film Production SOP for Telling a Whole Story](https://blog.es2idea.com/posts/ai-film-production-sop/): From shot lists and locking characters and sets to rough cut and final check | Xu Xiang (徐享, “Xiang-ge”)
 - [2027 SEO, AEO and GEO Playbook: Seven Things to Do Before Year-End So Google and ChatGPT Can Both Find Your Site](https://www.vista.tw/blog/seo-geo-trends-2026/): Seven things to finish before year-end so search engines and AI can find your site | Vista Cheng (鄭緯筌)

@@ -60,6 +60,8 @@
 ### [第 04 站｜內容創作：文章、社群、影音與圖像](../stations/04-content.md)
 
 - [AI 味自檢器：貼上文字，抓出讀得出來的 AI 腔](https://writers.tw/tools/ai-taste-check/)：逐句檢查臺灣用字、半形標點與 AI 腔套路　⭐｜Vista Cheng（鄭緯筌）
+- [AI 自動字幕工具怎麼選？用 Clipchamp 和 Premiere 做出可交付的中文字幕](https://aeternus.page/blog/ai-caption-tools-clipchamp-premiere)：AI 轉錄後校字、交付 SRT 或燒錄字幕｜永恆少年（張景凱）
+- [新手怎麼剪影片？用手機拍的一段話，練會挑句、對字幕和回放](https://aeternus.page/blog/ai-talking-head-editing-skills)：用 AI 指令挑句、對字幕與回放驗收｜永恆少年（張景凱）
 - [video-notes：YouTube 影片轉重點筆記與逐字稿](https://github.com/iamvista/video-notes)：Claude Code skill，影片轉重點與逐字稿｜Vista Cheng（鄭緯筌）
 - [中文寫作去 AI 味檢查表](https://writers.tw/#checklist)：完成初稿或 AI 潤飾後逐項檢查的免費清單｜Vista Cheng（鄭緯筌）
 - [資源庫：36 項中文寫作工具](https://writers.tw/resources/)：依寫作六階段整理三十六項中文寫作工具｜Vista Cheng（鄭緯筌）

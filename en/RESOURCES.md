@@ -6,7 +6,7 @@
 
 > Almost every resource listed here is in Traditional Chinese. Titles and descriptions are translated.
 
-220 resources, grouped by type. ⭐ marks where to start in each group. Paid courses and handbooks are listed in [PRODUCTS.md](PRODUCTS.md).
+225 resources, grouped by type. ⭐ marks where to start in each group. Paid courses and handbooks are listed in [PRODUCTS.md](PRODUCTS.md).
 
 ## Free tools (49)
 
@@ -126,14 +126,16 @@
 | [The P in PhD Is Not Prompt: Defending Graduate Students' Judgment](https://deck.researcher.tw/decks/phd-not-prompt/) | A 100-page deck on the risks of outsourcing thinking and three criteria for outsourcing | [00](stations/00-boundaries.md) |
 | [Let an AI Agent Be Your Research Copilot](https://deck.researcher.tw/decks/research-copilot/) | Chat tools versus agents, and the line between a copilot and ghostwriting | [08](stations/08-agent.md), [00](stations/00-boundaries.md) |
 
-## Articles (123)
+## Articles (128)
 
 | Resource | Description | Stage |
 |---|---|---|
 | [AI Skills Map: Full Definitions of Five Levels](https://empower.tw/map/) ⭐ | Defines five levels, from AI Beginner to Leader | [01](stations/01-getting-started.md), [09](stations/09-adoption.md) |
 | [When Every AI Company Hands You an Assistant: Six Impacts of the 2026 Wave of AI Assistants](https://www.vista.tw/blog/ai-assistant-wave-impact/) | A 2026 timeline of AI assistant launches and six impacts, from delegation and personal data to hijacked agents and platform lock-in, plus three things to do now | [08](stations/08-agent.md), [00](stations/00-boundaries.md) |
 | [How I Let Muse Collect Journal Articles for Me Every Day and File Them in Obsidian](https://researcher.tw/articles/daily-academic-papers-obsidian/) | Muse collects 5 journal papers a day, checks the bibliographic details, fills ten fixed fields and saves them to Obsidian; every Sunday pick 2 to 3 for close reading. Includes selection rules, folder layout and a prompt template. | [05](stations/05-knowledge.md), [08](stations/08-agent.md) |
+| [How to Fix Stuttering Motion in AI-Generated Video: Finding the Missing Beat in Four Seconds of Footage](https://aeternus.page/blog/fix-ai-video-motion) | Locating the motion break and deciding whether to regenerate or trim | [04](stations/04-content.md) |
 | [Claude Duet Is Now Available in Taiwan with a Claude Subscription: A Getting-Started Guide for Office Workers, Freelancers and Small Business Owners](https://www.vista.tw/blog/claude-duet-ai-agent-taiwan-guide/) | Getting started with Claude Duet: setup, usage limits, five parts of a good instruction, permissions, and a comparison with Muse and Dots | [08](stations/08-agent.md), [01](stations/01-getting-started.md) |
+| [HappyWan Long-Take Test: Comparing It with Seedance 2.5 on a 45-Second Tuna Short Drama](https://aeternus.page/blog/happywan-long-take) | Comparing two models to check whether AI long takes keep characters and space consistent | [04](stations/04-content.md) |
 | [Has Your AI Workflow Really Gotten Faster This Year?](https://www.vista.tw/blog/ai-workflow-year-end-checkup/) | Map your process before picking tools: a year-end AI workflow review with four building blocks and five questions | [06](stations/06-automation.md), [03](stations/03-daily-work.md) |
 | [Meta Muse Is Now Available in Taiwan with Your Facebook Account: A Getting-Started Guide for Office Workers and Social Media Managers](https://www.vista.tw/blog/meta-muse-ai-agent-taiwan-guide/) | Getting started with Meta's personal AI agent Muse: setup, writing instructions, and permission settings | [08](stations/08-agent.md), [01](stations/01-getting-started.md) |
 | [Eighty Slide Decks in Three Months: How I Design Presentations with Claude So Every Slide Stays Editable and Verifiable](https://www.vista.tw/blog/how-i-design-slides-with-claude/) | Building HTML slide decks with Claude Code, plus a design system and a review process | [03](stations/03-daily-work.md), [08](stations/08-agent.md) |
@@ -141,9 +143,12 @@
 | [A Chatbot Is Not a Separate Legal Entity: Air Canada Went to Court over C$650 and Lost a Far Costlier Argument](https://inno.tw/teardowns/air-canada-chatbot-is-not-a-separate-entity/) | Reading the tribunal decision on who is liable when an AI customer service bot gets it wrong | [00](stations/00-boundaries.md), [09](stations/09-adoption.md) |
 | [Let AI Help with Your Year-End Review](https://www.vista.tw/blog/ai-year-end-marketing-review/) | How marketers can use AI to analyze the year's reports and stress-test next year's plan | [03](stations/03-daily-work.md) |
 | [Before You Let AI Act, Write It a Brief](https://www.vista.tw/blog/brief-ai-agent-before-it-acts/) | How to state the goal, materials and format before handing a task to an AI agent | [08](stations/08-agent.md) |
+| [Flubbed and Re-recorded Your Talking-Head Takes? Building a First Rough-Cut List from the Transcript](https://aeternus.page/blog/talking-head-take-selection) | Building a rough-cut list from the transcript with AI prompts | [04](stations/04-content.md) |
 | [AI Leaders’ Private Salon: No Pomp, Just Chemistry, from AI Co-Learning to Cross-Border Business](https://vocus.cc/article/6b0e8433fd897800017702b9) | A record of AILeader Hub, from online co-learning to in-person meetups | [09](stations/09-adoption.md) |
 | [Turning AI-Summarized Intelligence into Action](https://www.vista.tw/blog/ai-intel-translation-competitiveness/) | Make the industry news AI summarizes for you lead to decisions your team can act on | [05](stations/05-knowledge.md), [06](stations/06-automation.md) |
 | [An AI Survival Guide for Artists: Fear Runs Ahead of Loss, Hand 70% of the Chores to AI and Keep 30% of the Judgment](https://www.vista.tw/blog/artists-ai-collaboration-survival/) | How creators can decide what to hand to AI and protect their work | [04](stations/04-content.md), [00](stations/00-boundaries.md) |
+| [Choosing an AI Auto-Caption Tool: Deliverable Chinese Subtitles with Clipchamp and Premiere](https://aeternus.page/blog/ai-caption-tools-clipchamp-premiere) | Proofreading AI transcripts and delivering SRT files or burned-in captions | [04](stations/04-content.md) |
+| [How Should Beginners Edit Video? Learning to Pick Lines, Sync Captions and Review Playback with One Phone Clip](https://aeternus.page/blog/ai-talking-head-editing-skills) | Using AI prompts to pick lines, sync captions and check the playback | [04](stations/04-content.md) |
 | [Building an AI Early-Warning System for Brand Reputation](https://www.vista.tw/blog/ai-brand-reputation-early-warning/) | Using language models and AI agents to monitor brand sentiment and flag issues early | [06](stations/06-automation.md) |
 | [A Good AI Teacher Doesn't Rush to Give Answers](https://www.vista.tw/blog/good-ai-teacher-no-rush-answers/) | Let AI guide instead of answer, and use it to break down keywords for literature search | [05](stations/05-knowledge.md), [09](stations/09-adoption.md) |
 | [Bringing AI to Hotels Without Losing the Warmth](https://www.vista.tw/blog/hospitality-ai-keep-the-warmth/) | International cases of AI in hospitality and why people-first adoption works | [09](stations/09-adoption.md) |

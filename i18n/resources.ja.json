@@ -927,5 +927,25 @@
   "researcher-daily-academic-papers-obsidian": {
     "title": "AI アシスタント Muse に毎日学術論文を集めてもらい、Obsidian に保存する方法",
     "desc": "Muse が毎日 5 本の論文を集め、書誌情報を確認し、10 項目を埋めて Obsidian に保存。日曜に 2〜3 本を精読する。選定ルール、フォルダ構成、プロンプトテンプレート付き。"
+  },
+  "aeternus-happywan-long-take": {
+    "title": "HappyWan の長回し検証：45 秒のマグロ短編ドラマで Seedance 2.5 と比較",
+    "desc": "2 つのモデルを比べ、AI の長回しで人物と空間が一貫しているかを確認"
+  },
+  "aeternus-fix-ai-video-motion": {
+    "title": "AI 生成動画の動きのカクつきを直すには？4 秒の映像から抜けた 1 拍を見つける",
+    "desc": "動きの切れ目を見つけ、再生成するかカットするかを判断"
+  },
+  "aeternus-ai-caption-tools-clipchamp-premiere": {
+    "title": "AI 自動字幕ツールの選び方：Clipchamp と Premiere で納品できる中国語字幕を作る",
+    "desc": "AI の文字起こしを校正し、SRT または焼き付け字幕で納品"
+  },
+  "aeternus-ai-talking-head-editing-skills": {
+    "title": "初心者はどう動画を編集する？スマホで撮った語りで、選び・字幕合わせ・見返しを練習",
+    "desc": "AI への指示で使う文を選び、字幕を合わせ、再生して確認"
+  },
+  "aeternus-talking-head-take-selection": {
+    "title": "言い間違えて撮り直した語り動画、どのテイクを残す？文字起こしから最初の粗編集リストを作る",
+    "desc": "文字起こしと AI への指示で粗編集リストを作成"
   }
 }

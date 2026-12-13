@@ -55,7 +55,12 @@
 
 ## 文章
 
+- [AI 生成影片動作卡頓怎麼修？用四秒畫面找出少掉的那一拍](https://aeternus.page/blog/fix-ai-video-motion)：找出動作斷點，判斷該重生還是剪短｜永恆少年（張景凱）
+- [HappyWan 長鏡頭實測：用 45 秒鮪魚短劇對照 Seedance 2.5](https://aeternus.page/blog/happywan-long-take)：對照兩模型，檢查 AI 長鏡頭人物與空間是否連貫｜永恆少年（張景凱）
+- [口播講錯又重錄，哪一句要留？用逐字稿做出第一張粗剪清單](https://aeternus.page/blog/talking-head-take-selection)：用逐字稿與 AI 指令做出粗剪清單｜永恆少年（張景凱）
 - [藝文工作者的 AI 生存術：恐懼跑在損失前面，七成雜事交給 AI，三成判斷留給自己](https://www.vista.tw/blog/artists-ai-collaboration-survival/)：創作者用人機三七分決定哪些交給 AI，並保護作品｜Vista Cheng（鄭緯筌）
+- [AI 自動字幕工具怎麼選？用 Clipchamp 和 Premiere 做出可交付的中文字幕](https://aeternus.page/blog/ai-caption-tools-clipchamp-premiere)：AI 轉錄後校字、交付 SRT 或燒錄字幕｜永恆少年（張景凱）
+- [新手怎麼剪影片？用手機拍的一段話，練會挑句、對字幕和回放](https://aeternus.page/blog/ai-talking-head-editing-skills)：用 AI 指令挑句、對字幕與回放驗收｜永恆少年（張景凱）
 - [別再把 AI 當問答機：一個人經營多平臺，靠內容產製五層系統撐住產能](https://www.vista.tw/blog/ai-content-five-layer-system/)：把內容產製拆成五層架構，一人撐多平臺｜Vista Cheng（鄭緯筌）
 - [別再一鏡一鏡抽卡：一套能拍完整故事的 AI 短片製片 SOP](https://blog.es2idea.com/posts/ai-film-production-sop/)：從拆鏡、固定角色與場景，到粗剪和終檢｜徐享（享哥）
 - [2027 年 SEO、AEO、GEO 攻略：趁年底前做好七件事，讓 Google 和 ChatGPT 都找得到你的網站](https://www.vista.tw/blog/seo-geo-trends-2026/)：年底前做好七件事，讓搜尋與 AI 都找得到網站｜Vista Cheng（鄭緯筌）

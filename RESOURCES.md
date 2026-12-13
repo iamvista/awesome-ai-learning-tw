@@ -4,7 +4,7 @@
 
 [回到總覽](README.md)
 
-共 220 項，依類型排列。⭐ 是各類型裡建議先看的項目。付費課程與手冊另列在 [PRODUCTS.md](PRODUCTS.md)。
+共 225 項，依類型排列。⭐ 是各類型裡建議先看的項目。付費課程與手冊另列在 [PRODUCTS.md](PRODUCTS.md)。
 
 ## 免費工具（49）
 
@@ -124,14 +124,16 @@
 | [博士的 P 不是 prompt：研究生的判斷力保衛戰](https://deck.researcher.tw/decks/phd-not-prompt/) | 談思考外包的風險與三個外包判準的百頁簡報 | [00](stations/00-boundaries.md) |
 | [讓 AI Agent 當你的研究副駕駛](https://deck.researcher.tw/decks/research-copilot/) | 聊天工具與 Agent 的差別、副駕駛與代寫的界線 | [08](stations/08-agent.md)、[00](stations/00-boundaries.md) |
 
-## 文章（123）
+## 文章（128）
 
 | 資源 | 說明 | 站別 |
 |---|---|---|
 | [AI 能力地圖：五個等級的完整定義](https://empower.tw/map/) ⭐ | 定義 AI Beginner 到 Leader 五級能力 | [01](stations/01-getting-started.md)、[09](stations/09-adoption.md) |
 | [當每家 AI 公司都發給你一個助理：2026 年 AI 助理開放潮帶來的六個衝擊](https://www.vista.tw/blog/ai-assistant-wave-impact/) | 整理 2026 年 AI 助理上線時間軸，拆解委派、個資、代理人被駭、平臺鎖定等六個衝擊，附三件現在就能做的事 | [08](stations/08-agent.md)、[00](stations/00-boundaries.md) |
 | [我如何讓 Muse 每天幫我搜集期刊文獻，並收進 Obsidian](https://researcher.tw/articles/daily-academic-papers-obsidian/) | 讓 Muse 每天搜集 5 篇期刊論文、核對書目資訊、填好十個固定欄位存進 Obsidian，週日再挑 2 到 3 篇精讀，附篩選規則、資料夾結構與提示詞範本 | [05](stations/05-knowledge.md)、[08](stations/08-agent.md) |
+| [AI 生成影片動作卡頓怎麼修？用四秒畫面找出少掉的那一拍](https://aeternus.page/blog/fix-ai-video-motion) | 找出動作斷點，判斷該重生還是剪短 | [04](stations/04-content.md) |
 | [訂閱 Claude 就能用的 Claude Duet，現在正式對臺灣開放了：上班族、接案者與小老闆的上手教學](https://www.vista.tw/blog/claude-duet-ai-agent-taiwan-guide/) | Claude Duet 的上手步驟、額度、指令五要素與權限設定，並與 Muse、Dots 比較 | [08](stations/08-agent.md)、[01](stations/01-getting-started.md) |
+| [HappyWan 長鏡頭實測：用 45 秒鮪魚短劇對照 Seedance 2.5](https://aeternus.page/blog/happywan-long-take) | 對照兩模型，檢查 AI 長鏡頭人物與空間是否連貫 | [04](stations/04-content.md) |
 | [今年，你的 AI 工作流真的有變快嗎？](https://www.vista.tw/blog/ai-workflow-year-end-checkup/) | 先畫流程再挑工具，用四個零件與五個問題做 AI 工作流年底盤點 | [06](stations/06-automation.md)、[03](stations/03-daily-work.md) |
 | [用臉書帳號就能登入的 Meta Muse 開放臺灣了：上班族與社群經營者的上手教學](https://www.vista.tw/blog/meta-muse-ai-agent-taiwan-guide/) | Meta 個人 AI 代理 Muse 的上手步驟、指令寫法與權限設定 | [08](stations/08-agent.md)、[01](stations/01-getting-started.md) |
 | [三個月做了八十份簡報：我怎麼用 Claude 設計簡報，讓每一頁都改得動、驗得了](https://www.vista.tw/blog/how-i-design-slides-with-claude/) | 用 Claude Code 做 HTML 簡報，加上設計系統與驗收流程 | [03](stations/03-daily-work.md)、[08](stations/08-agent.md) |
@@ -139,9 +141,12 @@
 | [聊天機器人不是另一個法人：加拿大航空為了 650 加幣上法庭，輸掉的是一個更貴的主張](https://inno.tw/teardowns/air-canada-chatbot-is-not-a-separate-entity/) | 從判決原文看 AI 客服說錯話時，責任由誰承擔 | [00](stations/00-boundaries.md)、[09](stations/09-adoption.md) |
 | [年終檢討報告，AI 幫大忙](https://www.vista.tw/blog/ai-year-end-marketing-review/) | 行銷人用 AI 做年終報表歸因與企畫壓力測試 | [03](stations/03-daily-work.md) |
 | [讓 AI 動手之前，先寫好交辦單](https://www.vista.tw/blog/brief-ai-agent-before-it-acts/) | 交辦 AI Agent 前，先寫目標、材料、格式的做法 | [08](stations/08-agent.md) |
+| [口播講錯又重錄，哪一句要留？用逐字稿做出第一張粗剪清單](https://aeternus.page/blog/talking-head-take-selection) | 用逐字稿與 AI 指令做出粗剪清單 | [04](stations/04-content.md) |
 | [【AI領袖私享匯】沒有排場，只有磁場！從AI共學到跨境商業共榮](https://vocus.cc/article/6b0e8433fd897800017702b9) | AILeader Hub 從線上共學到實體交流的紀錄 | [09](stations/09-adoption.md) |
 | [AI 情報轉譯，擴大競爭力](https://www.vista.tw/blog/ai-intel-translation-competitiveness/) | 把 AI 摘要的產業情報轉成團隊能用的行動 | [05](stations/05-knowledge.md)、[06](stations/06-automation.md) |
 | [藝文工作者的 AI 生存術：恐懼跑在損失前面，七成雜事交給 AI，三成判斷留給自己](https://www.vista.tw/blog/artists-ai-collaboration-survival/) | 創作者用人機三七分決定哪些交給 AI，並保護作品 | [04](stations/04-content.md)、[00](stations/00-boundaries.md) |
+| [AI 自動字幕工具怎麼選？用 Clipchamp 和 Premiere 做出可交付的中文字幕](https://aeternus.page/blog/ai-caption-tools-clipchamp-premiere) | AI 轉錄後校字、交付 SRT 或燒錄字幕 | [04](stations/04-content.md) |
+| [新手怎麼剪影片？用手機拍的一段話，練會挑句、對字幕和回放](https://aeternus.page/blog/ai-talking-head-editing-skills) | 用 AI 指令挑句、對字幕與回放驗收 | [04](stations/04-content.md) |
 | [導入智慧預警，強化品牌防護](https://www.vista.tw/blog/ai-brand-reputation-early-warning/) | 用語言模型與 AI 代理建立品牌輿情預警 | [06](stations/06-automation.md) |
 | [好的 AI 老師，不急著給答案](https://www.vista.tw/blog/good-ai-teacher-no-rush-answers/) | 讓 AI 引導而非直接給答案，用它拆關鍵字找文獻 | [05](stations/05-knowledge.md)、[09](stations/09-adoption.md) |
 | [旅宿業導入 AI，莫忘待客溫度](https://www.vista.tw/blog/hospitality-ai-keep-the-warmth/) | 旅宿業導入 AI 的國際案例與以人為本的做法 | [09](stations/09-adoption.md) |

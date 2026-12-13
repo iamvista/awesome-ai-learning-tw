@@ -60,6 +60,8 @@
 ### [ステージ 04｜コンテンツ制作：記事・SNS・動画・画像](../stations/04-content.md)
 
 - [AI っぽさセルフチェッカー：文章を貼って、読み取れる AI 調を見つける](https://writers.tw/tools/ai-taste-check/)：台湾の用字、半角句読点、AI 調の型を一文ずつ点検　⭐｜Vista Cheng（鄭緯筌）
+- [AI 自動字幕ツールの選び方：Clipchamp と Premiere で納品できる中国語字幕を作る](https://aeternus.page/blog/ai-caption-tools-clipchamp-premiere)：AI の文字起こしを校正し、SRT または焼き付け字幕で納品｜永恆少年（張景凱）
+- [初心者はどう動画を編集する？スマホで撮った語りで、選び・字幕合わせ・見返しを練習](https://aeternus.page/blog/ai-talking-head-editing-skills)：AI への指示で使う文を選び、字幕を合わせ、再生して確認｜永恆少年（張景凱）
 - [video-notes：YouTube 動画を要点ノートと文字起こしに](https://github.com/iamvista/video-notes)：動画を要点と文字起こしにする Claude Code スキル｜Vista Cheng（鄭緯筌）
 - [中国語執筆の「AI っぽさ」消しチェックリスト](https://writers.tw/#checklist)：初稿や AI での推敲の後に、項目ごとに確認できる無料のリスト｜Vista Cheng（鄭緯筌）
 - [リソースライブラリ：36の中国語執筆ツール](https://writers.tw/resources/)：執筆の6段階別に、中国語執筆ツール36点を整理｜Vista Cheng（鄭緯筌）

@@ -60,6 +60,8 @@ These resources are tagged for this role but sit at stages outside the suggested
 ### [Stage 04 · Content Creation: Articles, Social Media, Video and Images](../stations/04-content.md)
 
 - [AI Tone Self-Check: Paste Text and Catch the Telltale AI Voice](https://writers.tw/tools/ai-taste-check/): Checks sentence by sentence for Taiwan usage, half-width punctuation and AI patterns　⭐ | Vista Cheng (鄭緯筌)
+- [Choosing an AI Auto-Caption Tool: Deliverable Chinese Subtitles with Clipchamp and Premiere](https://aeternus.page/blog/ai-caption-tools-clipchamp-premiere): Proofreading AI transcripts and delivering SRT files or burned-in captions | Aeternus (永恆少年, Jim Chang 張景凱)
+- [How Should Beginners Edit Video? Learning to Pick Lines, Sync Captions and Review Playback with One Phone Clip](https://aeternus.page/blog/ai-talking-head-editing-skills): Using AI prompts to pick lines, sync captions and check the playback | Aeternus (永恆少年, Jim Chang 張景凱)
 - [video-notes: Turn YouTube Videos into Key-Point Notes and Transcripts](https://github.com/iamvista/video-notes): A Claude Code skill that turns videos into key points and transcripts | Vista Cheng (鄭緯筌)
 - [Checklist for Removing the "AI Tone" from Chinese Writing](https://writers.tw/#checklist): A free checklist to run through after a first draft or AI polish | Vista Cheng (鄭緯筌)
 - [Resource Library: 36 Chinese Writing Tools](https://writers.tw/resources/): Thirty-six Chinese writing tools organized by six writing stages | Vista Cheng (鄭緯筌)

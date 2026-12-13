@@ -57,7 +57,12 @@
 
 ## 記事
 
+- [AI 生成動画の動きのカクつきを直すには？4 秒の映像から抜けた 1 拍を見つける](https://aeternus.page/blog/fix-ai-video-motion)：動きの切れ目を見つけ、再生成するかカットするかを判断｜永恆少年（張景凱）
+- [HappyWan の長回し検証：45 秒のマグロ短編ドラマで Seedance 2.5 と比較](https://aeternus.page/blog/happywan-long-take)：2 つのモデルを比べ、AI の長回しで人物と空間が一貫しているかを確認｜永恆少年（張景凱）
+- [言い間違えて撮り直した語り動画、どのテイクを残す？文字起こしから最初の粗編集リストを作る](https://aeternus.page/blog/talking-head-take-selection)：文字起こしと AI への指示で粗編集リストを作成｜永恆少年（張景凱）
 - [芸術・文化の仕事に携わる人の AI サバイバル術：恐れは損失より先に走る。雑務の7割は AI に、判断の3割は自分に](https://www.vista.tw/blog/artists-ai-collaboration-survival/)：クリエイターが何を AI に任せるかを決め、作品を守る方法｜Vista Cheng（鄭緯筌）
+- [AI 自動字幕ツールの選び方：Clipchamp と Premiere で納品できる中国語字幕を作る](https://aeternus.page/blog/ai-caption-tools-clipchamp-premiere)：AI の文字起こしを校正し、SRT または焼き付け字幕で納品｜永恆少年（張景凱）
+- [初心者はどう動画を編集する？スマホで撮った語りで、選び・字幕合わせ・見返しを練習](https://aeternus.page/blog/ai-talking-head-editing-skills)：AI への指示で使う文を選び、字幕を合わせ、再生して確認｜永恆少年（張景凱）
 - [AI を質問応答マシンにするのはやめよう：一人で複数プラットフォームを回す、コンテンツ制作の5層システム](https://www.vista.tw/blog/ai-content-five-layer-system/)：コンテンツ制作を5層に分け、一人で複数プラットフォームを支える構成｜Vista Cheng（鄭緯筌）
 - [1 カットずつのガチャはやめよう：物語を最後まで撮れる AI ショートフィルム制作 SOP](https://blog.es2idea.com/posts/ai-film-production-sop/)：カット割り、キャラクターと場面の固定から、粗編集と最終チェックまで｜徐享（享哥）
 - [2027年の SEO・AEO・GEO 攻略：年内に済ませたい7つのこと。Google にも ChatGPT にも見つけてもらうために](https://www.vista.tw/blog/seo-geo-trends-2026/)：年内に7つの対策を済ませ、検索にも AI にも見つかるサイトにする｜Vista Cheng（鄭緯筌）

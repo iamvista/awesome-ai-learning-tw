@@ -29,11 +29,11 @@
 ## [第 04 站｜內容創作：文章、社群、影音與圖像](../stations/04-content.md)
 
 - [AI 味自檢器：貼上文字，抓出讀得出來的 AI 腔](https://writers.tw/tools/ai-taste-check/)：逐句檢查臺灣用字、半形標點與 AI 腔套路　⭐｜Vista Cheng（鄭緯筌）
+- [AI 生成影片動作卡頓怎麼修？用四秒畫面找出少掉的那一拍](https://aeternus.page/blog/fix-ai-video-motion)：找出動作斷點，判斷該重生還是剪短｜永恆少年（張景凱）
+- [HappyWan 長鏡頭實測：用 45 秒鮪魚短劇對照 Seedance 2.5](https://aeternus.page/blog/happywan-long-take)：對照兩模型，檢查 AI 長鏡頭人物與空間是否連貫｜永恆少年（張景凱）
+- [口播講錯又重錄，哪一句要留？用逐字稿做出第一張粗剪清單](https://aeternus.page/blog/talking-head-take-selection)：用逐字稿與 AI 指令做出粗剪清單｜永恆少年（張景凱）
 - [藝文工作者的 AI 生存術：恐懼跑在損失前面，七成雜事交給 AI，三成判斷留給自己](https://www.vista.tw/blog/artists-ai-collaboration-survival/)：創作者用人機三七分決定哪些交給 AI，並保護作品｜Vista Cheng（鄭緯筌）
-- [線上課程錄製檢查清單](https://www.vista.tw/lecture-recording-checklist)：開錄前、錄製中、錄完後各五項檢查｜Vista Cheng（鄭緯筌）
-- [LINE 群組分眾文案產生器](https://lab.vista.tw/line-group-post/)：貼上文章網址，產生各 LINE 群組的分眾文案｜Vista Cheng（鄭緯筌）
-- [靈感存摺](https://lab.vista.tw/m/vault/)：收集靈感碎片並自動分類，寫作時再提領｜Vista Cheng（鄭緯筌）
-- [短影音小確幸鉤子器](https://lab.vista.tw/m/short-hook/)：回答四題，產出三個 15 秒短影音鉤子腳本｜Vista Cheng（鄭緯筌）
+- [AI 自動字幕工具怎麼選？用 Clipchamp 和 Premiere 做出可交付的中文字幕](https://aeternus.page/blog/ai-caption-tools-clipchamp-premiere)：AI 轉錄後校字、交付 SRT 或燒錄字幕｜永恆少年（張景凱）
 
 ## [第 05 站｜學習與知識管理](../stations/05-knowledge.md)
 

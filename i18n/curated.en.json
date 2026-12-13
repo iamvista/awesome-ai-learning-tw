@@ -219,6 +219,22 @@
       "channels": [
         "YouTube: AI享哥哥"
       ]
+    },
+    "aeternus": {
+      "name": "Aeternus (永恆少年, Jim Chang 張景凱)",
+      "intro": "An AI video production team that teaches creators to judge visuals, sound and pacing for themselves, using replayable generated clips, transcripts and editing exercises.",
+      "audience": "Content creators, office workers (marketers)",
+      "sites": {
+        "aeternus.page": [
+          "Team website",
+          "Content creators, marketers"
+        ],
+        "永恆少年專欄": [
+          "Articles on AI video generation, captions and editing",
+          "Content creators, marketers"
+        ]
+      },
+      "channels": []
     }
   }
 }

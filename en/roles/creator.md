@@ -29,11 +29,11 @@ Suggested route: Stage 00 → Stage 02 → Stage 04 → Stage 05 → Stage 06
 ## [Stage 04 · Content Creation: Articles, Social Media, Video and Images](../stations/04-content.md)
 
 - [AI Tone Self-Check: Paste Text and Catch the Telltale AI Voice](https://writers.tw/tools/ai-taste-check/): Checks sentence by sentence for Taiwan usage, half-width punctuation and AI patterns　⭐ | Vista Cheng (鄭緯筌)
+- [How to Fix Stuttering Motion in AI-Generated Video: Finding the Missing Beat in Four Seconds of Footage](https://aeternus.page/blog/fix-ai-video-motion): Locating the motion break and deciding whether to regenerate or trim | Aeternus (永恆少年, Jim Chang 張景凱)
+- [HappyWan Long-Take Test: Comparing It with Seedance 2.5 on a 45-Second Tuna Short Drama](https://aeternus.page/blog/happywan-long-take): Comparing two models to check whether AI long takes keep characters and space consistent | Aeternus (永恆少年, Jim Chang 張景凱)
+- [Flubbed and Re-recorded Your Talking-Head Takes? Building a First Rough-Cut List from the Transcript](https://aeternus.page/blog/talking-head-take-selection): Building a rough-cut list from the transcript with AI prompts | Aeternus (永恆少年, Jim Chang 張景凱)
 - [An AI Survival Guide for Artists: Fear Runs Ahead of Loss, Hand 70% of the Chores to AI and Keep 30% of the Judgment](https://www.vista.tw/blog/artists-ai-collaboration-survival/): How creators can decide what to hand to AI and protect their work | Vista Cheng (鄭緯筌)
-- [Online Course Recording Checklist](https://www.vista.tw/lecture-recording-checklist): Five checks each before, during and after recording | Vista Cheng (鄭緯筌)
-- [LINE Group Audience Copy Generator](https://lab.vista.tw/line-group-post/): Paste an article URL to generate tailored copy for each LINE group | Vista Cheng (鄭緯筌)
-- [Idea Passbook](https://lab.vista.tw/m/vault/): Collect idea fragments, auto-sort them, and withdraw them when you write | Vista Cheng (鄭緯筌)
-- [Short Video Hook Maker](https://lab.vista.tw/m/short-hook/): Answer four questions to get three 15-second short video hook scripts | Vista Cheng (鄭緯筌)
+- [Choosing an AI Auto-Caption Tool: Deliverable Chinese Subtitles with Clipchamp and Premiere](https://aeternus.page/blog/ai-caption-tools-clipchamp-premiere): Proofreading AI transcripts and delivering SRT files or burned-in captions | Aeternus (永恆少年, Jim Chang 張景凱)
 
 ## [Stage 05 · Learning and Knowledge Management](../stations/05-knowledge.md)
 

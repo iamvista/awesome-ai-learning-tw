@@ -3926,5 +3926,87 @@
     ],
     "desc": "讓 Muse 每天搜集 5 篇期刊論文、核對書目資訊、填好十個固定欄位存進 Obsidian，週日再挑 2 到 3 篇精讀，附篩選規則、資料夾結構與提示詞範本",
     "date": "2026-12-12"
+  },
+  {
+    "id": "aeternus-happywan-long-take",
+    "title": "HappyWan 長鏡頭實測：用 45 秒鮪魚短劇對照 Seedance 2.5",
+    "url": "https://aeternus.page/blog/happywan-long-take",
+    "type": "article",
+    "free": true,
+    "creator": "aeternus",
+    "stations": [
+      "04"
+    ],
+    "roles": [
+      "creator"
+    ],
+    "desc": "對照兩模型，檢查 AI 長鏡頭人物與空間是否連貫",
+    "date": "2026-12-10"
+  },
+  {
+    "id": "aeternus-fix-ai-video-motion",
+    "title": "AI 生成影片動作卡頓怎麼修？用四秒畫面找出少掉的那一拍",
+    "url": "https://aeternus.page/blog/fix-ai-video-motion",
+    "type": "article",
+    "free": true,
+    "creator": "aeternus",
+    "stations": [
+      "04"
+    ],
+    "roles": [
+      "creator"
+    ],
+    "desc": "找出動作斷點，判斷該重生還是剪短",
+    "date": "2026-12-11"
+  },
+  {
+    "id": "aeternus-ai-caption-tools-clipchamp-premiere",
+    "title": "AI 自動字幕工具怎麼選？用 Clipchamp 和 Premiere 做出可交付的中文字幕",
+    "url": "https://aeternus.page/blog/ai-caption-tools-clipchamp-premiere",
+    "type": "article",
+    "free": true,
+    "creator": "aeternus",
+    "stations": [
+      "04"
+    ],
+    "roles": [
+      "creator",
+      "workplace"
+    ],
+    "desc": "AI 轉錄後校字、交付 SRT 或燒錄字幕",
+    "date": "2026-11-26"
+  },
+  {
+    "id": "aeternus-ai-talking-head-editing-skills",
+    "title": "新手怎麼剪影片？用手機拍的一段話，練會挑句、對字幕和回放",
+    "url": "https://aeternus.page/blog/ai-talking-head-editing-skills",
+    "type": "article",
+    "free": true,
+    "creator": "aeternus",
+    "stations": [
+      "04"
+    ],
+    "roles": [
+      "creator",
+      "workplace"
+    ],
+    "desc": "用 AI 指令挑句、對字幕與回放驗收",
+    "date": "2026-11-25"
+  },
+  {
+    "id": "aeternus-talking-head-take-selection",
+    "title": "口播講錯又重錄，哪一句要留？用逐字稿做出第一張粗剪清單",
+    "url": "https://aeternus.page/blog/talking-head-take-selection",
+    "type": "article",
+    "free": true,
+    "creator": "aeternus",
+    "stations": [
+      "04"
+    ],
+    "roles": [
+      "creator"
+    ],
+    "desc": "用逐字稿與 AI 指令做出粗剪清單",
+    "date": "2026-12-01"
   }
 ]

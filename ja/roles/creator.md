@@ -29,11 +29,11 @@
 ## [ステージ 04｜コンテンツ制作：記事・SNS・動画・画像](../stations/04-content.md)
 
 - [AI っぽさセルフチェッカー：文章を貼って、読み取れる AI 調を見つける](https://writers.tw/tools/ai-taste-check/)：台湾の用字、半角句読点、AI 調の型を一文ずつ点検　⭐｜Vista Cheng（鄭緯筌）
+- [AI 生成動画の動きのカクつきを直すには？4 秒の映像から抜けた 1 拍を見つける](https://aeternus.page/blog/fix-ai-video-motion)：動きの切れ目を見つけ、再生成するかカットするかを判断｜永恆少年（張景凱）
+- [HappyWan の長回し検証：45 秒のマグロ短編ドラマで Seedance 2.5 と比較](https://aeternus.page/blog/happywan-long-take)：2 つのモデルを比べ、AI の長回しで人物と空間が一貫しているかを確認｜永恆少年（張景凱）
+- [言い間違えて撮り直した語り動画、どのテイクを残す？文字起こしから最初の粗編集リストを作る](https://aeternus.page/blog/talking-head-take-selection)：文字起こしと AI への指示で粗編集リストを作成｜永恆少年（張景凱）
 - [芸術・文化の仕事に携わる人の AI サバイバル術：恐れは損失より先に走る。雑務の7割は AI に、判断の3割は自分に](https://www.vista.tw/blog/artists-ai-collaboration-survival/)：クリエイターが何を AI に任せるかを決め、作品を守る方法｜Vista Cheng（鄭緯筌）
-- [オンライン講座の収録チェックリスト](https://www.vista.tw/lecture-recording-checklist)：収録前・収録中・収録後に各5項目を確認｜Vista Cheng（鄭緯筌）
-- [LINE グループ向けセグメント文案ジェネレーター](https://lab.vista.tw/line-group-post/)：記事の URL を貼り、LINE グループごとの文案を作成｜Vista Cheng（鄭緯筌）
-- [ひらめき貯金帳](https://lab.vista.tw/m/vault/)：ひらめきの断片を集めて自動で分類し、執筆時に引き出す｜Vista Cheng（鄭緯筌）
-- [ショート動画「小さな幸せ」フック・ジェネレーター](https://lab.vista.tw/m/short-hook/)：4つの質問に答え、15秒ショート動画のフック台本を3本作成｜Vista Cheng（鄭緯筌）
+- [AI 自動字幕ツールの選び方：Clipchamp と Premiere で納品できる中国語字幕を作る](https://aeternus.page/blog/ai-caption-tools-clipchamp-premiere)：AI の文字起こしを校正し、SRT または焼き付け字幕で納品｜永恆少年（張景凱）
 
 ## [ステージ 05｜学習とナレッジ管理](../stations/05-knowledge.md)
 

@@ -13,5 +13,6 @@ This map is organized around resources; authors are their sources. Each author's
 | [Mr. Corn (黃昱銘)](mr-corn.md) | AI好好玩、AI咒術師 | Small and medium businesses, university and community college learners, video creators | 1 | 0 | Confirmed |
 | [Teacher Piaopiao (蔡雅琦)](piaopiao.md) | － | Students and followers learning creative design and AI applications | 2 | 0 | Confirmed |
 | [Xu Xiang (徐享, “Xiang-ge”)](xiangge.md) | AI 應用規劃師 | Office workers, teachers and trainers, business owners and founders, content creators | 5 | 0 | Confirmed |
+| [Aeternus (永恆少年, Jim Chang 張景凱)](aeternus.md) | － | Content creators, office workers (marketers) | 5 | 0 | Preview draft |
 
 [Full introductions of all authors](../CREATORS.md)

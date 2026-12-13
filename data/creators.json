@@ -225,5 +225,27 @@
         "url": "https://www.youtube.com/channel/UC8f4hKwj7P4ca_lcaDFoxiQ"
       }
     ]
+  },
+  {
+    "slug": "aeternus",
+    "name": "永恆少年（張景凱）",
+    "intro": "AI 影片製作團隊，用可回放的生成片段、逐字稿與剪輯練習，教創作者自己判斷畫面、聲音與節奏。",
+    "audience": "內容創作者、職場工作者（行銷人員）",
+    "sites": [
+      {
+        "name": "aeternus.page",
+        "url": "https://aeternus.page/",
+        "desc": "團隊官網",
+        "audience": "內容創作者、行銷人員"
+      },
+      {
+        "name": "永恆少年專欄",
+        "url": "https://aeternus.page/blog",
+        "desc": "AI 影片生成、字幕與剪輯教學文章",
+        "audience": "內容創作者、行銷人員"
+      }
+    ],
+    "channels": [],
+    "status": "draft"
   }
 ]

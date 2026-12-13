@@ -927,5 +927,25 @@
   "researcher-daily-academic-papers-obsidian": {
     "title": "How I Let Muse Collect Journal Articles for Me Every Day and File Them in Obsidian",
     "desc": "Muse collects 5 journal papers a day, checks the bibliographic details, fills ten fixed fields and saves them to Obsidian; every Sunday pick 2 to 3 for close reading. Includes selection rules, folder layout and a prompt template."
+  },
+  "aeternus-happywan-long-take": {
+    "title": "HappyWan Long-Take Test: Comparing It with Seedance 2.5 on a 45-Second Tuna Short Drama",
+    "desc": "Comparing two models to check whether AI long takes keep characters and space consistent"
+  },
+  "aeternus-fix-ai-video-motion": {
+    "title": "How to Fix Stuttering Motion in AI-Generated Video: Finding the Missing Beat in Four Seconds of Footage",
+    "desc": "Locating the motion break and deciding whether to regenerate or trim"
+  },
+  "aeternus-ai-caption-tools-clipchamp-premiere": {
+    "title": "Choosing an AI Auto-Caption Tool: Deliverable Chinese Subtitles with Clipchamp and Premiere",
+    "desc": "Proofreading AI transcripts and delivering SRT files or burned-in captions"
+  },
+  "aeternus-ai-talking-head-editing-skills": {
+    "title": "How Should Beginners Edit Video? Learning to Pick Lines, Sync Captions and Review Playback with One Phone Clip",
+    "desc": "Using AI prompts to pick lines, sync captions and check the playback"
+  },
+  "aeternus-talking-head-take-selection": {
+    "title": "Flubbed and Re-recorded Your Talking-Head Takes? Building a First Rough-Cut List from the Transcript",
+    "desc": "Building a rough-cut list from the transcript with AI prompts"
   }
 }

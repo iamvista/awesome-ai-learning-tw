@@ -15,6 +15,7 @@ This map is organized around resources; authors are their sources. Each author's
 | [Mr. Corn (黃昱銘)](creators/mr-corn.md) | AI好好玩、AI咒術師 | Small and medium businesses, university and community college learners, video creators | 1 | 0 | Confirmed |
 | [Teacher Piaopiao (蔡雅琦)](creators/piaopiao.md) | － | Students and followers learning creative design and AI applications | 2 | 0 | Confirmed |
 | [Xu Xiang (徐享, “Xiang-ge”)](creators/xiangge.md) | AI 應用規劃師 | Office workers, teachers and trainers, business owners and founders, content creators | 5 | 0 | Confirmed |
+| [Aeternus (永恆少年, Jim Chang 張景凱)](creators/aeternus.md) | － | Content creators, office workers (marketers) | 5 | 0 | Preview draft |
 
 ## About the authors
 
@@ -61,3 +62,13 @@ Teaches trainers, marketers and small businesses to build workflows others can t
 - **For**: Office workers, teachers and trainers, business owners and founders, content creators
 - **Listed**: 5 free resources, 0 paid extras
 - [Full page](creators/xiangge.md)
+
+### Aeternus (永恆少年, Jim Chang 張景凱)
+
+> **Preview draft**: compiled by the maintainer from public pages and awaiting the author's confirmation. Authors who want changes or removal: see JOIN.md.
+
+An AI video production team that teaches creators to judge visuals, sound and pacing for themselves, using replayable generated clips, transcripts and editing exercises.
+
+- **For**: Content creators, office workers (marketers)
+- **Listed**: 5 free resources, 0 paid extras
+- [Full page](creators/aeternus.md)

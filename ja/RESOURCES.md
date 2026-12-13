@@ -6,7 +6,7 @@
 
 > 掲載リソースのほとんどは繁体字中国語です。タイトルと説明は日本語訳です。
 
-全 220 件を種類別に並べています。⭐ は各種類でまず見てほしいものです。有料の講座とハンドブックは [PRODUCTS.md](PRODUCTS.md) にあります。
+全 225 件を種類別に並べています。⭐ は各種類でまず見てほしいものです。有料の講座とハンドブックは [PRODUCTS.md](PRODUCTS.md) にあります。
 
 ## 無料ツール（49）
 
@@ -126,14 +126,16 @@
 | [博士の P は prompt の P ではない：大学院生の判断力を守る戦い](https://deck.researcher.tw/decks/phd-not-prompt/) | 思考の外注のリスクと、3つの外注基準を扱う百枚のスライド | [00](stations/00-boundaries.md) |
 | [AI エージェントを研究の副操縦士に](https://deck.researcher.tw/decks/research-copilot/) | チャットツールとエージェントの違い、副操縦士と代筆の境界 | [08](stations/08-agent.md)、[00](stations/00-boundaries.md) |
 
-## 記事（123）
+## 記事（128）
 
 | リソース | 説明 | ステージ |
 |---|---|---|
 | [AI 能力マップ：5段階のレベル定義](https://empower.tw/map/) ⭐ | AI Beginner から Leader までの5段階の能力を定義 | [01](stations/01-getting-started.md)、[09](stations/09-adoption.md) |
 | [どの AI 企業もアシスタントを配る時代に：2026 年の AI アシスタント開放ラッシュがもたらす 6 つの衝撃](https://www.vista.tw/blog/ai-assistant-wave-impact/) | 2026 年の AI アシスタント公開タイムラインと、委任、個人データ、乗っ取られる代理人、プラットフォームの囲い込みなど 6 つの衝撃。今すぐできる 3 つのことつき | [08](stations/08-agent.md)、[00](stations/00-boundaries.md) |
 | [AI アシスタント Muse に毎日学術論文を集めてもらい、Obsidian に保存する方法](https://researcher.tw/articles/daily-academic-papers-obsidian/) | Muse が毎日 5 本の論文を集め、書誌情報を確認し、10 項目を埋めて Obsidian に保存。日曜に 2〜3 本を精読する。選定ルール、フォルダ構成、プロンプトテンプレート付き。 | [05](stations/05-knowledge.md)、[08](stations/08-agent.md) |
+| [AI 生成動画の動きのカクつきを直すには？4 秒の映像から抜けた 1 拍を見つける](https://aeternus.page/blog/fix-ai-video-motion) | 動きの切れ目を見つけ、再生成するかカットするかを判断 | [04](stations/04-content.md) |
 | [Claude の有料プランで使える Claude Duet が台湾で正式リリース：会社員、フリーランス、小規模事業者のための入門ガイド](https://www.vista.tw/blog/claude-duet-ai-agent-taiwan-guide/) | Claude Duet の始め方、利用上限、良い指示の五要素、権限設定、Muse・Dots との比較 | [08](stations/08-agent.md)、[01](stations/01-getting-started.md) |
+| [HappyWan の長回し検証：45 秒のマグロ短編ドラマで Seedance 2.5 と比較](https://aeternus.page/blog/happywan-long-take) | 2 つのモデルを比べ、AI の長回しで人物と空間が一貫しているかを確認 | [04](stations/04-content.md) |
 | [今年、あなたの AI ワークフローは本当に速くなりましたか？](https://www.vista.tw/blog/ai-workflow-year-end-checkup/) | ツールより先にプロセスを描く：4 つの要素と 5 つの問いで行う AI ワークフローの年末点検 | [06](stations/06-automation.md)、[03](stations/03-daily-work.md) |
 | [Facebook アカウントでログインできる Meta Muse が台湾で提供開始：会社員と SNS 運用者のための入門ガイド](https://www.vista.tw/blog/meta-muse-ai-agent-taiwan-guide/) | Meta のパーソナル AI エージェント Muse の始め方、指示の書き方、権限の設定 | [08](stations/08-agent.md)、[01](stations/01-getting-started.md) |
 | [3 か月で 80 本のスライド：Claude でプレゼンをデザインし、どのページも直せて検証できるようにする方法](https://www.vista.tw/blog/how-i-design-slides-with-claude/) | Claude Code で HTML スライドを作り、デザインシステムと検収の流れで品質を保つ方法 | [03](stations/03-daily-work.md)、[08](stations/08-agent.md) |
@@ -141,9 +143,12 @@
 | [チャットボットは別の法人ではない：650 カナダドルで法廷に立ったエア・カナダが失った、より高くつく主張](https://inno.tw/teardowns/air-canada-chatbot-is-not-a-separate-entity/) | 判決原文から、AI カスタマーサービスが誤った案内をしたときの責任の所在を読み解く | [00](stations/00-boundaries.md)、[09](stations/09-adoption.md) |
 | [年末の振り返りに AI を使う](https://www.vista.tw/blog/ai-year-end-marketing-review/) | マーケターが AI で一年のレポートを分析し、来年の企画をストレステストする | [03](stations/03-daily-work.md) |
 | [AI に動いてもらう前に、依頼書を書いておく](https://www.vista.tw/blog/brief-ai-agent-before-it-acts/) | AI エージェントに任せる前に、目的・材料・形式を書き出す方法 | [08](stations/08-agent.md) |
+| [言い間違えて撮り直した語り動画、どのテイクを残す？文字起こしから最初の粗編集リストを作る](https://aeternus.page/blog/talking-head-take-selection) | 文字起こしと AI への指示で粗編集リストを作成 | [04](stations/04-content.md) |
 | [【AI リーダー私的サロン】派手さはなくても引き合う力：AI の共学から越境ビジネスの共栄へ](https://vocus.cc/article/6b0e8433fd897800017702b9) | AILeader Hub のオンライン共学からリアル交流までの記録 | [09](stations/09-adoption.md) |
 | [AI が集めた情報を行動に変える](https://www.vista.tw/blog/ai-intel-translation-competitiveness/) | AI が要約した業界ニュースを、チームが動ける行動に変える | [05](stations/05-knowledge.md)、[06](stations/06-automation.md) |
 | [芸術・文化の仕事に携わる人の AI サバイバル術：恐れは損失より先に走る。雑務の7割は AI に、判断の3割は自分に](https://www.vista.tw/blog/artists-ai-collaboration-survival/) | クリエイターが何を AI に任せるかを決め、作品を守る方法 | [04](stations/04-content.md)、[00](stations/00-boundaries.md) |
+| [AI 自動字幕ツールの選び方：Clipchamp と Premiere で納品できる中国語字幕を作る](https://aeternus.page/blog/ai-caption-tools-clipchamp-premiere) | AI の文字起こしを校正し、SRT または焼き付け字幕で納品 | [04](stations/04-content.md) |
+| [初心者はどう動画を編集する？スマホで撮った語りで、選び・字幕合わせ・見返しを練習](https://aeternus.page/blog/ai-talking-head-editing-skills) | AI への指示で使う文を選び、字幕を合わせ、再生して確認 | [04](stations/04-content.md) |
 | [AI による早期警戒でブランドを守る](https://www.vista.tw/blog/ai-brand-reputation-early-warning/) | 言語モデルと AI エージェントでブランドの評判を監視し、早めに警告を出す | [06](stations/06-automation.md) |
 | [よい AI 教師は、答えを急がない](https://www.vista.tw/blog/good-ai-teacher-no-rush-answers/) | 答えを出させるのではなく導いてもらい、キーワード分解で文献を探す | [05](stations/05-knowledge.md)、[09](stations/09-adoption.md) |
 | [宿泊業の AI 導入、おもてなしの温かさを忘れずに](https://www.vista.tw/blog/hospitality-ai-keep-the-warmth/) | 宿泊業の AI 導入事例と、人を中心に据えた進め方 | [09](stations/09-adoption.md) |

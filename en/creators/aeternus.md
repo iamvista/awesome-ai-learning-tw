@@ -4,8 +4,6 @@
 
 [Back to authors](../CREATORS.md) | [Back to overview](../README.md)
 
-> **Preview draft**: compiled by the maintainer from public pages and awaiting the author's confirmation. Authors who want changes or removal: see JOIN.md.
-
 An AI video production team that teaches creators to judge visuals, sound and pacing for themselves, using replayable generated clips, transcripts and editing exercises.
 
 - **For**: Content creators, office workers (marketers)

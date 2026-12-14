@@ -8,7 +8,7 @@ Author and trainer, and maintainer of this map. Teaches office workers, creators
 
 - **Brands and communities**: AI好好用、Vibe Coding 實戰社群
 - **For**: Office workers, content creators, business owners and founders, teachers, graduate students and researchers
-- **Listed**: 208 free resources, 11 paid extras
+- **Listed**: 209 free resources, 11 paid extras
 
 ## Websites
 
@@ -195,6 +195,7 @@ Author and trainer, and maintainer of this map. Teaches office workers, creators
 ### [Stage 07 · Building Small Tools with AI (Vibe Coding)](../stations/07-vibe-coding.md)
 
 - [Vibe Coding from Zero (Online Mini Course)](https://share.minicoursegenerator.com/category/c/e441a757-2035-4ef2-a513-7c7ec06ed5f6): Five chapters, 21 lessons, from describing needs and debugging to deployment　⭐
+- [Don't Wait for the Perfect Tool: Build Your Own](https://www.vista.tw/blog/build-your-own-tool-lecture-recorder/): Lessons from building a browser lecture recorder with AI and improving it through daily use
 - [Building a TOEIC Classroom Game with Vibe Coding: Design Logic and Development Notes for the TOEIC Lift Race](https://builder.tw/blog/toeic-lift-race-classroom-game/): A teacher's notes on designing an interactive classroom game with AI
 - [Ten Months of Teaching Myself Vibe Coding: 52 Projects](https://www.vista.tw/blog/vibe-coding-ten-months-52-projects/): A review of the projects and timeline from ten months of self-taught Vibe Coding
 - [I Built 800+ Resources into an Island You Can Explore](https://www.vista.tw/blog/vibe-coding-knowledge-islands/): Using Vibe Coding to turn 800 resources into a 3D archipelago

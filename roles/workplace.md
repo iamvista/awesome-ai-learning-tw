@@ -85,6 +85,7 @@
 ### [第 07 站｜用 AI 做出小工具（Vibe Coding）](../stations/07-vibe-coding.md)
 
 - [零基礎學 Vibe Coding（線上迷你課）](https://share.minicoursegenerator.com/category/c/e441a757-2035-4ef2-a513-7c7ec06ed5f6)：五章二十一課，從需求描述、除錯走到部署上線　⭐｜Vista Cheng（鄭緯筌）
+- [與其等完美的工具，不如自己動手做一個](https://www.vista.tw/blog/build-your-own-tool-lecture-recorder/)：用 AI 做出瀏覽器錄課工具，上線後邊用邊改的心得｜Vista Cheng（鄭緯筌）
 - [2027 年的 Vibe Coding：當人人都做得出東西之後，差距會出現在哪裡](https://builder.tw/blog/vibe-coding-2027-trends/)：整理四個 Vibe Coding 趨勢與一套練習方法｜Vista Cheng（鄭緯筌）
 - [網頁設計 AI 味健檢器](https://lab.vista.tw/taste-check/)：輸入網址，用十條規則檢查網頁設計的 AI 味｜Vista Cheng（鄭緯筌）
 - [你用 Vibe Coding 做的東西，為什麼只能當 Demo？](https://builder.tw/blog/vibe-coding-demo-to-product/)：用一個週末練習，分辨玩具與產品的四個問題｜Vista Cheng（鄭緯筌）

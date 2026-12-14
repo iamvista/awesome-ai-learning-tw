@@ -37,6 +37,7 @@
 
 ## 記事
 
+- [完璧なツールを待つより、自分で作ってみよう](https://www.vista.tw/blog/build-your-own-tool-lecture-recorder/)：AI でブラウザ録画ツールを作り、使いながら改良してきた気づき｜Vista Cheng（鄭緯筌）
 - [Vibe Coding で TOEIC の授業用ゲームを作る：「TOEIC エレベーター大会」の設計の考え方と開発メモ](https://builder.tw/blog/toeic-lift-race-classroom-game/)：教師が AI で授業用のインタラクティブなゲームを設計した記録｜Vista Cheng（鄭緯筌）
 - [Vibe Coding を独学して10か月、52のプロジェクトを作った](https://www.vista.tw/blog/vibe-coding-ten-months-52-projects/)：10か月の Vibe Coding 独学で作ったプロジェクトと時系列の振り返り｜Vista Cheng（鄭緯筌）
 - [800本超の資源を、歩いて回れる島に作り上げた](https://www.vista.tw/blog/vibe-coding-knowledge-islands/)：Vibe Coding で800本の資源を3Dの群島にした記録｜Vista Cheng（鄭緯筌）

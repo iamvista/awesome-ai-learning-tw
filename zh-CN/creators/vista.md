@@ -8,7 +8,7 @@
 
 - **品牌与社区**：AI好好用、Vibe Coding 实战社区
 - **适合**：职场工作者、内容创作者、老板与创业者、教师、研究生与研究者
-- **收录**：208 项免费资源、11 项付费延伸
+- **收录**：209 项免费资源、11 项付费延伸
 
 ## 网站
 
@@ -195,6 +195,7 @@
 ### [第 07 站｜用 AI 做出小工具（Vibe Coding）](../stations/07-vibe-coding.md)
 
 - [零基础学 Vibe Coding（在线迷你课）](https://share.minicoursegenerator.com/category/c/e441a757-2035-4ef2-a513-7c7ec06ed5f6)：五章二十一课，从需求描述、调试走到部署上线　⭐
+- [与其等完美的工具，不如自己动手做一个](https://www.vista.tw/blog/build-your-own-tool-lecture-recorder/)：用 AI 做出浏览器录课工具，上线后边用边改的心得
 - [用 Vibe Coding 做一个多益课堂游戏：多益电梯大赛的设计逻辑与开发笔记](https://builder.tw/blog/toeic-lift-race-classroom-game/)：老师用 Vibe Coding 做课堂交互游戏的设计笔记
 - [自学 Vibe Coding 十个月，我做了 52 个项目](https://www.vista.tw/blog/vibe-coding-ten-months-52-projects/)：十个月自学 Vibe Coding 的项目与时间轴覆盘
 - [我把 800 多份资源，盖成一座可以逛的岛屿](https://www.vista.tw/blog/vibe-coding-knowledge-islands/)：用 Vibe Coding 把八百份资源做成 3D 群岛

@@ -72,6 +72,7 @@
 ### [第 07 站｜用 AI 做出小工具（Vibe Coding）](../stations/07-vibe-coding.md)
 
 - [零基础学 Vibe Coding（在线迷你课）](https://share.minicoursegenerator.com/category/c/e441a757-2035-4ef2-a513-7c7ec06ed5f6)：五章二十一课，从需求描述、调试走到部署上线　⭐｜Vista Cheng（郑纬筌）
+- [与其等完美的工具，不如自己动手做一个](https://www.vista.tw/blog/build-your-own-tool-lecture-recorder/)：用 AI 做出浏览器录课工具，上线后边用边改的心得｜Vista Cheng（郑纬筌）
 - [自学 Vibe Coding 十个月，我做了 52 个项目](https://www.vista.tw/blog/vibe-coding-ten-months-52-projects/)：十个月自学 Vibe Coding 的项目与时间轴覆盘｜Vista Cheng（郑纬筌）
 - [我把 800 多份资源，盖成一座可以逛的岛屿](https://www.vista.tw/blog/vibe-coding-knowledge-islands/)：用 Vibe Coding 把八百份资源做成 3D 群岛｜Vista Cheng（郑纬筌）
 - [2027 年的 Vibe Coding：当人人都做得出东西之后，差距会出现在哪里](https://builder.tw/blog/vibe-coding-2027-trends/)：整理四个 Vibe Coding 趋势与一套练习方法｜Vista Cheng（郑纬筌）

@@ -6,7 +6,7 @@
 
 > 掲載リソースのほとんどは繁体字中国語です。タイトルと説明は日本語訳です。
 
-全 225 件を種類別に並べています。⭐ は各種類でまず見てほしいものです。有料の講座とハンドブックは [PRODUCTS.md](PRODUCTS.md) にあります。
+全 226 件を種類別に並べています。⭐ は各種類でまず見てほしいものです。有料の講座とハンドブックは [PRODUCTS.md](PRODUCTS.md) にあります。
 
 ## 無料ツール（49）
 
@@ -126,11 +126,12 @@
 | [博士の P は prompt の P ではない：大学院生の判断力を守る戦い](https://deck.researcher.tw/decks/phd-not-prompt/) | 思考の外注のリスクと、3つの外注基準を扱う百枚のスライド | [00](stations/00-boundaries.md) |
 | [AI エージェントを研究の副操縦士に](https://deck.researcher.tw/decks/research-copilot/) | チャットツールとエージェントの違い、副操縦士と代筆の境界 | [08](stations/08-agent.md)、[00](stations/00-boundaries.md) |
 
-## 記事（128）
+## 記事（129）
 
 | リソース | 説明 | ステージ |
 |---|---|---|
 | [AI 能力マップ：5段階のレベル定義](https://empower.tw/map/) ⭐ | AI Beginner から Leader までの5段階の能力を定義 | [01](stations/01-getting-started.md)、[09](stations/09-adoption.md) |
+| [完璧なツールを待つより、自分で作ってみよう](https://www.vista.tw/blog/build-your-own-tool-lecture-recorder/) | AI でブラウザ録画ツールを作り、使いながら改良してきた気づき | [07](stations/07-vibe-coding.md) |
 | [どの AI 企業もアシスタントを配る時代に：2026 年の AI アシスタント開放ラッシュがもたらす 6 つの衝撃](https://www.vista.tw/blog/ai-assistant-wave-impact/) | 2026 年の AI アシスタント公開タイムラインと、委任、個人データ、乗っ取られる代理人、プラットフォームの囲い込みなど 6 つの衝撃。今すぐできる 3 つのことつき | [08](stations/08-agent.md)、[00](stations/00-boundaries.md) |
 | [AI アシスタント Muse に毎日学術論文を集めてもらい、Obsidian に保存する方法](https://researcher.tw/articles/daily-academic-papers-obsidian/) | Muse が毎日 5 本の論文を集め、書誌情報を確認し、10 項目を埋めて Obsidian に保存。日曜に 2〜3 本を精読する。選定ルール、フォルダ構成、プロンプトテンプレート付き。 | [05](stations/05-knowledge.md)、[08](stations/08-agent.md) |
 | [AI 生成動画の動きのカクつきを直すには？4 秒の映像から抜けた 1 拍を見つける](https://aeternus.page/blog/fix-ai-video-motion) | 動きの切れ目を見つけ、再生成するかカットするかを判断 | [04](stations/04-content.md) |

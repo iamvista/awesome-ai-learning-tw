@@ -4,7 +4,7 @@
 
 [回到总览](README.md)
 
-共 225 项，依类型排列。⭐ 是各类型里建议先看的项目。付费课程与手册另列在 [PRODUCTS.md](PRODUCTS.md)。
+共 226 项，依类型排列。⭐ 是各类型里建议先看的项目。付费课程与手册另列在 [PRODUCTS.md](PRODUCTS.md)。
 
 ## 免费工具（49）
 
@@ -124,11 +124,12 @@
 | [博士的 P 不是 prompt：研究生的判断力保卫战](https://deck.researcher.tw/decks/phd-not-prompt/) | 谈思考外包的风险与三个外包判准的百页演示文稿 | [00](stations/00-boundaries.md) |
 | [让 AI Agent 当你的研究副驾驶](https://deck.researcher.tw/decks/research-copilot/) | 聊天工具与 Agent 的差别、副驾驶与代写的界线 | [08](stations/08-agent.md)、[00](stations/00-boundaries.md) |
 
-## 文章（128）
+## 文章（129）
 
 | 资源 | 说明 | 站别 |
 |---|---|---|
 | [AI 能力地图：五个等级的完整定义](https://empower.tw/map/) ⭐ | 定义 AI Beginner 到 Leader 五级能力 | [01](stations/01-getting-started.md)、[09](stations/09-adoption.md) |
+| [与其等完美的工具，不如自己动手做一个](https://www.vista.tw/blog/build-your-own-tool-lecture-recorder/) | 用 AI 做出浏览器录课工具，上线后边用边改的心得 | [07](stations/07-vibe-coding.md) |
 | [当每家 AI 公司都发给你一个助理：2026 年 AI 助理开放潮带来的六个冲击](https://www.vista.tw/blog/ai-assistant-wave-impact/) | 整理 2026 年 AI 助理上线时间轴，拆解委派、个资、代理人被骇、平台锁定等六个冲击，附三件现在就能做的事 | [08](stations/08-agent.md)、[00](stations/00-boundaries.md) |
 | [我如何让 Muse 每天帮我搜集期刊文献，并收进 Obsidian](https://researcher.tw/articles/daily-academic-papers-obsidian/) | 让 Muse 每天搜集 5 篇期刊论文、核对书目信息、填好十个固定字段存进 Obsidian，周日再挑 2 到 3 篇精读，附筛选规则、文件夹结构与提示词范本 | [05](stations/05-knowledge.md)、[08](stations/08-agent.md) |
 | [AI 生成视频动作卡顿怎么修？用四秒画面找出少掉的那一拍](https://aeternus.page/blog/fix-ai-video-motion) | 找出动作断点，判断该重生还是剪短 | [04](stations/04-content.md) |

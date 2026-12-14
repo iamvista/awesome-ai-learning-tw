@@ -129,6 +129,24 @@
     "date": "2026-11-12"
   },
   {
+    "id": "post-build-your-own-tool-lecture-recorder",
+    "title": "與其等完美的工具，不如自己動手做一個",
+    "url": "https://www.vista.tw/blog/build-your-own-tool-lecture-recorder/",
+    "type": "article",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "07"
+    ],
+    "roles": [
+      "teacher",
+      "creator",
+      "workplace"
+    ],
+    "desc": "用 AI 做出瀏覽器錄課工具，上線後邊用邊改的心得",
+    "date": "2026-12-14"
+  },
+  {
     "id": "post-vibe-coding-ten-months-52-projects",
     "title": "自學 Vibe Coding 十個月，我做了 52 個專案",
     "url": "https://www.vista.tw/blog/vibe-coding-ten-months-52-projects/",

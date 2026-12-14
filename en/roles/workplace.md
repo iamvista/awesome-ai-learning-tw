@@ -85,6 +85,7 @@ These resources are tagged for this role but sit at stages outside the suggested
 ### [Stage 07 · Building Small Tools with AI (Vibe Coding)](../stations/07-vibe-coding.md)
 
 - [Vibe Coding from Zero (Online Mini Course)](https://share.minicoursegenerator.com/category/c/e441a757-2035-4ef2-a513-7c7ec06ed5f6): Five chapters, 21 lessons, from describing needs and debugging to deployment　⭐ | Vista Cheng (鄭緯筌)
+- [Don't Wait for the Perfect Tool: Build Your Own](https://www.vista.tw/blog/build-your-own-tool-lecture-recorder/): Lessons from building a browser lecture recorder with AI and improving it through daily use | Vista Cheng (鄭緯筌)
 - [Vibe Coding in 2027: Where the Gap Appears When Everyone Can Build](https://builder.tw/blog/vibe-coding-2027-trends/): Four Vibe Coding trends and a way to practice | Vista Cheng (鄭緯筌)
 - [Web Design "AI Look" Check](https://lab.vista.tw/taste-check/): Enter a URL and check a web design for an AI look with ten rules | Vista Cheng (鄭緯筌)
 - [Why Is What You Built with Vibe Coding Only a Demo?](https://builder.tw/blog/vibe-coding-demo-to-product/): Four questions, practiced over a weekend, to tell a toy from a product | Vista Cheng (鄭緯筌)

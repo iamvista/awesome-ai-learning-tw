@@ -85,6 +85,7 @@
 ### [ステージ 07｜AI で小さなツールを作る（Vibe Coding）](../stations/07-vibe-coding.md)
 
 - [ゼロから学ぶ Vibe Coding（オンラインミニ講座）](https://share.minicoursegenerator.com/category/c/e441a757-2035-4ef2-a513-7c7ec06ed5f6)：5章21レッスン。要件の伝え方、デバッグから公開まで　⭐｜Vista Cheng（鄭緯筌）
+- [完璧なツールを待つより、自分で作ってみよう](https://www.vista.tw/blog/build-your-own-tool-lecture-recorder/)：AI でブラウザ録画ツールを作り、使いながら改良してきた気づき｜Vista Cheng（鄭緯筌）
 - [2027年の Vibe Coding：誰もが作れるようになった後、差はどこに出るのか](https://builder.tw/blog/vibe-coding-2027-trends/)：Vibe Coding の4つのトレンドと、1つの練習法を整理｜Vista Cheng（鄭緯筌）
 - [Web デザインの「AI っぽさ」チェッカー](https://lab.vista.tw/taste-check/)：URL を入力し、10のルールで Web デザインの AI っぽさを点検｜Vista Cheng（鄭緯筌）
 - [Vibe Coding で作ったものが、なぜデモ止まりなのか？](https://builder.tw/blog/vibe-coding-demo-to-product/)：週末の練習で、おもちゃとプロダクトを分ける4つの問い｜Vista Cheng（鄭緯筌）

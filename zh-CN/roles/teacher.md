@@ -60,6 +60,7 @@
 
 ### [第 07 站｜用 AI 做出小工具（Vibe Coding）](../stations/07-vibe-coding.md)
 
+- [与其等完美的工具，不如自己动手做一个](https://www.vista.tw/blog/build-your-own-tool-lecture-recorder/)：用 AI 做出浏览器录课工具，上线后边用边改的心得｜Vista Cheng（郑纬筌）
 - [用 Vibe Coding 做一个多益课堂游戏：多益电梯大赛的设计逻辑与开发笔记](https://builder.tw/blog/toeic-lift-race-classroom-game/)：老师用 Vibe Coding 做课堂交互游戏的设计笔记｜Vista Cheng（郑纬筌）
 - [Vibe Coding 实战社区（脸书社团）](https://www.facebook.com/groups/vibecoding.club)：交流用 AI 做出网站与小工具的实作社团，会员 6,347 人（2026 年 12 月）｜Vista Cheng（郑纬筌）
 

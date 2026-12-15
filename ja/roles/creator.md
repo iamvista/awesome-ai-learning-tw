@@ -93,6 +93,7 @@
 
 ### [ステージ 08｜AI エージェントと Claude Code](../stations/08-agent.md)
 
+- [自分のために AI の小さなチームを作った。分担の単位はタスク](https://www.vista.tw/blog/ai-small-team-divide-by-task/)：業務ラインごとに AI アシスタントを 1 人置き、職能ではなくタスクで分担する。自分の仕事の切り分け方を考える 4 つの問いつき｜Vista Cheng（鄭緯筌）
 - [3か月、一人、Claude Code という軍隊：AI で一シーズン分の事業の土台を築いた方法](https://www.vista.tw/blog/claude-code-army-three-months/)：一人が Claude Code で3か月かけて事業の土台を築いた記録｜Vista Cheng（鄭緯筌）
 
 ### [ステージ 09｜チームと教育現場への導入](../stations/09-adoption.md)

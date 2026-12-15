@@ -93,6 +93,7 @@
 
 ### [第 08 站｜AI Agent 与 Claude Code](../stations/08-agent.md)
 
+- [我替自己组了一支 AI 小团队，分工的单位是任务](https://www.vista.tw/blog/ai-small-team-divide-by-task/)：一条业务线配一个 AI 助理，按任务而非职能分工，附四题工作切分自我盘点｜Vista Cheng（郑纬筌）
 - [三个月，一个人，一支名为 Claude Code 的军队：我怎么用 AI 盖出一整季的事业地基](https://www.vista.tw/blog/claude-code-army-three-months/)：一个人用 Claude Code 三个月建事业地基｜Vista Cheng（郑纬筌）
 
 ### [第 09 站｜导入团队与教学现场](../stations/09-adoption.md)

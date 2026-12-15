@@ -42,6 +42,7 @@
 
 ## Articles
 
+- [I Built Myself a Small AI Team, Divided by Task](https://www.vista.tw/blog/ai-small-team-divide-by-task/): One AI assistant per line of work, split by task rather than by function, with four self-check questions on how to divide your own work | Vista Cheng (鄭緯筌)
 - [When Every AI Company Hands You an Assistant: Six Impacts of the 2026 Wave of AI Assistants](https://www.vista.tw/blog/ai-assistant-wave-impact/): A 2026 timeline of AI assistant launches and six impacts, from delegation and personal data to hijacked agents and platform lock-in, plus three things to do now | Vista Cheng (鄭緯筌)
 - [How I Let Muse Collect Journal Articles for Me Every Day and File Them in Obsidian](https://researcher.tw/articles/daily-academic-papers-obsidian/): Muse collects 5 journal papers a day, checks the bibliographic details, fills ten fixed fields and saves them to Obsidian; every Sunday pick 2 to 3 for close reading. Includes selection rules, folder layout and a prompt template. | Vista Cheng (鄭緯筌)
 - [Claude Duet Is Now Available in Taiwan with a Claude Subscription: A Getting-Started Guide for Office Workers, Freelancers and Small Business Owners](https://www.vista.tw/blog/claude-duet-ai-agent-taiwan-guide/): Getting started with Claude Duet: setup, usage limits, five parts of a good instruction, permissions, and a comparison with Muse and Dots | Vista Cheng (鄭緯筌)

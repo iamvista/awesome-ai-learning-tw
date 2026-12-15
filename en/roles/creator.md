@@ -93,6 +93,7 @@ These resources are tagged for this role but sit at stages outside the suggested
 
 ### [Stage 08 · AI Agents and Claude Code](../stations/08-agent.md)
 
+- [I Built Myself a Small AI Team, Divided by Task](https://www.vista.tw/blog/ai-small-team-divide-by-task/): One AI assistant per line of work, split by task rather than by function, with four self-check questions on how to divide your own work | Vista Cheng (鄭緯筌)
 - [Three Months, One Person, an Army Called Claude Code: How I Built a Season of Business Foundations with AI](https://www.vista.tw/blog/claude-code-army-three-months/): How one person built business foundations in three months with Claude Code | Vista Cheng (鄭緯筌)
 
 ### [Stage 09 · Bringing AI to Teams and Classrooms](../stations/09-adoption.md)

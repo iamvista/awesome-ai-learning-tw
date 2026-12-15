@@ -109,6 +109,7 @@
 
 ### [第 08 站｜AI Agent 與 Claude Code](../stations/08-agent.md)
 
+- [我替自己組了一支 AI 小團隊，分工的單位是任務](https://www.vista.tw/blog/ai-small-team-divide-by-task/)：一條業務線配一個 AI 助理，按任務而非職能分工，附四題工作切分自我盤點｜Vista Cheng（鄭緯筌）
 - [讓 AI 動手之前，先寫好交辦單](https://www.vista.tw/blog/brief-ai-agent-before-it-acts/)：交辦 AI Agent 前，先寫目標、材料、格式的做法｜Vista Cheng（鄭緯筌）
 - [Agent Use Cases 教學：從 1,800 多個案例找到 AI Agent 工作流](https://blog.es2idea.com/posts/agent-use-cases-guide/)：把公開案例改成自己的工作流程，再用指標驗收｜徐享（享哥）
 - [人脈管理，善用 AI Agent](https://www.vista.tw/blog/ai-agent-networking-management/)：用 AI Agent 把名片整理與人脈跟進變成固定流程｜Vista Cheng（鄭緯筌）

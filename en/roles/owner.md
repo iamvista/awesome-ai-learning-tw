@@ -37,12 +37,12 @@ Suggested route: Stage 00 → Stage 03 → Stage 06 → Stage 08 → Stage 09
 
 ## [Stage 08 · AI Agents and Claude Code](../stations/08-agent.md)
 
+- [I Built Myself a Small AI Team, Divided by Task](https://www.vista.tw/blog/ai-small-team-divide-by-task/): One AI assistant per line of work, split by task rather than by function, with four self-check questions on how to divide your own work | Vista Cheng (鄭緯筌)
 - [When Every AI Company Hands You an Assistant: Six Impacts of the 2026 Wave of AI Assistants](https://www.vista.tw/blog/ai-assistant-wave-impact/): A 2026 timeline of AI assistant launches and six impacts, from delegation and personal data to hijacked agents and platform lock-in, plus three things to do now | Vista Cheng (鄭緯筌)
 - [Claude Duet Is Now Available in Taiwan with a Claude Subscription: A Getting-Started Guide for Office Workers, Freelancers and Small Business Owners](https://www.vista.tw/blog/claude-duet-ai-agent-taiwan-guide/): Getting started with Claude Duet: setup, usage limits, five parts of a good instruction, permissions, and a comparison with Muse and Dots | Vista Cheng (鄭緯筌)
 - [The Next Step for One-Person Companies: An AI Company of None That Runs Like a Team](https://www.vista.tw/blog/ai-unmanned-company/): Uses a morning-briefing butler to show how a company of none works | Vista Cheng (鄭緯筌)
 - [Agent Use Cases Guide: Finding AI Agent Workflows in 1,800+ Examples](https://blog.es2idea.com/posts/agent-use-cases-guide/): Adapting public cases into your own workflow, then checking results against metrics | Xu Xiang (徐享, “Xiang-ge”)
 - [Company of None Starter Kit](https://www.vista.tw/company-of-none-kit): Includes a work inventory sheet, AI employee profile cards and a 90-day plan | Vista Cheng (鄭緯筌)
-- [Codex Skills vs. Plugins: From Personal Workflows to Team Delivery](https://blog.es2idea.com/posts/codex-skills-vs-plugins/): How Skills, MCP and Plugins divide the work, explained through handoff scenarios | Xu Xiang (徐享, “Xiang-ge”)
 
 ## [Stage 09 · Bringing AI to Teams and Classrooms](../stations/09-adoption.md)
 

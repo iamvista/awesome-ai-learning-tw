@@ -3909,6 +3909,24 @@
     "date": "2026-10-04"
   },
   {
+    "id": "post-ai-small-team-divide-by-task",
+    "title": "我替自己組了一支 AI 小團隊，分工的單位是任務",
+    "url": "https://www.vista.tw/blog/ai-small-team-divide-by-task/",
+    "type": "article",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "08"
+    ],
+    "roles": [
+      "workplace",
+      "owner",
+      "creator"
+    ],
+    "desc": "一條業務線配一個 AI 助理，按任務而非職能分工，附四題工作切分自我盤點",
+    "date": "2026-12-15"
+  },
+  {
     "id": "post-ai-assistant-wave-impact",
     "title": "當每家 AI 公司都發給你一個助理：2026 年 AI 助理開放潮帶來的六個衝擊",
     "url": "https://www.vista.tw/blog/ai-assistant-wave-impact/",

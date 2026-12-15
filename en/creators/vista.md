@@ -8,7 +8,7 @@ Author and trainer, and maintainer of this map. Teaches office workers, creators
 
 - **Brands and communities**: AI好好用、Vibe Coding 實戰社群
 - **For**: Office workers, content creators, business owners and founders, teachers, graduate students and researchers
-- **Listed**: 209 free resources, 11 paid extras
+- **Listed**: 210 free resources, 11 paid extras
 
 ## Websites
 
@@ -232,6 +232,7 @@ Author and trainer, and maintainer of this map. Teaches office workers, creators
 ### [Stage 08 · AI Agents and Claude Code](../stations/08-agent.md)
 
 - [Complete Claude Code Installation Guide](https://slides.vista.tw/claude-code-install-guide/): Step-by-step Claude Code installation, no programming background needed　⭐
+- [I Built Myself a Small AI Team, Divided by Task](https://www.vista.tw/blog/ai-small-team-divide-by-task/): One AI assistant per line of work, split by task rather than by function, with four self-check questions on how to divide your own work
 - [When Every AI Company Hands You an Assistant: Six Impacts of the 2026 Wave of AI Assistants](https://www.vista.tw/blog/ai-assistant-wave-impact/): A 2026 timeline of AI assistant launches and six impacts, from delegation and personal data to hijacked agents and platform lock-in, plus three things to do now
 - [Claude Duet Is Now Available in Taiwan with a Claude Subscription: A Getting-Started Guide for Office Workers, Freelancers and Small Business Owners](https://www.vista.tw/blog/claude-duet-ai-agent-taiwan-guide/): Getting started with Claude Duet: setup, usage limits, five parts of a good instruction, permissions, and a comparison with Muse and Dots
 - [Meta Muse Is Now Available in Taiwan with Your Facebook Account: A Getting-Started Guide for Office Workers and Social Media Managers](https://www.vista.tw/blog/meta-muse-ai-agent-taiwan-guide/): Getting started with Meta's personal AI agent Muse: setup, writing instructions, and permission settings

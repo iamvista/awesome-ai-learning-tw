@@ -40,11 +40,11 @@
 ## [第 09 站｜導入團隊與教學現場](../stations/09-adoption.md)
 
 - [AI 能力地圖：五個等級的完整定義](https://empower.tw/map/)：定義 AI Beginner 到 Leader 五級能力　⭐｜Vista Cheng（鄭緯筌）
+- [遊戲化不是加分數，而是把驗收做成關卡](https://www.vista.tw/blog/gamification-acceptance-as-levels/)：把課程切成任務卡與驗收關卡，含 AI 課示範｜Vista Cheng（鄭緯筌）
 - [線上課程錄製檢查清單](https://www.vista.tw/lecture-recording-checklist)：開錄前、錄製中、錄完後各五項檢查｜Vista Cheng（鄭緯筌）
 - [好的 AI 老師，不急著給答案](https://www.vista.tw/blog/good-ai-teacher-no-rush-answers/)：讓 AI 引導而非直接給答案，用它拆關鍵字找文獻｜Vista Cheng（鄭緯筌）
 - [我替自己做了一套錄課系統，最後只留下兩個按鍵](https://www.vista.tw/blog/course-recording-system-two-hotkeys/)：做一套只用兩個按鍵的錄課系統｜Vista Cheng（鄭緯筌）
 - [《零基礎學 Vibe Coding》教師授課簡報：逐章逐節對照教材](https://slides.vista.tw/vibe-coding-teaching-kit/)：用書授課的教師簡報，逐章逐節對照教材｜Vista Cheng（鄭緯筌）
-- [一屋子老闆來學 Vibe Coding：卡住他們的不是預算，是不知道 AI 能拿來做什麼](https://builder.tw/blog/boss-vibe-coding-class/)：經營者學 Vibe Coding 的課堂紀實與提醒｜Vista Cheng（鄭緯筌）
 
 ## 其他站的相關資源
 

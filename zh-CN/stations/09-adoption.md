@@ -34,6 +34,7 @@
 ## 文章
 
 - [AI 能力地图：五个等级的完整定义](https://empower.tw/map/)：定义 AI Beginner 到 Leader 五级能力　⭐｜Vista Cheng（郑纬筌）
+- [游戏化不是加分数，而是把验收做成关卡](https://www.vista.tw/blog/gamification-acceptance-as-levels/)：把课程切成任务卡与验收关卡，含 AI 课示范｜Vista Cheng（郑纬筌）
 - [聊天机器人不是另一个法人：加拿大航空为了 650 加币上法庭，输掉的是一个更贵的主张](https://inno.tw/teardowns/air-canada-chatbot-is-not-a-separate-entity/)：从判决原文看 AI 客服说错话时，责任由谁承担｜Vista Cheng（郑纬筌）
 - [【AI领袖私享汇】没有排场，只有磁场！从AI共学到跨境商业共荣](https://vocus.cc/article/6b0e8433fd897800017702b9)：AILeader Hub 从在线共学到实体交流的纪录｜钟婷
 - [好的 AI 老师，不急着给答案](https://www.vista.tw/blog/good-ai-teacher-no-rush-answers/)：让 AI 引导而非直接给答案，用它拆关键字找文献｜Vista Cheng（郑纬筌）

@@ -955,5 +955,9 @@
   "aeternus-talking-head-take-selection": {
     "title": "Flubbed and Re-recorded Your Talking-Head Takes? Building a First Rough-Cut List from the Transcript",
     "desc": "Building a rough-cut list from the transcript with AI prompts"
+  },
+  "post-gamification-acceptance-as-levels": {
+    "title": "Gamification Isn't About Adding Points: It's Turning Acceptance Criteria into Levels",
+    "desc": "Split a course into task cards and acceptance levels, with an AI course example"
   }
 }

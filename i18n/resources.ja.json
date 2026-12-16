@@ -955,5 +955,9 @@
   "aeternus-talking-head-take-selection": {
     "title": "言い間違えて撮り直した語り動画、どのテイクを残す？文字起こしから最初の粗編集リストを作る",
     "desc": "文字起こしと AI への指示で粗編集リストを作成"
+  },
+  "post-gamification-acceptance-as-levels": {
+    "title": "ゲーミフィケーションは点数を足すことではない：検収をステージにすること",
+    "desc": "授業をタスクカードと検収ステージに分ける。AI 講座での実例つき"
   }
 }

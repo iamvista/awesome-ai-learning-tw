@@ -40,11 +40,11 @@ Suggested route: Stage 00 → Stage 02 → Stage 03 → Stage 05 → Stage 09
 ## [Stage 09 · Bringing AI to Teams and Classrooms](../stations/09-adoption.md)
 
 - [AI Skills Map: Full Definitions of Five Levels](https://empower.tw/map/): Defines five levels, from AI Beginner to Leader　⭐ | Vista Cheng (鄭緯筌)
+- [Gamification Isn't About Adding Points: It's Turning Acceptance Criteria into Levels](https://www.vista.tw/blog/gamification-acceptance-as-levels/): Split a course into task cards and acceptance levels, with an AI course example | Vista Cheng (鄭緯筌)
 - [Online Course Recording Checklist](https://www.vista.tw/lecture-recording-checklist): Five checks each before, during and after recording | Vista Cheng (鄭緯筌)
 - [A Good AI Teacher Doesn't Rush to Give Answers](https://www.vista.tw/blog/good-ai-teacher-no-rush-answers/): Let AI guide instead of answer, and use it to break down keywords for literature search | Vista Cheng (鄭緯筌)
 - [I Built Myself a Course Recording System and Kept Only Two Hotkeys](https://www.vista.tw/blog/course-recording-system-two-hotkeys/): Building a course recording system that runs on just two hotkeys | Vista Cheng (鄭緯筌)
 - [《零基礎學 Vibe Coding》 (*Vibe Coding from Zero*) Instructor Slides: Chapter by Chapter](https://slides.vista.tw/vibe-coding-teaching-kit/): Instructor slides for teaching with the book, matched chapter by chapter and section by section | Vista Cheng (鄭緯筌)
-- [A Room Full of Bosses Learning Vibe Coding: What Holds Them Back Isn't Budget but Not Knowing What AI Can Do](https://builder.tw/blog/boss-vibe-coding-class/): A classroom report and reminders from business owners learning Vibe Coding | Vista Cheng (鄭緯筌)
 
 ## Related resources from other stages
 

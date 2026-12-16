@@ -4044,5 +4044,21 @@
     ],
     "desc": "用逐字稿與 AI 指令做出粗剪清單",
     "date": "2026-12-01"
+  },
+  {
+    "id": "post-gamification-acceptance-as-levels",
+    "title": "遊戲化不是加分數，而是把驗收做成關卡",
+    "url": "https://www.vista.tw/blog/gamification-acceptance-as-levels/",
+    "type": "article",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "09"
+    ],
+    "roles": [
+      "teacher"
+    ],
+    "desc": "把課程切成任務卡與驗收關卡，含 AI 課示範",
+    "date": "2026-12-16"
   }
 ]

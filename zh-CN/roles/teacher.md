@@ -40,11 +40,11 @@
 ## [第 09 站｜导入团队与教学现场](../stations/09-adoption.md)
 
 - [AI 能力地图：五个等级的完整定义](https://empower.tw/map/)：定义 AI Beginner 到 Leader 五级能力　⭐｜Vista Cheng（郑纬筌）
+- [游戏化不是加分数，而是把验收做成关卡](https://www.vista.tw/blog/gamification-acceptance-as-levels/)：把课程切成任务卡与验收关卡，含 AI 课示范｜Vista Cheng（郑纬筌）
 - [在线课程录制检查清单](https://www.vista.tw/lecture-recording-checklist)：开录前、录制中、录完后各五项检查｜Vista Cheng（郑纬筌）
 - [好的 AI 老师，不急着给答案](https://www.vista.tw/blog/good-ai-teacher-no-rush-answers/)：让 AI 引导而非直接给答案，用它拆关键字找文献｜Vista Cheng（郑纬筌）
 - [我替自己做了一套录课系统，最后只留下两个按键](https://www.vista.tw/blog/course-recording-system-two-hotkeys/)：做一套只用两个按键的录课系统｜Vista Cheng（郑纬筌）
 - [《零基础学 Vibe Coding》教师授课演示文稿：逐章逐节对照教材](https://slides.vista.tw/vibe-coding-teaching-kit/)：用书授课的教师演示文稿，逐章逐节对照教材｜Vista Cheng（郑纬筌）
-- [一屋子老板来学 Vibe Coding：卡住他们的不是预算，是不知道 AI 能拿来做什么](https://builder.tw/blog/boss-vibe-coding-class/)：经营者学 Vibe Coding 的课堂纪实与提醒｜Vista Cheng（郑纬筌）
 
 ## 其他站的相关资源
 

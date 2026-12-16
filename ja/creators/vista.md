@@ -8,7 +8,7 @@
 
 - **ブランド・コミュニティ**：AI好好用、Vibe Coding 實戰社群
 - **対象**：会社員、コンテンツクリエイター、経営者・起業家、教師、大学院生・研究者
-- **掲載数**：無料リソース 210 件、有料の発展教材 11 件
+- **掲載数**：無料リソース 211 件、有料の発展教材 11 件
 
 ## サイト
 
@@ -258,6 +258,7 @@
 
 ### [ステージ 09｜チームと教育現場への導入](../stations/09-adoption.md)
 
+- [ゲーミフィケーションは点数を足すことではない：検収をステージにすること](https://www.vista.tw/blog/gamification-acceptance-as-levels/)：授業をタスクカードと検収ステージに分ける。AI 講座での実例つき
 - [オンライン講座の収録チェックリスト](https://www.vista.tw/lecture-recording-checklist)：収録前・収録中・収録後に各5項目を確認
 - [宿泊業の AI 導入、おもてなしの温かさを忘れずに](https://www.vista.tw/blog/hospitality-ai-keep-the-warmth/)：宿泊業の AI 導入事例と、人を中心に据えた進め方
 - [フォワード・デプロイド・エンジニアで AI 導入を加速する](https://www.vista.tw/blog/forward-deployed-engineer-ai-adoption/)：現場に入り込むエンジニアで、AI 導入を PoC 止まりから抜け出させる

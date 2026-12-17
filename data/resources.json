@@ -1,5 +1,21 @@
 [
   {
+    "id": "gold-vm-manager",
+    "title": "Gold VM Manager：AI 程式碼代理的免費 VM 管理桌面工具",
+    "url": "https://goldvmmanager.com/",
+    "type": "tool",
+    "free": true,
+    "creator": "goldvm",
+    "stations": [
+      "08"
+    ],
+    "roles": [
+      "workplace"
+    ],
+    "desc": "Mac Apple Silicon 14+ / Win 10·11 x64 桌面工具：一鍵本地 VM、目錄隔離、拖曳傳檔案收結果，管理 Claude Code 等 AI 代理的開發環境；另有 $29 買斷的 Sub-Agent（VM 內的 Claude Code 代理）",
+    "date": "2026-12-17"
+  },
+  {
     "id": "post-how-i-design-slides-with-claude",
     "title": "三個月做了八十份簡報：我怎麼用 Claude 設計簡報，讓每一頁都改得動、驗得了",
     "url": "https://www.vista.tw/blog/how-i-design-slides-with-claude/",

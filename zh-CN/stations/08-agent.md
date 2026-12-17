@@ -14,6 +14,7 @@
 
 ## 免费工具
 
+- [Gold VM Manager：AI 代码代理的免费 VM 管理桌面工具](https://goldvmmanager.com/)：Mac Apple Silicon 14+ / Win 10·11 x64 桌面工具：一键本地 VM、目录隔离、拖曳传文件收结果，管理 Claude Code 等 AI 代理的开发环境；另有 $29 买断的 Sub-Agent（VM 内的 Claude Code 代理）｜Gold VM Manager（Clark Wang）
 - [AI 军团指挥官控制台](https://lab.vista.tw/m/commander/)：设置指挥哲学与委派范本，下载四份制度档｜Vista Cheng（郑纬筌）
 - [拿手绝活食谱卡](https://lab.vista.tw/m/recipe/)：回答问题，把拿手绝活写成 AI 可用的食谱卡｜Vista Cheng（郑纬筌）
 - [AI 军团编制器](https://lab.vista.tw/m/army/)：把日常任务分给自己、AI 或人机协作｜Vista Cheng（郑纬筌）

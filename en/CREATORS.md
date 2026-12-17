@@ -16,6 +16,7 @@ This map is organized around resources; authors are their sources. Each author's
 | [Teacher Piaopiao (蔡雅琦)](creators/piaopiao.md) | － | Students and followers learning creative design and AI applications | 2 | 0 | Confirmed |
 | [Xu Xiang (徐享, “Xiang-ge”)](creators/xiangge.md) | AI 應用規劃師 | Office workers, teachers and trainers, business owners and founders, content creators | 5 | 0 | Confirmed |
 | [Aeternus (永恆少年, Jim Chang 張景凱)](creators/aeternus.md) | － | Content creators, office workers (marketers) | 5 | 0 | Confirmed |
+| [Gold VM Manager（Clark Wang）](creators/goldvm.md) | goldvmmanager.com | 使用 AI 代理寫程式的工程師與工作室 | 1 | 0 | Confirmed |
 
 ## About the authors
 
@@ -70,3 +71,12 @@ An AI video production team that teaches creators to judge visuals, sound and pa
 - **For**: Content creators, office workers (marketers)
 - **Listed**: 5 free resources, 0 paid extras
 - [Full page](creators/aeternus.md)
+
+### Gold VM Manager（Clark Wang）
+
+免費桌面工具，為 AI 程式碼代理（Claude Code、Codex）管理虛擬機；另提供 $29 買斷的 Sub-Agent。
+
+- **Brands and communities**: goldvmmanager.com
+- **For**: 使用 AI 代理寫程式的工程師與工作室
+- **Listed**: 1 free resources, 0 paid extras
+- [Full page](creators/goldvm.md)

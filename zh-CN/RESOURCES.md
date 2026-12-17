@@ -4,9 +4,9 @@
 
 [回到总览](README.md)
 
-共 229 项，依类型排列。⭐ 是各类型里建议先看的项目。付费课程与手册另列在 [PRODUCTS.md](PRODUCTS.md)。
+共 230 项，依类型排列。⭐ 是各类型里建议先看的项目。付费课程与手册另列在 [PRODUCTS.md](PRODUCTS.md)。
 
-## 免费工具（49）
+## 免费工具（50）
 
 | 资源 | 说明 | 站别 |
 |---|---|---|
@@ -15,6 +15,7 @@
 | [提示词骨架器](https://lab.vista.tw/prompt-skeleton/) ⭐ | 补齐角色、任务、脉络、格式，对照提示词前后差异 | [02](stations/02-prompting.md) |
 | [好问题改造器](https://lab.vista.tw/m/good-question/) ⭐ | 粘贴原本的问题，三步改造成更好的 AI 提问 | [02](stations/02-prompting.md) |
 | [AI 味自检器：粘贴文字，抓出读得出来的 AI 腔](https://writers.tw/tools/ai-taste-check/) ⭐ | 逐句检查台湾用字、半角标点与 AI 腔套路 | [04](stations/04-content.md) |
+| [Gold VM Manager：AI 代码代理的免费 VM 管理桌面工具](https://goldvmmanager.com/) | Mac Apple Silicon 14+ / Win 10·11 x64 桌面工具：一键本地 VM、目录隔离、拖曳传文件收结果，管理 Claude Code 等 AI 代理的开发环境；另有 $29 买断的 Sub-Agent（VM 内的 Claude Code 代理） | [08](stations/08-agent.md) |
 | [LINE 群组分众文案产生器](https://lab.vista.tw/line-group-post/) | 粘贴文章网址，产生各 LINE 群组的分众文案 | [04](stations/04-content.md) |
 | [灵感存折](https://lab.vista.tw/m/vault/) | 收集灵感碎片并自动分类，写作时再提领 | [05](stations/05-knowledge.md)、[04](stations/04-content.md) |
 | [短影音小确幸钩子器](https://lab.vista.tw/m/short-hook/) | 回答四题，产出三个 15 秒短影音钩子脚本 | [04](stations/04-content.md) |

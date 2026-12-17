@@ -14,5 +14,6 @@
 | [漂漂老師（蔡雅琦）](piaopiao.md) | － | 想學創意設計與 AI 應用的學生與粉絲 | 2 | 0 | 已確認 |
 | [徐享（享哥）](xiangge.md) | AI 應用規劃師 | 職場工作者、教師與講師、老闆與創業者、內容創作者 | 5 | 0 | 已確認 |
 | [永恆少年（張景凱）](aeternus.md) | － | 內容創作者、職場工作者（行銷人員） | 5 | 0 | 已確認 |
+| [Gold VM Manager（Clark Wang）](goldvm.md) | goldvmmanager.com | 使用 AI 代理寫程式的工程師與工作室 | 1 | 0 | 已確認 |
 
 [所有作者的完整介紹](../CREATORS.md)

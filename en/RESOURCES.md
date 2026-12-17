@@ -6,9 +6,9 @@
 
 > Almost every resource listed here is in Traditional Chinese. Titles and descriptions are translated.
 
-229 resources, grouped by type. ⭐ marks where to start in each group. Paid courses and handbooks are listed in [PRODUCTS.md](PRODUCTS.md).
+230 resources, grouped by type. ⭐ marks where to start in each group. Paid courses and handbooks are listed in [PRODUCTS.md](PRODUCTS.md).
 
-## Free tools (49)
+## Free tools (50)
 
 | Resource | Description | Stage |
 |---|---|---|
@@ -17,6 +17,7 @@
 | [Prompt Skeleton Builder](https://lab.vista.tw/prompt-skeleton/) ⭐ | Fill in role, task, context and format, and compare prompts before and after | [02](stations/02-prompting.md) |
 | [Better Question Maker](https://lab.vista.tw/m/good-question/) ⭐ | Paste your original question and improve it into a better AI prompt in three steps | [02](stations/02-prompting.md) |
 | [AI Tone Self-Check: Paste Text and Catch the Telltale AI Voice](https://writers.tw/tools/ai-taste-check/) ⭐ | Checks sentence by sentence for Taiwan usage, half-width punctuation and AI patterns | [04](stations/04-content.md) |
+| [Gold VM Manager：AI 程式碼代理的免費 VM 管理桌面工具](https://goldvmmanager.com/) | Mac Apple Silicon 14+ / Win 10·11 x64 桌面工具：一鍵本地 VM、目錄隔離、拖曳傳檔案收結果，管理 Claude Code 等 AI 代理的開發環境；另有 $29 買斷的 Sub-Agent（VM 內的 Claude Code 代理） | [08](stations/08-agent.md) |
 | [LINE Group Audience Copy Generator](https://lab.vista.tw/line-group-post/) | Paste an article URL to generate tailored copy for each LINE group | [04](stations/04-content.md) |
 | [Idea Passbook](https://lab.vista.tw/m/vault/) | Collect idea fragments, auto-sort them, and withdraw them when you write | [05](stations/05-knowledge.md), [04](stations/04-content.md) |
 | [Short Video Hook Maker](https://lab.vista.tw/m/short-hook/) | Answer four questions to get three 15-second short video hook scripts | [04](stations/04-content.md) |

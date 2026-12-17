@@ -16,6 +16,7 @@
 | [漂漂老师（蔡雅琦）](creators/piaopiao.md) | － | 想学创意设计与 AI 应用的学生与粉丝 | 2 | 0 | 已确认 |
 | [徐享（享哥）](creators/xiangge.md) | AI 应用规划师 | 职场工作者、教师与讲师、老板与创业者、内容创作者 | 5 | 0 | 已确认 |
 | [永恒少年（张景凯）](creators/aeternus.md) | － | 内容创作者、职场工作者（行销人员） | 5 | 0 | 已确认 |
+| [Gold VM Manager（Clark Wang）](creators/goldvm.md) | goldvmmanager.com | 使用 AI 代理写程序的工程师与工作室 | 1 | 0 | 已确认 |
 
 ## 作者介绍
 
@@ -70,3 +71,12 @@ AI 视频制作团队，用可回放的生成片段、逐字稿与剪辑练习�
 - **适合**：内容创作者、职场工作者（行销人员）
 - **收录**：5 项免费资源、0 项付费延伸
 - [看完整页面](creators/aeternus.md)
+
+### Gold VM Manager（Clark Wang）
+
+免费桌面工具，为 AI 代码代理（Claude Code、Codex）管理虚拟机；另提供 $29 买断的 Sub-Agent。
+
+- **品牌与社区**：goldvmmanager.com
+- **适合**：使用 AI 代理写程序的工程师与工作室
+- **收录**：1 项免费资源、0 项付费延伸
+- [看完整页面](creators/goldvm.md)

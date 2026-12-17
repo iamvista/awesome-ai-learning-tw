@@ -40,6 +40,7 @@
 
 ## 文章
 
+- [AI 助理愈好用，愈要守住自己的判断力](https://www.vista.tw/blog/ai-assistant-keep-your-judgment/)：从提示注入谈 AI 助理的资安与隐私风险，附权限分级与四条使用界线｜Vista Cheng（郑纬筌）
 - [我替自己组了一支 AI 小团队，分工的单位是任务](https://www.vista.tw/blog/ai-small-team-divide-by-task/)：一条业务线配一个 AI 助理，按任务而非职能分工，附四题工作切分自我盘点｜Vista Cheng（郑纬筌）
 - [当每家 AI 公司都发给你一个助理：2026 年 AI 助理开放潮带来的六个冲击](https://www.vista.tw/blog/ai-assistant-wave-impact/)：整理 2026 年 AI 助理上线时间轴，拆解委派、个资、代理人被骇、平台锁定等六个冲击，附三件现在就能做的事｜Vista Cheng（郑纬筌）
 - [我如何让 Muse 每天帮我搜集期刊文献，并收进 Obsidian](https://researcher.tw/articles/daily-academic-papers-obsidian/)：让 Muse 每天搜集 5 篇期刊论文、核对书目信息、填好十个固定字段存进 Obsidian，周日再挑 2 到 3 篇精读，附筛选规则、文件夹结构与提示词范本｜Vista Cheng（郑纬筌）

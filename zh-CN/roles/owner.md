@@ -10,12 +10,12 @@
 
 ## [第 00 站｜先修：AI 的界线、隐私与查证](../stations/00-boundaries.md)
 
+- [AI 助理愈好用，愈要守住自己的判断力](https://www.vista.tw/blog/ai-assistant-keep-your-judgment/)：从提示注入谈 AI 助理的资安与隐私风险，附权限分级与四条使用界线｜Vista Cheng（郑纬筌）
 - [当每家 AI 公司都发给你一个助理：2026 年 AI 助理开放潮带来的六个冲击](https://www.vista.tw/blog/ai-assistant-wave-impact/)：整理 2026 年 AI 助理上线时间轴，拆解委派、个资、代理人被骇、平台锁定等六个冲击，附三件现在就能做的事｜Vista Cheng（郑纬筌）
 - [聊天机器人不是另一个法人：加拿大航空为了 650 加币上法庭，输掉的是一个更贵的主张](https://inno.tw/teardowns/air-canada-chatbot-is-not-a-separate-entity/)：从判决原文看 AI 客服说错话时，责任由谁承担｜Vista Cheng（郑纬筌）
 - [真正的 AI 转型不是买工具，是改写谁做决策](https://inno.tw/teardowns/ai-transformation-rewrite-decision-rights/)：从三个案例谈导入 AI 时决策权的换手｜Vista Cheng（郑纬筌）
 - [证照贬值、判断升值：AI 时代四份关键报告，给靠专业吃饭的你](https://founders.tw/articles/ai-labor-divide-2026/)：整理四份 2026 年报告，谈 AI 对专业工作者的影响｜Vista Cheng（郑纬筌）
 - [Klarna 没有为了 AI 裁掉 700 人：一个被讲错的故事，与它真正的教训](https://inno.tw/teardowns/klarna-ai-boomerang/)：查证 Klarna 案例，给评估 AI 导入的企业参考｜Vista Cheng（郑纬筌）
-- [别再问AI会不会取代人类？－人机协作的六大核心思维](https://vocus.cc/article/67477087fd89780001a03291)：谈人机协作的六个核心思维｜钟婷
 
 ## [第 03 站｜日常工作：写作、演示文稿、会议与数据整理](../stations/03-daily-work.md)
 
@@ -37,12 +37,12 @@
 
 ## [第 08 站｜AI Agent 与 Claude Code](../stations/08-agent.md)
 
+- [AI 助理愈好用，愈要守住自己的判断力](https://www.vista.tw/blog/ai-assistant-keep-your-judgment/)：从提示注入谈 AI 助理的资安与隐私风险，附权限分级与四条使用界线｜Vista Cheng（郑纬筌）
 - [我替自己组了一支 AI 小团队，分工的单位是任务](https://www.vista.tw/blog/ai-small-team-divide-by-task/)：一条业务线配一个 AI 助理，按任务而非职能分工，附四题工作切分自我盘点｜Vista Cheng（郑纬筌）
 - [当每家 AI 公司都发给你一个助理：2026 年 AI 助理开放潮带来的六个冲击](https://www.vista.tw/blog/ai-assistant-wave-impact/)：整理 2026 年 AI 助理上线时间轴，拆解委派、个资、代理人被骇、平台锁定等六个冲击，附三件现在就能做的事｜Vista Cheng（郑纬筌）
 - [订阅 Claude 就能用的 Claude Duet，现在正式对台湾开放了：上班族、接案者与小老板的上手教学](https://www.vista.tw/blog/claude-duet-ai-agent-taiwan-guide/)：Claude Duet 的上手步骤、额度、指令五要素与权限设置，并与 Muse、Dots 比较｜Vista Cheng（郑纬筌）
 - [一人公司的下一步：没有员工，也能运作得像一个团队的 AI 无人公司](https://www.vista.tw/blog/ai-unmanned-company/)：以晨报管家为例，说明无人公司怎么运作｜Vista Cheng（郑纬筌）
 - [Agent Use Cases 教学：从 1,800 多个案例找到 AI Agent 工作流](https://blog.es2idea.com/posts/agent-use-cases-guide/)：把公开案例改成自己的工作流程，再用指针验收｜徐享（享哥）
-- [无人公司启动包](https://www.vista.tw/company-of-none-kit)：含工作盘点表、AI 员工设置卡与九十天计划｜Vista Cheng（郑纬筌）
 
 ## [第 09 站｜导入团队与教学现场](../stations/09-adoption.md)
 

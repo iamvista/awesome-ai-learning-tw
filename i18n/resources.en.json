@@ -959,5 +959,9 @@
   "post-gamification-acceptance-as-levels": {
     "title": "Gamification Isn't About Adding Points: It's Turning Acceptance Criteria into Levels",
     "desc": "Split a course into task cards and acceptance levels, with an AI course example"
+  },
+  "post-ai-assistant-keep-your-judgment": {
+    "title": "The Better Your AI Assistant Gets, the More You Need to Guard Your Own Judgment",
+    "desc": "Security and privacy risks of AI assistants, starting from prompt injection, with permission tiers and four ground rules for use"
   }
 }

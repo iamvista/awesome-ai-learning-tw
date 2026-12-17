@@ -4060,5 +4060,24 @@
     ],
     "desc": "把課程切成任務卡與驗收關卡，含 AI 課示範",
     "date": "2026-12-16"
+  },
+  {
+    "id": "post-ai-assistant-keep-your-judgment",
+    "title": "AI 助理愈好用，愈要守住自己的判斷力",
+    "url": "https://www.vista.tw/blog/ai-assistant-keep-your-judgment/",
+    "type": "article",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "00",
+      "08"
+    ],
+    "roles": [
+      "workplace",
+      "owner",
+      "creator"
+    ],
+    "desc": "從提示注入談 AI 助理的資安與隱私風險，附權限分級與四條使用界線",
+    "date": "2026-12-17"
   }
 ]

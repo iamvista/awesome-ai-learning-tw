@@ -34,6 +34,7 @@
 
 ## 記事
 
+- [AI アシスタントが便利になるほど、自分の判断力を手放さない](https://www.vista.tw/blog/ai-assistant-keep-your-judgment/)：プロンプトインジェクションから考える AI アシスタントのセキュリティとプライバシーのリスク。権限の段階分けと 4 つの利用ルールつき｜Vista Cheng（鄭緯筌）
 - [どの AI 企業もアシスタントを配る時代に：2026 年の AI アシスタント開放ラッシュがもたらす 6 つの衝撃](https://www.vista.tw/blog/ai-assistant-wave-impact/)：2026 年の AI アシスタント公開タイムラインと、委任、個人データ、乗っ取られる代理人、プラットフォームの囲い込みなど 6 つの衝撃。今すぐできる 3 つのことつき｜Vista Cheng（鄭緯筌）
 - [チャットボットは別の法人ではない：650 カナダドルで法廷に立ったエア・カナダが失った、より高くつく主張](https://inno.tw/teardowns/air-canada-chatbot-is-not-a-separate-entity/)：判決原文から、AI カスタマーサービスが誤った案内をしたときの責任の所在を読み解く｜Vista Cheng（鄭緯筌）
 - [芸術・文化の仕事に携わる人の AI サバイバル術：恐れは損失より先に走る。雑務の7割は AI に、判断の3割は自分に](https://www.vista.tw/blog/artists-ai-collaboration-survival/)：クリエイターが何を AI に任せるかを決め、作品を守る方法｜Vista Cheng（鄭緯筌）

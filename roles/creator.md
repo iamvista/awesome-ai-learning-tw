@@ -11,11 +11,11 @@
 ## [第 00 站｜先修：AI 的界線、隱私與查證](../stations/00-boundaries.md)
 
 - [轉傳消息查證器](https://lab.vista.tw/factcheck/)：照 SIFT 查證法追查轉傳消息的來源　⭐｜Vista Cheng（鄭緯筌）
+- [AI 助理愈好用，愈要守住自己的判斷力](https://www.vista.tw/blog/ai-assistant-keep-your-judgment/)：從提示注入談 AI 助理的資安與隱私風險，附權限分級與四條使用界線｜Vista Cheng（鄭緯筌）
 - [當每家 AI 公司都發給你一個助理：2026 年 AI 助理開放潮帶來的六個衝擊](https://www.vista.tw/blog/ai-assistant-wave-impact/)：整理 2026 年 AI 助理上線時間軸，拆解委派、個資、代理人被駭、平臺鎖定等六個衝擊，附三件現在就能做的事｜Vista Cheng（鄭緯筌）
 - [藝文工作者的 AI 生存術：恐懼跑在損失前面，七成雜事交給 AI，三成判斷留給自己](https://www.vista.tw/blog/artists-ai-collaboration-survival/)：創作者用人機三七分決定哪些交給 AI，並保護作品｜Vista Cheng（鄭緯筌）
 - [報導發布前風險自檢](https://lab.vista.tw/prepublish/)：勾選報導內容，檢查發布前的法律與倫理風險｜Vista Cheng（鄭緯筌）
 - [與AI協作寫一篇充滿乾貨的精彩文章吧！](https://www.vista.tw/blog/collaborate-with-ai-to-write-an/)：與 AI 協作寫文章並避開幻覺｜Vista Cheng（鄭緯筌）
-- [寫作 AI 界線卡：八個階段，你交出去多少給 AI](https://writers.tw/tools/writing-boundary/)：標出寫作八階段交給 AI 的程度並產出畫像｜Vista Cheng（鄭緯筌）
 
 ## [第 02 站｜提問：把需求說清楚](../stations/02-prompting.md)
 

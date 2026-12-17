@@ -13,7 +13,7 @@ Every resource credits its source. AI trainers with free public learning resourc
 > **About this English edition**: the map is written for Taiwanese readers, and almost every resource it lists is in Traditional Chinese. Titles and descriptions are translated here so you can decide what to open; browser translation works well on most of the linked pages.
 
 <!-- BEGIN:stats -->
-10 learning stages | 229 free resources | 12 paid extras | 6 authors
+10 learning stages | 230 free resources | 12 paid extras | 7 authors
 <!-- END:stats -->
 
 ---
@@ -89,6 +89,7 @@ Every resource credits its source. AI trainers with free public learning resourc
 | [Teacher Piaopiao (蔡雅琦)](creators/piaopiao.md) | － | Students and followers learning creative design and AI applications | 2 | 0 | Confirmed |
 | [Xu Xiang (徐享, “Xiang-ge”)](creators/xiangge.md) | AI 應用規劃師 | Office workers, teachers and trainers, business owners and founders, content creators | 5 | 0 | Confirmed |
 | [Aeternus (永恆少年, Jim Chang 張景凱)](creators/aeternus.md) | － | Content creators, office workers (marketers) | 5 | 0 | Confirmed |
+| [Gold VM Manager（Clark Wang）](creators/goldvm.md) | goldvmmanager.com | 使用 AI 代理寫程式的工程師與工作室 | 1 | 0 | Confirmed |
 <!-- END:creators -->
 
 **Are you an AI trainer or expert?** If you have at least 5 public, free AI learning resources, you can apply to join, no coding required. See [JOIN.md](JOIN.md) for the criteria and how to apply.

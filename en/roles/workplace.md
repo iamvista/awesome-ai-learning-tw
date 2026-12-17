@@ -109,6 +109,7 @@ These resources are tagged for this role but sit at stages outside the suggested
 
 ### [Stage 08 · AI Agents and Claude Code](../stations/08-agent.md)
 
+- [Gold VM Manager：AI 程式碼代理的免費 VM 管理桌面工具](https://goldvmmanager.com/): Mac Apple Silicon 14+ / Win 10·11 x64 桌面工具：一鍵本地 VM、目錄隔離、拖曳傳檔案收結果，管理 Claude Code 等 AI 代理的開發環境；另有 $29 買斷的 Sub-Agent（VM 內的 Claude Code 代理） | Gold VM Manager（Clark Wang）
 - [I Built Myself a Small AI Team, Divided by Task](https://www.vista.tw/blog/ai-small-team-divide-by-task/): One AI assistant per line of work, split by task rather than by function, with four self-check questions on how to divide your own work | Vista Cheng (鄭緯筌)
 - [Before You Let AI Act, Write It a Brief](https://www.vista.tw/blog/brief-ai-agent-before-it-acts/): How to state the goal, materials and format before handing a task to an AI agent | Vista Cheng (鄭緯筌)
 - [Agent Use Cases Guide: Finding AI Agent Workflows in 1,800+ Examples](https://blog.es2idea.com/posts/agent-use-cases-guide/): Adapting public cases into your own workflow, then checking results against metrics | Xu Xiang (徐享, “Xiang-ge”)

@@ -109,6 +109,7 @@
 
 ### [第 08 站｜AI Agent 与 Claude Code](../stations/08-agent.md)
 
+- [Gold VM Manager：AI 代码代理的免费 VM 管理桌面工具](https://goldvmmanager.com/)：Mac Apple Silicon 14+ / Win 10·11 x64 桌面工具：一键本地 VM、目录隔离、拖曳传文件收结果，管理 Claude Code 等 AI 代理的开发环境；另有 $29 买断的 Sub-Agent（VM 内的 Claude Code 代理）｜Gold VM Manager（Clark Wang）
 - [我替自己组了一支 AI 小团队，分工的单位是任务](https://www.vista.tw/blog/ai-small-team-divide-by-task/)：一条业务线配一个 AI 助理，按任务而非职能分工，附四题工作切分自我盘点｜Vista Cheng（郑纬筌）
 - [让 AI 动手之前，先写好交办单](https://www.vista.tw/blog/brief-ai-agent-before-it-acts/)：交办 AI Agent 前，先写目标、材料、格式的做法｜Vista Cheng（郑纬筌）
 - [Agent Use Cases 教学：从 1,800 多个案例找到 AI Agent 工作流](https://blog.es2idea.com/posts/agent-use-cases-guide/)：把公开案例改成自己的工作流程，再用指针验收｜徐享（享哥）

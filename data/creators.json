@@ -246,5 +246,26 @@
       }
     ],
     "channels": []
+  },
+  {
+    "slug": "goldvm",
+    "name": "Gold VM Manager（Clark Wang）",
+    "brand": "goldvmmanager.com",
+    "intro": "免費桌面工具，為 AI 程式碼代理（Claude Code、Codex）管理虛擬機；另提供 $29 買斷的 Sub-Agent。",
+    "audience": "使用 AI 代理寫程式的工程師與工作室",
+    "sites": [
+      {
+        "name": "goldvmmanager.com",
+        "url": "https://goldvmmanager.com/",
+        "desc": "Gold VM Manager 官方網站",
+        "audience": "AI 代理開發者"
+      },
+      {
+        "name": "GitHub",
+        "url": "https://github.com/wbw20000/gold-vm-manager",
+        "desc": "開源 repo",
+        "audience": "工程師"
+      }
+    ]
   }
 ]

@@ -6,9 +6,9 @@
 
 > 掲載リソースのほとんどは繁体字中国語です。タイトルと説明は日本語訳です。
 
-全 229 件を種類別に並べています。⭐ は各種類でまず見てほしいものです。有料の講座とハンドブックは [PRODUCTS.md](PRODUCTS.md) にあります。
+全 230 件を種類別に並べています。⭐ は各種類でまず見てほしいものです。有料の講座とハンドブックは [PRODUCTS.md](PRODUCTS.md) にあります。
 
-## 無料ツール（49）
+## 無料ツール（50）
 
 | リソース | 説明 | ステージ |
 |---|---|---|
@@ -17,6 +17,7 @@
 | [プロンプト骨組みビルダー](https://lab.vista.tw/prompt-skeleton/) ⭐ | 役割・タスク・文脈・形式を補い、プロンプトの前後差を比較 | [02](stations/02-prompting.md) |
 | [良い質問への作り直しツール](https://lab.vista.tw/m/good-question/) ⭐ | 元の質問を貼り、3ステップでより良い AI への質問に直す | [02](stations/02-prompting.md) |
 | [AI っぽさセルフチェッカー：文章を貼って、読み取れる AI 調を見つける](https://writers.tw/tools/ai-taste-check/) ⭐ | 台湾の用字、半角句読点、AI 調の型を一文ずつ点検 | [04](stations/04-content.md) |
+| [Gold VM Manager：AI 程式碼代理的免費 VM 管理桌面工具](https://goldvmmanager.com/) | Mac Apple Silicon 14+ / Win 10·11 x64 桌面工具：一鍵本地 VM、目錄隔離、拖曳傳檔案收結果，管理 Claude Code 等 AI 代理的開發環境；另有 $29 買斷的 Sub-Agent（VM 內的 Claude Code 代理） | [08](stations/08-agent.md) |
 | [LINE グループ向けセグメント文案ジェネレーター](https://lab.vista.tw/line-group-post/) | 記事の URL を貼り、LINE グループごとの文案を作成 | [04](stations/04-content.md) |
 | [ひらめき貯金帳](https://lab.vista.tw/m/vault/) | ひらめきの断片を集めて自動で分類し、執筆時に引き出す | [05](stations/05-knowledge.md)、[04](stations/04-content.md) |
 | [ショート動画「小さな幸せ」フック・ジェネレーター](https://lab.vista.tw/m/short-hook/) | 4つの質問に答え、15秒ショート動画のフック台本を3本作成 | [04](stations/04-content.md) |

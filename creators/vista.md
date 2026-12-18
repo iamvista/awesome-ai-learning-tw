@@ -8,7 +8,7 @@
 
 - **品牌與社群**：AI好好用、Vibe Coding 實戰社群
 - **適合**：職場工作者、內容創作者、老闆與創業者、教師、研究生與研究者
-- **收錄**：212 項免費資源、11 項付費延伸
+- **收錄**：213 項免費資源、11 項付費延伸
 
 ## 網站
 
@@ -40,6 +40,7 @@
 ### [第 00 站｜先修：AI 的界線、隱私與查證](../stations/00-boundaries.md)
 
 - [轉傳消息查證器](https://lab.vista.tw/factcheck/)：照 SIFT 查證法追查轉傳消息的來源　⭐
+- [AI 時代，比學新工具更重要的是安裝「責任包」](https://www.vista.tw/blog/ai-era-responsibility-package/)：從技能包到責任包，拆解不靠 AI 判斷對錯、懂得懷疑 AI、定義問題指揮 AI 三樣能力，附五分鐘責任盤點練習
 - [AI 助理愈好用，愈要守住自己的判斷力](https://www.vista.tw/blog/ai-assistant-keep-your-judgment/)：從提示注入談 AI 助理的資安與隱私風險，附權限分級與四條使用界線
 - [聊天機器人不是另一個法人：加拿大航空為了 650 加幣上法庭，輸掉的是一個更貴的主張](https://inno.tw/teardowns/air-canada-chatbot-is-not-a-separate-entity/)：從判決原文看 AI 客服說錯話時，責任由誰承擔
 - [AI 給的參考文獻，你點開過幾篇？](https://www.vista.tw/blog/ai-fake-references-check/)：檢查 AI 給的參考文獻是否真實存在

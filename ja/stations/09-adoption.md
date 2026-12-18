@@ -36,6 +36,7 @@
 ## 記事
 
 - [AI 能力マップ：5段階のレベル定義](https://empower.tw/map/)：AI Beginner から Leader までの5段階の能力を定義　⭐｜Vista Cheng（鄭緯筌）
+- [AI 時代、新しいツールを学ぶより大切なのは「責任パッケージ」を身につけること](https://www.vista.tw/blog/ai-era-responsibility-package/)：スキルパッケージから責任パッケージへ。AI なしで正誤を判断する、AI を疑うべき時を見極める、問題を定義して AI に指示する、の 3 つの力と、5 分でできる責任の棚卸し練習つき｜Vista Cheng（鄭緯筌）
 - [ゲーミフィケーションは点数を足すことではない：検収をステージにすること](https://www.vista.tw/blog/gamification-acceptance-as-levels/)：授業をタスクカードと検収ステージに分ける。AI 講座での実例つき｜Vista Cheng（鄭緯筌）
 - [チャットボットは別の法人ではない：650 カナダドルで法廷に立ったエア・カナダが失った、より高くつく主張](https://inno.tw/teardowns/air-canada-chatbot-is-not-a-separate-entity/)：判決原文から、AI カスタマーサービスが誤った案内をしたときの責任の所在を読み解く｜Vista Cheng（鄭緯筌）
 - [【AI リーダー私的サロン】派手さはなくても引き合う力：AI の共学から越境ビジネスの共栄へ](https://vocus.cc/article/6b0e8433fd897800017702b9)：AILeader Hub のオンライン共学からリアル交流までの記録｜鍾婷

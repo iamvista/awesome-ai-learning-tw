@@ -10,12 +10,12 @@ AI が会社のために何をできるかを知りたい人。自分で使う�
 
 ## [ステージ 00｜準備：AI の限界・プライバシー・事実確認](../stations/00-boundaries.md)
 
+- [AI 時代、新しいツールを学ぶより大切なのは「責任パッケージ」を身につけること](https://www.vista.tw/blog/ai-era-responsibility-package/)：スキルパッケージから責任パッケージへ。AI なしで正誤を判断する、AI を疑うべき時を見極める、問題を定義して AI に指示する、の 3 つの力と、5 分でできる責任の棚卸し練習つき｜Vista Cheng（鄭緯筌）
 - [AI アシスタントが便利になるほど、自分の判断力を手放さない](https://www.vista.tw/blog/ai-assistant-keep-your-judgment/)：プロンプトインジェクションから考える AI アシスタントのセキュリティとプライバシーのリスク。権限の段階分けと 4 つの利用ルールつき｜Vista Cheng（鄭緯筌）
 - [どの AI 企業もアシスタントを配る時代に：2026 年の AI アシスタント開放ラッシュがもたらす 6 つの衝撃](https://www.vista.tw/blog/ai-assistant-wave-impact/)：2026 年の AI アシスタント公開タイムラインと、委任、個人データ、乗っ取られる代理人、プラットフォームの囲い込みなど 6 つの衝撃。今すぐできる 3 つのことつき｜Vista Cheng（鄭緯筌）
 - [チャットボットは別の法人ではない：650 カナダドルで法廷に立ったエア・カナダが失った、より高くつく主張](https://inno.tw/teardowns/air-canada-chatbot-is-not-a-separate-entity/)：判決原文から、AI カスタマーサービスが誤った案内をしたときの責任の所在を読み解く｜Vista Cheng（鄭緯筌）
 - [本当の AI 変革はツールを買うことではなく、誰が決めるかを書き換えること](https://inno.tw/teardowns/ai-transformation-rewrite-decision-rights/)：3つの事例から、AI 導入での意思決定権の移り変わりを論じる｜Vista Cheng（鄭緯筌）
 - [資格は値下がりし、判断は値上がりする：AI 時代の4つの重要レポート。専門で食べていく人へ](https://founders.tw/articles/ai-labor-divide-2026/)：2026年の4つのレポートから、AI が専門職に与える影響を整理｜Vista Cheng（鄭緯筌）
-- [Klarna は AI のために700人を解雇したわけではない：誤って伝わった話と、本当の教訓](https://inno.tw/teardowns/klarna-ai-boomerang/)：Klarna の事例を検証し、AI 導入を考える企業の参考にする｜Vista Cheng（鄭緯筌）
 
 ## [ステージ 03｜日常業務：文章・スライド・会議・資料整理](../stations/03-daily-work.md)
 
@@ -47,11 +47,11 @@ AI が会社のために何をできるかを知りたい人。自分で使う�
 ## [ステージ 09｜チームと教育現場への導入](../stations/09-adoption.md)
 
 - [AI 能力マップ：5段階のレベル定義](https://empower.tw/map/)：AI Beginner から Leader までの5段階の能力を定義　⭐｜Vista Cheng（鄭緯筌）
+- [AI 時代、新しいツールを学ぶより大切なのは「責任パッケージ」を身につけること](https://www.vista.tw/blog/ai-era-responsibility-package/)：スキルパッケージから責任パッケージへ。AI なしで正誤を判断する、AI を疑うべき時を見極める、問題を定義して AI に指示する、の 3 つの力と、5 分でできる責任の棚卸し練習つき｜Vista Cheng（鄭緯筌）
 - [チャットボットは別の法人ではない：650 カナダドルで法廷に立ったエア・カナダが失った、より高くつく主張](https://inno.tw/teardowns/air-canada-chatbot-is-not-a-separate-entity/)：判決原文から、AI カスタマーサービスが誤った案内をしたときの責任の所在を読み解く｜Vista Cheng（鄭緯筌）
 - [【AI リーダー私的サロン】派手さはなくても引き合う力：AI の共学から越境ビジネスの共栄へ](https://vocus.cc/article/6b0e8433fd897800017702b9)：AILeader Hub のオンライン共学からリアル交流までの記録｜鍾婷
 - [宿泊業の AI 導入、おもてなしの温かさを忘れずに](https://www.vista.tw/blog/hospitality-ai-keep-the-warmth/)：宿泊業の AI 導入事例と、人を中心に据えた進め方｜Vista Cheng（鄭緯筌）
 - [フォワード・デプロイド・エンジニアで AI 導入を加速する](https://www.vista.tw/blog/forward-deployed-engineer-ai-adoption/)：現場に入り込むエンジニアで、AI 導入を PoC 止まりから抜け出させる｜Vista Cheng（鄭緯筌）
-- [Agent Use Cases 入門：1,800 件以上の事例から AI Agent のワークフローを見つける](https://blog.es2idea.com/posts/agent-use-cases-guide/)：公開事例を自分のワークフローに作り替え、指標で検収する｜徐享（享哥）
 
 ## ほかのステージの関連リソース
 

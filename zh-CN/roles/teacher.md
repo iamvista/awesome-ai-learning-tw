@@ -10,6 +10,7 @@
 
 ## [第 00 站｜先修：AI 的界线、隐私与查证](../stations/00-boundaries.md)
 
+- [AI 时代，比学新工具更重要的是安装「责任包」](https://www.vista.tw/blog/ai-era-responsibility-package/)：从技能包到责任包，拆解不靠 AI 判断对错、懂得怀疑 AI、定义问题指挥 AI 三样能力，附五分钟责任盘点练习｜Vista Cheng（郑纬筌）
 - [AI 不会让你变笨，但也不会把你变强：谈护脑的 AI 学习法](https://www.vista.tw/blog/ai-learning-not-making-you-dumb/)：避免认知卸载的护脑 AI 学习法｜Vista Cheng（郑纬筌）
 - [为什么通用型 AI 做不了学术研究](https://deck.researcher.tw/decks/ai-academic-pitfalls/)：拆解聊天机器人用于学术研究的结构性风险｜Vista Cheng（郑纬筌）
 - [博士的 P 不是 prompt：研究生的判断力保卫战](https://deck.researcher.tw/decks/phd-not-prompt/)：谈思考外包的风险与三个外包判准的百页演示文稿｜Vista Cheng（郑纬筌）
@@ -40,11 +41,11 @@
 ## [第 09 站｜导入团队与教学现场](../stations/09-adoption.md)
 
 - [AI 能力地图：五个等级的完整定义](https://empower.tw/map/)：定义 AI Beginner 到 Leader 五级能力　⭐｜Vista Cheng（郑纬筌）
+- [AI 时代，比学新工具更重要的是安装「责任包」](https://www.vista.tw/blog/ai-era-responsibility-package/)：从技能包到责任包，拆解不靠 AI 判断对错、懂得怀疑 AI、定义问题指挥 AI 三样能力，附五分钟责任盘点练习｜Vista Cheng（郑纬筌）
 - [游戏化不是加分数，而是把验收做成关卡](https://www.vista.tw/blog/gamification-acceptance-as-levels/)：把课程切成任务卡与验收关卡，含 AI 课示范｜Vista Cheng（郑纬筌）
 - [在线课程录制检查清单](https://www.vista.tw/lecture-recording-checklist)：开录前、录制中、录完后各五项检查｜Vista Cheng（郑纬筌）
 - [好的 AI 老师，不急着给答案](https://www.vista.tw/blog/good-ai-teacher-no-rush-answers/)：让 AI 引导而非直接给答案，用它拆关键字找文献｜Vista Cheng（郑纬筌）
 - [我替自己做了一套录课系统，最后只留下两个按键](https://www.vista.tw/blog/course-recording-system-two-hotkeys/)：做一套只用两个按键的录课系统｜Vista Cheng（郑纬筌）
-- [《零基础学 Vibe Coding》教师授课演示文稿：逐章逐节对照教材](https://slides.vista.tw/vibe-coding-teaching-kit/)：用书授课的教师演示文稿，逐章逐节对照教材｜Vista Cheng（郑纬筌）
 
 ## 其他站的相关资源
 

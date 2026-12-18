@@ -963,5 +963,9 @@
   "post-ai-assistant-keep-your-judgment": {
     "title": "The Better Your AI Assistant Gets, the More You Need to Guard Your Own Judgment",
     "desc": "Security and privacy risks of AI assistants, starting from prompt injection, with permission tiers and four ground rules for use"
+  },
+  "post-ai-era-responsibility-package": {
+    "title": "In the AI Era, a \"Responsibility Package\" Matters More Than Learning New Tools",
+    "desc": "From skill packages to responsibility packages: three abilities (judging right from wrong without AI, knowing when to doubt AI, defining problems and directing AI), plus a five-minute exercise to map what you own"
   }
 }

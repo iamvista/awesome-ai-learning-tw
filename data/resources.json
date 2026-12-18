@@ -4079,5 +4079,24 @@
     ],
     "desc": "從提示注入談 AI 助理的資安與隱私風險，附權限分級與四條使用界線",
     "date": "2026-12-17"
+  },
+  {
+    "id": "post-ai-era-responsibility-package",
+    "title": "AI 時代，比學新工具更重要的是安裝「責任包」",
+    "url": "https://www.vista.tw/blog/ai-era-responsibility-package/",
+    "type": "article",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "00",
+      "09"
+    ],
+    "roles": [
+      "workplace",
+      "owner",
+      "teacher"
+    ],
+    "desc": "從技能包到責任包，拆解不靠 AI 判斷對錯、懂得懷疑 AI、定義問題指揮 AI 三樣能力，附五分鐘責任盤點練習",
+    "date": "2026-12-18"
   }
 ]

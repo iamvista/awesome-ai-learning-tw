@@ -30,10 +30,10 @@
 
 - [プロンプト骨組みビルダー](https://lab.vista.tw/prompt-skeleton/)：役割・タスク・文脈・形式を補い、プロンプトの前後差を比較　⭐｜Vista Cheng（鄭緯筌）
 - [良い質問への作り直しツール](https://lab.vista.tw/m/good-question/)：元の質問を貼り、3ステップでより良い AI への質問に直す　⭐｜Vista Cheng（鄭緯筌）
+- [AI で 30 分の年間振り返り：6 つのステップで 2026 年を取り戻し、2027 年に最も大切な 3 つを選ぶ（無料プロンプト集つき）](https://www.vista.tw/blog/ai-annual-review-30-minutes/)：月ごとに事実を書き出し、事実と感情を分け、来年の 3 つは自分で選ぶ 6 ステップの AI 年間振り返り。プライバシーチェックとプロンプト集つき｜Vista Cheng（鄭緯筌）
 - [AI が思い通りに作れないのは、要件が伝わっていないから](https://www.vista.tw/blog/ai-tool-requirements-five-part-spec/)：AI に小さなツールを頼む前に書く、5段構成の要件｜Vista Cheng（鄭緯筌）
 - [AI プロダクト開発で最大の壁は技術ではなく、言葉にして伝えること](https://www.vista.tw/blog/ai-product-development-clarity-over-code/)：AI プロダクト開発の壁は、要件をはっきり伝えること｜Vista Cheng（鄭緯筌）
 - [AI の文章が「広報担当っぽい」のはなぜ？ 役割・タスク・文脈・形式の4つを足すと変わる](https://www.vista.tw/blog/ai-copywriting-four-elements/)：役割・タスク・文脈・形式を足して、AI のコピーを的確にする｜Vista Cheng（鄭緯筌）
-- [得意技のレシピカード](https://lab.vista.tw/m/recipe/)：質問に答えて、得意技を AI が使えるレシピカードに書き出す｜Vista Cheng（鄭緯筌）
 
 ## [ステージ 03｜日常業務：文章・スライド・会議・資料整理](../stations/03-daily-work.md)
 

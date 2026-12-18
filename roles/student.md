@@ -22,17 +22,18 @@
 ## [第 02 站｜提問：把需求說清楚](../stations/02-prompting.md)
 
 - [好問題改造器](https://lab.vista.tw/m/good-question/)：貼上原本的問題，三步改造成更好的 AI 提問　⭐｜Vista Cheng（鄭緯筌）
+- [30 分鐘用 AI 做年度回顧：六個步驟找回 2026 年，選出 2027 年最重要的三件事（附免費提示詞包）](https://www.vista.tw/blog/ai-annual-review-30-minutes/)：按月份找回事實、拆開事實與感受，由自己選出明年三件事的六步驟 AI 年度回顧，附隱私檢查與提示詞包｜Vista Cheng（鄭緯筌）
 - [免費課〈問得準〉](https://share.minicoursegenerator.com/-42501575)：用三軸評分卡找出研究題目最弱的一環｜Vista Cheng（鄭緯筌）
 - [研究提問鷹架](https://researcher.tw/tools/research-prompt/)：用角色、脈絡、任務、格式四格搭研究提問｜Vista Cheng（鄭緯筌）
 
 ## [第 05 站｜學習與知識管理](../stations/05-knowledge.md)
 
 - [Google Gemini Notebook 新手入門：只讀你給的資料，回答都附原文引註](https://slides.vista.tw/gemini-notebook-beginner-guide/)：Gemini Notebook 新手入門，回答附原文引註　⭐｜Vista Cheng（鄭緯筌）
+- [30 分鐘用 AI 做年度回顧：六個步驟找回 2026 年，選出 2027 年最重要的三件事（附免費提示詞包）](https://www.vista.tw/blog/ai-annual-review-30-minutes/)：按月份找回事實、拆開事實與感受，由自己選出明年三件事的六步驟 AI 年度回顧，附隱私檢查與提示詞包｜Vista Cheng（鄭緯筌）
 - [我如何讓 Muse 每天幫我搜集期刊文獻，並收進 Obsidian](https://researcher.tw/articles/daily-academic-papers-obsidian/)：讓 Muse 每天搜集 5 篇期刊論文、核對書目資訊、填好十個固定欄位存進 Obsidian，週日再挑 2 到 3 篇精讀，附篩選規則、資料夾結構與提示詞範本｜Vista Cheng（鄭緯筌）
 - [好的 AI 老師，不急著給答案](https://www.vista.tw/blog/good-ai-teacher-no-rush-answers/)：讓 AI 引導而非直接給答案，用它拆關鍵字找文獻｜Vista Cheng（鄭緯筌）
 - [輸出筆記器](https://lab.vista.tw/m/output-note/)：用輸出筆記四步，把讀過的書轉成行動｜Vista Cheng（鄭緯筌）
 - [video-notes：YouTube 影片轉重點筆記與逐字稿](https://github.com/iamvista/video-notes)：Claude Code skill，影片轉重點與逐字稿｜Vista Cheng（鄭緯筌）
-- [YouTube 逐字稿總是又髒又重複？我用一個早上做了一個乾淨的開源小工具 video-notes](https://www.vista.tw/blog/clean-youtube-transcript-tool/)：Vibe Coding 做乾淨的 YouTube 逐字稿工具｜Vista Cheng（鄭緯筌）
 
 ## [第 07 站｜用 AI 做出小工具（Vibe Coding）](../stations/07-vibe-coding.md)
 

@@ -22,17 +22,18 @@ Suggested route: Stage 00 → Stage 02 → Stage 05 → Stage 07
 ## [Stage 02 · Prompting: Saying Clearly What You Need](../stations/02-prompting.md)
 
 - [Better Question Maker](https://lab.vista.tw/m/good-question/): Paste your original question and improve it into a better AI prompt in three steps　⭐ | Vista Cheng (鄭緯筌)
+- [Use AI for a 30-Minute Year-End Review: Six Steps to Recover 2026 and Pick Your Three Priorities for 2027 (Free Prompt Pack)](https://www.vista.tw/blog/ai-annual-review-30-minutes/): A six-step AI year-end review: rebuild the year month by month, separate facts from feelings, and choose next year’s three priorities yourself, with a privacy checklist and a prompt pack | Vista Cheng (鄭緯筌)
 - [Free Course 〈問得準〉: Asking Precisely](https://share.minicoursegenerator.com/-42501575): Use a three-axis scorecard to find the weakest link in your research question | Vista Cheng (鄭緯筌)
 - [Research Question Scaffold](https://researcher.tw/tools/research-prompt/): Build research questions with four boxes: role, context, task and format | Vista Cheng (鄭緯筌)
 
 ## [Stage 05 · Learning and Knowledge Management](../stations/05-knowledge.md)
 
 - [Google Gemini Notebook for Beginners: It Reads Only What You Give It, and Every Answer Cites the Source](https://slides.vista.tw/gemini-notebook-beginner-guide/): Gemini Notebook for beginners, with answers cited to the original text　⭐ | Vista Cheng (鄭緯筌)
+- [Use AI for a 30-Minute Year-End Review: Six Steps to Recover 2026 and Pick Your Three Priorities for 2027 (Free Prompt Pack)](https://www.vista.tw/blog/ai-annual-review-30-minutes/): A six-step AI year-end review: rebuild the year month by month, separate facts from feelings, and choose next year’s three priorities yourself, with a privacy checklist and a prompt pack | Vista Cheng (鄭緯筌)
 - [How I Let Muse Collect Journal Articles for Me Every Day and File Them in Obsidian](https://researcher.tw/articles/daily-academic-papers-obsidian/): Muse collects 5 journal papers a day, checks the bibliographic details, fills ten fixed fields and saves them to Obsidian; every Sunday pick 2 to 3 for close reading. Includes selection rules, folder layout and a prompt template. | Vista Cheng (鄭緯筌)
 - [A Good AI Teacher Doesn't Rush to Give Answers](https://www.vista.tw/blog/good-ai-teacher-no-rush-answers/): Let AI guide instead of answer, and use it to break down keywords for literature search | Vista Cheng (鄭緯筌)
 - [Output Note Maker](https://lab.vista.tw/m/output-note/): Turn books you have read into action with a four-step output note | Vista Cheng (鄭緯筌)
 - [video-notes: Turn YouTube Videos into Key-Point Notes and Transcripts](https://github.com/iamvista/video-notes): A Claude Code skill that turns videos into key points and transcripts | Vista Cheng (鄭緯筌)
-- [YouTube Transcripts Always Messy and Repetitive? I Built a Clean Open-Source Tool, video-notes, in One Morning](https://www.vista.tw/blog/clean-youtube-transcript-tool/): Building a clean YouTube transcript tool with Vibe Coding | Vista Cheng (鄭緯筌)
 
 ## [Stage 07 · Building Small Tools with AI (Vibe Coding)](../stations/07-vibe-coding.md)
 

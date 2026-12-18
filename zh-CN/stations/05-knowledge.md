@@ -34,6 +34,7 @@
 
 ## 文章
 
+- [30 分钟用 AI 做年度回顾：六个步骤找回 2026 年，选出 2027 年最重要的三件事（附免费提示词包）](https://www.vista.tw/blog/ai-annual-review-30-minutes/)：按月份找回事实、拆开事实与感受，由自己选出明年三件事的六步骤 AI 年度回顾，附隐私检查与提示词包｜Vista Cheng（郑纬筌）
 - [我如何让 Muse 每天帮我搜集期刊文献，并收进 Obsidian](https://researcher.tw/articles/daily-academic-papers-obsidian/)：让 Muse 每天搜集 5 篇期刊论文、核对书目信息、填好十个固定字段存进 Obsidian，周日再挑 2 到 3 篇精读，附筛选规则、文件夹结构与提示词范本｜Vista Cheng（郑纬筌）
 - [AI 情报转译，扩大竞争力](https://www.vista.tw/blog/ai-intel-translation-competitiveness/)：把 AI 摘要的产业情报转成团队能用的行动｜Vista Cheng（郑纬筌）
 - [好的 AI 老师，不急着给答案](https://www.vista.tw/blog/good-ai-teacher-no-rush-answers/)：让 AI 引导而非直接给答案，用它拆关键字找文献｜Vista Cheng（郑纬筌）

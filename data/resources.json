@@ -4098,5 +4098,24 @@
     ],
     "desc": "從技能包到責任包，拆解不靠 AI 判斷對錯、懂得懷疑 AI、定義問題指揮 AI 三樣能力，附五分鐘責任盤點練習",
     "date": "2026-12-18"
+  },
+  {
+    "id": "post-ai-annual-review-30-minutes",
+    "title": "30 分鐘用 AI 做年度回顧：六個步驟找回 2026 年，選出 2027 年最重要的三件事（附免費提示詞包）",
+    "url": "https://www.vista.tw/blog/ai-annual-review-30-minutes/",
+    "type": "article",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "05",
+      "02"
+    ],
+    "roles": [
+      "workplace",
+      "student",
+      "owner"
+    ],
+    "desc": "按月份找回事實、拆開事實與感受，由自己選出明年三件事的六步驟 AI 年度回顧，附隱私檢查與提示詞包",
+    "date": "2026-12-18"
   }
 ]

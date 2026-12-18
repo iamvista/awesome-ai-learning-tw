@@ -31,6 +31,7 @@
 
 ## 文章
 
+- [30 分鐘用 AI 做年度回顧：六個步驟找回 2026 年，選出 2027 年最重要的三件事（附免費提示詞包）](https://www.vista.tw/blog/ai-annual-review-30-minutes/)：按月份找回事實、拆開事實與感受，由自己選出明年三件事的六步驟 AI 年度回顧，附隱私檢查與提示詞包｜Vista Cheng（鄭緯筌）
 - [AI 做不出你要的東西，多半是需求沒講清楚](https://www.vista.tw/blog/ai-tool-requirements-five-part-spec/)：請 AI 做小工具前，寫出五段式需求｜Vista Cheng（鄭緯筌）
 - [AI 產品開發最大的門檻不是技術，是把話講清楚](https://www.vista.tw/blog/ai-product-development-clarity-over-code/)：AI 產品開發的門檻是把需求講清楚｜Vista Cheng（鄭緯筌）
 - [AI 寫的文案為什麼總像小編？補上角色、任務、脈絡、格式這四項就不一樣](https://www.vista.tw/blog/ai-copywriting-four-elements/)：補上角色、任務、脈絡、格式，讓 AI 文案更到位｜Vista Cheng（鄭緯筌）

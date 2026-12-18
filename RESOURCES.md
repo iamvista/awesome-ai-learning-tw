@@ -4,7 +4,7 @@
 
 [回到總覽](README.md)
 
-共 230 項，依類型排列。⭐ 是各類型裡建議先看的項目。付費課程與手冊另列在 [PRODUCTS.md](PRODUCTS.md)。
+共 231 項，依類型排列。⭐ 是各類型裡建議先看的項目。付費課程與手冊另列在 [PRODUCTS.md](PRODUCTS.md)。
 
 ## 免費工具（49）
 
@@ -124,11 +124,12 @@
 | [博士的 P 不是 prompt：研究生的判斷力保衛戰](https://deck.researcher.tw/decks/phd-not-prompt/) | 談思考外包的風險與三個外包判準的百頁簡報 | [00](stations/00-boundaries.md) |
 | [讓 AI Agent 當你的研究副駕駛](https://deck.researcher.tw/decks/research-copilot/) | 聊天工具與 Agent 的差別、副駕駛與代寫的界線 | [08](stations/08-agent.md)、[00](stations/00-boundaries.md) |
 
-## 文章（133）
+## 文章（134）
 
 | 資源 | 說明 | 站別 |
 |---|---|---|
 | [AI 能力地圖：五個等級的完整定義](https://empower.tw/map/) ⭐ | 定義 AI Beginner 到 Leader 五級能力 | [01](stations/01-getting-started.md)、[09](stations/09-adoption.md) |
+| [30 分鐘用 AI 做年度回顧：六個步驟找回 2026 年，選出 2027 年最重要的三件事（附免費提示詞包）](https://www.vista.tw/blog/ai-annual-review-30-minutes/) | 按月份找回事實、拆開事實與感受，由自己選出明年三件事的六步驟 AI 年度回顧，附隱私檢查與提示詞包 | [05](stations/05-knowledge.md)、[02](stations/02-prompting.md) |
 | [AI 時代，比學新工具更重要的是安裝「責任包」](https://www.vista.tw/blog/ai-era-responsibility-package/) | 從技能包到責任包，拆解不靠 AI 判斷對錯、懂得懷疑 AI、定義問題指揮 AI 三樣能力，附五分鐘責任盤點練習 | [00](stations/00-boundaries.md)、[09](stations/09-adoption.md) |
 | [AI 助理愈好用，愈要守住自己的判斷力](https://www.vista.tw/blog/ai-assistant-keep-your-judgment/) | 從提示注入談 AI 助理的資安與隱私風險，附權限分級與四條使用界線 | [00](stations/00-boundaries.md)、[08](stations/08-agent.md) |
 | [遊戲化不是加分數，而是把驗收做成關卡](https://www.vista.tw/blog/gamification-acceptance-as-levels/) | 把課程切成任務卡與驗收關卡，含 AI 課示範 | [09](stations/09-adoption.md) |

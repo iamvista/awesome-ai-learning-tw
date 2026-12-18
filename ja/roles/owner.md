@@ -67,6 +67,7 @@ AI が会社のために何をできるかを知りたい人。自分で使う�
 
 ### [ステージ 02｜質問の仕方：求めることをはっきり伝える](../stations/02-prompting.md)
 
+- [AI で 30 分の年間振り返り：6 つのステップで 2026 年を取り戻し、2027 年に最も大切な 3 つを選ぶ（無料プロンプト集つき）](https://www.vista.tw/blog/ai-annual-review-30-minutes/)：月ごとに事実を書き出し、事実と感情を分け、来年の 3 つは自分で選ぶ 6 ステップの AI 年間振り返り。プライバシーチェックとプロンプト集つき｜Vista Cheng（鄭緯筌）
 - [執筆コーチ Vista が教える、ChatGPT で引き込まれるセールスコピーを書く方法](https://www.vista.tw/blog/writing-coach-vista-teaches-you-to/)：ChatGPT でセールスコピーを書く方法｜Vista Cheng（鄭緯筌）
 
 ### [ステージ 04｜コンテンツ制作：記事・SNS・動画・画像](../stations/04-content.md)

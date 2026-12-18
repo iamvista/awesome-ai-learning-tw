@@ -67,6 +67,7 @@ These resources are tagged for this role but sit at stages outside the suggested
 
 ### [Stage 02 · Prompting: Saying Clearly What You Need](../stations/02-prompting.md)
 
+- [Use AI for a 30-Minute Year-End Review: Six Steps to Recover 2026 and Pick Your Three Priorities for 2027 (Free Prompt Pack)](https://www.vista.tw/blog/ai-annual-review-30-minutes/): A six-step AI year-end review: rebuild the year month by month, separate facts from feelings, and choose next year’s three priorities yourself, with a privacy checklist and a prompt pack | Vista Cheng (鄭緯筌)
 - [Writing Coach Vista Shows You How to Write Engaging Sales Copy with ChatGPT](https://www.vista.tw/blog/writing-coach-vista-teaches-you-to/): How to write sales copy with ChatGPT | Vista Cheng (鄭緯筌)
 
 ### [Stage 04 · Content Creation: Articles, Social Media, Video and Images](../stations/04-content.md)

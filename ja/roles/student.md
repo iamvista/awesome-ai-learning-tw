@@ -22,17 +22,18 @@
 ## [ステージ 02｜質問の仕方：求めることをはっきり伝える](../stations/02-prompting.md)
 
 - [良い質問への作り直しツール](https://lab.vista.tw/m/good-question/)：元の質問を貼り、3ステップでより良い AI への質問に直す　⭐｜Vista Cheng（鄭緯筌）
+- [AI で 30 分の年間振り返り：6 つのステップで 2026 年を取り戻し、2027 年に最も大切な 3 つを選ぶ（無料プロンプト集つき）](https://www.vista.tw/blog/ai-annual-review-30-minutes/)：月ごとに事実を書き出し、事実と感情を分け、来年の 3 つは自分で選ぶ 6 ステップの AI 年間振り返り。プライバシーチェックとプロンプト集つき｜Vista Cheng（鄭緯筌）
 - [無料講座〈問得準〉（的確に問う）](https://share.minicoursegenerator.com/-42501575)：3軸の採点カードで、研究テーマの最も弱い点を見つける｜Vista Cheng（鄭緯筌）
 - [研究の問いの足場](https://researcher.tw/tools/research-prompt/)：役割・文脈・タスク・形式の4つの欄で研究の問いを組み立てる｜Vista Cheng（鄭緯筌）
 
 ## [ステージ 05｜学習とナレッジ管理](../stations/05-knowledge.md)
 
 - [Google Gemini Notebook 初心者入門：渡した資料だけを読み、回答には原文の出典が付く](https://slides.vista.tw/gemini-notebook-beginner-guide/)：Gemini Notebook の初心者入門。回答に原文の出典が付く　⭐｜Vista Cheng（鄭緯筌）
+- [AI で 30 分の年間振り返り：6 つのステップで 2026 年を取り戻し、2027 年に最も大切な 3 つを選ぶ（無料プロンプト集つき）](https://www.vista.tw/blog/ai-annual-review-30-minutes/)：月ごとに事実を書き出し、事実と感情を分け、来年の 3 つは自分で選ぶ 6 ステップの AI 年間振り返り。プライバシーチェックとプロンプト集つき｜Vista Cheng（鄭緯筌）
 - [AI アシスタント Muse に毎日学術論文を集めてもらい、Obsidian に保存する方法](https://researcher.tw/articles/daily-academic-papers-obsidian/)：Muse が毎日 5 本の論文を集め、書誌情報を確認し、10 項目を埋めて Obsidian に保存。日曜に 2〜3 本を精読する。選定ルール、フォルダ構成、プロンプトテンプレート付き。｜Vista Cheng（鄭緯筌）
 - [よい AI 教師は、答えを急がない](https://www.vista.tw/blog/good-ai-teacher-no-rush-answers/)：答えを出させるのではなく導いてもらい、キーワード分解で文献を探す｜Vista Cheng（鄭緯筌）
 - [アウトプットノート・ツール](https://lab.vista.tw/m/output-note/)：アウトプットノートの4ステップで、読んだ本を行動に変える｜Vista Cheng（鄭緯筌）
 - [video-notes：YouTube 動画を要点ノートと文字起こしに](https://github.com/iamvista/video-notes)：動画を要点と文字起こしにする Claude Code スキル｜Vista Cheng（鄭緯筌）
-- [YouTube の文字起こしが汚くて重複だらけ？ 午前中でクリーンなオープンソースツール video-notes を作った](https://www.vista.tw/blog/clean-youtube-transcript-tool/)：Vibe Coding で作った、きれいな YouTube 文字起こしツール｜Vista Cheng（鄭緯筌）
 
 ## [ステージ 07｜AI で小さなツールを作る（Vibe Coding）](../stations/07-vibe-coding.md)
 

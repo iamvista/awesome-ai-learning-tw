@@ -36,6 +36,7 @@
 
 ## 記事
 
+- [AI で 30 分の年間振り返り：6 つのステップで 2026 年を取り戻し、2027 年に最も大切な 3 つを選ぶ（無料プロンプト集つき）](https://www.vista.tw/blog/ai-annual-review-30-minutes/)：月ごとに事実を書き出し、事実と感情を分け、来年の 3 つは自分で選ぶ 6 ステップの AI 年間振り返り。プライバシーチェックとプロンプト集つき｜Vista Cheng（鄭緯筌）
 - [AI アシスタント Muse に毎日学術論文を集めてもらい、Obsidian に保存する方法](https://researcher.tw/articles/daily-academic-papers-obsidian/)：Muse が毎日 5 本の論文を集め、書誌情報を確認し、10 項目を埋めて Obsidian に保存。日曜に 2〜3 本を精読する。選定ルール、フォルダ構成、プロンプトテンプレート付き。｜Vista Cheng（鄭緯筌）
 - [AI が集めた情報を行動に変える](https://www.vista.tw/blog/ai-intel-translation-competitiveness/)：AI が要約した業界ニュースを、チームが動ける行動に変える｜Vista Cheng（鄭緯筌）
 - [よい AI 教師は、答えを急がない](https://www.vista.tw/blog/good-ai-teacher-no-rush-answers/)：答えを出させるのではなく導いてもらい、キーワード分解で文献を探す｜Vista Cheng（鄭緯筌）

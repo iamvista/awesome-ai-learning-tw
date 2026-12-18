@@ -30,10 +30,10 @@
 
 - [提示词骨架器](https://lab.vista.tw/prompt-skeleton/)：补齐角色、任务、脉络、格式，对照提示词前后差异　⭐｜Vista Cheng（郑纬筌）
 - [好问题改造器](https://lab.vista.tw/m/good-question/)：粘贴原本的问题，三步改造成更好的 AI 提问　⭐｜Vista Cheng（郑纬筌）
+- [30 分钟用 AI 做年度回顾：六个步骤找回 2026 年，选出 2027 年最重要的三件事（附免费提示词包）](https://www.vista.tw/blog/ai-annual-review-30-minutes/)：按月份找回事实、拆开事实与感受，由自己选出明年三件事的六步骤 AI 年度回顾，附隐私检查与提示词包｜Vista Cheng（郑纬筌）
 - [AI 做不出你要的东西，多半是需求没讲清楚](https://www.vista.tw/blog/ai-tool-requirements-five-part-spec/)：请 AI 做小工具前，写出五段式需求｜Vista Cheng（郑纬筌）
 - [AI 产品开发最大的门槛不是技术，是把话讲清楚](https://www.vista.tw/blog/ai-product-development-clarity-over-code/)：AI 产品开发的门槛是把需求讲清楚｜Vista Cheng（郑纬筌）
 - [AI 写的文案为什么总像小编？补上角色、任务、脉络、格式这四项就不一样](https://www.vista.tw/blog/ai-copywriting-four-elements/)：补上角色、任务、脉络、格式，让 AI 文案更到位｜Vista Cheng（郑纬筌）
-- [拿手绝活食谱卡](https://lab.vista.tw/m/recipe/)：回答问题，把拿手绝活写成 AI 可用的食谱卡｜Vista Cheng（郑纬筌）
 
 ## [第 03 站｜日常工作：写作、演示文稿、会议与数据整理](../stations/03-daily-work.md)
 

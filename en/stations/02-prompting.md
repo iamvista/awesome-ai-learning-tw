@@ -33,6 +33,7 @@
 
 ## Articles
 
+- [Use AI for a 30-Minute Year-End Review: Six Steps to Recover 2026 and Pick Your Three Priorities for 2027 (Free Prompt Pack)](https://www.vista.tw/blog/ai-annual-review-30-minutes/): A six-step AI year-end review: rebuild the year month by month, separate facts from feelings, and choose next year’s three priorities yourself, with a privacy checklist and a prompt pack | Vista Cheng (鄭緯筌)
 - [When AI Can't Build What You Want, Your Requirements Are Usually Unclear](https://www.vista.tw/blog/ai-tool-requirements-five-part-spec/): A five-part spec to write before asking AI to build a small tool | Vista Cheng (鄭緯筌)
 - [The Biggest Barrier to AI Product Development Is Not Technology but Saying Clearly What You Want](https://www.vista.tw/blog/ai-product-development-clarity-over-code/): The barrier in AI product development is stating requirements clearly | Vista Cheng (鄭緯筌)
 - [Why Does AI Copy Always Sound Like a Social Media Intern? Add Four Elements: Role, Task, Context, Format](https://www.vista.tw/blog/ai-copywriting-four-elements/): Adding role, task, context and format makes AI copy hit the mark | Vista Cheng (鄭緯筌)

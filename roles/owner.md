@@ -67,6 +67,7 @@
 
 ### [第 02 站｜提問：把需求說清楚](../stations/02-prompting.md)
 
+- [30 分鐘用 AI 做年度回顧：六個步驟找回 2026 年，選出 2027 年最重要的三件事（附免費提示詞包）](https://www.vista.tw/blog/ai-annual-review-30-minutes/)：按月份找回事實、拆開事實與感受，由自己選出明年三件事的六步驟 AI 年度回顧，附隱私檢查與提示詞包｜Vista Cheng（鄭緯筌）
 - [寫作教練Vista教你用ChatGPT寫出引人入勝的銷售文案](https://www.vista.tw/blog/writing-coach-vista-teaches-you-to/)：用 ChatGPT 寫銷售文案的方法｜Vista Cheng（鄭緯筌）
 
 ### [第 04 站｜內容創作：文章、社群、影音與圖像](../stations/04-content.md)

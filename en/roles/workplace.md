@@ -11,11 +11,11 @@ Suggested route: Stage 00 → Stage 01 → Stage 02 → Stage 03 → Stage 06
 ## [Stage 00 · Prerequisites: AI's Limits, Privacy and Fact-Checking](../stations/00-boundaries.md)
 
 - [Forwarded Message Fact-Checker](https://lab.vista.tw/factcheck/): Trace the source of a forwarded message using the SIFT method　⭐ | Vista Cheng (鄭緯筌)
+- [Can 30 Rules for Your AI Assistant Stop Personal Data Leaks?](https://www.vista.tw/blog/ai-assistant-30-rules-privacy/): Rules saved to memory are discipline; permissions and approvals are the real defense. Three levels of reliability, where personal data leaks, and a five-step permission checklist | Vista Cheng (鄭緯筌)
 - [In the AI Era, a "Responsibility Package" Matters More Than Learning New Tools](https://www.vista.tw/blog/ai-era-responsibility-package/): From skill packages to responsibility packages: three abilities (judging right from wrong without AI, knowing when to doubt AI, defining problems and directing AI), plus a five-minute exercise to map what you own | Vista Cheng (鄭緯筌)
 - [The Better Your AI Assistant Gets, the More You Need to Guard Your Own Judgment](https://www.vista.tw/blog/ai-assistant-keep-your-judgment/): Security and privacy risks of AI assistants, starting from prompt injection, with permission tiers and four ground rules for use | Vista Cheng (鄭緯筌)
 - [When Every AI Company Hands You an Assistant: Six Impacts of the 2026 Wave of AI Assistants](https://www.vista.tw/blog/ai-assistant-wave-impact/): A 2026 timeline of AI assistant launches and six impacts, from delegation and personal data to hijacked agents and platform lock-in, plus three things to do now | Vista Cheng (鄭緯筌)
 - [A Chatbot Is Not a Separate Legal Entity: Air Canada Went to Court over C$650 and Lost a Far Costlier Argument](https://inno.tw/teardowns/air-canada-chatbot-is-not-a-separate-entity/): Reading the tribunal decision on who is liable when an AI customer service bot gets it wrong | Vista Cheng (鄭緯筌)
-- [Real AI Transformation Isn't Buying Tools, It's Rewriting Who Decides](https://inno.tw/teardowns/ai-transformation-rewrite-decision-rights/): Three cases on how decision rights shift when adopting AI | Vista Cheng (鄭緯筌)
 
 ## [Stage 01 · Getting Started: Choosing a Tool and Starting the Conversation](../stations/01-getting-started.md)
 

@@ -10,12 +10,12 @@
 
 ## [第 00 站｜先修：AI 的界線、隱私與查證](../stations/00-boundaries.md)
 
+- [給 AI 助理立三十條規矩，能擋住個資外洩嗎？](https://www.vista.tw/blog/ai-assistant-30-rules-privacy/)：寫進記憶的規則是紀律，權限與核准才是防線：三十條分三種可靠程度、個資外洩路徑與五步權限盤點｜Vista Cheng（鄭緯筌）
 - [AI 時代，比學新工具更重要的是安裝「責任包」](https://www.vista.tw/blog/ai-era-responsibility-package/)：從技能包到責任包，拆解不靠 AI 判斷對錯、懂得懷疑 AI、定義問題指揮 AI 三樣能力，附五分鐘責任盤點練習｜Vista Cheng（鄭緯筌）
 - [AI 助理愈好用，愈要守住自己的判斷力](https://www.vista.tw/blog/ai-assistant-keep-your-judgment/)：從提示注入談 AI 助理的資安與隱私風險，附權限分級與四條使用界線｜Vista Cheng（鄭緯筌）
 - [當每家 AI 公司都發給你一個助理：2026 年 AI 助理開放潮帶來的六個衝擊](https://www.vista.tw/blog/ai-assistant-wave-impact/)：整理 2026 年 AI 助理上線時間軸，拆解委派、個資、代理人被駭、平臺鎖定等六個衝擊，附三件現在就能做的事｜Vista Cheng（鄭緯筌）
 - [聊天機器人不是另一個法人：加拿大航空為了 650 加幣上法庭，輸掉的是一個更貴的主張](https://inno.tw/teardowns/air-canada-chatbot-is-not-a-separate-entity/)：從判決原文看 AI 客服說錯話時，責任由誰承擔｜Vista Cheng（鄭緯筌）
 - [真正的 AI 轉型不是買工具，是改寫誰做決策](https://inno.tw/teardowns/ai-transformation-rewrite-decision-rights/)：從三個案例談導入 AI 時決策權的換手｜Vista Cheng（鄭緯筌）
-- [證照貶值、判斷升值：AI 時代四份關鍵報告，給靠專業吃飯的你](https://founders.tw/articles/ai-labor-divide-2026/)：整理四份 2026 年報告，談 AI 對專業工作者的影響｜Vista Cheng（鄭緯筌）
 
 ## [第 03 站｜日常工作：寫作、簡報、會議與資料整理](../stations/03-daily-work.md)
 
@@ -37,12 +37,12 @@
 
 ## [第 08 站｜AI Agent 與 Claude Code](../stations/08-agent.md)
 
+- [給 AI 助理立三十條規矩，能擋住個資外洩嗎？](https://www.vista.tw/blog/ai-assistant-30-rules-privacy/)：寫進記憶的規則是紀律，權限與核准才是防線：三十條分三種可靠程度、個資外洩路徑與五步權限盤點｜Vista Cheng（鄭緯筌）
 - [AI 助理愈好用，愈要守住自己的判斷力](https://www.vista.tw/blog/ai-assistant-keep-your-judgment/)：從提示注入談 AI 助理的資安與隱私風險，附權限分級與四條使用界線｜Vista Cheng（鄭緯筌）
 - [我替自己組了一支 AI 小團隊，分工的單位是任務](https://www.vista.tw/blog/ai-small-team-divide-by-task/)：一條業務線配一個 AI 助理，按任務而非職能分工，附四題工作切分自我盤點｜Vista Cheng（鄭緯筌）
 - [當每家 AI 公司都發給你一個助理：2026 年 AI 助理開放潮帶來的六個衝擊](https://www.vista.tw/blog/ai-assistant-wave-impact/)：整理 2026 年 AI 助理上線時間軸，拆解委派、個資、代理人被駭、平臺鎖定等六個衝擊，附三件現在就能做的事｜Vista Cheng（鄭緯筌）
 - [訂閱 Claude 就能用的 Claude Duet，現在正式對臺灣開放了：上班族、接案者與小老闆的上手教學](https://www.vista.tw/blog/claude-duet-ai-agent-taiwan-guide/)：Claude Duet 的上手步驟、額度、指令五要素與權限設定，並與 Muse、Dots 比較｜Vista Cheng（鄭緯筌）
 - [一人公司的下一步：沒有員工，也能運作得像一個團隊的 AI 無人公司](https://www.vista.tw/blog/ai-unmanned-company/)：以晨報管家為例，說明無人公司怎麼運作｜Vista Cheng（鄭緯筌）
-- [Agent Use Cases 教學：從 1,800 多個案例找到 AI Agent 工作流](https://blog.es2idea.com/posts/agent-use-cases-guide/)：把公開案例改成自己的工作流程，再用指標驗收｜徐享（享哥）
 
 ## [第 09 站｜導入團隊與教學現場](../stations/09-adoption.md)
 

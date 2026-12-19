@@ -32,6 +32,7 @@
 
 ## 文章
 
+- [给 AI 助理立三十条规矩，能挡住个资外泄吗？](https://www.vista.tw/blog/ai-assistant-30-rules-privacy/)：写进记忆的规则是纪律，权限与核准才是防线：三十条分三种可靠程度、个资外泄路径与五步权限盘点｜Vista Cheng（郑纬筌）
 - [AI 时代，比学新工具更重要的是安装「责任包」](https://www.vista.tw/blog/ai-era-responsibility-package/)：从技能包到责任包，拆解不靠 AI 判断对错、懂得怀疑 AI、定义问题指挥 AI 三样能力，附五分钟责任盘点练习｜Vista Cheng（郑纬筌）
 - [AI 助理愈好用，愈要守住自己的判断力](https://www.vista.tw/blog/ai-assistant-keep-your-judgment/)：从提示注入谈 AI 助理的资安与隐私风险，附权限分级与四条使用界线｜Vista Cheng（郑纬筌）
 - [当每家 AI 公司都发给你一个助理：2026 年 AI 助理开放潮带来的六个冲击](https://www.vista.tw/blog/ai-assistant-wave-impact/)：整理 2026 年 AI 助理上线时间轴，拆解委派、个资、代理人被骇、平台锁定等六个冲击，附三件现在就能做的事｜Vista Cheng（郑纬筌）

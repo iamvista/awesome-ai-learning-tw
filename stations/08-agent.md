@@ -40,6 +40,7 @@
 
 ## 文章
 
+- [給 AI 助理立三十條規矩，能擋住個資外洩嗎？](https://www.vista.tw/blog/ai-assistant-30-rules-privacy/)：寫進記憶的規則是紀律，權限與核准才是防線：三十條分三種可靠程度、個資外洩路徑與五步權限盤點｜Vista Cheng（鄭緯筌）
 - [AI 助理愈好用，愈要守住自己的判斷力](https://www.vista.tw/blog/ai-assistant-keep-your-judgment/)：從提示注入談 AI 助理的資安與隱私風險，附權限分級與四條使用界線｜Vista Cheng（鄭緯筌）
 - [我替自己組了一支 AI 小團隊，分工的單位是任務](https://www.vista.tw/blog/ai-small-team-divide-by-task/)：一條業務線配一個 AI 助理，按任務而非職能分工，附四題工作切分自我盤點｜Vista Cheng（鄭緯筌）
 - [當每家 AI 公司都發給你一個助理：2026 年 AI 助理開放潮帶來的六個衝擊](https://www.vista.tw/blog/ai-assistant-wave-impact/)：整理 2026 年 AI 助理上線時間軸，拆解委派、個資、代理人被駭、平臺鎖定等六個衝擊，附三件現在就能做的事｜Vista Cheng（鄭緯筌）

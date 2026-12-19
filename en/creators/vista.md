@@ -8,7 +8,7 @@ Author and trainer, and maintainer of this map. Teaches office workers, creators
 
 - **Brands and communities**: AI好好用、Vibe Coding 實戰社群
 - **For**: Office workers, content creators, business owners and founders, teachers, graduate students and researchers
-- **Listed**: 214 free resources, 11 paid extras
+- **Listed**: 215 free resources, 11 paid extras
 
 ## Websites
 
@@ -40,6 +40,7 @@ Author and trainer, and maintainer of this map. Teaches office workers, creators
 ### [Stage 00 · Prerequisites: AI's Limits, Privacy and Fact-Checking](../stations/00-boundaries.md)
 
 - [Forwarded Message Fact-Checker](https://lab.vista.tw/factcheck/): Trace the source of a forwarded message using the SIFT method　⭐
+- [Can 30 Rules for Your AI Assistant Stop Personal Data Leaks?](https://www.vista.tw/blog/ai-assistant-30-rules-privacy/): Rules saved to memory are discipline; permissions and approvals are the real defense. Three levels of reliability, where personal data leaks, and a five-step permission checklist
 - [In the AI Era, a "Responsibility Package" Matters More Than Learning New Tools](https://www.vista.tw/blog/ai-era-responsibility-package/): From skill packages to responsibility packages: three abilities (judging right from wrong without AI, knowing when to doubt AI, defining problems and directing AI), plus a five-minute exercise to map what you own
 - [The Better Your AI Assistant Gets, the More You Need to Guard Your Own Judgment](https://www.vista.tw/blog/ai-assistant-keep-your-judgment/): Security and privacy risks of AI assistants, starting from prompt injection, with permission tiers and four ground rules for use
 - [A Chatbot Is Not a Separate Legal Entity: Air Canada Went to Court over C$650 and Lost a Far Costlier Argument](https://inno.tw/teardowns/air-canada-chatbot-is-not-a-separate-entity/): Reading the tribunal decision on who is liable when an AI customer service bot gets it wrong

@@ -971,5 +971,9 @@
   "post-ai-annual-review-30-minutes": {
     "title": "Use AI for a 30-Minute Year-End Review: Six Steps to Recover 2026 and Pick Your Three Priorities for 2027 (Free Prompt Pack)",
     "desc": "A six-step AI year-end review: rebuild the year month by month, separate facts from feelings, and choose next year’s three priorities yourself, with a privacy checklist and a prompt pack"
+  },
+  "post-ai-assistant-30-rules-privacy": {
+    "title": "Can 30 Rules for Your AI Assistant Stop Personal Data Leaks?",
+    "desc": "Rules saved to memory are discipline; permissions and approvals are the real defense. Three levels of reliability, where personal data leaks, and a five-step permission checklist"
   }
 }

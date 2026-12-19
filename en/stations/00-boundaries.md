@@ -34,6 +34,7 @@
 
 ## Articles
 
+- [Can 30 Rules for Your AI Assistant Stop Personal Data Leaks?](https://www.vista.tw/blog/ai-assistant-30-rules-privacy/): Rules saved to memory are discipline; permissions and approvals are the real defense. Three levels of reliability, where personal data leaks, and a five-step permission checklist | Vista Cheng (鄭緯筌)
 - [In the AI Era, a "Responsibility Package" Matters More Than Learning New Tools](https://www.vista.tw/blog/ai-era-responsibility-package/): From skill packages to responsibility packages: three abilities (judging right from wrong without AI, knowing when to doubt AI, defining problems and directing AI), plus a five-minute exercise to map what you own | Vista Cheng (鄭緯筌)
 - [The Better Your AI Assistant Gets, the More You Need to Guard Your Own Judgment](https://www.vista.tw/blog/ai-assistant-keep-your-judgment/): Security and privacy risks of AI assistants, starting from prompt injection, with permission tiers and four ground rules for use | Vista Cheng (鄭緯筌)
 - [When Every AI Company Hands You an Assistant: Six Impacts of the 2026 Wave of AI Assistants](https://www.vista.tw/blog/ai-assistant-wave-impact/): A 2026 timeline of AI assistant launches and six impacts, from delegation and personal data to hijacked agents and platform lock-in, plus three things to do now | Vista Cheng (鄭緯筌)

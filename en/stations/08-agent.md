@@ -42,6 +42,7 @@
 
 ## Articles
 
+- [Can 30 Rules for Your AI Assistant Stop Personal Data Leaks?](https://www.vista.tw/blog/ai-assistant-30-rules-privacy/): Rules saved to memory are discipline; permissions and approvals are the real defense. Three levels of reliability, where personal data leaks, and a five-step permission checklist | Vista Cheng (鄭緯筌)
 - [The Better Your AI Assistant Gets, the More You Need to Guard Your Own Judgment](https://www.vista.tw/blog/ai-assistant-keep-your-judgment/): Security and privacy risks of AI assistants, starting from prompt injection, with permission tiers and four ground rules for use | Vista Cheng (鄭緯筌)
 - [I Built Myself a Small AI Team, Divided by Task](https://www.vista.tw/blog/ai-small-team-divide-by-task/): One AI assistant per line of work, split by task rather than by function, with four self-check questions on how to divide your own work | Vista Cheng (鄭緯筌)
 - [When Every AI Company Hands You an Assistant: Six Impacts of the 2026 Wave of AI Assistants](https://www.vista.tw/blog/ai-assistant-wave-impact/): A 2026 timeline of AI assistant launches and six impacts, from delegation and personal data to hijacked agents and platform lock-in, plus three things to do now | Vista Cheng (鄭緯筌)

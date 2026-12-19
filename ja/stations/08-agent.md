@@ -42,6 +42,7 @@
 
 ## 記事
 
+- [AI アシスタントに 30 のルールを課せば、個人情報の漏えいは防げるのか？](https://www.vista.tw/blog/ai-assistant-30-rules-privacy/)：記憶に書いたルールは規律、権限と承認こそが防御線。30 か条の 3 段階の信頼性、個人情報の漏えい経路、5 ステップの権限チェックつき｜Vista Cheng（鄭緯筌）
 - [AI アシスタントが便利になるほど、自分の判断力を手放さない](https://www.vista.tw/blog/ai-assistant-keep-your-judgment/)：プロンプトインジェクションから考える AI アシスタントのセキュリティとプライバシーのリスク。権限の段階分けと 4 つの利用ルールつき｜Vista Cheng（鄭緯筌）
 - [自分のために AI の小さなチームを作った。分担の単位はタスク](https://www.vista.tw/blog/ai-small-team-divide-by-task/)：業務ラインごとに AI アシスタントを 1 人置き、職能ではなくタスクで分担する。自分の仕事の切り分け方を考える 4 つの問いつき｜Vista Cheng（鄭緯筌）
 - [どの AI 企業もアシスタントを配る時代に：2026 年の AI アシスタント開放ラッシュがもたらす 6 つの衝撃](https://www.vista.tw/blog/ai-assistant-wave-impact/)：2026 年の AI アシスタント公開タイムラインと、委任、個人データ、乗っ取られる代理人、プラットフォームの囲い込みなど 6 つの衝撃。今すぐできる 3 つのことつき｜Vista Cheng（鄭緯筌）

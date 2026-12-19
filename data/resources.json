@@ -4117,5 +4117,24 @@
     ],
     "desc": "按月份找回事實、拆開事實與感受，由自己選出明年三件事的六步驟 AI 年度回顧，附隱私檢查與提示詞包",
     "date": "2026-12-18"
+  },
+  {
+    "id": "post-ai-assistant-30-rules-privacy",
+    "title": "給 AI 助理立三十條規矩，能擋住個資外洩嗎？",
+    "url": "https://www.vista.tw/blog/ai-assistant-30-rules-privacy/",
+    "type": "article",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "00",
+      "08"
+    ],
+    "roles": [
+      "workplace",
+      "owner",
+      "creator"
+    ],
+    "desc": "寫進記憶的規則是紀律，權限與核准才是防線：三十條分三種可靠程度、個資外洩路徑與五步權限盤點",
+    "date": "2026-12-19"
   }
 ]

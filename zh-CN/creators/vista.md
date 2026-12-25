@@ -43,7 +43,7 @@
 - [给 AI 助理立三十条规矩，能挡住个资外泄吗？](https://www.vista.tw/blog/ai-assistant-30-rules-privacy/)：写进记忆的规则是纪律，权限与核准才是防线：三十条分三种可靠程度、个资外泄路径与五步权限盘点
 - [AI 时代，比学新工具更重要的是安装「责任包」](https://www.vista.tw/blog/ai-era-responsibility-package/)：从技能包到责任包，拆解不靠 AI 判断对错、懂得怀疑 AI、定义问题指挥 AI 三样能力，附五分钟责任盘点练习
 - [AI 助理愈好用，愈要守住自己的判断力](https://www.vista.tw/blog/ai-assistant-keep-your-judgment/)：从提示注入谈 AI 助理的资安与隐私风险，附权限分级与四条使用界线
-- [聊天机器人不是另一个法人：加拿大航空为了 650 加币上法庭，输掉的是一个更贵的主张](https://inno.tw/teardowns/air-canada-chatbot-is-not-a-separate-entity/)：从判决原文看 AI 客服说错话时，责任由谁承担
+- [聊天机器人不是另一个法人：加拿大航空为了 650 加币上法庭，输掉的是一个更贵的主张](https://inno.tw/blog/air-canada-chatbot-is-not-a-separate-entity/)：从判决原文看 AI 客服说错话时，责任由谁承担
 - [AI 给的参考文献，你点开过几篇？](https://www.vista.tw/blog/ai-fake-references-check/)：检查 AI 给的参考文献是否真实存在
 - [报导发布前风险自检](https://lab.vista.tw/prepublish/)：勾选报导内容，检查发布前的法律与伦理风险
 - [证照贬值、判断升值：AI 时代四份关键报告，给靠专业吃饭的你](https://founders.tw/articles/ai-labor-divide-2026/)：整理四份 2026 年报告，谈 AI 对专业工作者的影响
@@ -266,13 +266,13 @@
 - [在线课程录制检查清单](https://www.vista.tw/lecture-recording-checklist)：开录前、录制中、录完后各五项检查
 - [旅宿业导入 AI，莫忘待客温度](https://www.vista.tw/blog/hospitality-ai-keep-the-warmth/)：旅宿业导入 AI 的国际案例与以人为本的做法
 - [善用前线工程师，加速 AI 应用](https://www.vista.tw/blog/forward-deployed-engineer-ai-adoption/)：用前线工程师让 AI 导入走出概念验证
-- [真正的 AI 转型不是买工具，是改写谁做决策](https://inno.tw/teardowns/ai-transformation-rewrite-decision-rights/)：从三个案例谈导入 AI 时决策权的换手
+- [真正的 AI 转型不是买工具，是改写谁做决策](https://inno.tw/blog/ai-transformation-rewrite-decision-rights/)：从三个案例谈导入 AI 时决策权的换手
 - [导入 AI，从工作痛点下手：中小企业别再坐等奇迹发生](https://www.vista.tw/blog/ai-adoption-start-from-pain-points/)：中小企业导入 AI，从工作痛点下手
 - [B2B 行销的 AI 突围](https://slides.vista.tw/b2b-ai-marketing/)：B2B 行销团队如何把 AI 从个人技巧变成系统
 - [一屋子老板来学 Vibe Coding：卡住他们的不是预算，是不知道 AI 能拿来做什么](https://builder.tw/blog/boss-vibe-coding-class/)：经营者学 Vibe Coding 的课堂纪实与提醒
-- [Klarna 没有为了 AI 裁掉 700 人：一个被讲错的故事，与它真正的教训](https://inno.tw/teardowns/klarna-ai-boomerang/)：查证 Klarna 案例，给评估 AI 导入的企业参考
-- [买了没人用怎么办：Moderna 先自己做了一个堪用的版本，才去买好用的](https://inno.tw/teardowns/moderna-adoption-first/)：谈 AI 项目的采用率与 Moderna 的作法
-- [同一份 AI 备忘录，两种下场：Shopify 与 Duolingo](https://inno.tw/teardowns/shopify-duolingo-ai-memo/)：比较两家公司 AI 政策备忘录的不同下场
+- [Klarna 没有为了 AI 裁掉 700 人：一个被讲错的故事，与它真正的教训](https://inno.tw/blog/klarna-ai-boomerang/)：查证 Klarna 案例，给评估 AI 导入的企业参考
+- [买了没人用怎么办：Moderna 先自己做了一个堪用的版本，才去买好用的](https://inno.tw/blog/moderna-adoption-first/)：谈 AI 项目的采用率与 Moderna 的作法
+- [同一份 AI 备忘录，两种下场：Shopify 与 Duolingo](https://inno.tw/blog/shopify-duolingo-ai-memo/)：比较两家公司 AI 政策备忘录的不同下场
 - [讲师 AI 备课自我检核清单](https://www.vista.tw/teaching-ai-prep-checklist)：讲师课前自问的 28 条检核项
 - [AI 时代的创业领导学（精华版）](https://www.vista.tw/ai-startup-leadership)：谈组织新形状与把概念变成收入的精华版
 - [中小企业数字转型从哪开始？老板先用 AI 的五个高频场景](https://www.vista.tw/blog/where-smes-start-ai-transformation/)：中小企业老板先用 AI 的五个高频场景

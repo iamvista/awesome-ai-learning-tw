@@ -43,7 +43,7 @@
 - [AI アシスタントに 30 のルールを課せば、個人情報の漏えいは防げるのか？](https://www.vista.tw/blog/ai-assistant-30-rules-privacy/)：記憶に書いたルールは規律、権限と承認こそが防御線。30 か条の 3 段階の信頼性、個人情報の漏えい経路、5 ステップの権限チェックつき
 - [AI 時代、新しいツールを学ぶより大切なのは「責任パッケージ」を身につけること](https://www.vista.tw/blog/ai-era-responsibility-package/)：スキルパッケージから責任パッケージへ。AI なしで正誤を判断する、AI を疑うべき時を見極める、問題を定義して AI に指示する、の 3 つの力と、5 分でできる責任の棚卸し練習つき
 - [AI アシスタントが便利になるほど、自分の判断力を手放さない](https://www.vista.tw/blog/ai-assistant-keep-your-judgment/)：プロンプトインジェクションから考える AI アシスタントのセキュリティとプライバシーのリスク。権限の段階分けと 4 つの利用ルールつき
-- [チャットボットは別の法人ではない：650 カナダドルで法廷に立ったエア・カナダが失った、より高くつく主張](https://inno.tw/teardowns/air-canada-chatbot-is-not-a-separate-entity/)：判決原文から、AI カスタマーサービスが誤った案内をしたときの責任の所在を読み解く
+- [チャットボットは別の法人ではない：650 カナダドルで法廷に立ったエア・カナダが失った、より高くつく主張](https://inno.tw/blog/air-canada-chatbot-is-not-a-separate-entity/)：判決原文から、AI カスタマーサービスが誤った案内をしたときの責任の所在を読み解く
 - [AI が挙げた参考文献、何本開いて確かめましたか？](https://www.vista.tw/blog/ai-fake-references-check/)：AI が示した参考文献が実在するかを確かめる方法
 - [報道の公開前リスクセルフチェック](https://lab.vista.tw/prepublish/)：報道内容にチェックを入れ、公開前の法的・倫理的リスクを点検
 - [資格は値下がりし、判断は値上がりする：AI 時代の4つの重要レポート。専門で食べていく人へ](https://founders.tw/articles/ai-labor-divide-2026/)：2026年の4つのレポートから、AI が専門職に与える影響を整理
@@ -266,13 +266,13 @@
 - [オンライン講座の収録チェックリスト](https://www.vista.tw/lecture-recording-checklist)：収録前・収録中・収録後に各5項目を確認
 - [宿泊業の AI 導入、おもてなしの温かさを忘れずに](https://www.vista.tw/blog/hospitality-ai-keep-the-warmth/)：宿泊業の AI 導入事例と、人を中心に据えた進め方
 - [フォワード・デプロイド・エンジニアで AI 導入を加速する](https://www.vista.tw/blog/forward-deployed-engineer-ai-adoption/)：現場に入り込むエンジニアで、AI 導入を PoC 止まりから抜け出させる
-- [本当の AI 変革はツールを買うことではなく、誰が決めるかを書き換えること](https://inno.tw/teardowns/ai-transformation-rewrite-decision-rights/)：3つの事例から、AI 導入での意思決定権の移り変わりを論じる
+- [本当の AI 変革はツールを買うことではなく、誰が決めるかを書き換えること](https://inno.tw/blog/ai-transformation-rewrite-decision-rights/)：3つの事例から、AI 導入での意思決定権の移り変わりを論じる
 - [AI 導入は仕事の困りごとから：中小企業は奇跡を待たない](https://www.vista.tw/blog/ai-adoption-start-from-pain-points/)：中小企業が仕事の困りごとから AI 導入を始める方法
 - [B2B マーケティングの AI 突破口](https://slides.vista.tw/b2b-ai-marketing/)：B2B チームが AI を個人技からシステムに変える方法
 - [経営者が集まって Vibe Coding を学ぶ：壁は予算ではなく、AI を何に使えるか分からないこと](https://builder.tw/blog/boss-vibe-coding-class/)：経営者が Vibe Coding を学んだ講座の記録と注意点
-- [Klarna は AI のために700人を解雇したわけではない：誤って伝わった話と、本当の教訓](https://inno.tw/teardowns/klarna-ai-boomerang/)：Klarna の事例を検証し、AI 導入を考える企業の参考にする
-- [買ったのに誰も使わない時は：Moderna はまず自前で使える版を作り、そのうえで良いものを買った](https://inno.tw/teardowns/moderna-adoption-first/)：AI プロジェクトの定着率と、Moderna のやり方を論じる
-- [同じ AI メモ、2つの結末：Shopify と Duolingo](https://inno.tw/teardowns/shopify-duolingo-ai-memo/)：2社の AI 方針メモが、なぜ違う結果になったかを比較
+- [Klarna は AI のために700人を解雇したわけではない：誤って伝わった話と、本当の教訓](https://inno.tw/blog/klarna-ai-boomerang/)：Klarna の事例を検証し、AI 導入を考える企業の参考にする
+- [買ったのに誰も使わない時は：Moderna はまず自前で使える版を作り、そのうえで良いものを買った](https://inno.tw/blog/moderna-adoption-first/)：AI プロジェクトの定着率と、Moderna のやり方を論じる
+- [同じ AI メモ、2つの結末：Shopify と Duolingo](https://inno.tw/blog/shopify-duolingo-ai-memo/)：2社の AI 方針メモが、なぜ違う結果になったかを比較
 - [講師向け AI 授業準備セルフチェックリスト](https://www.vista.tw/teaching-ai-prep-checklist)：講師が授業前に自問する28項目のチェックリスト
 - [AI 時代の起業リーダーシップ（エッセンス版）](https://www.vista.tw/ai-startup-leadership)：組織の新しい形と、アイデアを収入に変える方法のエッセンス版
 - [中小企業のデジタル化はどこから？ 経営者がまず AI を使う、頻度の高い5つの場面](https://www.vista.tw/blog/where-smes-start-ai-transformation/)：中小企業の経営者が最初に AI を使う、よくある5つの場面

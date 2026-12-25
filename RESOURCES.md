@@ -145,7 +145,7 @@
 | [用臉書帳號就能登入的 Meta Muse 開放臺灣了：上班族與社群經營者的上手教學](https://www.vista.tw/blog/meta-muse-ai-agent-taiwan-guide/) | Meta 個人 AI 代理 Muse 的上手步驟、指令寫法與權限設定 | [08](stations/08-agent.md)、[01](stations/01-getting-started.md) |
 | [三個月做了八十份簡報：我怎麼用 Claude 設計簡報，讓每一頁都改得動、驗得了](https://www.vista.tw/blog/how-i-design-slides-with-claude/) | 用 Claude Code 做 HTML 簡報，加上設計系統與驗收流程 | [03](stations/03-daily-work.md)、[08](stations/08-agent.md) |
 | [用 Vibe Coding 做一個多益課堂遊戲：多益電梯大賽的設計邏輯與開發筆記](https://builder.tw/blog/toeic-lift-race-classroom-game/) | 老師用 Vibe Coding 做課堂互動遊戲的設計筆記 | [07](stations/07-vibe-coding.md) |
-| [聊天機器人不是另一個法人：加拿大航空為了 650 加幣上法庭，輸掉的是一個更貴的主張](https://inno.tw/teardowns/air-canada-chatbot-is-not-a-separate-entity/) | 從判決原文看 AI 客服說錯話時，責任由誰承擔 | [00](stations/00-boundaries.md)、[09](stations/09-adoption.md) |
+| [聊天機器人不是另一個法人：加拿大航空為了 650 加幣上法庭，輸掉的是一個更貴的主張](https://inno.tw/blog/air-canada-chatbot-is-not-a-separate-entity/) | 從判決原文看 AI 客服說錯話時，責任由誰承擔 | [00](stations/00-boundaries.md)、[09](stations/09-adoption.md) |
 | [年終檢討報告，AI 幫大忙](https://www.vista.tw/blog/ai-year-end-marketing-review/) | 行銷人用 AI 做年終報表歸因與企畫壓力測試 | [03](stations/03-daily-work.md) |
 | [讓 AI 動手之前，先寫好交辦單](https://www.vista.tw/blog/brief-ai-agent-before-it-acts/) | 交辦 AI Agent 前，先寫目標、材料、格式的做法 | [08](stations/08-agent.md) |
 | [口播講錯又重錄，哪一句要留？用逐字稿做出第一張粗剪清單](https://aeternus.page/blog/talking-head-take-selection) | 用逐字稿與 AI 指令做出粗剪清單 | [04](stations/04-content.md) |
@@ -165,7 +165,7 @@
 | [人脈管理，善用 AI Agent](https://www.vista.tw/blog/ai-agent-networking-management/) | 用 AI Agent 把名片整理與人脈跟進變成固定流程 | [08](stations/08-agent.md) |
 | [我把 800 多份資源，蓋成一座可以逛的島嶼](https://www.vista.tw/blog/vibe-coding-knowledge-islands/) | 用 Vibe Coding 把八百份資源做成 3D 群島 | [07](stations/07-vibe-coding.md) |
 | [2027 年的 Vibe Coding：當人人都做得出東西之後，差距會出現在哪裡](https://builder.tw/blog/vibe-coding-2027-trends/) | 整理四個 Vibe Coding 趨勢與一套練習方法 | [07](stations/07-vibe-coding.md) |
-| [真正的 AI 轉型不是買工具，是改寫誰做決策](https://inno.tw/teardowns/ai-transformation-rewrite-decision-rights/) | 從三個案例談導入 AI 時決策權的換手 | [09](stations/09-adoption.md)、[00](stations/00-boundaries.md) |
+| [真正的 AI 轉型不是買工具，是改寫誰做決策](https://inno.tw/blog/ai-transformation-rewrite-decision-rights/) | 從三個案例談導入 AI 時決策權的換手 | [09](stations/09-adoption.md)、[00](stations/00-boundaries.md) |
 | [AI 給的參考文獻，你點開過幾篇？](https://www.vista.tw/blog/ai-fake-references-check/) | 檢查 AI 給的參考文獻是否真實存在 | [00](stations/00-boundaries.md) |
 | [別再把 AI 當問答機：一個人經營多平臺，靠內容產製五層系統撐住產能](https://www.vista.tw/blog/ai-content-five-layer-system/) | 把內容產製拆成五層架構，一人撐多平臺 | [04](stations/04-content.md)、[06](stations/06-automation.md) |
 | [AI 做不出你要的東西，多半是需求沒講清楚](https://www.vista.tw/blog/ai-tool-requirements-five-part-spec/) | 請 AI 做小工具前，寫出五段式需求 | [02](stations/02-prompting.md)、[07](stations/07-vibe-coding.md) |
@@ -187,9 +187,9 @@
 | [日本偶像轉型記：她連一行程式碼都不懂，卻在十天內做出了整套直播系統](https://builder.tw/blog/karin-live-stream-vibe-coding/) | 一位非工程師用 Claude Code 十天做出直播系統 | [07](stations/07-vibe-coding.md)、[08](stations/08-agent.md) |
 | [如何兼顧六個平臺？你需要的不是文筆，而是一條有效率的生產線](https://www.vista.tw/blog/six-platforms-content-production-line/) | 用生產線思維，一份內容發六個平臺 | [04](stations/04-content.md)、[06](stations/06-automation.md) |
 | [AI 助攻，影音行銷快狠省：中小企業把剪輯從五小時壓到三十分鐘的三階段路徑](https://www.vista.tw/blog/ai-video-marketing-fast-cheap/) | 中小企業用 AI 剪輯的三階段路徑 | [04](stations/04-content.md) |
-| [Klarna 沒有為了 AI 裁掉 700 人：一個被講錯的故事，與它真正的教訓](https://inno.tw/teardowns/klarna-ai-boomerang/) | 查證 Klarna 案例，給評估 AI 導入的企業參考 | [09](stations/09-adoption.md)、[00](stations/00-boundaries.md) |
-| [買了沒人用怎麼辦：Moderna 先自己做了一個堪用的版本，才去買好用的](https://inno.tw/teardowns/moderna-adoption-first/) | 談 AI 專案的採用率與 Moderna 的作法 | [09](stations/09-adoption.md) |
-| [同一份 AI 備忘錄，兩種下場：Shopify 與 Duolingo](https://inno.tw/teardowns/shopify-duolingo-ai-memo/) | 比較兩家公司 AI 政策備忘錄的不同下場 | [09](stations/09-adoption.md) |
+| [Klarna 沒有為了 AI 裁掉 700 人：一個被講錯的故事，與它真正的教訓](https://inno.tw/blog/klarna-ai-boomerang/) | 查證 Klarna 案例，給評估 AI 導入的企業參考 | [09](stations/09-adoption.md)、[00](stations/00-boundaries.md) |
+| [買了沒人用怎麼辦：Moderna 先自己做了一個堪用的版本，才去買好用的](https://inno.tw/blog/moderna-adoption-first/) | 談 AI 專案的採用率與 Moderna 的作法 | [09](stations/09-adoption.md) |
+| [同一份 AI 備忘錄，兩種下場：Shopify 與 Duolingo](https://inno.tw/blog/shopify-duolingo-ai-memo/) | 比較兩家公司 AI 政策備忘錄的不同下場 | [09](stations/09-adoption.md) |
 | [外銷團隊怎麼用 AI？把工作量減半的 5 個情境](https://www.vista.tw/blog/ai-for-export-teams/) | 外銷團隊用 AI 減半工作量的五個情境 | [03](stations/03-daily-work.md)、[09](stations/09-adoption.md) |
 | [寫給創作者的 AEO 入門指南](https://www.vista.tw/blog/aeo-for-content-creators/) | 讓內容被 AI 搜尋引用的 AEO 入門 | [04](stations/04-content.md) |
 | [當讀者說你的文章看起來像 AI 寫的：給中文寫作者的去 AI 味檢查表](https://www.vista.tw/blog/de-ai-writing-checklist/) | 中文寫作者的去 AI 味檢查表 | [04](stations/04-content.md) |

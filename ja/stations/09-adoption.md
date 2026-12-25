@@ -38,20 +38,20 @@
 - [AI 能力マップ：5段階のレベル定義](https://empower.tw/map/)：AI Beginner から Leader までの5段階の能力を定義　⭐｜Vista Cheng（鄭緯筌）
 - [AI 時代、新しいツールを学ぶより大切なのは「責任パッケージ」を身につけること](https://www.vista.tw/blog/ai-era-responsibility-package/)：スキルパッケージから責任パッケージへ。AI なしで正誤を判断する、AI を疑うべき時を見極める、問題を定義して AI に指示する、の 3 つの力と、5 分でできる責任の棚卸し練習つき｜Vista Cheng（鄭緯筌）
 - [ゲーミフィケーションは点数を足すことではない：検収をステージにすること](https://www.vista.tw/blog/gamification-acceptance-as-levels/)：授業をタスクカードと検収ステージに分ける。AI 講座での実例つき｜Vista Cheng（鄭緯筌）
-- [チャットボットは別の法人ではない：650 カナダドルで法廷に立ったエア・カナダが失った、より高くつく主張](https://inno.tw/teardowns/air-canada-chatbot-is-not-a-separate-entity/)：判決原文から、AI カスタマーサービスが誤った案内をしたときの責任の所在を読み解く｜Vista Cheng（鄭緯筌）
+- [チャットボットは別の法人ではない：650 カナダドルで法廷に立ったエア・カナダが失った、より高くつく主張](https://inno.tw/blog/air-canada-chatbot-is-not-a-separate-entity/)：判決原文から、AI カスタマーサービスが誤った案内をしたときの責任の所在を読み解く｜Vista Cheng（鄭緯筌）
 - [【AI リーダー私的サロン】派手さはなくても引き合う力：AI の共学から越境ビジネスの共栄へ](https://vocus.cc/article/6b0e8433fd897800017702b9)：AILeader Hub のオンライン共学からリアル交流までの記録｜鍾婷
 - [よい AI 教師は、答えを急がない](https://www.vista.tw/blog/good-ai-teacher-no-rush-answers/)：答えを出させるのではなく導いてもらい、キーワード分解で文献を探す｜Vista Cheng（鄭緯筌）
 - [宿泊業の AI 導入、おもてなしの温かさを忘れずに](https://www.vista.tw/blog/hospitality-ai-keep-the-warmth/)：宿泊業の AI 導入事例と、人を中心に据えた進め方｜Vista Cheng（鄭緯筌）
 - [フォワード・デプロイド・エンジニアで AI 導入を加速する](https://www.vista.tw/blog/forward-deployed-engineer-ai-adoption/)：現場に入り込むエンジニアで、AI 導入を PoC 止まりから抜け出させる｜Vista Cheng（鄭緯筌）
 - [Agent Use Cases 入門：1,800 件以上の事例から AI Agent のワークフローを見つける](https://blog.es2idea.com/posts/agent-use-cases-guide/)：公開事例を自分のワークフローに作り替え、指標で検収する｜徐享（享哥）
-- [本当の AI 変革はツールを買うことではなく、誰が決めるかを書き換えること](https://inno.tw/teardowns/ai-transformation-rewrite-decision-rights/)：3つの事例から、AI 導入での意思決定権の移り変わりを論じる｜Vista Cheng（鄭緯筌）
+- [本当の AI 変革はツールを買うことではなく、誰が決めるかを書き換えること](https://inno.tw/blog/ai-transformation-rewrite-decision-rights/)：3つの事例から、AI 導入での意思決定権の移り変わりを論じる｜Vista Cheng（鄭緯筌）
 - [自分用の講座収録システムを作ったら、最後に残ったのは2つのキーだけだった](https://www.vista.tw/blog/course-recording-system-two-hotkeys/)：2つのキーだけで動く講座収録システムの作り方｜Vista Cheng（鄭緯筌）
 - [AI 導入は仕事の困りごとから：中小企業は奇跡を待たない](https://www.vista.tw/blog/ai-adoption-start-from-pain-points/)：中小企業が仕事の困りごとから AI 導入を始める方法｜Vista Cheng（鄭緯筌）
 - [経営者が集まって Vibe Coding を学ぶ：壁は予算ではなく、AI を何に使えるか分からないこと](https://builder.tw/blog/boss-vibe-coding-class/)：経営者が Vibe Coding を学んだ講座の記録と注意点｜Vista Cheng（鄭緯筌）
 - [資格は値下がりし、判断は値上がりする：AI 時代の4つの重要レポート。専門で食べていく人へ](https://founders.tw/articles/ai-labor-divide-2026/)：2026年の4つのレポートから、AI が専門職に与える影響を整理｜Vista Cheng（鄭緯筌）
-- [Klarna は AI のために700人を解雇したわけではない：誤って伝わった話と、本当の教訓](https://inno.tw/teardowns/klarna-ai-boomerang/)：Klarna の事例を検証し、AI 導入を考える企業の参考にする｜Vista Cheng（鄭緯筌）
-- [買ったのに誰も使わない時は：Moderna はまず自前で使える版を作り、そのうえで良いものを買った](https://inno.tw/teardowns/moderna-adoption-first/)：AI プロジェクトの定着率と、Moderna のやり方を論じる｜Vista Cheng（鄭緯筌）
-- [同じ AI メモ、2つの結末：Shopify と Duolingo](https://inno.tw/teardowns/shopify-duolingo-ai-memo/)：2社の AI 方針メモが、なぜ違う結果になったかを比較｜Vista Cheng（鄭緯筌）
+- [Klarna は AI のために700人を解雇したわけではない：誤って伝わった話と、本当の教訓](https://inno.tw/blog/klarna-ai-boomerang/)：Klarna の事例を検証し、AI 導入を考える企業の参考にする｜Vista Cheng（鄭緯筌）
+- [買ったのに誰も使わない時は：Moderna はまず自前で使える版を作り、そのうえで良いものを買った](https://inno.tw/blog/moderna-adoption-first/)：AI プロジェクトの定着率と、Moderna のやり方を論じる｜Vista Cheng（鄭緯筌）
+- [同じ AI メモ、2つの結末：Shopify と Duolingo](https://inno.tw/blog/shopify-duolingo-ai-memo/)：2社の AI 方針メモが、なぜ違う結果になったかを比較｜Vista Cheng（鄭緯筌）
 - [輸出チームはどう AI を使う？ 作業量を半分にする5つの場面](https://www.vista.tw/blog/ai-for-export-teams/)：輸出チームが AI で作業量を半減させる5つの場面｜Vista Cheng（鄭緯筌）
 - [4時間で、後龍の人たちが自分たちの公式サイトを作った](https://www.vista.tw/blog/houlong-vibe-coding/)：未経験の受講者が4時間で自分のサイトを作った講座の記録｜Vista Cheng（鄭緯筌）
 - [AI とおしゃべりするのはやめよう：中小企業が AI エージェントで業務効率を上げる方法](https://www.vista.tw/blog/sme-ai-agent-efficiency/)：中小企業が仕事を AI エージェントに任せるやり方｜Vista Cheng（鄭緯筌）

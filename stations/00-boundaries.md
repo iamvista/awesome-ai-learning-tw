@@ -36,12 +36,12 @@
 - [AI 時代，比學新工具更重要的是安裝「責任包」](https://www.vista.tw/blog/ai-era-responsibility-package/)：從技能包到責任包，拆解不靠 AI 判斷對錯、懂得懷疑 AI、定義問題指揮 AI 三樣能力，附五分鐘責任盤點練習｜Vista Cheng（鄭緯筌）
 - [AI 助理愈好用，愈要守住自己的判斷力](https://www.vista.tw/blog/ai-assistant-keep-your-judgment/)：從提示注入談 AI 助理的資安與隱私風險，附權限分級與四條使用界線｜Vista Cheng（鄭緯筌）
 - [當每家 AI 公司都發給你一個助理：2026 年 AI 助理開放潮帶來的六個衝擊](https://www.vista.tw/blog/ai-assistant-wave-impact/)：整理 2026 年 AI 助理上線時間軸，拆解委派、個資、代理人被駭、平臺鎖定等六個衝擊，附三件現在就能做的事｜Vista Cheng（鄭緯筌）
-- [聊天機器人不是另一個法人：加拿大航空為了 650 加幣上法庭，輸掉的是一個更貴的主張](https://inno.tw/teardowns/air-canada-chatbot-is-not-a-separate-entity/)：從判決原文看 AI 客服說錯話時，責任由誰承擔｜Vista Cheng（鄭緯筌）
+- [聊天機器人不是另一個法人：加拿大航空為了 650 加幣上法庭，輸掉的是一個更貴的主張](https://inno.tw/blog/air-canada-chatbot-is-not-a-separate-entity/)：從判決原文看 AI 客服說錯話時，責任由誰承擔｜Vista Cheng（鄭緯筌）
 - [藝文工作者的 AI 生存術：恐懼跑在損失前面，七成雜事交給 AI，三成判斷留給自己](https://www.vista.tw/blog/artists-ai-collaboration-survival/)：創作者用人機三七分決定哪些交給 AI，並保護作品｜Vista Cheng（鄭緯筌）
-- [真正的 AI 轉型不是買工具，是改寫誰做決策](https://inno.tw/teardowns/ai-transformation-rewrite-decision-rights/)：從三個案例談導入 AI 時決策權的換手｜Vista Cheng（鄭緯筌）
+- [真正的 AI 轉型不是買工具，是改寫誰做決策](https://inno.tw/blog/ai-transformation-rewrite-decision-rights/)：從三個案例談導入 AI 時決策權的換手｜Vista Cheng（鄭緯筌）
 - [AI 給的參考文獻，你點開過幾篇？](https://www.vista.tw/blog/ai-fake-references-check/)：檢查 AI 給的參考文獻是否真實存在｜Vista Cheng（鄭緯筌）
 - [證照貶值、判斷升值：AI 時代四份關鍵報告，給靠專業吃飯的你](https://founders.tw/articles/ai-labor-divide-2026/)：整理四份 2026 年報告，談 AI 對專業工作者的影響｜Vista Cheng（鄭緯筌）
-- [Klarna 沒有為了 AI 裁掉 700 人：一個被講錯的故事，與它真正的教訓](https://inno.tw/teardowns/klarna-ai-boomerang/)：查證 Klarna 案例，給評估 AI 導入的企業參考｜Vista Cheng（鄭緯筌）
+- [Klarna 沒有為了 AI 裁掉 700 人：一個被講錯的故事，與它真正的教訓](https://inno.tw/blog/klarna-ai-boomerang/)：查證 Klarna 案例，給評估 AI 導入的企業參考｜Vista Cheng（鄭緯筌）
 - [AI 不會讓你變笨，但也不會把你變強：談護腦的 AI 學習法](https://www.vista.tw/blog/ai-learning-not-making-you-dumb/)：避免認知卸載的護腦 AI 學習法｜Vista Cheng（鄭緯筌）
 - [與AI協作寫一篇充滿乾貨的精彩文章吧！](https://www.vista.tw/blog/collaborate-with-ai-to-write-an/)：與 AI 協作寫文章並避開幻覺｜Vista Cheng（鄭緯筌）
 - [AI 崛起，你被取代了？還是進化了？](https://vocus.cc/article/67d1141afd89780001b8f89c)：從 Podcast 內容談 AI 時代的工作與能力｜鍾婷

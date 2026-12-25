@@ -147,7 +147,7 @@
 | [Facebook アカウントでログインできる Meta Muse が台湾で提供開始：会社員と SNS 運用者のための入門ガイド](https://www.vista.tw/blog/meta-muse-ai-agent-taiwan-guide/) | Meta のパーソナル AI エージェント Muse の始め方、指示の書き方、権限の設定 | [08](stations/08-agent.md)、[01](stations/01-getting-started.md) |
 | [3 か月で 80 本のスライド：Claude でプレゼンをデザインし、どのページも直せて検証できるようにする方法](https://www.vista.tw/blog/how-i-design-slides-with-claude/) | Claude Code で HTML スライドを作り、デザインシステムと検収の流れで品質を保つ方法 | [03](stations/03-daily-work.md)、[08](stations/08-agent.md) |
 | [Vibe Coding で TOEIC の授業用ゲームを作る：「TOEIC エレベーター大会」の設計の考え方と開発メモ](https://builder.tw/blog/toeic-lift-race-classroom-game/) | 教師が AI で授業用のインタラクティブなゲームを設計した記録 | [07](stations/07-vibe-coding.md) |
-| [チャットボットは別の法人ではない：650 カナダドルで法廷に立ったエア・カナダが失った、より高くつく主張](https://inno.tw/teardowns/air-canada-chatbot-is-not-a-separate-entity/) | 判決原文から、AI カスタマーサービスが誤った案内をしたときの責任の所在を読み解く | [00](stations/00-boundaries.md)、[09](stations/09-adoption.md) |
+| [チャットボットは別の法人ではない：650 カナダドルで法廷に立ったエア・カナダが失った、より高くつく主張](https://inno.tw/blog/air-canada-chatbot-is-not-a-separate-entity/) | 判決原文から、AI カスタマーサービスが誤った案内をしたときの責任の所在を読み解く | [00](stations/00-boundaries.md)、[09](stations/09-adoption.md) |
 | [年末の振り返りに AI を使う](https://www.vista.tw/blog/ai-year-end-marketing-review/) | マーケターが AI で一年のレポートを分析し、来年の企画をストレステストする | [03](stations/03-daily-work.md) |
 | [AI に動いてもらう前に、依頼書を書いておく](https://www.vista.tw/blog/brief-ai-agent-before-it-acts/) | AI エージェントに任せる前に、目的・材料・形式を書き出す方法 | [08](stations/08-agent.md) |
 | [言い間違えて撮り直した語り動画、どのテイクを残す？文字起こしから最初の粗編集リストを作る](https://aeternus.page/blog/talking-head-take-selection) | 文字起こしと AI への指示で粗編集リストを作成 | [04](stations/04-content.md) |
@@ -167,7 +167,7 @@
 | [AI エージェントで人脈を管理する](https://www.vista.tw/blog/ai-agent-networking-management/) | 名刺の整理と人脈のフォローを、AI エージェントが回す決まった流れにする | [08](stations/08-agent.md) |
 | [800本超の資源を、歩いて回れる島に作り上げた](https://www.vista.tw/blog/vibe-coding-knowledge-islands/) | Vibe Coding で800本の資源を3Dの群島にした記録 | [07](stations/07-vibe-coding.md) |
 | [2027年の Vibe Coding：誰もが作れるようになった後、差はどこに出るのか](https://builder.tw/blog/vibe-coding-2027-trends/) | Vibe Coding の4つのトレンドと、1つの練習法を整理 | [07](stations/07-vibe-coding.md) |
-| [本当の AI 変革はツールを買うことではなく、誰が決めるかを書き換えること](https://inno.tw/teardowns/ai-transformation-rewrite-decision-rights/) | 3つの事例から、AI 導入での意思決定権の移り変わりを論じる | [09](stations/09-adoption.md)、[00](stations/00-boundaries.md) |
+| [本当の AI 変革はツールを買うことではなく、誰が決めるかを書き換えること](https://inno.tw/blog/ai-transformation-rewrite-decision-rights/) | 3つの事例から、AI 導入での意思決定権の移り変わりを論じる | [09](stations/09-adoption.md)、[00](stations/00-boundaries.md) |
 | [AI が挙げた参考文献、何本開いて確かめましたか？](https://www.vista.tw/blog/ai-fake-references-check/) | AI が示した参考文献が実在するかを確かめる方法 | [00](stations/00-boundaries.md) |
 | [AI を質問応答マシンにするのはやめよう：一人で複数プラットフォームを回す、コンテンツ制作の5層システム](https://www.vista.tw/blog/ai-content-five-layer-system/) | コンテンツ制作を5層に分け、一人で複数プラットフォームを支える構成 | [04](stations/04-content.md)、[06](stations/06-automation.md) |
 | [AI が思い通りに作れないのは、要件が伝わっていないから](https://www.vista.tw/blog/ai-tool-requirements-five-part-spec/) | AI に小さなツールを頼む前に書く、5段構成の要件 | [02](stations/02-prompting.md)、[07](stations/07-vibe-coding.md) |
@@ -189,9 +189,9 @@
 | [日本のアイドルの転身記：コードを1行も知らなかった彼女が、10日で配信システム一式を作った](https://builder.tw/blog/karin-live-stream-vibe-coding/) | 非エンジニアが Claude Code で10日間かけて配信システムを作った | [07](stations/07-vibe-coding.md)、[08](stations/08-agent.md) |
 | [6つのプラットフォームをどう両立する？ 必要なのは文才ではなく、効率のよい制作ライン](https://www.vista.tw/blog/six-platforms-content-production-line/) | 制作ラインの発想で、1本の内容を6つのプラットフォームに展開 | [04](stations/04-content.md)、[06](stations/06-automation.md) |
 | [AI で動画マーケティングを速く安く：編集を5時間から30分に縮める中小企業の3段階](https://www.vista.tw/blog/ai-video-marketing-fast-cheap/) | 中小企業が AI で動画編集を短縮する3段階の道筋 | [04](stations/04-content.md) |
-| [Klarna は AI のために700人を解雇したわけではない：誤って伝わった話と、本当の教訓](https://inno.tw/teardowns/klarna-ai-boomerang/) | Klarna の事例を検証し、AI 導入を考える企業の参考にする | [09](stations/09-adoption.md)、[00](stations/00-boundaries.md) |
-| [買ったのに誰も使わない時は：Moderna はまず自前で使える版を作り、そのうえで良いものを買った](https://inno.tw/teardowns/moderna-adoption-first/) | AI プロジェクトの定着率と、Moderna のやり方を論じる | [09](stations/09-adoption.md) |
-| [同じ AI メモ、2つの結末：Shopify と Duolingo](https://inno.tw/teardowns/shopify-duolingo-ai-memo/) | 2社の AI 方針メモが、なぜ違う結果になったかを比較 | [09](stations/09-adoption.md) |
+| [Klarna は AI のために700人を解雇したわけではない：誤って伝わった話と、本当の教訓](https://inno.tw/blog/klarna-ai-boomerang/) | Klarna の事例を検証し、AI 導入を考える企業の参考にする | [09](stations/09-adoption.md)、[00](stations/00-boundaries.md) |
+| [買ったのに誰も使わない時は：Moderna はまず自前で使える版を作り、そのうえで良いものを買った](https://inno.tw/blog/moderna-adoption-first/) | AI プロジェクトの定着率と、Moderna のやり方を論じる | [09](stations/09-adoption.md) |
+| [同じ AI メモ、2つの結末：Shopify と Duolingo](https://inno.tw/blog/shopify-duolingo-ai-memo/) | 2社の AI 方針メモが、なぜ違う結果になったかを比較 | [09](stations/09-adoption.md) |
 | [輸出チームはどう AI を使う？ 作業量を半分にする5つの場面](https://www.vista.tw/blog/ai-for-export-teams/) | 輸出チームが AI で作業量を半減させる5つの場面 | [03](stations/03-daily-work.md)、[09](stations/09-adoption.md) |
 | [クリエイターのための AEO 入門ガイド](https://www.vista.tw/blog/aeo-for-content-creators/) | 内容が AI 検索に引用されるようにする AEO の入門 | [04](stations/04-content.md) |
 | [「AI が書いた文章みたい」と読者に言われたら：中国語書き手のための「AI っぽさ」消しチェックリスト](https://www.vista.tw/blog/de-ai-writing-checklist/) | 中国語で書く人向けの、「AI っぽさ」を消すチェックリスト | [04](stations/04-content.md) |

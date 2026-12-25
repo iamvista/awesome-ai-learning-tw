@@ -15,7 +15,7 @@
 - [AI 時代，比學新工具更重要的是安裝「責任包」](https://www.vista.tw/blog/ai-era-responsibility-package/)：從技能包到責任包，拆解不靠 AI 判斷對錯、懂得懷疑 AI、定義問題指揮 AI 三樣能力，附五分鐘責任盤點練習｜Vista Cheng（鄭緯筌）
 - [AI 助理愈好用，愈要守住自己的判斷力](https://www.vista.tw/blog/ai-assistant-keep-your-judgment/)：從提示注入談 AI 助理的資安與隱私風險，附權限分級與四條使用界線｜Vista Cheng（鄭緯筌）
 - [當每家 AI 公司都發給你一個助理：2026 年 AI 助理開放潮帶來的六個衝擊](https://www.vista.tw/blog/ai-assistant-wave-impact/)：整理 2026 年 AI 助理上線時間軸，拆解委派、個資、代理人被駭、平臺鎖定等六個衝擊，附三件現在就能做的事｜Vista Cheng（鄭緯筌）
-- [聊天機器人不是另一個法人：加拿大航空為了 650 加幣上法庭，輸掉的是一個更貴的主張](https://inno.tw/teardowns/air-canada-chatbot-is-not-a-separate-entity/)：從判決原文看 AI 客服說錯話時，責任由誰承擔｜Vista Cheng（鄭緯筌）
+- [聊天機器人不是另一個法人：加拿大航空為了 650 加幣上法庭，輸掉的是一個更貴的主張](https://inno.tw/blog/air-canada-chatbot-is-not-a-separate-entity/)：從判決原文看 AI 客服說錯話時，責任由誰承擔｜Vista Cheng（鄭緯筌）
 
 ## [第 01 站｜起步：選工具、開始跟 AI 對話](../stations/01-getting-started.md)
 
@@ -119,6 +119,6 @@
 
 ### [第 09 站｜導入團隊與教學現場](../stations/09-adoption.md)
 
-- [買了沒人用怎麼辦：Moderna 先自己做了一個堪用的版本，才去買好用的](https://inno.tw/teardowns/moderna-adoption-first/)：談 AI 專案的採用率與 Moderna 的作法｜Vista Cheng（鄭緯筌）
-- [同一份 AI 備忘錄，兩種下場：Shopify 與 Duolingo](https://inno.tw/teardowns/shopify-duolingo-ai-memo/)：比較兩家公司 AI 政策備忘錄的不同下場｜Vista Cheng（鄭緯筌）
+- [買了沒人用怎麼辦：Moderna 先自己做了一個堪用的版本，才去買好用的](https://inno.tw/blog/moderna-adoption-first/)：談 AI 專案的採用率與 Moderna 的作法｜Vista Cheng（鄭緯筌）
+- [同一份 AI 備忘錄，兩種下場：Shopify 與 Duolingo](https://inno.tw/blog/shopify-duolingo-ai-memo/)：比較兩家公司 AI 政策備忘錄的不同下場｜Vista Cheng（鄭緯筌）
 - [拆解創新：六個可以帶走的方法（線上課）](https://share.minicoursegenerator.com/category/c/d9a8dee7-0f12-4cc2-a448-9b78ab2ef47c)：用十三個案例還原成六個可執行的創新方法｜Vista Cheng（鄭緯筌）

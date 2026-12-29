@@ -8,7 +8,7 @@
 
 - **ブランド・コミュニティ**：AI好好用、Vibe Coding 實戰社群
 - **対象**：会社員、コンテンツクリエイター、経営者・起業家、教師、大学院生・研究者
-- **掲載数**：無料リソース 215 件、有料の発展教材 11 件
+- **掲載数**：無料リソース 216 件、有料の発展教材 11 件
 
 ## サイト
 
@@ -199,6 +199,7 @@
 ### [ステージ 07｜AI で小さなツールを作る（Vibe Coding）](../stations/07-vibe-coding.md)
 
 - [ゼロから学ぶ Vibe Coding（オンラインミニ講座）](https://share.minicoursegenerator.com/category/c/e441a757-2035-4ef2-a513-7c7ec06ed5f6)：5章21レッスン。要件の伝え方、デバッグから公開まで　⭐
+- [「AI ビジネスモデル 100」をどう企画・設計したか：1 枚のデータ表から多言語サイトへ](https://builder.tw/blog/how-to-plan-and-design-ai100/)：先に問いとデータ表を決め、それから AI にサイトを作らせる。そのまま使える依頼文つき
 - [完璧なツールを待つより、自分で作ってみよう](https://www.vista.tw/blog/build-your-own-tool-lecture-recorder/)：AI でブラウザ録画ツールを作り、使いながら改良してきた気づき
 - [Vibe Coding で TOEIC の授業用ゲームを作る：「TOEIC エレベーター大会」の設計の考え方と開発メモ](https://builder.tw/blog/toeic-lift-race-classroom-game/)：教師が AI で授業用のインタラクティブなゲームを設計した記録
 - [Vibe Coding を独学して10か月、52のプロジェクトを作った](https://www.vista.tw/blog/vibe-coding-ten-months-52-projects/)：10か月の Vibe Coding 独学で作ったプロジェクトと時系列の振り返り

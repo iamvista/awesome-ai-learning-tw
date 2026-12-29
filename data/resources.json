@@ -4136,5 +4136,22 @@
     ],
     "desc": "寫進記憶的規則是紀律，權限與核准才是防線：三十條分三種可靠程度、個資外洩路徑與五步權限盤點",
     "date": "2026-12-19"
+  },
+  {
+    "id": "builder-blog-how-to-plan-and-design-ai100",
+    "title": "我怎麼規劃與設計「AI 商業模式 100」：從一張資料表，長成一座多語網站",
+    "url": "https://builder.tw/blog/how-to-plan-and-design-ai100/",
+    "type": "article",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "07"
+    ],
+    "roles": [
+      "creator",
+      "owner"
+    ],
+    "desc": "先訂問題與資料表，再請 AI 做網站，附交辦稿",
+    "date": "2026-12-29"
   }
 ]

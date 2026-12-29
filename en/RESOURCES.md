@@ -6,7 +6,7 @@
 
 > Almost every resource listed here is in Traditional Chinese. Titles and descriptions are translated.
 
-232 resources, grouped by type. ⭐ marks where to start in each group. Paid courses and handbooks are listed in [PRODUCTS.md](PRODUCTS.md).
+233 resources, grouped by type. ⭐ marks where to start in each group. Paid courses and handbooks are listed in [PRODUCTS.md](PRODUCTS.md).
 
 ## Free tools (49)
 
@@ -126,11 +126,12 @@
 | [The P in PhD Is Not Prompt: Defending Graduate Students' Judgment](https://deck.researcher.tw/decks/phd-not-prompt/) | A 100-page deck on the risks of outsourcing thinking and three criteria for outsourcing | [00](stations/00-boundaries.md) |
 | [Let an AI Agent Be Your Research Copilot](https://deck.researcher.tw/decks/research-copilot/) | Chat tools versus agents, and the line between a copilot and ghostwriting | [08](stations/08-agent.md), [00](stations/00-boundaries.md) |
 
-## Articles (135)
+## Articles (136)
 
 | Resource | Description | Stage |
 |---|---|---|
 | [AI Skills Map: Full Definitions of Five Levels](https://empower.tw/map/) ⭐ | Defines five levels, from AI Beginner to Leader | [01](stations/01-getting-started.md), [09](stations/09-adoption.md) |
+| [How I Planned and Designed “AI Business Models 100”: From One Data Table to a Multilingual Website](https://builder.tw/blog/how-to-plan-and-design-ai100/) | Settle the question and the data table first, then have AI build the site; includes a ready-to-use brief | [07](stations/07-vibe-coding.md) |
 | [Can 30 Rules for Your AI Assistant Stop Personal Data Leaks?](https://www.vista.tw/blog/ai-assistant-30-rules-privacy/) | Rules saved to memory are discipline; permissions and approvals are the real defense. Three levels of reliability, where personal data leaks, and a five-step permission checklist | [00](stations/00-boundaries.md), [08](stations/08-agent.md) |
 | [Use AI for a 30-Minute Year-End Review: Six Steps to Recover 2026 and Pick Your Three Priorities for 2027 (Free Prompt Pack)](https://www.vista.tw/blog/ai-annual-review-30-minutes/) | A six-step AI year-end review: rebuild the year month by month, separate facts from feelings, and choose next year’s three priorities yourself, with a privacy checklist and a prompt pack | [05](stations/05-knowledge.md), [02](stations/02-prompting.md) |
 | [In the AI Era, a "Responsibility Package" Matters More Than Learning New Tools](https://www.vista.tw/blog/ai-era-responsibility-package/) | From skill packages to responsibility packages: three abilities (judging right from wrong without AI, knowing when to doubt AI, defining problems and directing AI), plus a five-minute exercise to map what you own | [00](stations/00-boundaries.md), [09](stations/09-adoption.md) |

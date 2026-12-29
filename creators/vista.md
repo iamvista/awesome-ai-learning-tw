@@ -8,7 +8,7 @@
 
 - **品牌與社群**：AI好好用、Vibe Coding 實戰社群
 - **適合**：職場工作者、內容創作者、老闆與創業者、教師、研究生與研究者
-- **收錄**：215 項免費資源、11 項付費延伸
+- **收錄**：216 項免費資源、11 項付費延伸
 
 ## 網站
 
@@ -199,6 +199,7 @@
 ### [第 07 站｜用 AI 做出小工具（Vibe Coding）](../stations/07-vibe-coding.md)
 
 - [零基礎學 Vibe Coding（線上迷你課）](https://share.minicoursegenerator.com/category/c/e441a757-2035-4ef2-a513-7c7ec06ed5f6)：五章二十一課，從需求描述、除錯走到部署上線　⭐
+- [我怎麼規劃與設計「AI 商業模式 100」：從一張資料表，長成一座多語網站](https://builder.tw/blog/how-to-plan-and-design-ai100/)：先訂問題與資料表，再請 AI 做網站，附交辦稿
 - [與其等完美的工具，不如自己動手做一個](https://www.vista.tw/blog/build-your-own-tool-lecture-recorder/)：用 AI 做出瀏覽器錄課工具，上線後邊用邊改的心得
 - [用 Vibe Coding 做一個多益課堂遊戲：多益電梯大賽的設計邏輯與開發筆記](https://builder.tw/blog/toeic-lift-race-classroom-game/)：老師用 Vibe Coding 做課堂互動遊戲的設計筆記
 - [自學 Vibe Coding 十個月，我做了 52 個專案](https://www.vista.tw/blog/vibe-coding-ten-months-52-projects/)：十個月自學 Vibe Coding 的專案與時間軸覆盤

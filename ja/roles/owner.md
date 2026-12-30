@@ -88,7 +88,7 @@ AI が会社のために何をできるかを知りたい人。自分で使う�
 ### [ステージ 07｜AI で小さなツールを作る（Vibe Coding）](../stations/07-vibe-coding.md)
 
 - [ゼロから学ぶ Vibe Coding（オンラインミニ講座）](https://share.minicoursegenerator.com/category/c/e441a757-2035-4ef2-a513-7c7ec06ed5f6)：5章21レッスン。要件の伝え方、デバッグから公開まで　⭐｜Vista Cheng（鄭緯筌）
-- [「AI ビジネスモデル 100」をどう企画・設計したか：1 枚のデータ表から多言語サイトへ](https://builder.tw/blog/how-to-plan-and-design-ai100/)：先に問いとデータ表を決め、それから AI にサイトを作らせる。そのまま使える依頼文つき｜Vista Cheng（鄭緯筌）
+- [「Vista ビジネス図鑑」をどう企画・設計したか：1 枚のデータ表から多言語サイトへ](https://builder.tw/blog/how-to-plan-and-design-ai100/)：先に問いとデータ表を決め、それから AI にサイトを作らせる。そのまま使える依頼文つき｜Vista Cheng（鄭緯筌）
 - [Vibe Coding を独学して10か月、52のプロジェクトを作った](https://www.vista.tw/blog/vibe-coding-ten-months-52-projects/)：10か月の Vibe Coding 独学で作ったプロジェクトと時系列の振り返り｜Vista Cheng（鄭緯筌）
 - [2027年の Vibe Coding：誰もが作れるようになった後、差はどこに出るのか](https://builder.tw/blog/vibe-coding-2027-trends/)：Vibe Coding の4つのトレンドと、1つの練習法を整理｜Vista Cheng（鄭緯筌）
 - [Vibe Coding で作ったものが、なぜデモ止まりなのか？](https://builder.tw/blog/vibe-coding-demo-to-product/)：週末の練習で、おもちゃとプロダクトを分ける4つの問い｜Vista Cheng（鄭緯筌）

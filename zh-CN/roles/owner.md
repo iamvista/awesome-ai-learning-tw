@@ -88,7 +88,7 @@
 ### [第 07 站｜用 AI 做出小工具（Vibe Coding）](../stations/07-vibe-coding.md)
 
 - [零基础学 Vibe Coding（在线迷你课）](https://share.minicoursegenerator.com/category/c/e441a757-2035-4ef2-a513-7c7ec06ed5f6)：五章二十一课，从需求描述、调试走到部署上线　⭐｜Vista Cheng（郑纬筌）
-- [我怎么规划与设计「AI 商业模式 100」：从一张数据表，长成一座多语网站](https://builder.tw/blog/how-to-plan-and-design-ai100/)：先订问题与数据表，再请 AI 做网站，附交办稿｜Vista Cheng（郑纬筌）
+- [我怎么规划与设计「Vista 商业图鉴」：从一张数据表，长成一座多语网站](https://builder.tw/blog/how-to-plan-and-design-ai100/)：先订问题与数据表，再请 AI 做网站，附交办稿｜Vista Cheng（郑纬筌）
 - [自学 Vibe Coding 十个月，我做了 52 个项目](https://www.vista.tw/blog/vibe-coding-ten-months-52-projects/)：十个月自学 Vibe Coding 的项目与时间轴覆盘｜Vista Cheng（郑纬筌）
 - [2027 年的 Vibe Coding：当人人都做得出东西之后，差距会出现在哪里](https://builder.tw/blog/vibe-coding-2027-trends/)：整理四个 Vibe Coding 趋势与一套练习方法｜Vista Cheng（郑纬筌）
 - [你用 Vibe Coding 做的东西，为什么只能当 Demo？](https://builder.tw/blog/vibe-coding-demo-to-product/)：用一个周末练习，分辨玩具与产品的四个问题｜Vista Cheng（郑纬筌）

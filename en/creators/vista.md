@@ -199,7 +199,7 @@ Author and trainer, and maintainer of this map. Teaches office workers, creators
 ### [Stage 07 · Building Small Tools with AI (Vibe Coding)](../stations/07-vibe-coding.md)
 
 - [Vibe Coding from Zero (Online Mini Course)](https://share.minicoursegenerator.com/category/c/e441a757-2035-4ef2-a513-7c7ec06ed5f6): Five chapters, 21 lessons, from describing needs and debugging to deployment　⭐
-- [How I Planned and Designed “AI Business Models 100”: From One Data Table to a Multilingual Website](https://builder.tw/blog/how-to-plan-and-design-ai100/): Settle the question and the data table first, then have AI build the site; includes a ready-to-use brief
+- [How I Planned and Designed “Vista Atlas”: From One Data Table to a Multilingual Website](https://builder.tw/blog/how-to-plan-and-design-ai100/): Settle the question and the data table first, then have AI build the site; includes a ready-to-use brief
 - [Don't Wait for the Perfect Tool: Build Your Own](https://www.vista.tw/blog/build-your-own-tool-lecture-recorder/): Lessons from building a browser lecture recorder with AI and improving it through daily use
 - [Building a TOEIC Classroom Game with Vibe Coding: Design Logic and Development Notes for the TOEIC Lift Race](https://builder.tw/blog/toeic-lift-race-classroom-game/): A teacher's notes on designing an interactive classroom game with AI
 - [Ten Months of Teaching Myself Vibe Coding: 52 Projects](https://www.vista.tw/blog/vibe-coding-ten-months-52-projects/): A review of the projects and timeline from ten months of self-taught Vibe Coding

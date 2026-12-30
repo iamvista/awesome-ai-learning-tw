@@ -72,7 +72,7 @@
 ### [第 07 站｜用 AI 做出小工具（Vibe Coding）](../stations/07-vibe-coding.md)
 
 - [零基礎學 Vibe Coding（線上迷你課）](https://share.minicoursegenerator.com/category/c/e441a757-2035-4ef2-a513-7c7ec06ed5f6)：五章二十一課，從需求描述、除錯走到部署上線　⭐｜Vista Cheng（鄭緯筌）
-- [我怎麼規劃與設計「AI 商業模式 100」：從一張資料表，長成一座多語網站](https://builder.tw/blog/how-to-plan-and-design-ai100/)：先訂問題與資料表，再請 AI 做網站，附交辦稿｜Vista Cheng（鄭緯筌）
+- [我怎麼規劃與設計「Vista 商業圖鑑」：從一張資料表，長成一座多語網站](https://builder.tw/blog/how-to-plan-and-design-ai100/)：先訂問題與資料表，再請 AI 做網站，附交辦稿｜Vista Cheng（鄭緯筌）
 - [與其等完美的工具，不如自己動手做一個](https://www.vista.tw/blog/build-your-own-tool-lecture-recorder/)：用 AI 做出瀏覽器錄課工具，上線後邊用邊改的心得｜Vista Cheng（鄭緯筌）
 - [自學 Vibe Coding 十個月，我做了 52 個專案](https://www.vista.tw/blog/vibe-coding-ten-months-52-projects/)：十個月自學 Vibe Coding 的專案與時間軸覆盤｜Vista Cheng（鄭緯筌）
 - [我把 800 多份資源，蓋成一座可以逛的島嶼](https://www.vista.tw/blog/vibe-coding-knowledge-islands/)：用 Vibe Coding 把八百份資源做成 3D 群島｜Vista Cheng（鄭緯筌）

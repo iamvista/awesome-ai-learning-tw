@@ -35,7 +35,7 @@
 
 ## 文章
 
-- [我怎么规划与设计「AI 商业模式 100」：从一张数据表，长成一座多语网站](https://builder.tw/blog/how-to-plan-and-design-ai100/)：先订问题与数据表，再请 AI 做网站，附交办稿｜Vista Cheng（郑纬筌）
+- [我怎么规划与设计「Vista 商业图鉴」：从一张数据表，长成一座多语网站](https://builder.tw/blog/how-to-plan-and-design-ai100/)：先订问题与数据表，再请 AI 做网站，附交办稿｜Vista Cheng（郑纬筌）
 - [与其等完美的工具，不如自己动手做一个](https://www.vista.tw/blog/build-your-own-tool-lecture-recorder/)：用 AI 做出浏览器录课工具，上线后边用边改的心得｜Vista Cheng（郑纬筌）
 - [用 Vibe Coding 做一个多益课堂游戏：多益电梯大赛的设计逻辑与开发笔记](https://builder.tw/blog/toeic-lift-race-classroom-game/)：老师用 Vibe Coding 做课堂交互游戏的设计笔记｜Vista Cheng（郑纬筌）
 - [自学 Vibe Coding 十个月，我做了 52 个项目](https://www.vista.tw/blog/vibe-coding-ten-months-52-projects/)：十个月自学 Vibe Coding 的项目与时间轴覆盘｜Vista Cheng（郑纬筌）

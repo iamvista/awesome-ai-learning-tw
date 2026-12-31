@@ -47,11 +47,11 @@
 ## [第 09 站｜導入團隊與教學現場](../stations/09-adoption.md)
 
 - [AI 能力地圖：五個等級的完整定義](https://empower.tw/map/)：定義 AI Beginner 到 Leader 五級能力　⭐｜Vista Cheng（鄭緯筌）
+- [公司想導入 AI，先拿二十件舊案試一週](https://www.vista.tw/blog/atlas-pilot-twenty-cases/)：用二十件舊案試一週，扣掉覆核時間再算回本，附提案文字｜Vista Cheng（鄭緯筌）
 - [AI 時代，比學新工具更重要的是安裝「責任包」](https://www.vista.tw/blog/ai-era-responsibility-package/)：從技能包到責任包，拆解不靠 AI 判斷對錯、懂得懷疑 AI、定義問題指揮 AI 三樣能力，附五分鐘責任盤點練習｜Vista Cheng（鄭緯筌）
 - [聊天機器人不是另一個法人：加拿大航空為了 650 加幣上法庭，輸掉的是一個更貴的主張](https://inno.tw/blog/air-canada-chatbot-is-not-a-separate-entity/)：從判決原文看 AI 客服說錯話時，責任由誰承擔｜Vista Cheng（鄭緯筌）
 - [【AI領袖私享匯】沒有排場，只有磁場！從AI共學到跨境商業共榮](https://vocus.cc/article/6b0e8433fd897800017702b9)：AILeader Hub 從線上共學到實體交流的紀錄｜鍾婷
 - [旅宿業導入 AI，莫忘待客溫度](https://www.vista.tw/blog/hospitality-ai-keep-the-warmth/)：旅宿業導入 AI 的國際案例與以人為本的做法｜Vista Cheng（鄭緯筌）
-- [善用前線工程師，加速 AI 應用](https://www.vista.tw/blog/forward-deployed-engineer-ai-adoption/)：用前線工程師讓 AI 導入走出概念驗證｜Vista Cheng（鄭緯筌）
 
 ## 其他站的相關資源
 

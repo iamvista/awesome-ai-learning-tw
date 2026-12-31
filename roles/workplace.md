@@ -119,6 +119,7 @@
 
 ### [第 09 站｜導入團隊與教學現場](../stations/09-adoption.md)
 
+- [公司想導入 AI，先拿二十件舊案試一週](https://www.vista.tw/blog/atlas-pilot-twenty-cases/)：用二十件舊案試一週，扣掉覆核時間再算回本，附提案文字｜Vista Cheng（鄭緯筌）
 - [買了沒人用怎麼辦：Moderna 先自己做了一個堪用的版本，才去買好用的](https://inno.tw/blog/moderna-adoption-first/)：談 AI 專案的採用率與 Moderna 的作法｜Vista Cheng（鄭緯筌）
 - [同一份 AI 備忘錄，兩種下場：Shopify 與 Duolingo](https://inno.tw/blog/shopify-duolingo-ai-memo/)：比較兩家公司 AI 政策備忘錄的不同下場｜Vista Cheng（鄭緯筌）
 - [拆解創新：六個可以帶走的方法（線上課）](https://share.minicoursegenerator.com/category/c/d9a8dee7-0f12-4cc2-a448-9b78ab2ef47c)：用十三個案例還原成六個可執行的創新方法｜Vista Cheng（鄭緯筌）

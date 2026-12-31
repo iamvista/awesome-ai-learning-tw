@@ -6,7 +6,7 @@
 
 > 掲載リソースのほとんどは繁体字中国語です。タイトルと説明は日本語訳です。
 
-全 233 件を種類別に並べています。⭐ は各種類でまず見てほしいものです。有料の講座とハンドブックは [PRODUCTS.md](PRODUCTS.md) にあります。
+全 235 件を種類別に並べています。⭐ は各種類でまず見てほしいものです。有料の講座とハンドブックは [PRODUCTS.md](PRODUCTS.md) にあります。
 
 ## 無料ツール（49）
 
@@ -126,11 +126,13 @@
 | [博士の P は prompt の P ではない：大学院生の判断力を守る戦い](https://deck.researcher.tw/decks/phd-not-prompt/) | 思考の外注のリスクと、3つの外注基準を扱う百枚のスライド | [00](stations/00-boundaries.md) |
 | [AI エージェントを研究の副操縦士に](https://deck.researcher.tw/decks/research-copilot/) | チャットツールとエージェントの違い、副操縦士と代筆の境界 | [08](stations/08-agent.md)、[00](stations/00-boundaries.md) |
 
-## 記事（136）
+## 記事（138）
 
 | リソース | 説明 | ステージ |
 |---|---|---|
 | [AI 能力マップ：5段階のレベル定義](https://empower.tw/map/) ⭐ | AI Beginner から Leader までの5段階の能力を定義 | [01](stations/01-getting-started.md)、[09](stations/09-adoption.md) |
+| [会社に AI を導入するなら、まず過去の 20 件で 1 週間試す](https://www.vista.tw/blog/atlas-pilot-twenty-cases/) | 過去の 20 件で 1 週間試し、確認の時間を引いて元が取れるかを計算。書き換えて使える提案文つき | [09](stations/09-adoption.md) |
+| [次の AI 授業は、答えを計算できる問題から始めよう](https://www.vista.tw/blog/atlas-teach-with-cases/) | 答えを計算できる問題 1 つで 12 分の AI 授業の議論を進め、長い授業案にもつなげる | [09](stations/09-adoption.md) |
 | [「Vista ビジネス図鑑」をどう企画・設計したか：1 枚のデータ表から多言語サイトへ](https://builder.tw/blog/how-to-plan-and-design-ai100/) | 先に問いとデータ表を決め、それから AI にサイトを作らせる。そのまま使える依頼文つき | [07](stations/07-vibe-coding.md) |
 | [AI アシスタントに 30 のルールを課せば、個人情報の漏えいは防げるのか？](https://www.vista.tw/blog/ai-assistant-30-rules-privacy/) | 記憶に書いたルールは規律、権限と承認こそが防御線。30 か条の 3 段階の信頼性、個人情報の漏えい経路、5 ステップの権限チェックつき | [00](stations/00-boundaries.md)、[08](stations/08-agent.md) |
 | [AI で 30 分の年間振り返り：6 つのステップで 2026 年を取り戻し、2027 年に最も大切な 3 つを選ぶ（無料プロンプト集つき）](https://www.vista.tw/blog/ai-annual-review-30-minutes/) | 月ごとに事実を書き出し、事実と感情を分け、来年の 3 つは自分で選ぶ 6 ステップの AI 年間振り返り。プライバシーチェックとプロンプト集つき | [05](stations/05-knowledge.md)、[02](stations/02-prompting.md) |

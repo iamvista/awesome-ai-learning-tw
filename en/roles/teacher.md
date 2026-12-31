@@ -41,11 +41,11 @@ Suggested route: Stage 00 → Stage 02 → Stage 03 → Stage 05 → Stage 09
 ## [Stage 09 · Bringing AI to Teams and Classrooms](../stations/09-adoption.md)
 
 - [AI Skills Map: Full Definitions of Five Levels](https://empower.tw/map/): Defines five levels, from AI Beginner to Leader　⭐ | Vista Cheng (鄭緯筌)
+- [Start Your Next AI Class with a Problem Whose Answer You Can Work Out](https://www.vista.tw/blog/atlas-teach-with-cases/): Lead a 12-minute AI class discussion with one problem students can work out, then extend it to a full lesson plan | Vista Cheng (鄭緯筌)
 - [In the AI Era, a "Responsibility Package" Matters More Than Learning New Tools](https://www.vista.tw/blog/ai-era-responsibility-package/): From skill packages to responsibility packages: three abilities (judging right from wrong without AI, knowing when to doubt AI, defining problems and directing AI), plus a five-minute exercise to map what you own | Vista Cheng (鄭緯筌)
 - [Gamification Isn't About Adding Points: It's Turning Acceptance Criteria into Levels](https://www.vista.tw/blog/gamification-acceptance-as-levels/): Split a course into task cards and acceptance levels, with an AI course example | Vista Cheng (鄭緯筌)
 - [Online Course Recording Checklist](https://www.vista.tw/lecture-recording-checklist): Five checks each before, during and after recording | Vista Cheng (鄭緯筌)
 - [A Good AI Teacher Doesn't Rush to Give Answers](https://www.vista.tw/blog/good-ai-teacher-no-rush-answers/): Let AI guide instead of answer, and use it to break down keywords for literature search | Vista Cheng (鄭緯筌)
-- [I Built Myself a Course Recording System and Kept Only Two Hotkeys](https://www.vista.tw/blog/course-recording-system-two-hotkeys/): Building a course recording system that runs on just two hotkeys | Vista Cheng (鄭緯筌)
 
 ## Related resources from other stages
 

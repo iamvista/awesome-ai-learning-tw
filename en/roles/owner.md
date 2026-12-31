@@ -47,11 +47,11 @@ Suggested route: Stage 00 → Stage 03 → Stage 06 → Stage 08 → Stage 09
 ## [Stage 09 · Bringing AI to Teams and Classrooms](../stations/09-adoption.md)
 
 - [AI Skills Map: Full Definitions of Five Levels](https://empower.tw/map/): Defines five levels, from AI Beginner to Leader　⭐ | Vista Cheng (鄭緯筌)
+- [Bringing AI into Your Company? Spend a Week on Twenty Past Cases First](https://www.vista.tw/blog/atlas-pilot-twenty-cases/): Trial AI on 20 past cases for a week and work out payback after review time; includes a proposal you can adapt | Vista Cheng (鄭緯筌)
 - [In the AI Era, a "Responsibility Package" Matters More Than Learning New Tools](https://www.vista.tw/blog/ai-era-responsibility-package/): From skill packages to responsibility packages: three abilities (judging right from wrong without AI, knowing when to doubt AI, defining problems and directing AI), plus a five-minute exercise to map what you own | Vista Cheng (鄭緯筌)
 - [A Chatbot Is Not a Separate Legal Entity: Air Canada Went to Court over C$650 and Lost a Far Costlier Argument](https://inno.tw/blog/air-canada-chatbot-is-not-a-separate-entity/): Reading the tribunal decision on who is liable when an AI customer service bot gets it wrong | Vista Cheng (鄭緯筌)
 - [AI Leaders’ Private Salon: No Pomp, Just Chemistry, from AI Co-Learning to Cross-Border Business](https://vocus.cc/article/6b0e8433fd897800017702b9): A record of AILeader Hub, from online co-learning to in-person meetups | Chung Ting (鍾婷)
 - [Bringing AI to Hotels Without Losing the Warmth](https://www.vista.tw/blog/hospitality-ai-keep-the-warmth/): International cases of AI in hospitality and why people-first adoption works | Vista Cheng (鄭緯筌)
-- [Forward Deployed Engineers: Getting AI Adoption Past the Pilot](https://www.vista.tw/blog/forward-deployed-engineer-ai-adoption/): How embedding engineers in the business helps AI projects escape proof-of-concept limbo | Vista Cheng (鄭緯筌)
 
 ## Related resources from other stages
 

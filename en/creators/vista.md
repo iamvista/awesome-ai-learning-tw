@@ -8,7 +8,7 @@ Author and trainer, and maintainer of this map. Teaches office workers, creators
 
 - **Brands and communities**: AI好好用、Vibe Coding 實戰社群
 - **For**: Office workers, content creators, business owners and founders, teachers, graduate students and researchers
-- **Listed**: 216 free resources, 11 paid extras
+- **Listed**: 218 free resources, 11 paid extras
 
 ## Websites
 
@@ -263,6 +263,8 @@ Author and trainer, and maintainer of this map. Teaches office workers, creators
 
 ### [Stage 09 · Bringing AI to Teams and Classrooms](../stations/09-adoption.md)
 
+- [Bringing AI into Your Company? Spend a Week on Twenty Past Cases First](https://www.vista.tw/blog/atlas-pilot-twenty-cases/): Trial AI on 20 past cases for a week and work out payback after review time; includes a proposal you can adapt
+- [Start Your Next AI Class with a Problem Whose Answer You Can Work Out](https://www.vista.tw/blog/atlas-teach-with-cases/): Lead a 12-minute AI class discussion with one problem students can work out, then extend it to a full lesson plan
 - [Gamification Isn't About Adding Points: It's Turning Acceptance Criteria into Levels](https://www.vista.tw/blog/gamification-acceptance-as-levels/): Split a course into task cards and acceptance levels, with an AI course example
 - [Online Course Recording Checklist](https://www.vista.tw/lecture-recording-checklist): Five checks each before, during and after recording
 - [Bringing AI to Hotels Without Losing the Warmth](https://www.vista.tw/blog/hospitality-ai-keep-the-warmth/): International cases of AI in hospitality and why people-first adoption works

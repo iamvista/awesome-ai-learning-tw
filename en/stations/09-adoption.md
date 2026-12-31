@@ -36,6 +36,8 @@
 ## Articles
 
 - [AI Skills Map: Full Definitions of Five Levels](https://empower.tw/map/): Defines five levels, from AI Beginner to Leader　⭐ | Vista Cheng (鄭緯筌)
+- [Bringing AI into Your Company? Spend a Week on Twenty Past Cases First](https://www.vista.tw/blog/atlas-pilot-twenty-cases/): Trial AI on 20 past cases for a week and work out payback after review time; includes a proposal you can adapt | Vista Cheng (鄭緯筌)
+- [Start Your Next AI Class with a Problem Whose Answer You Can Work Out](https://www.vista.tw/blog/atlas-teach-with-cases/): Lead a 12-minute AI class discussion with one problem students can work out, then extend it to a full lesson plan | Vista Cheng (鄭緯筌)
 - [In the AI Era, a "Responsibility Package" Matters More Than Learning New Tools](https://www.vista.tw/blog/ai-era-responsibility-package/): From skill packages to responsibility packages: three abilities (judging right from wrong without AI, knowing when to doubt AI, defining problems and directing AI), plus a five-minute exercise to map what you own | Vista Cheng (鄭緯筌)
 - [Gamification Isn't About Adding Points: It's Turning Acceptance Criteria into Levels](https://www.vista.tw/blog/gamification-acceptance-as-levels/): Split a course into task cards and acceptance levels, with an AI course example | Vista Cheng (鄭緯筌)
 - [A Chatbot Is Not a Separate Legal Entity: Air Canada Went to Court over C$650 and Lost a Far Costlier Argument](https://inno.tw/blog/air-canada-chatbot-is-not-a-separate-entity/): Reading the tribunal decision on who is liable when an AI customer service bot gets it wrong | Vista Cheng (鄭緯筌)

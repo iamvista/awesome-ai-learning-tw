@@ -41,11 +41,11 @@
 ## [第 09 站｜導入團隊與教學現場](../stations/09-adoption.md)
 
 - [AI 能力地圖：五個等級的完整定義](https://empower.tw/map/)：定義 AI Beginner 到 Leader 五級能力　⭐｜Vista Cheng（鄭緯筌）
+- [下一堂 AI 課，可以從一道算得出答案的題目開始](https://www.vista.tw/blog/atlas-teach-with-cases/)：用一道算得出答案的題目，帶十二分鐘 AI 課堂討論｜Vista Cheng（鄭緯筌）
 - [AI 時代，比學新工具更重要的是安裝「責任包」](https://www.vista.tw/blog/ai-era-responsibility-package/)：從技能包到責任包，拆解不靠 AI 判斷對錯、懂得懷疑 AI、定義問題指揮 AI 三樣能力，附五分鐘責任盤點練習｜Vista Cheng（鄭緯筌）
 - [遊戲化不是加分數，而是把驗收做成關卡](https://www.vista.tw/blog/gamification-acceptance-as-levels/)：把課程切成任務卡與驗收關卡，含 AI 課示範｜Vista Cheng（鄭緯筌）
 - [線上課程錄製檢查清單](https://www.vista.tw/lecture-recording-checklist)：開錄前、錄製中、錄完後各五項檢查｜Vista Cheng（鄭緯筌）
 - [好的 AI 老師，不急著給答案](https://www.vista.tw/blog/good-ai-teacher-no-rush-answers/)：讓 AI 引導而非直接給答案，用它拆關鍵字找文獻｜Vista Cheng（鄭緯筌）
-- [我替自己做了一套錄課系統，最後只留下兩個按鍵](https://www.vista.tw/blog/course-recording-system-two-hotkeys/)：做一套只用兩個按鍵的錄課系統｜Vista Cheng（鄭緯筌）
 
 ## 其他站的相關資源
 

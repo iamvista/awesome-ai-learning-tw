@@ -119,6 +119,7 @@
 
 ### [ステージ 09｜チームと教育現場への導入](../stations/09-adoption.md)
 
+- [会社に AI を導入するなら、まず過去の 20 件で 1 週間試す](https://www.vista.tw/blog/atlas-pilot-twenty-cases/)：過去の 20 件で 1 週間試し、確認の時間を引いて元が取れるかを計算。書き換えて使える提案文つき｜Vista Cheng（鄭緯筌）
 - [買ったのに誰も使わない時は：Moderna はまず自前で使える版を作り、そのうえで良いものを買った](https://inno.tw/blog/moderna-adoption-first/)：AI プロジェクトの定着率と、Moderna のやり方を論じる｜Vista Cheng（鄭緯筌）
 - [同じ AI メモ、2つの結末：Shopify と Duolingo](https://inno.tw/blog/shopify-duolingo-ai-memo/)：2社の AI 方針メモが、なぜ違う結果になったかを比較｜Vista Cheng（鄭緯筌）
 - [イノベーションを分解する：持ち帰れる6つの方法（オンライン講座）](https://share.minicoursegenerator.com/category/c/d9a8dee7-0f12-4cc2-a448-9b78ab2ef47c)：13の事例から、実行できる6つのイノベーション手法を再現｜Vista Cheng（鄭緯筌）

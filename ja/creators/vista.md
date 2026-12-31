@@ -8,7 +8,7 @@
 
 - **ブランド・コミュニティ**：AI好好用、Vibe Coding 實戰社群
 - **対象**：会社員、コンテンツクリエイター、経営者・起業家、教師、大学院生・研究者
-- **掲載数**：無料リソース 216 件、有料の発展教材 11 件
+- **掲載数**：無料リソース 218 件、有料の発展教材 11 件
 
 ## サイト
 
@@ -263,6 +263,8 @@
 
 ### [ステージ 09｜チームと教育現場への導入](../stations/09-adoption.md)
 
+- [会社に AI を導入するなら、まず過去の 20 件で 1 週間試す](https://www.vista.tw/blog/atlas-pilot-twenty-cases/)：過去の 20 件で 1 週間試し、確認の時間を引いて元が取れるかを計算。書き換えて使える提案文つき
+- [次の AI 授業は、答えを計算できる問題から始めよう](https://www.vista.tw/blog/atlas-teach-with-cases/)：答えを計算できる問題 1 つで 12 分の AI 授業の議論を進め、長い授業案にもつなげる
 - [ゲーミフィケーションは点数を足すことではない：検収をステージにすること](https://www.vista.tw/blog/gamification-acceptance-as-levels/)：授業をタスクカードと検収ステージに分ける。AI 講座での実例つき
 - [オンライン講座の収録チェックリスト](https://www.vista.tw/lecture-recording-checklist)：収録前・収録中・収録後に各5項目を確認
 - [宿泊業の AI 導入、おもてなしの温かさを忘れずに](https://www.vista.tw/blog/hospitality-ai-keep-the-warmth/)：宿泊業の AI 導入事例と、人を中心に据えた進め方

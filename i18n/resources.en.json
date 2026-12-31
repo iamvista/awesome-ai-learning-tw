@@ -979,5 +979,13 @@
   "builder-blog-how-to-plan-and-design-ai100": {
     "title": "How I Planned and Designed “Vista Atlas”: From One Data Table to a Multilingual Website",
     "desc": "Settle the question and the data table first, then have AI build the site; includes a ready-to-use brief"
+  },
+  "post-atlas-pilot-twenty-cases": {
+    "title": "Bringing AI into Your Company? Spend a Week on Twenty Past Cases First",
+    "desc": "Trial AI on 20 past cases for a week and work out payback after review time; includes a proposal you can adapt"
+  },
+  "post-atlas-teach-with-cases": {
+    "title": "Start Your Next AI Class with a Problem Whose Answer You Can Work Out",
+    "desc": "Lead a 12-minute AI class discussion with one problem students can work out, then extend it to a full lesson plan"
   }
 }

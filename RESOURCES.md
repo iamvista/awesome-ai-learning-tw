@@ -4,7 +4,7 @@
 
 [回到總覽](README.md)
 
-共 233 項，依類型排列。⭐ 是各類型裡建議先看的項目。付費課程與手冊另列在 [PRODUCTS.md](PRODUCTS.md)。
+共 235 項，依類型排列。⭐ 是各類型裡建議先看的項目。付費課程與手冊另列在 [PRODUCTS.md](PRODUCTS.md)。
 
 ## 免費工具（49）
 
@@ -124,11 +124,13 @@
 | [博士的 P 不是 prompt：研究生的判斷力保衛戰](https://deck.researcher.tw/decks/phd-not-prompt/) | 談思考外包的風險與三個外包判準的百頁簡報 | [00](stations/00-boundaries.md) |
 | [讓 AI Agent 當你的研究副駕駛](https://deck.researcher.tw/decks/research-copilot/) | 聊天工具與 Agent 的差別、副駕駛與代寫的界線 | [08](stations/08-agent.md)、[00](stations/00-boundaries.md) |
 
-## 文章（136）
+## 文章（138）
 
 | 資源 | 說明 | 站別 |
 |---|---|---|
 | [AI 能力地圖：五個等級的完整定義](https://empower.tw/map/) ⭐ | 定義 AI Beginner 到 Leader 五級能力 | [01](stations/01-getting-started.md)、[09](stations/09-adoption.md) |
+| [公司想導入 AI，先拿二十件舊案試一週](https://www.vista.tw/blog/atlas-pilot-twenty-cases/) | 用二十件舊案試一週，扣掉覆核時間再算回本，附提案文字 | [09](stations/09-adoption.md) |
+| [下一堂 AI 課，可以從一道算得出答案的題目開始](https://www.vista.tw/blog/atlas-teach-with-cases/) | 用一道算得出答案的題目，帶十二分鐘 AI 課堂討論 | [09](stations/09-adoption.md) |
 | [我怎麼規劃與設計「Vista 商業圖鑑」：從一張資料表，長成一座多語網站](https://builder.tw/blog/how-to-plan-and-design-ai100/) | 先訂問題與資料表，再請 AI 做網站，附交辦稿 | [07](stations/07-vibe-coding.md) |
 | [給 AI 助理立三十條規矩，能擋住個資外洩嗎？](https://www.vista.tw/blog/ai-assistant-30-rules-privacy/) | 寫進記憶的規則是紀律，權限與核准才是防線：三十條分三種可靠程度、個資外洩路徑與五步權限盤點 | [00](stations/00-boundaries.md)、[08](stations/08-agent.md) |
 | [30 分鐘用 AI 做年度回顧：六個步驟找回 2026 年，選出 2027 年最重要的三件事（附免費提示詞包）](https://www.vista.tw/blog/ai-annual-review-30-minutes/) | 按月份找回事實、拆開事實與感受，由自己選出明年三件事的六步驟 AI 年度回顧，附隱私檢查與提示詞包 | [05](stations/05-knowledge.md)、[02](stations/02-prompting.md) |

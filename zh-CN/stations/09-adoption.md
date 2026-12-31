@@ -34,6 +34,8 @@
 ## 文章
 
 - [AI 能力地图：五个等级的完整定义](https://empower.tw/map/)：定义 AI Beginner 到 Leader 五级能力　⭐｜Vista Cheng（郑纬筌）
+- [公司想导入 AI，先拿二十件旧案试一周](https://www.vista.tw/blog/atlas-pilot-twenty-cases/)：用二十件旧案试一周，扣掉覆核时间再算回本，附提案文字｜Vista Cheng（郑纬筌）
+- [下一堂 AI 课，可以从一道算得出答案的题目开始](https://www.vista.tw/blog/atlas-teach-with-cases/)：用一道算得出答案的题目，带十二分钟 AI 课堂讨论｜Vista Cheng（郑纬筌）
 - [AI 时代，比学新工具更重要的是安装「责任包」](https://www.vista.tw/blog/ai-era-responsibility-package/)：从技能包到责任包，拆解不靠 AI 判断对错、懂得怀疑 AI、定义问题指挥 AI 三样能力，附五分钟责任盘点练习｜Vista Cheng（郑纬筌）
 - [游戏化不是加分数，而是把验收做成关卡](https://www.vista.tw/blog/gamification-acceptance-as-levels/)：把课程切成任务卡与验收关卡，含 AI 课示范｜Vista Cheng（郑纬筌）
 - [聊天机器人不是另一个法人：加拿大航空为了 650 加币上法庭，输掉的是一个更贵的主张](https://inno.tw/blog/air-canada-chatbot-is-not-a-separate-entity/)：从判决原文看 AI 客服说错话时，责任由谁承担｜Vista Cheng（郑纬筌）

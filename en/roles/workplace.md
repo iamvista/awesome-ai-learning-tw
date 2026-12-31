@@ -119,6 +119,7 @@ These resources are tagged for this role but sit at stages outside the suggested
 
 ### [Stage 09 · Bringing AI to Teams and Classrooms](../stations/09-adoption.md)
 
+- [Bringing AI into Your Company? Spend a Week on Twenty Past Cases First](https://www.vista.tw/blog/atlas-pilot-twenty-cases/): Trial AI on 20 past cases for a week and work out payback after review time; includes a proposal you can adapt | Vista Cheng (鄭緯筌)
 - [What If No One Uses What You Bought? Moderna Built a Usable Version Itself Before Buying a Better One](https://inno.tw/blog/moderna-adoption-first/): On AI project adoption rates and Moderna's approach | Vista Cheng (鄭緯筌)
 - [Same AI Memo, Two Outcomes: Shopify and Duolingo](https://inno.tw/blog/shopify-duolingo-ai-memo/): Compares how two companies' AI policy memos turned out | Vista Cheng (鄭緯筌)
 - [Teardown Innovation: Six Methods You Can Take Away (Online Course)](https://share.minicoursegenerator.com/category/c/d9a8dee7-0f12-4cc2-a448-9b78ab2ef47c): Thirteen cases reconstructed into six innovation methods you can apply | Vista Cheng (鄭緯筌)

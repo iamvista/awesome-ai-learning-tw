@@ -8,7 +8,7 @@
 
 - **品牌與社群**：AI好好用、Vibe Coding 實戰社群
 - **適合**：職場工作者、內容創作者、老闆與創業者、教師、研究生與研究者
-- **收錄**：216 項免費資源、11 項付費延伸
+- **收錄**：218 項免費資源、11 項付費延伸
 
 ## 網站
 
@@ -263,6 +263,8 @@
 
 ### [第 09 站｜導入團隊與教學現場](../stations/09-adoption.md)
 
+- [公司想導入 AI，先拿二十件舊案試一週](https://www.vista.tw/blog/atlas-pilot-twenty-cases/)：用二十件舊案試一週，扣掉覆核時間再算回本，附提案文字
+- [下一堂 AI 課，可以從一道算得出答案的題目開始](https://www.vista.tw/blog/atlas-teach-with-cases/)：用一道算得出答案的題目，帶十二分鐘 AI 課堂討論
 - [遊戲化不是加分數，而是把驗收做成關卡](https://www.vista.tw/blog/gamification-acceptance-as-levels/)：把課程切成任務卡與驗收關卡，含 AI 課示範
 - [線上課程錄製檢查清單](https://www.vista.tw/lecture-recording-checklist)：開錄前、錄製中、錄完後各五項檢查
 - [旅宿業導入 AI，莫忘待客溫度](https://www.vista.tw/blog/hospitality-ai-keep-the-warmth/)：旅宿業導入 AI 的國際案例與以人為本的做法

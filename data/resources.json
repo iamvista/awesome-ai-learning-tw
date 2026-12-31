@@ -4153,5 +4153,38 @@
     ],
     "desc": "先訂問題與資料表，再請 AI 做網站，附交辦稿",
     "date": "2026-12-29"
+  },
+  {
+    "id": "post-atlas-pilot-twenty-cases",
+    "title": "公司想導入 AI，先拿二十件舊案試一週",
+    "url": "https://www.vista.tw/blog/atlas-pilot-twenty-cases/",
+    "type": "article",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "09"
+    ],
+    "roles": [
+      "owner",
+      "workplace"
+    ],
+    "desc": "用二十件舊案試一週，扣掉覆核時間再算回本，附提案文字",
+    "date": "2026-12-31"
+  },
+  {
+    "id": "post-atlas-teach-with-cases",
+    "title": "下一堂 AI 課，可以從一道算得出答案的題目開始",
+    "url": "https://www.vista.tw/blog/atlas-teach-with-cases/",
+    "type": "article",
+    "free": true,
+    "creator": "vista",
+    "stations": [
+      "09"
+    ],
+    "roles": [
+      "teacher"
+    ],
+    "desc": "用一道算得出答案的題目，帶十二分鐘 AI 課堂討論",
+    "date": "2026-12-31"
   }
 ]

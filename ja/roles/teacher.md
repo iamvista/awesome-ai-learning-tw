@@ -41,11 +41,11 @@ AI で授業準備や教材づくりをし、学生には責任ある AI の使�
 ## [ステージ 09｜チームと教育現場への導入](../stations/09-adoption.md)
 
 - [AI 能力マップ：5段階のレベル定義](https://empower.tw/map/)：AI Beginner から Leader までの5段階の能力を定義　⭐｜Vista Cheng（鄭緯筌）
+- [次の AI 授業は、答えを計算できる問題から始めよう](https://www.vista.tw/blog/atlas-teach-with-cases/)：答えを計算できる問題 1 つで 12 分の AI 授業の議論を進め、長い授業案にもつなげる｜Vista Cheng（鄭緯筌）
 - [AI 時代、新しいツールを学ぶより大切なのは「責任パッケージ」を身につけること](https://www.vista.tw/blog/ai-era-responsibility-package/)：スキルパッケージから責任パッケージへ。AI なしで正誤を判断する、AI を疑うべき時を見極める、問題を定義して AI に指示する、の 3 つの力と、5 分でできる責任の棚卸し練習つき｜Vista Cheng（鄭緯筌）
 - [ゲーミフィケーションは点数を足すことではない：検収をステージにすること](https://www.vista.tw/blog/gamification-acceptance-as-levels/)：授業をタスクカードと検収ステージに分ける。AI 講座での実例つき｜Vista Cheng（鄭緯筌）
 - [オンライン講座の収録チェックリスト](https://www.vista.tw/lecture-recording-checklist)：収録前・収録中・収録後に各5項目を確認｜Vista Cheng（鄭緯筌）
 - [よい AI 教師は、答えを急がない](https://www.vista.tw/blog/good-ai-teacher-no-rush-answers/)：答えを出させるのではなく導いてもらい、キーワード分解で文献を探す｜Vista Cheng（鄭緯筌）
-- [自分用の講座収録システムを作ったら、最後に残ったのは2つのキーだけだった](https://www.vista.tw/blog/course-recording-system-two-hotkeys/)：2つのキーだけで動く講座収録システムの作り方｜Vista Cheng（鄭緯筌）
 
 ## ほかのステージの関連リソース
 
